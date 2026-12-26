@@ -300,19 +300,6 @@
    }
   },
   {
-   "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0058L01B03",
-   "set": {
-    "known_text": "enough Hindi",
-    "target_text": "काफ़ी हिंदी",
-    "target_text_roman": "kaafi hindi"
-   },
-   "expect": {
-    "known_text": "enough time",
-    "target_text": "काफ़ी समय"
-   }
-  },
-  {
    "op": "phrase.insert",
    "row": {
     "id": "hin_for_eng:S0058L02U01",

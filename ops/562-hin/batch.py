@@ -1,6 +1,6 @@
 # ops.json -> edit-batch bodies + expected undo. Offline; reads the dump only. Batches keep one LEGO whole.
 import json,collections,re,copy
-L=json.load(open('live.json'));O=json.load(open('ops.json'));C='hin_for_eng:'
+L=json.load(open('live.json'));O=json.load(open('ops-go.json'));C='hin_for_eng:'
 P={p['id'][len(C):]:p for p in L['phrases']};G={l['lego_id']:l for l in L['legos']};S={s['seed_number']:s for s in L['seeds']}
 try:
     LS=json.load(open('live_seeds.json')); LS=LS if isinstance(LS,list) else LS.get('seeds',[])
@@ -62,6 +62,7 @@ for o in sorted(O,key=lambda o:(0 if o['k'].startswith('seed') else 1,o['id'][:8
     elif k=='new LEGO':
         add(lid,{'op':'lego.insert','row':{'seed_number':n,'lego_index':li,'type':'M','is_new':True,'known_text':o['nk'],'target_text':o['nt'],'components':comps(o),'target_text_roman':rom(o,None,n),'status':'draft'}});undo.append({'op':'lego.delete','lego_id':i,'cascade_phrases':True})
     else:
+        if len(i)==9 and i[8] in 'CBU': i+='+'
         if i.endswith('+'):
             j=1
             while i[:-1]+'%02d'%j in used: j+=1

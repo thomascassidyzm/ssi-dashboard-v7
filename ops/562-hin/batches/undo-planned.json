@@ -223,7 +223,7 @@
   },
   {
    "op": "phrase.delete",
-   "phrase_id": "hin_for_eng:S0616L01B"
+   "phrase_id": "hin_for_eng:S0616L01B05"
   },
   {
    "op": "phrase.update",
@@ -425,11 +425,11 @@
   },
   {
    "op": "phrase.delete",
-   "phrase_id": "hin_for_eng:S0534L02B"
+   "phrase_id": "hin_for_eng:S0534L02B06"
   },
   {
    "op": "phrase.delete",
-   "phrase_id": "hin_for_eng:S0534L02B"
+   "phrase_id": "hin_for_eng:S0534L02B05"
   },
   {
    "op": "phrase.update",
@@ -720,11 +720,11 @@
   },
   {
    "op": "phrase.delete",
-   "phrase_id": "hin_for_eng:S0413L01B"
+   "phrase_id": "hin_for_eng:S0413L01B06"
   },
   {
    "op": "phrase.delete",
-   "phrase_id": "hin_for_eng:S0413L01B"
+   "phrase_id": "hin_for_eng:S0413L01B05"
   },
   {
    "op": "phrase.update",
@@ -739,11 +739,11 @@
   },
   {
    "op": "phrase.delete",
-   "phrase_id": "hin_for_eng:S0399L01B"
+   "phrase_id": "hin_for_eng:S0399L01B06"
   },
   {
    "op": "phrase.delete",
-   "phrase_id": "hin_for_eng:S0399L01B"
+   "phrase_id": "hin_for_eng:S0399L01B05"
   },
   {
    "op": "phrase.update",
@@ -1066,11 +1066,11 @@
   },
   {
    "op": "phrase.delete",
-   "phrase_id": "hin_for_eng:S0351L02B"
+   "phrase_id": "hin_for_eng:S0351L02B06"
   },
   {
    "op": "phrase.delete",
-   "phrase_id": "hin_for_eng:S0351L02B"
+   "phrase_id": "hin_for_eng:S0351L02B05"
   },
   {
    "op": "phrase.update",
@@ -1140,11 +1140,11 @@
   },
   {
    "op": "phrase.delete",
-   "phrase_id": "hin_for_eng:S0339L01B"
+   "phrase_id": "hin_for_eng:S0339L01B06"
   },
   {
    "op": "phrase.delete",
-   "phrase_id": "hin_for_eng:S0339L01B"
+   "phrase_id": "hin_for_eng:S0339L01B05"
   },
   {
    "op": "phrase.update",
@@ -1258,11 +1258,11 @@
   },
   {
    "op": "phrase.delete",
-   "phrase_id": "hin_for_eng:S0322L02B"
+   "phrase_id": "hin_for_eng:S0322L02B06"
   },
   {
    "op": "phrase.delete",
-   "phrase_id": "hin_for_eng:S0322L02B"
+   "phrase_id": "hin_for_eng:S0322L02B05"
   },
   {
    "op": "phrase.update",
@@ -1906,19 +1906,6 @@
     "hand_edit_held": null,
     "hand_lock_overrides": null
    }
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0266L01B02",
-   "set": {
-    "known_text": "my father",
-    "target_text": "मेरे पिता",
-    "target_text_roman": "mere pitaa",
-    "known_audio_id": "42bb9541-a39f-417a-9fdf-3f5595d5aefb",
-    "target1_audio_id": "d34d4446-138d-4b07-8fac-e29d869d1aa8",
-    "target2_audio_id": "6006cd21-a2ff-4883-b42f-fc994b1753ca"
-   },
-   "restore": true
   },
   {
    "op": "lego.update",
@@ -2832,17 +2819,6 @@
     "target1_audio_id": "25044bf9-b224-4c3c-9110-81dc31a9376c",
     "target2_audio_id": "1ba95f59-6260-46ce-aad6-6abc8a41523c",
     "position": 1
-   },
-   "restore": true
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0259L02U02",
-   "set": {
-    "known_text": "a great idea",
-    "known_audio_id": "5c4c27eb-2d5f-44ed-8245-0ebb1165783b",
-    "target1_audio_id": "69c1b543-2750-4009-95de-07c68c989dd0",
-    "target2_audio_id": "591f3b0d-bfff-4796-88fc-7f4a20500de5"
    },
    "restore": true
   },
@@ -3948,17 +3924,6 @@
   {
    "op": "phrase.delete",
    "phrase_id": "hin_for_eng:S0213L01U06"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0209L02B01",
-   "set": {
-    "known_text": "meeting",
-    "known_audio_id": "9d99d259-ef8f-460a-9ef4-b07fd4c8bde4",
-    "target1_audio_id": "fc271fe6-4d41-4434-9039-241622dd7f97",
-    "target2_audio_id": "d4871de9-9560-438d-a2c1-612b6844ad9c"
-   },
-   "restore": true
   },
   {
    "op": "phrase.insert",
@@ -5364,752 +5329,6 @@
    "restore": true
   },
   {
-   "op": "lego.insert",
-   "row": {
-    "id": "c90ee6cf-5c84-4f00-b2c9-4a2cd4871f1e",
-    "course_code": "hin_for_eng",
-    "seed_number": 78,
-    "lego_index": 4,
-    "lego_id": "S0078L04",
-    "type": "M",
-    "is_new": true,
-    "known_text": "I couldn't",
-    "target_text": "नहीं पाया",
-    "components": [
-     {
-      "known": "not",
-      "target": "नहीं"
-     },
-     {
-      "known": "managed",
-      "target": "पाया"
-     }
-    ],
-    "status": "draft",
-    "release_batch": null,
-    "version": 108,
-    "updated_at": "2026-11-03T11:03:43.132Z",
-    "created_at": "2026-04-07T18:30:38.605Z",
-    "known_audio_id": "08823c72-9281-42d4-9638-dea23f7b4783",
-    "target1_audio_id": "65d863b3-aaaf-40ee-9ded-7514e7897897",
-    "target2_audio_id": "ca20949b-4140-4e0a-adfc-09e3d67111af",
-    "presentation_audio_id": "fc61957e-3635-46fe-9678-907113cdf95a",
-    "target1_duration_ms": 880,
-    "target2_duration_ms": 960,
-    "target_text_roman": "naheen paaya",
-    "target_lego_id": null,
-    "known_gloss_segments": null,
-    "last_edit_event_id": null,
-    "hand_edited_by": null,
-    "hand_edited_at": null,
-    "intro_hand_by": null,
-    "intro_hand_at": null,
-    "phrase_order_hand_by": null,
-    "phrase_order_hand_at": null,
-    "hand_edit_held": null,
-    "hand_lock_overrides": null,
-    "round_index": 243
-   }
-  },
-  {
-   "op": "phrase.insert",
-   "row": {
-    "id": "hin_for_eng:S0078L04U05",
-    "course_code": "hin_for_eng",
-    "seed_number": 78,
-    "lego_index": 4,
-    "position": 10,
-    "known_text": "or I couldn't understand yesterday",
-    "target_text": "या मैं पहले समझ नहीं पाया था।",
-    "word_count": 29,
-    "lego_count": 5,
-    "difficulty": null,
-    "register": null,
-    "metadata": {
-     "score": 7,
-     "format": "build_use",
-     "scored_at": "2026-04-07T18:30:38.566Z"
-    },
-    "status": "draft",
-    "release_batch": null,
-    "version": 104,
-    "updated_at": "2026-11-03T11:03:44.972Z",
-    "created_at": "2026-04-07T18:30:38.657Z",
-    "target_syllable_count": null,
-    "phrase_role": "use",
-    "connected_lego_ids": [],
-    "lego_position": "end",
-    "known_audio_id": "9539615c-038a-4d7f-93e1-5150055a7d0c",
-    "target1_audio_id": "6584da87-80a8-4a84-aa6d-dfd0f013d86e",
-    "target2_audio_id": "b3767836-4e8d-4f1a-b482-165c089696aa",
-    "qa_checked": null,
-    "target1_duration_ms": 2000,
-    "target2_duration_ms": 2080,
-    "lego_id": null,
-    "target_text_roman": "ya main pehle samajh nahin paaya tha.",
-    "target_phrase_id": null,
-    "presentation_audio_id": null,
-    "introduce": true,
-    "decomposition": [
-     {
-      "known": "or",
-      "legoId": "S0044L01",
-      "target": "या",
-      "isGhost": false
-     },
-     {
-      "known": "I",
-      "legoId": "S0001L01",
-      "target": " मैं",
-      "isGhost": false
-     },
-     {
-      "known": "",
-      "legoId": null,
-      "target": " पहले",
-      "isGhost": true
-     },
-     {
-      "known": "grasp",
-      "legoId": "S0078L03",
-      "target": " समझ",
-      "isGhost": false
-     },
-     {
-      "known": "I couldn't",
-      "legoId": "S0078L04",
-      "target": " नहीं पाया",
-      "isGhost": false,
-      "isSalient": true
-     },
-     {
-      "known": "",
-      "legoId": null,
-      "target": " था।",
-      "isGhost": true
-     }
-    ],
-    "decomposition_course_version": null,
-    "display_tiling": null,
-    "display_tiling_version": null,
-    "known_gloss_segments": null,
-    "last_edit_event_id": "6359ff34-f827-4cae-8980-c9d403a99b46",
-    "frame_mask": null,
-    "hand_edited_by": null,
-    "hand_edited_at": null,
-    "hand_order": null,
-    "hand_edit_held": null,
-    "hand_lock_overrides": null
-   }
-  },
-  {
-   "op": "phrase.insert",
-   "row": {
-    "id": "hin_for_eng:S0078L04U02",
-    "course_code": "hin_for_eng",
-    "seed_number": 78,
-    "lego_index": 4,
-    "position": 7,
-    "known_text": "I couldn't understand how",
-    "target_text": "मैं समझ नहीं पाया कि कैसे कहूँ।",
-    "word_count": 31,
-    "lego_count": 4,
-    "difficulty": null,
-    "register": null,
-    "metadata": {
-     "score": 8,
-     "format": "build_use",
-     "scored_at": "2026-04-07T18:30:38.566Z"
-    },
-    "status": "draft",
-    "release_batch": null,
-    "version": 104,
-    "updated_at": "2026-11-03T11:03:44.747Z",
-    "created_at": "2026-04-07T18:30:38.657Z",
-    "target_syllable_count": null,
-    "phrase_role": "use",
-    "connected_lego_ids": [],
-    "lego_position": "middle",
-    "known_audio_id": "61b90f20-2870-4676-937b-1f6acac86dbd",
-    "target1_audio_id": "3d113a95-937c-49c9-94e4-36664d6b340c",
-    "target2_audio_id": "dd87b71a-cd3b-4d61-804c-460fe9136a59",
-    "qa_checked": null,
-    "target1_duration_ms": 2560,
-    "target2_duration_ms": 2080,
-    "lego_id": null,
-    "target_text_roman": "main samajh naheen paayaa ki kaise kahoon.",
-    "target_phrase_id": null,
-    "presentation_audio_id": null,
-    "introduce": true,
-    "decomposition": [
-     {
-      "known": "I",
-      "legoId": "S0001L01",
-      "target": "मैं",
-      "isGhost": false
-     },
-     {
-      "known": "grasp",
-      "legoId": "S0078L03",
-      "target": " समझ",
-      "isGhost": false
-     },
-     {
-      "known": "I couldn't",
-      "legoId": "S0078L04",
-      "target": " नहीं पाया",
-      "isGhost": false,
-      "isSalient": true
-     },
-     {
-      "known": "",
-      "legoId": null,
-      "target": " कि",
-      "isGhost": true
-     },
-     {
-      "known": "how",
-      "legoId": "S0043L02",
-      "target": " कैसे",
-      "isGhost": false
-     },
-     {
-      "known": "I say",
-      "legoId": "S0057L03",
-      "target": " कहूँ।",
-      "isGhost": false
-     }
-    ],
-    "decomposition_course_version": null,
-    "display_tiling": null,
-    "display_tiling_version": null,
-    "known_gloss_segments": null,
-    "last_edit_event_id": "6359ff34-f827-4cae-8980-c9d403a99b46",
-    "frame_mask": null,
-    "hand_edited_by": null,
-    "hand_edited_at": null,
-    "hand_order": null,
-    "hand_edit_held": null,
-    "hand_lock_overrides": null
-   }
-  },
-  {
-   "op": "phrase.insert",
-   "row": {
-    "id": "hin_for_eng:S0078L04U01",
-    "course_code": "hin_for_eng",
-    "seed_number": 78,
-    "lego_index": 4,
-    "position": 6,
-    "known_text": "I don't understand what you said",
-    "target_text": "मैं समझ नहीं पाया आपने क्या कहा।",
-    "word_count": 32,
-    "lego_count": 6,
-    "difficulty": null,
-    "register": null,
-    "metadata": {
-     "score": 9,
-     "format": "build_use",
-     "scored_at": "2026-04-07T18:30:38.566Z"
-    },
-    "status": "draft",
-    "release_batch": null,
-    "version": 106,
-    "updated_at": "2026-11-03T11:03:43.062Z",
-    "created_at": "2026-04-07T18:30:38.657Z",
-    "target_syllable_count": null,
-    "phrase_role": "use",
-    "connected_lego_ids": [],
-    "lego_position": "middle",
-    "known_audio_id": "825d6202-e68f-4f6d-8f94-7205bc3f359e",
-    "target1_audio_id": "6319857a-faa2-42ef-9cf9-91d17bc3f6b7",
-    "target2_audio_id": "0a8d3fe6-1059-4b5f-9b9e-f4613bbbaea2",
-    "qa_checked": null,
-    "target1_duration_ms": 2400,
-    "target2_duration_ms": 2080,
-    "lego_id": null,
-    "target_text_roman": "main samajh naheen paayaa aapne kyaa kahaa.",
-    "target_phrase_id": null,
-    "presentation_audio_id": null,
-    "introduce": true,
-    "decomposition": [
-     {
-      "known": "I",
-      "legoId": "S0001L01",
-      "target": "मैं",
-      "isGhost": false
-     },
-     {
-      "known": "grasp",
-      "legoId": "S0078L03",
-      "target": " समझ",
-      "isGhost": false
-     },
-     {
-      "known": "I couldn't",
-      "legoId": "S0078L04",
-      "target": " नहीं पाया",
-      "isGhost": false,
-      "isSalient": true
-     },
-     {
-      "known": "you",
-      "legoId": "S0078L01",
-      "target": " आपने",
-      "isGhost": false
-     },
-     {
-      "known": "",
-      "legoId": null,
-      "target": " क्या",
-      "isGhost": true
-     },
-     {
-      "known": "said",
-      "legoId": "S0078L02",
-      "target": " कहा।",
-      "isGhost": false
-     }
-    ],
-    "decomposition_course_version": null,
-    "display_tiling": null,
-    "display_tiling_version": null,
-    "known_gloss_segments": null,
-    "last_edit_event_id": "6359ff34-f827-4cae-8980-c9d403a99b46",
-    "frame_mask": null,
-    "hand_edited_by": null,
-    "hand_edited_at": null,
-    "hand_order": null,
-    "hand_edit_held": null,
-    "hand_lock_overrides": null
-   }
-  },
-  {
-   "op": "phrase.insert",
-   "row": {
-    "id": "hin_for_eng:S0078L04B03",
-    "course_code": "hin_for_eng",
-    "seed_number": 78,
-    "lego_index": 4,
-    "position": 5,
-    "known_text": "couldn't understand it well",
-    "target_text": "समझ नहीं पाया था",
-    "word_count": 16,
-    "lego_count": 4,
-    "difficulty": null,
-    "register": null,
-    "metadata": {
-     "format": "build_use"
-    },
-    "status": "draft",
-    "release_batch": null,
-    "version": 104,
-    "updated_at": "2026-11-03T11:03:44.895Z",
-    "created_at": "2026-04-07T18:30:38.657Z",
-    "target_syllable_count": null,
-    "phrase_role": "build",
-    "connected_lego_ids": [],
-    "lego_position": "middle",
-    "known_audio_id": "22d6a709-c2f6-4c06-927f-248388705cb9",
-    "target1_audio_id": "79d477b7-2340-4269-a0ac-81d89b8a4829",
-    "target2_audio_id": "7f7bc3c6-d4ce-4ea9-9f02-2d83b95434d6",
-    "qa_checked": null,
-    "target1_duration_ms": 1280,
-    "target2_duration_ms": 1360,
-    "lego_id": null,
-    "target_text_roman": "samajh naheen paaya tha",
-    "target_phrase_id": null,
-    "presentation_audio_id": null,
-    "introduce": true,
-    "decomposition": [
-     {
-      "known": "grasp",
-      "legoId": "S0078L03",
-      "target": "समझ",
-      "isGhost": false
-     },
-     {
-      "known": "I couldn't",
-      "legoId": "S0078L04",
-      "target": " नहीं पाया",
-      "isGhost": false,
-      "isSalient": true
-     },
-     {
-      "known": "",
-      "legoId": null,
-      "target": " था",
-      "isGhost": true
-     }
-    ],
-    "decomposition_course_version": null,
-    "display_tiling": null,
-    "display_tiling_version": null,
-    "known_gloss_segments": null,
-    "last_edit_event_id": "6359ff34-f827-4cae-8980-c9d403a99b46",
-    "frame_mask": null,
-    "hand_edited_by": null,
-    "hand_edited_at": null,
-    "hand_order": null,
-    "hand_edit_held": null,
-    "hand_lock_overrides": null
-   }
-  },
-  {
-   "op": "phrase.insert",
-   "row": {
-    "id": "hin_for_eng:S0078L04B02",
-    "course_code": "hin_for_eng",
-    "seed_number": 78,
-    "lego_index": 4,
-    "position": 4,
-    "known_text": "I couldn't understand",
-    "target_text": "समझ नहीं पाया",
-    "word_count": 13,
-    "lego_count": 3,
-    "difficulty": null,
-    "register": null,
-    "metadata": {
-     "format": "build_use"
-    },
-    "status": "draft",
-    "release_batch": null,
-    "version": 107,
-    "updated_at": "2026-11-03T11:04:09.885Z",
-    "created_at": "2026-04-07T18:30:38.657Z",
-    "target_syllable_count": null,
-    "phrase_role": "build",
-    "connected_lego_ids": [],
-    "lego_position": "middle",
-    "known_audio_id": "fc556ff5-1ba1-4263-b329-1b6fe6ada2e9",
-    "target1_audio_id": "fd681cf9-1096-4d92-ad36-fa5875420b95",
-    "target2_audio_id": "abc00f51-3aa7-49c6-9356-a249d2aacc0b",
-    "qa_checked": null,
-    "target1_duration_ms": 1200,
-    "target2_duration_ms": 1200,
-    "lego_id": null,
-    "target_text_roman": "samajh naheen paaya",
-    "target_phrase_id": null,
-    "presentation_audio_id": null,
-    "introduce": true,
-    "decomposition": [
-     {
-      "known": "grasp",
-      "legoId": "S0078L03",
-      "target": "समझ",
-      "isGhost": false
-     },
-     {
-      "known": "I couldn't",
-      "legoId": "S0078L04",
-      "target": " नहीं पाया",
-      "isGhost": false,
-      "isSalient": true
-     }
-    ],
-    "decomposition_course_version": null,
-    "display_tiling": null,
-    "display_tiling_version": null,
-    "known_gloss_segments": null,
-    "last_edit_event_id": "d6f11209-15a0-4e34-963f-3d39816ba915",
-    "frame_mask": null,
-    "hand_edited_by": null,
-    "hand_edited_at": null,
-    "hand_order": null,
-    "hand_edit_held": null,
-    "hand_lock_overrides": null
-   }
-  },
-  {
-   "op": "phrase.insert",
-   "row": {
-    "id": "hin_for_eng:S0078L04B01",
-    "course_code": "hin_for_eng",
-    "seed_number": 78,
-    "lego_index": 4,
-    "position": 3,
-    "known_text": "I couldn't",
-    "target_text": "नहीं पाया",
-    "word_count": 9,
-    "lego_count": 1,
-    "difficulty": null,
-    "register": null,
-    "metadata": {
-     "buildup": "lego"
-    },
-    "status": "draft",
-    "release_batch": null,
-    "version": 104,
-    "updated_at": "2026-11-03T11:03:43.212Z",
-    "created_at": "2026-04-07T18:30:38.657Z",
-    "target_syllable_count": null,
-    "phrase_role": "build",
-    "connected_lego_ids": [],
-    "lego_position": "middle",
-    "known_audio_id": "08823c72-9281-42d4-9638-dea23f7b4783",
-    "target1_audio_id": "65d863b3-aaaf-40ee-9ded-7514e7897897",
-    "target2_audio_id": "ca20949b-4140-4e0a-adfc-09e3d67111af",
-    "qa_checked": null,
-    "target1_duration_ms": 880,
-    "target2_duration_ms": 960,
-    "lego_id": null,
-    "target_text_roman": "naheen paaya",
-    "target_phrase_id": null,
-    "presentation_audio_id": null,
-    "introduce": true,
-    "decomposition": [
-     {
-      "known": "I couldn't",
-      "legoId": "S0078L04",
-      "target": "नहीं पाया",
-      "isGhost": false,
-      "isSalient": true
-     }
-    ],
-    "decomposition_course_version": null,
-    "display_tiling": null,
-    "display_tiling_version": null,
-    "known_gloss_segments": null,
-    "last_edit_event_id": "6359ff34-f827-4cae-8980-c9d403a99b46",
-    "frame_mask": null,
-    "hand_edited_by": null,
-    "hand_edited_at": null,
-    "hand_order": null,
-    "hand_edit_held": null,
-    "hand_lock_overrides": null
-   }
-  },
-  {
-   "op": "phrase.insert",
-   "row": {
-    "id": "hin_for_eng:S0078L04C02",
-    "course_code": "hin_for_eng",
-    "seed_number": 78,
-    "lego_index": 4,
-    "position": 2,
-    "known_text": "managed",
-    "target_text": "पाया",
-    "word_count": 6,
-    "lego_count": 1,
-    "difficulty": null,
-    "register": null,
-    "metadata": {
-     "buildup": "component",
-     "component_index": 1
-    },
-    "status": "draft",
-    "release_batch": null,
-    "version": 109,
-    "updated_at": "2026-10-14T14:34:42.127Z",
-    "created_at": "2026-04-07T18:30:38.657Z",
-    "target_syllable_count": null,
-    "phrase_role": "component",
-    "connected_lego_ids": [],
-    "lego_position": "middle",
-    "known_audio_id": "3d409045-026f-4255-86a6-da613964d233",
-    "target1_audio_id": "4f5c46c2-eaa9-406d-8211-c4868be910e1",
-    "target2_audio_id": "ca53fd13-4193-40fe-92d1-d91494cf03b4",
-    "qa_checked": null,
-    "target1_duration_ms": 888,
-    "target2_duration_ms": 1584,
-    "lego_id": null,
-    "target_text_roman": "paaya",
-    "target_phrase_id": null,
-    "presentation_audio_id": null,
-    "introduce": true,
-    "decomposition": [
-     {
-      "known": "",
-      "legoId": null,
-      "target": "पाया",
-      "isGhost": true
-     }
-    ],
-    "decomposition_course_version": null,
-    "display_tiling": null,
-    "display_tiling_version": null,
-    "known_gloss_segments": null,
-    "last_edit_event_id": "4d1f5904-83d8-455d-b850-7e07c6edb9a9",
-    "frame_mask": null,
-    "hand_edited_by": null,
-    "hand_edited_at": null,
-    "hand_order": null,
-    "hand_edit_held": null,
-    "hand_lock_overrides": null
-   }
-  },
-  {
-   "op": "phrase.insert",
-   "row": {
-    "id": "hin_for_eng:S0078L04C01",
-    "course_code": "hin_for_eng",
-    "seed_number": 78,
-    "lego_index": 4,
-    "position": 1,
-    "known_text": "not",
-    "target_text": "नहीं",
-    "word_count": 6,
-    "lego_count": 1,
-    "difficulty": null,
-    "register": null,
-    "metadata": {
-     "buildup": "component",
-     "component_index": 0
-    },
-    "status": "draft",
-    "release_batch": null,
-    "version": 29,
-    "updated_at": "2026-10-14T14:34:42.127Z",
-    "created_at": "2026-04-07T18:30:38.657Z",
-    "target_syllable_count": null,
-    "phrase_role": "component",
-    "connected_lego_ids": [],
-    "lego_position": "middle",
-    "known_audio_id": "13c97600-d075-443b-b66a-978a4012586b",
-    "target1_audio_id": "1c25fede-ef1c-40fa-a658-cf255957d46f",
-    "target2_audio_id": "3dacbcc1-e1ec-4858-9fe8-25ebf1b1543f",
-    "qa_checked": null,
-    "target1_duration_ms": 864,
-    "target2_duration_ms": 1656,
-    "lego_id": null,
-    "target_text_roman": "naheen",
-    "target_phrase_id": null,
-    "presentation_audio_id": null,
-    "introduce": true,
-    "decomposition": [
-     {
-      "known": "",
-      "legoId": null,
-      "target": "नहीं",
-      "isGhost": true
-     }
-    ],
-    "decomposition_course_version": null,
-    "display_tiling": null,
-    "display_tiling_version": null,
-    "known_gloss_segments": null,
-    "last_edit_event_id": "4d1f5904-83d8-455d-b850-7e07c6edb9a9",
-    "frame_mask": null,
-    "hand_edited_by": null,
-    "hand_edited_at": null,
-    "hand_order": null,
-    "hand_edit_held": null,
-    "hand_lock_overrides": null
-   }
-  },
-  {
-   "op": "phrase.delete",
-   "phrase_id": "hin_for_eng:S0078L03C03"
-  },
-  {
-   "op": "phrase.delete",
-   "phrase_id": "hin_for_eng:S0078L03C02"
-  },
-  {
-   "op": "phrase.delete",
-   "phrase_id": "hin_for_eng:S0078L03C01"
-  },
-  {
-   "op": "lego.update",
-   "lego_id": "S0078L03",
-   "set": {
-    "known_text": "grasp",
-    "target_text": "समझ",
-    "target_text_roman": "samajh",
-    "components": [],
-    "type": "A",
-    "known_audio_id": "889742d4-93a5-4f8c-a65b-2149817cd52b",
-    "target1_audio_id": "9559e207-27ea-4d3b-b80c-dbd98160541b",
-    "target2_audio_id": "7b699618-7ed8-499a-9cf6-e20fc7048100",
-    "presentation_audio_id": "137d3de2-35a2-46f5-8ba6-dab39847bfca"
-   },
-   "restore": true
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0078L03U03",
-   "set": {
-    "known_text": "or I want to understand it",
-    "target_text": "या समझ लेना चाहता हूँ।",
-    "target_text_roman": "ya samajh lena chahta hoon.",
-    "known_audio_id": "6cfacad1-3025-4ac8-8e42-6360db69bce4",
-    "target1_audio_id": "9d228940-9bd8-4812-a76e-b1922a213716",
-    "target2_audio_id": "c9c20f8d-b39b-4475-bc40-377c9a8e2017",
-    "position": 6
-   },
-   "restore": true
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0078L03U02",
-   "set": {
-    "known_text": "I think understanding is useful",
-    "target_text": "मुझे लगता है कि समझ लेना फायदेमंद है।",
-    "target_text_roman": "mujhe lagta hai ki samajh lena faaydaemand hai.",
-    "known_audio_id": "771edca6-0963-4392-8b86-214f4f2c36ca",
-    "target1_audio_id": "af17425f-aa80-4b1e-abf7-103b26a063db",
-    "target2_audio_id": "eb3df4d1-60eb-4637-8c22-12eceae9d246",
-    "position": 5
-   },
-   "restore": true
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0078L03U01",
-   "set": {
-    "known_text": "he wanted to understand",
-    "target_text": "वो समझ लेना चाहता था।",
-    "target_text_roman": "vo samajh lena chaahta tha.",
-    "known_audio_id": "ddd3af4b-d5b6-4fa0-8759-bed9f7c2b79f",
-    "target1_audio_id": "72cc9968-c61b-4dd5-a83c-f1402b5c8d38",
-    "target2_audio_id": "395d2728-515c-43ea-a64c-fb657c9b34a7",
-    "position": 4
-   },
-   "restore": true
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0078L03B03",
-   "set": {
-    "known_text": "understand this",
-    "target_text": "समझ लेना",
-    "target_text_roman": "samajh lena",
-    "known_audio_id": "dd43fb85-69cf-4e28-862f-2b6e8e169f2f",
-    "target1_audio_id": "3a84fe72-d1e9-4edb-b352-587cd6a60da9",
-    "target2_audio_id": "5a42bc83-8412-423a-8de7-6113fb0fc6f8",
-    "position": 3
-   },
-   "restore": true
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0078L03B02",
-   "set": {
-    "known_text": "couldn't understand",
-    "target_text": "समझ नहीं",
-    "target_text_roman": "samajh naheen",
-    "known_audio_id": "92d04125-07a5-4bc1-9ef4-b866849c1c12",
-    "target1_audio_id": "242dfcc7-8009-4966-9abd-540871d3dff9",
-    "target2_audio_id": "213c5f4f-2850-4910-a9cd-726be68741b2",
-    "position": 2
-   },
-   "restore": true
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0078L03B01",
-   "set": {
-    "known_text": "grasp",
-    "target_text": "समझ",
-    "target_text_roman": "samajh",
-    "known_audio_id": "2975c18d-ad69-4f9b-997e-b041cbc2391f",
-    "target1_audio_id": "9559e207-27ea-4d3b-b80c-dbd98160541b",
-    "target2_audio_id": "7b699618-7ed8-499a-9cf6-e20fc7048100",
-    "position": 1
-   },
-   "restore": true
-  },
-  {
    "op": "phrase.delete",
    "phrase_id": "hin_for_eng:S0077L03C02"
   },
@@ -6370,17 +5589,6 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0070L02U04",
-   "set": {
-    "known_text": "I started telling carefully",
-    "known_audio_id": "46b56fdf-75c9-47a0-b1f4-e68b65203628",
-    "target1_audio_id": "1f6af026-1fe8-4136-b07b-e3e948b64fb2",
-    "target2_audio_id": "83b333f0-ce76-4716-a01a-a12848b50286"
-   },
-   "restore": true
-  },
-  {
-   "op": "phrase.update",
    "phrase_id": "hin_for_eng:S0070L02U02",
    "set": {
     "known_text": "I think telling is useful",
@@ -6627,19 +5835,6 @@
   {
    "op": "phrase.delete",
    "phrase_id": "hin_for_eng:S0058L02U01"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0058L01B03",
-   "set": {
-    "known_text": "enough time",
-    "target_text": "काफ़ी समय",
-    "target_text_roman": "kaafi samay",
-    "known_audio_id": "7a5cc372-f64c-403b-80fe-f0635ed286fc",
-    "target1_audio_id": "166be7ae-687a-4a6e-ac1f-d19f83eb9751",
-    "target2_audio_id": "9ec47004-5cbf-4977-a9e3-8cea6a8b28ba"
-   },
-   "restore": true
   },
   {
    "op": "phrase.delete",

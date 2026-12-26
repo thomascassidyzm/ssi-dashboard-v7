@@ -2,181 +2,266 @@
  "ops": [
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0259L02U02",
+   "phrase_id": "hin_for_eng:S0272L01B01",
    "set": {
-    "known_text": "a very good idea"
+    "known_text": "great"
    },
    "expect": {
-    "known_text": "a great idea",
-    "target_text": "बहुत अच्छा विचार।"
+    "known_text": "wonderful",
+    "target_text": "शानदार"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0272L01B02",
+   "set": {
+    "known_text": "a great idea"
+   },
+   "expect": {
+    "known_text": "a wonderful idea",
+    "target_text": "एक शानदार विचार"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0272L01B03",
+   "set": {
+    "known_text": "a great film",
+    "target_text": "एक शानदार फ़िल्म",
+    "target_text_roman": "ek shaandaar film"
+   },
+   "expect": {
+    "known_text": "so wonderful",
+    "target_text": "तो शानदार"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0272L01U02",
+   "set": {
+    "known_text": "that's great"
+   },
+   "expect": {
+    "known_text": "that's wonderful",
+    "target_text": "यह शानदार है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0272L01U03",
+   "set": {
+    "known_text": "is that great?"
+   },
+   "expect": {
+    "known_text": "is that wonderful?",
+    "target_text": "क्या यह शानदार है?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0272L01U05",
+   "set": {
+    "known_text": "he's great"
+   },
+   "expect": {
+    "known_text": "he's wonderful",
+    "target_text": "वो शानदार है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0272L01U06",
+   "set": {
+    "known_text": "he's a great friend"
+   },
+   "expect": {
+    "known_text": "that's a wonderful friend",
+    "target_text": "वो एक शानदार दोस्त है।"
    }
   },
   {
    "op": "lego.update",
-   "lego_id": "S0260L01",
+   "lego_id": "S0272L01",
    "set": {
-    "known_text": "the faintest idea",
-    "target_text": "ज़रा भी अंदाज़ा",
-    "target_text_roman": "zara bhi andaaza",
+    "known_text": "great"
+   },
+   "expect": {
+    "known_text": "wonderful",
+    "target_text": "शानदार"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0277L02",
+   "set": {
+    "known_text": "meeting"
+   },
+   "expect": {
+    "known_text": "session",
+    "target_text": "बैठक"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0291L01U01",
+   "expect": {
+    "known_text": "I have hope",
+    "target_text": "मुझे उम्मीद है।"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0294L02",
+   "set": {
+    "known_text": "enough time",
+    "target_text": "पर्याप्त समय",
+    "target_text_roman": "paryaapt samay",
     "components": [
      {
-      "known": "a little",
-      "target": "ज़रा"
+      "known": "enough",
+      "target": "पर्याप्त"
      },
      {
-      "known": "even",
-      "target": "भी"
-     },
-     {
-      "known": "idea",
-      "target": "अंदाज़ा"
+      "known": "time",
+      "target": "समय"
      }
     ],
     "type": "M"
    },
    "expect": {
-    "known_text": "the slightest",
-    "target_text": "ज़रा"
+    "known_text": "sufficient",
+    "target_text": "पर्याप्त"
    }
   },
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0260L01U06",
+   "phrase_id": "hin_for_eng:S0294L02U06",
    "set": {
-    "known_text": "she doesn't have the faintest idea what I mean",
-    "target_text": "उसे ज़रा भी अंदाज़ा नहीं है कि मेरा मतलब क्या है।",
-    "target_text_roman": "use zara bhi andaaza nahin hai ki mera matlab kya hai",
-    "position": 12
-   },
-   "expect": {
-    "known_text": "not at all",
-    "target_text": "ज़रा भी नहीं है।"
-   }
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0260L01U05",
-   "set": {
-    "known_text": "do you have any idea?",
-    "target_text": "क्या आपको कोई अंदाज़ा है?",
-    "target_text_roman": "kya aapko koi andaaza hai?",
+    "known_text": "is there enough time?",
+    "target_text": "क्या पर्याप्त समय है?",
+    "target_text_roman": "kya paryaapt samay hai?",
     "position": 11
    },
    "expect": {
-    "known_text": "not at all important",
-    "target_text": "ज़रा भी ज़रूरी नहीं है।"
+    "known_text": "that's enough",
+    "target_text": "वो पर्याप्त है।"
    }
   },
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0260L01U04",
+   "phrase_id": "hin_for_eng:S0294L02U05",
    "set": {
-    "known_text": "I don't have the faintest idea where he is",
-    "target_text": "मुझे ज़रा भी अंदाज़ा नहीं है कि वो कहाँ है।",
-    "target_text_roman": "mujhe zara bhi andaaza nahin hai ki vo kahaan hai",
+    "known_text": "do you have enough time?",
+    "target_text": "क्या आपके पास पर्याप्त समय है?",
+    "target_text_roman": "kya aapke paas paryaapt samay hai?",
     "position": 10
    },
    "expect": {
-    "known_text": "not at all fine",
-    "target_text": "ज़रा भी ठीक नहीं है।"
+    "known_text": "this isn't enough",
+    "target_text": "यह पर्याप्त नहीं है।"
    }
   },
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0260L01U03",
+   "phrase_id": "hin_for_eng:S0294L02U04",
    "set": {
-    "known_text": "you don't have the faintest idea",
-    "target_text": "आपको ज़रा भी अंदाज़ा नहीं है।",
-    "target_text_roman": "aapko zara bhi andaaza nahin hai",
+    "known_text": "I don't have enough time",
+    "target_text": "मेरे पास पर्याप्त समय नहीं है।",
+    "target_text_roman": "mere paas paryaapt samay nahin hai",
     "position": 9
    },
    "expect": {
-    "known_text": "is it not at all possible?",
-    "target_text": "क्या यह ज़रा भी संभव नहीं है?"
+    "known_text": "I don't have enough",
+    "target_text": "मेरे पास पर्याप्त नहीं है।"
    }
   },
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0260L01U02",
+   "phrase_id": "hin_for_eng:S0294L02U03",
    "set": {
-    "known_text": "I didn't have the faintest idea",
-    "target_text": "मुझे ज़रा भी अंदाज़ा नहीं था।",
-    "target_text_roman": "mujhe zara bhi andaaza nahin tha",
     "position": 8
    },
    "expect": {
-    "known_text": "not even a little",
-    "target_text": "ज़रा भी नहीं।"
+    "known_text": "there's enough time",
+    "target_text": "पर्याप्त समय है।"
    }
   },
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0260L01U01",
+   "phrase_id": "hin_for_eng:S0294L02U02",
    "set": {
-    "known_text": "I don't have the faintest idea",
-    "target_text": "मुझे ज़रा भी अंदाज़ा नहीं है।",
-    "target_text_roman": "mujhe zara bhi andaaza nahin hai",
     "position": 7
    },
    "expect": {
-    "known_text": "not at all good",
-    "target_text": "ज़रा भी अच्छा नहीं है।"
+    "known_text": "there's not enough time",
+    "target_text": "पर्याप्त समय नहीं है।"
    }
   },
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0260L01B03",
+   "phrase_id": "hin_for_eng:S0294L02U01",
    "set": {
-    "known_text": "he doesn't have the faintest idea",
-    "target_text": "उसे ज़रा भी अंदाज़ा नहीं है",
-    "target_text_roman": "use zara bhi andaaza nahin hai",
     "position": 6
    },
    "expect": {
-    "known_text": "so not at all",
-    "target_text": "तो ज़रा नहीं"
+    "known_text": "I don't have enough time to call you tonight",
+    "target_text": "मेरे पास आज रात आपको कॉल करने के लिए पर्याप्त समय नहीं है।"
    }
   },
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0260L01B02",
+   "phrase_id": "hin_for_eng:S0294L02B03",
    "set": {
-    "known_text": "not the faintest idea",
-    "target_text": "ज़रा भी अंदाज़ा नहीं",
-    "target_text_roman": "zara bhi andaaza nahin",
+    "known_text": "so enough time",
+    "target_text": "तो पर्याप्त समय",
+    "target_text_roman": "to paryaapt samay",
     "position": 5
    },
    "expect": {
-    "known_text": "not at all",
-    "target_text": "ज़रा नहीं"
+    "known_text": "so enough",
+    "target_text": "तो पर्याप्त"
    }
   },
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0260L01B01",
+   "phrase_id": "hin_for_eng:S0294L02B02",
    "set": {
-    "known_text": "the faintest idea",
-    "target_text": "ज़रा भी अंदाज़ा",
-    "target_text_roman": "zara bhi andaaza",
+    "known_text": "not enough time",
+    "target_text": "पर्याप्त समय नहीं",
+    "target_text_roman": "paryaapt samay nahin",
     "position": 4
    },
    "expect": {
-    "known_text": "at all",
-    "target_text": "ज़रा"
+    "known_text": "enough time",
+    "target_text": "पर्याप्त समय"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0294L02B01",
+   "set": {
+    "known_text": "enough time",
+    "target_text": "पर्याप्त समय",
+    "target_text_roman": "paryaapt samay",
+    "position": 3
+   },
+   "expect": {
+    "known_text": "sufficient",
+    "target_text": "पर्याप्त"
    }
   },
   {
    "op": "phrase.insert",
    "row": {
-    "id": "hin_for_eng:S0260L01C01",
-    "seed_number": 260,
-    "lego_index": 1,
+    "id": "hin_for_eng:S0294L02C01",
+    "seed_number": 294,
+    "lego_index": 2,
     "position": 1,
     "phrase_role": "component",
-    "known_text": "a little",
-    "target_text": "ज़रा",
-    "target_text_roman": "zara",
-    "word_count": 4,
+    "known_text": "enough",
+    "target_text": "पर्याप्त",
+    "target_text_roman": "paryaapt",
+    "word_count": 8,
     "lego_count": 1,
     "lego_position": "middle",
     "introduce": true,
@@ -191,15 +276,15 @@
   {
    "op": "phrase.insert",
    "row": {
-    "id": "hin_for_eng:S0260L01C02",
-    "seed_number": 260,
-    "lego_index": 1,
+    "id": "hin_for_eng:S0294L02C02",
+    "seed_number": 294,
+    "lego_index": 2,
     "position": 2,
     "phrase_role": "component",
-    "known_text": "even",
-    "target_text": "भी",
-    "target_text_roman": "bhi",
-    "word_count": 2,
+    "known_text": "time",
+    "target_text": "समय",
+    "target_text_roman": "samay",
+    "word_count": 3,
     "lego_count": 1,
     "lego_position": "middle",
     "introduce": true,
@@ -212,136 +297,36 @@
    }
   },
   {
-   "op": "phrase.insert",
-   "row": {
-    "id": "hin_for_eng:S0260L01C03",
-    "seed_number": 260,
-    "lego_index": 1,
-    "position": 3,
-    "phrase_role": "component",
-    "known_text": "idea",
-    "target_text": "अंदाज़ा",
-    "target_text_roman": "andaaza",
-    "word_count": 7,
-    "lego_count": 1,
-    "lego_position": "middle",
-    "introduce": true,
-    "status": "draft",
-    "connected_lego_ids": [],
-    "metadata": {
-     "buildup": "component",
-     "component_index": 2
-    }
-   }
-  },
-  {
-   "op": "phrase.delete",
-   "phrase_id": "hin_for_eng:S0260L02B01",
-   "expect": {
-    "known_text": "guess",
-    "target_text": "अंदाज़ा"
-   }
-  },
-  {
-   "op": "phrase.delete",
-   "phrase_id": "hin_for_eng:S0260L02B02",
-   "expect": {
-    "known_text": "no idea",
-    "target_text": "अंदाज़ा नहीं"
-   }
-  },
-  {
-   "op": "phrase.delete",
-   "phrase_id": "hin_for_eng:S0260L02B03",
-   "expect": {
-    "known_text": "so no idea",
-    "target_text": "तो अंदाज़ा नहीं"
-   }
-  },
-  {
-   "op": "phrase.delete",
-   "phrase_id": "hin_for_eng:S0260L02U01",
-   "expect": {
-    "known_text": "I don't have the faintest idea",
-    "target_text": "मुझे ज़रा भी अंदाज़ा नहीं है।"
-   }
-  },
-  {
-   "op": "phrase.delete",
-   "phrase_id": "hin_for_eng:S0260L02U02",
-   "expect": {
-    "known_text": "do you have any idea?",
-    "target_text": "क्या आपको कोई अंदाज़ा है?"
-   }
-  },
-  {
-   "op": "phrase.delete",
-   "phrase_id": "hin_for_eng:S0260L02U03",
-   "expect": {
-    "known_text": "I have no idea",
-    "target_text": "मुझे कोई अंदाज़ा नहीं है।"
-   }
-  },
-  {
-   "op": "phrase.delete",
-   "phrase_id": "hin_for_eng:S0260L02U04",
-   "expect": {
-    "known_text": "she has no idea",
-    "target_text": "उसे कोई अंदाज़ा नहीं है।"
-   }
-  },
-  {
-   "op": "phrase.delete",
-   "phrase_id": "hin_for_eng:S0260L02U05",
-   "expect": {
-    "known_text": "do you have an idea?",
-    "target_text": "क्या आपको अंदाज़ा है?"
-   }
-  },
-  {
-   "op": "phrase.delete",
-   "phrase_id": "hin_for_eng:S0260L02U06",
-   "expect": {
-    "known_text": "I had no idea",
-    "target_text": "मुझे कोई अंदाज़ा नहीं था।"
-   }
-  },
-  {
-   "op": "lego.delete",
-   "lego_id": "S0260L02",
-   "cascade_phrases": true,
-   "expect": {
-    "known_text": "guess",
-    "target_text": "अंदाज़ा"
-   }
-  },
-  {
-   "op": "lego.update",
-   "lego_id": "S0264L01",
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0301L01U05",
    "set": {
-    "known_text": "an old man",
-    "target_text": "एक बुज़ुर्ग आदमी",
-    "target_text_roman": "ek buzurg aadmi",
-    "components": [
-     {
-      "known": "a",
-      "target": "एक"
-     },
-     {
-      "known": "elderly",
-      "target": "बुज़ुर्ग"
-     },
-     {
-      "known": "man",
-      "target": "आदमी"
-     }
-    ],
-    "type": "M",
-    "is_new": false
+    "known_text": "the old man wants to show them the old pub today"
    },
    "expect": {
-    "known_text": "elderly",
-    "target_text": "बुज़ुर्ग"
+    "known_text": "the elderly man wants to show them the old pub today",
+    "target_text": "बुज़ुर्ग आदमी आज उन्हें पुराना पब दिखाना चाहता है"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0302L01B01",
+   "set": {
+    "known_text": "a great city"
+   },
+   "expect": {
+    "known_text": "a wonderful city",
+    "target_text": "एक शानदार शहर"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0302L01U04",
+   "set": {
+    "known_text": "why do you want to read about the city?"
+   },
+   "expect": {
+    "known_text": "why do you want to read about the city",
+    "target_text": "आप क्यों शहर के बारे में पढ़ना चाहते हैं?"
    }
   }
  ]

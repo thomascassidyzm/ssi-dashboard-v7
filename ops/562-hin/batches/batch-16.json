@@ -1,278 +1,339 @@
 {
  "ops": [
   {
-   "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0356L01U01",
-   "set": {
-    "known_text": "the old man is sitting down to talk about something important"
-   },
-   "expect": {
-    "known_text": "the elderly man is sitting down to talk about something important",
-    "target_text": "बुज़ुर्ग आदमी कुछ ज़रूरी बात करने के लिए बैठा है"
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0399L01B05",
+    "seed_number": 399,
+    "lego_index": 1,
+    "position": 12,
+    "phrase_role": "build",
+    "known_text": "to lose hope",
+    "target_text": "उम्मीद खोना",
+    "target_text_roman": null,
+    "word_count": 11,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0399L01B06",
+    "seed_number": 399,
+    "lego_index": 1,
+    "position": 13,
+    "phrase_role": "build",
+    "known_text": "he doesn't want to lose hope",
+    "target_text": "वो उम्मीद खोना नहीं चाहता",
+    "target_text_roman": null,
+    "word_count": 25,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use"
+    }
    }
   },
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0356L01U05",
+   "phrase_id": "hin_for_eng:S0411L01B02",
    "set": {
-    "known_text": "why is the old man sitting down to talk about something difficult?"
+    "known_text": "enough for four people"
    },
    "expect": {
-    "known_text": "why is the elderly man sitting down to talk about something difficult?",
-    "target_text": "बुज़ुर्ग आदमी कुछ मुश्किल बात करने के लिए क्यों बैठा है?"
+    "known_text": "sufficient for four people",
+    "target_text": "चार लोगों के लिए पर्याप्त"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0413L01B05",
+    "seed_number": 413,
+    "lego_index": 1,
+    "position": 15,
+    "phrase_role": "build",
+    "known_text": "near the edge",
+    "target_text": "किनारे के पास",
+    "target_text_roman": null,
+    "word_count": 13,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0413L01B06",
+    "seed_number": 413,
+    "lego_index": 1,
+    "position": 16,
+    "phrase_role": "build",
+    "known_text": "he's near the edge",
+    "target_text": "वो किनारे के पास है",
+    "target_text_roman": null,
+    "word_count": 19,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use"
+    }
    }
   },
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0359L02U01",
+   "phrase_id": "hin_for_eng:S0460L01U04",
    "set": {
-    "known_text": "your friend said that the old man is sitting to the left"
+    "known_text": "the old man is still sitting near the hotel"
    },
    "expect": {
-    "known_text": "your friend said that the elderly man is sitting to the left",
-    "target_text": "आपके दोस्त ने कहा कि बुज़ुर्ग आदमी बाईं तरफ बैठा है"
+    "known_text": "the elderly man is still sitting near the hotel",
+    "target_text": "बुज़ुर्ग आदमी अभी भी होटल के पास बैठा है"
    }
   },
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0359L02U03",
+   "phrase_id": "hin_for_eng:S0483L01U08",
    "set": {
-    "known_text": "why is the old man sitting to the left"
+    "known_text": "your friend said life could be great"
    },
    "expect": {
-    "known_text": "why is the elderly man sitting to the left",
-    "target_text": "बुज़ुर्ग आदमी बाईं तरफ क्यों बैठा है"
+    "known_text": "your friend said life could be wonderful",
+    "target_text": "आपके दोस्त ने कहा कि ज़िंदगी शानदार हो सकती है"
    }
   },
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0359L02U05",
+   "phrase_id": "hin_for_eng:S0483L02U05",
    "set": {
-    "known_text": "the young man is sitting to the left but the old man is sitting alone"
+    "known_text": "why is the company meant to be ready on monday?"
    },
    "expect": {
-    "known_text": "the young man is sitting to the left but the elderly man is sitting alone",
-    "target_text": "नौजवान बाईं तरफ बैठा है लेकिन बुज़ुर्ग आदमी अकेला बैठा है"
+    "known_text": "why is the company meant to be ready on monday",
+    "target_text": "कंपनी सोमवार को तैयार क्यों होनी चाहिए?"
    }
   },
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0360L01U03",
+   "phrase_id": "hin_for_eng:S0510L02B04",
    "set": {
-    "known_text": "can the old man add anything else?"
+    "known_text": "are you looking for somewhere safe?"
    },
    "expect": {
-    "known_text": "can the elderly man add anything else?",
-    "target_text": "बुज़ुर्ग आदमी कुछ और जोड़ सकता है?"
+    "known_text": "are you looking for somewhere safe",
+    "target_text": "कोई सुरक्षित जगह ढूँढ रहे हैं?"
    }
   },
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0362L01U03",
+   "phrase_id": "hin_for_eng:S0510L02U02",
    "set": {
-    "known_text": "why did the old man become quiet after you left?"
+    "known_text": "are you looking for somewhere safe for four people?"
    },
    "expect": {
-    "known_text": "why did the elderly man become quiet after you left?",
-    "target_text": "आपके जाने के बाद बुज़ुर्ग आदमी क्यों चुप हो गया?"
+    "known_text": "are you looking for somewhere safe for four people",
+    "target_text": "चार लोगों के लिए कोई सुरक्षित जगह ढूँढ रहे हैं?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0514L01C03",
+   "expect": {
+    "known_text": "already",
+    "target_text": "ही"
    }
   },
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0366L01U07",
+   "phrase_id": "hin_for_eng:S0514L01B01",
    "set": {
-    "known_text": "it would be great to grow something valuable"
+    "target_text": "पहले दिन तैयार हो जाएँगे"
    },
    "expect": {
-    "known_text": "it would be wonderful to grow something valuable",
-    "target_text": "कुछ मूल्यवान उगाना शानदार होता।"
+    "known_text": "on the first day they'll be ready",
+    "target_text": "पहले दिन ही तैयार हो जाएँगे"
    }
   },
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0368L01U05",
+   "phrase_id": "hin_for_eng:S0514L01B02",
    "set": {
-    "known_text": "the old woman didn't want to tell them about the tomatoes"
+    "target_text": "मैंने सुना कि पहले दिन"
    },
    "expect": {
-    "known_text": "the elderly woman didn't want to tell them about the tomatoes",
-    "target_text": "बुज़ुर्ग औरत उन्हें टमाटर के बारे में नहीं बताना चाहती थी"
+    "known_text": "I heard that on the first day",
+    "target_text": "मैंने सुना कि पहले दिन ही"
    }
   },
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0369L03B04",
+   "phrase_id": "hin_for_eng:S0514L01B03",
    "set": {
-    "known_text": "the old man is sitting on the road"
+    "target_text": "पहले दिन थक गए थे"
    },
    "expect": {
-    "known_text": "the elderly man is sitting on the road",
-    "target_text": "बुज़ुर्ग आदमी सड़क पर बैठा है"
+    "known_text": "were tired on the first day",
+    "target_text": "पहले दिन ही थक गए थे"
    }
   },
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0369L03U06",
+   "phrase_id": "hin_for_eng:S0514L01B04",
    "set": {
-    "known_text": "I think that the old man is sitting on the road"
+    "target_text": "मैंने सुना कि पहले दिन थक गए थे"
    },
    "expect": {
-    "known_text": "I think that the elderly man is sitting on the road",
-    "target_text": "मुझे लगता है कि बुज़ुर्ग आदमी सड़क पर बैठा है"
+    "known_text": "I heard that they were tired on the first day",
+    "target_text": "मैंने सुना कि पहले दिन ही थक गए थे"
    }
   },
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0369L03U07",
+   "phrase_id": "hin_for_eng:S0514L01U01",
    "set": {
-    "known_text": "the old man is sitting on the road all day"
+    "target_text": "पहले दिन हमें जाना पड़ा"
    },
    "expect": {
-    "known_text": "the elderly man is sitting on the road all day",
-    "target_text": "बुज़ुर्ग आदमी पूरे दिन सड़क पर बैठा है"
+    "known_text": "we had to leave on the first day",
+    "target_text": "पहले दिन ही हमें जाना पड़ा"
    }
   },
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0371L02U03",
+   "phrase_id": "hin_for_eng:S0514L01U02",
    "set": {
-    "known_text": "after you left the old man went to see the film"
+    "target_text": "मुझे लगा पहले दिन थक गए थे"
    },
    "expect": {
-    "known_text": "after you left the elderly man went to see the film",
-    "target_text": "आपके जाने के बाद बुज़ुर्ग आदमी फ़िल्म देखने गया"
+    "known_text": "I thought they were tired on the first day",
+    "target_text": "मुझे लगा पहले दिन ही थक गए थे"
    }
   },
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0376L02U01",
+   "phrase_id": "hin_for_eng:S0514L01U03",
    "set": {
-    "known_text": "i think that the old man didn't go anywhere last month"
+    "target_text": "उन्होंने कहा कि पहले दिन तैयार हो जाएँगे"
    },
    "expect": {
-    "known_text": "i think that the elderly man didn't go anywhere last month",
-    "target_text": "मुझे लगता है कि बुज़ुर्ग आदमी पिछले महीने कहीं नहीं गया"
+    "known_text": "they said that they'll be ready on the first day",
+    "target_text": "उन्होंने कहा कि पहले दिन ही तैयार हो जाएँगे"
    }
   },
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0376L02U02",
+   "phrase_id": "hin_for_eng:S0514L01U04",
    "set": {
-    "known_text": "the old man didn't go anywhere but is happy to help"
+    "target_text": "मुझे नहीं लगा पहले दिन तैयार हो जाएँगे"
    },
    "expect": {
-    "known_text": "the elderly man didn't go anywhere but is happy to help",
-    "target_text": "बुज़ुर्ग आदमी कहीं नहीं गया लेकिन मदद करके ख़ुश है"
+    "known_text": "I didn't think they would be ready on the first day",
+    "target_text": "मुझे नहीं लगा पहले दिन ही तैयार हो जाएँगे"
    }
   },
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0377L01U05",
+   "phrase_id": "hin_for_eng:S0514L01U05",
    "set": {
-    "known_text": "why are people in the world worried about the economy?"
+    "target_text": "मुझे नहीं पता था पहले दिन क्या हो रहा था"
    },
    "expect": {
-    "known_text": "why are people in the world worried about the economy",
-    "target_text": "दुनिया में लोगों को अर्थव्यवस्था की चिंता क्यों है?"
+    "known_text": "I didn't know what was happening on the first day",
+    "target_text": "मुझे नहीं पता था पहले दिन ही क्या हो रहा था"
    }
   },
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0379L01U01",
+   "phrase_id": "hin_for_eng:S0514L01U06",
    "set": {
-    "known_text": "I think that the old man has become very lucky"
+    "target_text": "मेरे हिसाब से पहले दिन हमें बुकिंग करनी है"
    },
    "expect": {
-    "known_text": "I think that the elderly man has become very lucky",
-    "target_text": "मुझे लगता है कि बुज़ुर्ग आदमी बहुत भाग्यशाली हो गया है"
+    "known_text": "if you ask me we have to book on the first day",
+    "target_text": "मेरे हिसाब से पहले दिन ही हमें बुकिंग करनी है"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0514L01",
+   "set": {
+    "target_text": "पहले दिन",
+    "components": [
+     {
+      "known": "first",
+      "target": "पहले"
+     },
+     {
+      "known": "day",
+      "target": "दिन"
+     }
+    ]
+   },
+   "expect": {
+    "known_text": "on the first day",
+    "target_text": "पहले दिन ही"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0515L02",
+   "set": {
+    "components": [
+     {
+      "known": "first",
+      "target": "पहले"
+     },
+     {
+      "known": "day",
+      "target": "दिन"
+     }
+    ],
+    "is_new": false
+   },
+   "expect": {
+    "known_text": "on the first day",
+    "target_text": "पहले दिन"
    }
   },
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0379L01U03",
+   "phrase_id": "hin_for_eng:S0533L02B03",
    "set": {
-    "known_text": "the old man seems very lucky because he's going to be okay"
+    "target_text": "क्यों नहीं सुनेगी?"
    },
    "expect": {
-    "known_text": "the elderly man seems very lucky because he's going to be okay",
-    "target_text": "बुज़ुर्ग आदमी बहुत भाग्यशाली लग रहा है क्योंकि ठीक हो जाएगा"
+    "known_text": "why won't she listen?",
+    "target_text": "क्यों नहीं सुनेगी"
    }
   },
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0379L01U05",
+   "phrase_id": "hin_for_eng:S0533L02U04",
    "set": {
-    "known_text": "this time the old man seems less lucky"
+    "target_text": "आपकी बात क्यों नहीं सुनेगी?"
    },
    "expect": {
-    "known_text": "this time the elderly man seems less lucky",
-    "target_text": "इस बार बुज़ुर्ग आदमी कम भाग्यशाली लग रहा है"
-   }
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0379L02U02",
-   "set": {
-    "known_text": "the old man went to see Africa last month"
-   },
-   "expect": {
-    "known_text": "the elderly man went to see Africa last month",
-    "target_text": "बुज़ुर्ग आदमी पिछले महीने अफ्रीका देखने गया"
-   }
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0384L01U05",
-   "set": {
-    "known_text": "I think that the old man couldn't agree with those people"
-   },
-   "expect": {
-    "known_text": "I think that the elderly man couldn't agree with those people",
-    "target_text": "मुझे लगता है कि बुज़ुर्ग आदमी उन लोगों से सहमत नहीं हो सका"
-   }
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0386L01U05",
-   "set": {
-    "known_text": "last month the old man agreed with us"
-   },
-   "expect": {
-    "known_text": "last month the elderly man agreed with us",
-    "target_text": "पिछले महीने बुज़ुर्ग आदमी हमसे सहमत था"
-   }
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0390L02U01",
-   "set": {
-    "known_text": "the old man is standing but the young man is sitting"
-   },
-   "expect": {
-    "known_text": "the elderly man is standing but the young man is sitting",
-    "target_text": "बुज़ुर्ग आदमी खड़ा है लेकिन नौजवान बैठा है"
-   }
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0390L02U06",
-   "set": {
-    "known_text": "today the old man is standing alone in the garden"
-   },
-   "expect": {
-    "known_text": "today the elderly man is standing alone in the garden",
-    "target_text": "आज बुज़ुर्ग आदमी बग़ीचे में अकेला खड़ा है"
-   }
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0391L01U04",
-   "set": {
-    "known_text": "last night an old woman came towards the bus angry"
-   },
-   "expect": {
-    "known_text": "last night an elderly woman came towards the bus angry",
-    "target_text": "कल रात बुज़ुर्ग औरत गुस्से में बस की तरफ आई"
+    "known_text": "why won't she listen to you?",
+    "target_text": "आपकी बात क्यों नहीं सुनेगी"
    }
   }
  ]

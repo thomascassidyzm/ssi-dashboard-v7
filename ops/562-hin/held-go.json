@@ -1,0 +1,421 @@
+[
+ {
+  "f": "F3",
+  "k": "reword",
+  "id": "S0058L01B03",
+  "ok": "enough time",
+  "ot": "काफ़ी समय",
+  "nk": "enough Hindi",
+  "nt": "काफ़ी हिंदी",
+  "a": "xxx",
+  "c": [
+   12,
+   22,
+   0
+  ],
+  "r": "kaafi hindi",
+  "held": "other LEGO, no changed Hindi word: only there to avoid two Hindi forms for one English"
+ },
+ {
+  "f": "F3",
+  "k": "reword",
+  "id": "S0070L02U04",
+  "ok": "I started telling carefully",
+  "ot": "मैंने ध्यान से बताना शुरू किया।",
+  "nk": "I started to tell her",
+  "nt": "मैंने ध्यान से बताना शुरू किया।",
+  "a": "xxx",
+  "c": [
+   21,
+   0,
+   0
+  ],
+  "r": "",
+  "held": "the English says \"her\", the Hindi says \"carefully\""
+ },
+ {
+  "f": "F3",
+  "k": "LEGO relabel",
+  "id": "S0078L03",
+  "ok": "grasp",
+  "ot": "समझ",
+  "nk": "I don't understand",
+  "nt": "समझ नहीं पाया",
+  "a": "xxx",
+  "comp": "understand=समझ;not=नहीं;managed=पाया",
+  "intro": true,
+  "c": [
+   18,
+   26,
+   55
+  ],
+  "r": "samajh nahin paaya",
+  "held": "tense: the Hindi says \"could not understand\""
+ },
+ {
+  "f": "F3",
+  "k": "LEGO delete",
+  "id": "S0078L04",
+  "ok": "I couldn't",
+  "ot": "नहीं पाया",
+  "nk": "",
+  "nt": "",
+  "a": "xxx",
+  "why": "merged into S0078L03",
+  "c": [
+   0,
+   0,
+   0
+  ],
+  "r": "",
+  "held": "tense: the Hindi says \"could not understand\""
+ },
+ {
+  "f": "F3",
+  "k": "delete",
+  "id": "S0078L04C01",
+  "ok": "not",
+  "ot": "नहीं",
+  "nk": "",
+  "nt": "",
+  "a": "xxx",
+  "why": "merged into S0078L03",
+  "c": [
+   0,
+   0,
+   0
+  ],
+  "r": "",
+  "held": "tense: the Hindi says \"could not understand\""
+ },
+ {
+  "f": "F3",
+  "k": "delete",
+  "id": "S0078L04C02",
+  "ok": "managed",
+  "ot": "पाया",
+  "nk": "",
+  "nt": "",
+  "a": "xxx",
+  "why": "merged into S0078L03",
+  "c": [
+   0,
+   0,
+   0
+  ],
+  "r": "",
+  "held": "tense: the Hindi says \"could not understand\""
+ },
+ {
+  "f": "F3",
+  "k": "delete",
+  "id": "S0078L04B01",
+  "ok": "I couldn't",
+  "ot": "नहीं पाया",
+  "nk": "",
+  "nt": "",
+  "a": "xxx",
+  "why": "merged into S0078L03",
+  "c": [
+   0,
+   0,
+   0
+  ],
+  "r": "",
+  "held": "tense: the Hindi says \"could not understand\""
+ },
+ {
+  "f": "F3",
+  "k": "delete",
+  "id": "S0078L04B02",
+  "ok": "I couldn't understand",
+  "ot": "समझ नहीं पाया",
+  "nk": "",
+  "nt": "",
+  "a": "xxx",
+  "why": "merged into S0078L03",
+  "c": [
+   0,
+   0,
+   0
+  ],
+  "r": "",
+  "held": "tense: the Hindi says \"could not understand\""
+ },
+ {
+  "f": "F3",
+  "k": "delete",
+  "id": "S0078L04B03",
+  "ok": "couldn't understand it well",
+  "ot": "समझ नहीं पाया था",
+  "nk": "",
+  "nt": "",
+  "a": "xxx",
+  "why": "merged into S0078L03",
+  "c": [
+   0,
+   0,
+   0
+  ],
+  "r": "",
+  "held": "tense: the Hindi says \"could not understand\""
+ },
+ {
+  "f": "F3",
+  "k": "delete",
+  "id": "S0078L04U01",
+  "ok": "I don't understand what you said",
+  "ot": "मैं समझ नहीं पाया आपने क्या कहा।",
+  "nk": "",
+  "nt": "",
+  "a": "xxx",
+  "why": "merged into S0078L03",
+  "c": [
+   0,
+   0,
+   0
+  ],
+  "r": "",
+  "held": "tense: the Hindi says \"could not understand\""
+ },
+ {
+  "f": "F3",
+  "k": "delete",
+  "id": "S0078L04U02",
+  "ok": "I couldn't understand how",
+  "ot": "मैं समझ नहीं पाया कि कैसे कहूँ।",
+  "nk": "",
+  "nt": "",
+  "a": "xxx",
+  "why": "merged into S0078L03",
+  "c": [
+   0,
+   0,
+   0
+  ],
+  "r": "",
+  "held": "tense: the Hindi says \"could not understand\""
+ },
+ {
+  "f": "F3",
+  "k": "delete",
+  "id": "S0078L04U05",
+  "ok": "or I couldn't understand yesterday",
+  "ot": "या मैं पहले समझ नहीं पाया था।",
+  "nk": "",
+  "nt": "",
+  "a": "xxx",
+  "why": "merged into S0078L03",
+  "c": [
+   0,
+   0,
+   0
+  ],
+  "r": "",
+  "held": "tense: the Hindi says \"could not understand\""
+ },
+ {
+  "f": "F3",
+  "k": "reword",
+  "id": "S0078L03B01",
+  "ok": "grasp",
+  "ot": "समझ",
+  "nk": "I don't understand",
+  "nt": "समझ नहीं पाया",
+  "a": "xxx",
+  "c": [
+   18,
+   26,
+   0
+  ],
+  "r": "samajh nahin paaya",
+  "held": "tense: the Hindi says \"could not understand\""
+ },
+ {
+  "f": "F3",
+  "k": "reword",
+  "id": "S0078L03B02",
+  "ok": "couldn't understand",
+  "ot": "समझ नहीं",
+  "nk": "I don't understand this",
+  "nt": "मैं यह समझ नहीं पाया",
+  "a": "xxx",
+  "c": [
+   23,
+   40,
+   0
+  ],
+  "r": "main yeh samajh nahin paaya",
+  "held": "tense: the Hindi says \"could not understand\""
+ },
+ {
+  "f": "F3",
+  "k": "reword",
+  "id": "S0078L03B03",
+  "ok": "understand this",
+  "ot": "समझ लेना",
+  "nk": "I don't understand the answer",
+  "nt": "मैं जवाब समझ नहीं पाया",
+  "a": "xxx",
+  "c": [
+   29,
+   44,
+   0
+  ],
+  "r": "main jawaab samajh nahin paaya",
+  "held": "tense: the Hindi says \"could not understand\""
+ },
+ {
+  "f": "F3",
+  "k": "row takes seed sentence, seed clips",
+  "id": "S0078L03U01",
+  "ok": "he wanted to understand",
+  "ot": "वो समझ लेना चाहता था।",
+  "nk": "I don't understand what you said",
+  "nt": "मैं समझ नहीं पाया आपने क्या कहा।",
+  "a": "reuse",
+  "c": [
+   0,
+   0,
+   0
+  ],
+  "r": "main samajh nahin paaya aapne kya kaha",
+  "held": "tense: the Hindi says \"could not understand\""
+ },
+ {
+  "f": "F3",
+  "k": "reword",
+  "id": "S0078L03U02",
+  "ok": "I think understanding is useful",
+  "ot": "मुझे लगता है कि समझ लेना फायदेमंद है।",
+  "nk": "I don't understand what you want",
+  "nt": "मैं समझ नहीं पाया कि आप क्या चाहते हैं।",
+  "a": "xxx",
+  "c": [
+   32,
+   78,
+   0
+  ],
+  "r": "main samajh nahin paaya ki aap kya chaahte hain",
+  "held": "tense: the Hindi says \"could not understand\""
+ },
+ {
+  "f": "F3",
+  "k": "reword",
+  "id": "S0078L03U03",
+  "ok": "or I want to understand it",
+  "ot": "या समझ लेना चाहता हूँ।",
+  "nk": "I don't understand how to say this",
+  "nt": "मैं समझ नहीं पाया कि यह कैसे कहना है।",
+  "a": "xxx",
+  "c": [
+   34,
+   74,
+   0
+  ],
+  "r": "main samajh nahin paaya ki yeh kaise kahna hai",
+  "held": "tense: the Hindi says \"could not understand\""
+ },
+ {
+  "f": "F3",
+  "k": "reword",
+  "id": "S0266L01B02",
+  "ok": "my father",
+  "ot": "मेरे पिता",
+  "nk": "a friend of my father",
+  "nt": "मेरे पिता का दोस्त",
+  "a": "xxx",
+  "c": [
+   21,
+   36,
+   0
+  ],
+  "r": "mere pitaa ka dost",
+  "held": "other LEGO, no changed Hindi word: only there to avoid two Hindi forms for one English"
+ },
+ {
+  "f": "F3",
+  "k": "reword",
+  "id": "S0259L02U02",
+  "ok": "a great idea",
+  "ot": "बहुत अच्छा विचार।",
+  "nk": "a very good idea",
+  "nt": "बहुत अच्छा विचार।",
+  "a": "xxx",
+  "c": [
+   16,
+   0,
+   0
+  ],
+  "r": "",
+  "held": "other LEGO, no changed Hindi word: only there to avoid two Hindi forms for one English"
+ },
+ {
+  "f": "F3",
+  "k": "reword",
+  "id": "S0209L02B01",
+  "ok": "meeting",
+  "ot": "मिलने",
+  "nk": "meeting up",
+  "nt": "मिलने",
+  "a": "xxx",
+  "c": [
+   10,
+   0,
+   0
+  ],
+  "r": "",
+  "held": "other LEGO, no changed Hindi word: only there to avoid two Hindi forms for one English"
+ },
+ {
+  "f": "F3",
+  "k": "new component row",
+  "id": "S0078L03C+",
+  "ok": "",
+  "ot": "",
+  "nk": "understand",
+  "nt": "समझ",
+  "a": "xxx",
+  "c": [
+   10,
+   6,
+   0
+  ],
+  "r": "samajh",
+  "held": "tense: the Hindi says \"could not understand\""
+ },
+ {
+  "f": "F3",
+  "k": "new component row",
+  "id": "S0078L03C+",
+  "ok": "",
+  "ot": "",
+  "nk": "not",
+  "nt": "नहीं",
+  "a": "xxx",
+  "c": [
+   3,
+   8,
+   0
+  ],
+  "r": "nahin",
+  "held": "tense: the Hindi says \"could not understand\""
+ },
+ {
+  "f": "F3",
+  "k": "new component row",
+  "id": "S0078L03C+",
+  "ok": "",
+  "ot": "",
+  "nk": "managed",
+  "nt": "पाया",
+  "a": "xxx",
+  "c": [
+   7,
+   8,
+   0
+  ],
+  "r": "paaya",
+  "held": "tense: the Hindi says \"could not understand\""
+ }
+]

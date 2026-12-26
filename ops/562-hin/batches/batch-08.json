@@ -3,14 +3,66 @@
   {
    "op": "phrase.insert",
    "row": {
-    "id": "hin_for_eng:S0107L02U01",
-    "seed_number": 107,
-    "lego_index": 2,
+    "id": "hin_for_eng:S0155L01U04",
+    "seed_number": 155,
+    "lego_index": 1,
     "position": 9,
     "phrase_role": "use",
-    "known_text": "We hoped to see what you were doing",
-    "target_text": "हम उम्मीद कर रहे थे कि आप क्या कर रहे थे यह देखें।",
-    "target_text_roman": "hum ummeed kar rahe the ki aap kya kar rahe the yeh dekhein",
+    "known_text": "I don't mind waiting for a few minutes tomorrow morning",
+    "target_text": "मुझे कल सुबह कुछ मिनट इंतज़ार करने में कोई आपत्ति नहीं।",
+    "target_text_roman": "mujhe kal subah kuch minat intazaar karne mein koi aapatti nahin",
+    "word_count": 55,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0159L01U01",
+    "seed_number": 159,
+    "lego_index": 1,
+    "position": 8,
+    "phrase_role": "use",
+    "known_text": "That isn't what I'm trying to say",
+    "target_text": "यह वो नहीं है जो मैं कहने की कोशिश कर रहा हूँ।",
+    "target_text_roman": "yeh vo nahin hai jo main kahne ki koshish kar raha hoon",
+    "word_count": 46,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use"
+    }
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0173L03U02",
+   "expect": {
+    "known_text": "I can manage",
+    "target_text": "मैं संभाल सकता हूँ।"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0176L03U06",
+    "seed_number": 176,
+    "lego_index": 3,
+    "position": 9,
+    "phrase_role": "use",
+    "known_text": "I'll ask him if he'll be able to help next year",
+    "target_text": "मैं उससे पूछूँगा कि क्या वो अगले साल मदद कर पाएगा।",
+    "target_text_roman": "main usse poochhoonga ki kya vo agle saal madad kar paayega",
     "word_count": 50,
     "lego_count": 1,
     "lego_position": "middle",
@@ -23,163 +75,25 @@
    }
   },
   {
-   "op": "lego.update",
-   "lego_id": "S0111L01",
-   "set": {
-    "known_text": "something new",
-    "target_text": "कुछ नया",
-    "target_text_roman": "kuch naya",
-    "components": [
-     {
-      "known": "something",
-      "target": "कुछ"
-     },
-     {
-      "known": "new",
-      "target": "नया"
-     }
-    ],
-    "type": "M"
-   },
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0181L01U01",
    "expect": {
-    "known_text": "brand new",
-    "target_text": "नया"
-   }
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0111L01U05",
-   "set": {
-    "position": 10
-   },
-   "expect": {
-    "known_text": "or something new is important",
-    "target_text": "या कुछ नया ज़रूरी है।"
-   }
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0111L01U03",
-   "set": {
-    "position": 8
-   },
-   "expect": {
-    "known_text": "something new is possible",
-    "target_text": "कुछ नया संभव है।"
-   }
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0111L01U01",
-   "set": {
-    "known_text": "I want to learn something new",
-    "target_text": "मैं कुछ नया सीखना चाहता हूँ।",
-    "target_text_roman": "main kuch naya seekhna chahta hoon",
-    "position": 6
-   },
-   "expect": {
-    "known_text": "I'm learning something new",
-    "target_text": "मुझे कुछ नया सीखना है।"
-   }
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0111L01B03",
-   "set": {
-    "known_text": "to learn something new",
-    "position": 5
-   },
-   "expect": {
-    "known_text": "learn something new",
-    "target_text": "कुछ नया सीखना"
-   }
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0111L01B02",
-   "set": {
-    "known_text": "to say something new",
-    "target_text": "कुछ नया कहना",
-    "target_text_roman": "kuch naya kahna",
-    "position": 4
-   },
-   "expect": {
-    "known_text": "something new",
-    "target_text": "कुछ नया"
-   }
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0111L01B01",
-   "set": {
-    "known_text": "something new",
-    "target_text": "कुछ नया",
-    "target_text_roman": "kuch naya",
-    "position": 3
-   },
-   "expect": {
-    "known_text": "brand new",
-    "target_text": "नया"
+    "known_text": "my mother is here",
+    "target_text": "अपनी माँ यहाँ है।"
    }
   },
   {
    "op": "phrase.insert",
    "row": {
-    "id": "hin_for_eng:S0111L01C01",
-    "seed_number": 111,
-    "lego_index": 1,
-    "position": 1,
-    "phrase_role": "component",
-    "known_text": "something",
-    "target_text": "कुछ",
-    "target_text_roman": "kuch",
-    "word_count": 3,
-    "lego_count": 1,
-    "lego_position": "middle",
-    "introduce": true,
-    "status": "draft",
-    "connected_lego_ids": [],
-    "metadata": {
-     "buildup": "component",
-     "component_index": 0
-    }
-   }
-  },
-  {
-   "op": "phrase.insert",
-   "row": {
-    "id": "hin_for_eng:S0111L01C02",
-    "seed_number": 111,
-    "lego_index": 1,
-    "position": 2,
-    "phrase_role": "component",
-    "known_text": "new",
-    "target_text": "नया",
-    "target_text_roman": "naya",
-    "word_count": 3,
-    "lego_count": 1,
-    "lego_position": "middle",
-    "introduce": true,
-    "status": "draft",
-    "connected_lego_ids": [],
-    "metadata": {
-     "buildup": "component",
-     "component_index": 1
-    }
-   }
-  },
-  {
-   "op": "phrase.insert",
-   "row": {
-    "id": "hin_for_eng:S0120L01U06",
-    "seed_number": 120,
-    "lego_index": 1,
-    "position": 9,
+    "id": "hin_for_eng:S0181L03U06",
+    "seed_number": 181,
+    "lego_index": 3,
+    "position": 10,
     "phrase_role": "use",
-    "known_text": "It's interesting that you like to go by bus",
-    "target_text": "यह दिलचस्प है कि आप बस से जाना पसंद करते हैं।",
-    "target_text_roman": "yeh dilchasp hai ki aap bas se jaana pasand karte hain",
-    "word_count": 45,
+    "known_text": "But I have to take my mother to the doctor",
+    "target_text": "लेकिन मुझे अपनी माँ को डॉक्टर के पास ले जाना है।",
+    "target_text_roman": "lekin mujhe apni maan ko dauktar ke paas le jaana hai",
+    "word_count": 48,
     "lego_count": 1,
     "lego_position": "middle",
     "introduce": true,
@@ -192,162 +106,134 @@
   },
   {
    "op": "phrase.delete",
-   "phrase_id": "hin_for_eng:S0122L03U02",
+   "phrase_id": "hin_for_eng:S0188L02U02",
    "expect": {
-    "known_text": "I'm happy",
-    "target_text": "मुझे ख़ुशी है।"
-   }
-  },
-  {
-   "op": "phrase.delete",
-   "phrase_id": "hin_for_eng:S0129L01U04",
-   "expect": {
-    "known_text": "you're doing so well",
-    "target_text": "आप इतना अच्छा कर रहे हैं।"
+    "known_text": "there's no need",
+    "target_text": "ज़रूरत नहीं है।"
    }
   },
   {
    "op": "lego.update",
-   "lego_id": "S0130L01",
+   "lego_id": "S0188L02",
    "set": {
-    "known_text": "a surprise",
-    "target_text": "एक आश्चर्य",
-    "target_text_roman": "ek aashcharya",
+    "known_text": "don't need",
+    "target_text": "ज़रूरत नहीं",
+    "target_text_roman": "zaroorat nahin",
     "components": [
      {
-      "known": "a",
-      "target": "एक"
+      "known": "need",
+      "target": "ज़रूरत"
      },
      {
-      "known": "surprise",
-      "target": "आश्चर्य"
+      "known": "not",
+      "target": "नहीं"
      }
     ],
     "type": "M"
    },
    "expect": {
-    "known_text": "wonder",
-    "target_text": "आश्चर्य"
+    "known_text": "necessity",
+    "target_text": "ज़रूरत"
    }
   },
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0130L01U05",
+   "phrase_id": "hin_for_eng:S0188L02U05",
    "set": {
-    "target_text": "यह एक आश्चर्य है कि वो जानता है।",
-    "target_text_roman": "yeh ek aashcharya hai ki vo jaanta hai",
+    "known_text": "I don't need this",
+    "target_text": "मुझे इसकी ज़रूरत नहीं है।",
+    "target_text_roman": "mujhe iski zaroorat nahin hai",
     "position": 10
    },
    "expect": {
-    "known_text": "it's a surprise that he knows",
-    "target_text": "यह आश्चर्य है कि वो जानता है।"
+    "known_text": "I need it for this",
+    "target_text": "मुझे इसकी ज़रूरत है।"
    }
   },
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0130L01U04",
+   "phrase_id": "hin_for_eng:S0188L02U04",
    "set": {
-    "known_text": "is it a surprise?",
-    "target_text": "क्या यह एक आश्चर्य है?",
-    "target_text_roman": "kya yeh ek aashcharya hai?",
     "position": 9
    },
    "expect": {
-    "known_text": "or that was a surprise",
-    "target_text": "या यह आश्चर्य था।"
+    "known_text": "he doesn't need it",
+    "target_text": "उसे ज़रूरत नहीं है।"
    }
   },
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0130L01U03",
+   "phrase_id": "hin_for_eng:S0188L02U03",
    "set": {
-    "target_text": "तो यह एक आश्चर्य था।",
-    "target_text_roman": "to yeh ek aashcharya tha",
     "position": 8
    },
    "expect": {
-    "known_text": "so that was a surprise",
-    "target_text": "तो यह आश्चर्य था।"
+    "known_text": "is there a need?",
+    "target_text": "क्या ज़रूरत है?"
    }
   },
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0130L01U02",
-   "set": {
-    "target_text": "यह एक आश्चर्य था।",
-    "target_text_roman": "yeh ek aashcharya tha",
-    "position": 7
-   },
-   "expect": {
-    "known_text": "that was a surprise",
-    "target_text": "यह आश्चर्य था।"
-   }
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0130L01U01",
+   "phrase_id": "hin_for_eng:S0188L02U01",
    "set": {
     "position": 6
    },
    "expect": {
-    "known_text": "that was a surprise, because he's my friend",
-    "target_text": "यह एक आश्चर्य था, क्योंकि वो मेरा दोस्त है।"
+    "known_text": "so I don't need to change",
+    "target_text": "तो मुझे बदलने की ज़रूरत नहीं है।"
    }
   },
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0130L01B03",
+   "phrase_id": "hin_for_eng:S0188L02B03",
    "set": {
-    "known_text": "or a surprise",
-    "target_text": "या एक आश्चर्य",
-    "target_text_roman": "ya ek aashcharya",
     "position": 5
    },
    "expect": {
-    "known_text": "it was a surprise",
-    "target_text": "आश्चर्य था"
+    "known_text": "there's no need",
+    "target_text": "ज़रूरत नहीं है"
    }
   },
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0130L01B02",
+   "phrase_id": "hin_for_eng:S0188L02B02",
    "set": {
-    "known_text": "it's a surprise",
-    "target_text": "यह एक आश्चर्य है",
-    "target_text_roman": "yeh ek aashcharya hai",
+    "known_text": "don't need this",
+    "target_text": "इसकी ज़रूरत नहीं",
+    "target_text_roman": "iski zaroorat nahin",
     "position": 4
    },
    "expect": {
-    "known_text": "a surprise",
-    "target_text": "एक आश्चर्य"
+    "known_text": "no need",
+    "target_text": "ज़रूरत नहीं"
    }
   },
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0130L01B01",
+   "phrase_id": "hin_for_eng:S0188L02B01",
    "set": {
-    "known_text": "a surprise",
-    "target_text": "एक आश्चर्य",
-    "target_text_roman": "ek aashcharya",
+    "known_text": "don't need",
+    "target_text": "ज़रूरत नहीं",
+    "target_text_roman": "zaroorat nahin",
     "position": 3
    },
    "expect": {
-    "known_text": "surprise",
-    "target_text": "आश्चर्य"
+    "known_text": "need",
+    "target_text": "ज़रूरत"
    }
   },
   {
    "op": "phrase.insert",
    "row": {
-    "id": "hin_for_eng:S0130L01C01",
-    "seed_number": 130,
-    "lego_index": 1,
+    "id": "hin_for_eng:S0188L02C01",
+    "seed_number": 188,
+    "lego_index": 2,
     "position": 1,
     "phrase_role": "component",
-    "known_text": "a",
-    "target_text": "एक",
-    "target_text_roman": "ek",
-    "word_count": 2,
+    "known_text": "need",
+    "target_text": "ज़रूरत",
+    "target_text_roman": "zaroorat",
+    "word_count": 6,
     "lego_count": 1,
     "lego_position": "middle",
     "introduce": true,
@@ -362,15 +248,15 @@
   {
    "op": "phrase.insert",
    "row": {
-    "id": "hin_for_eng:S0130L01C02",
-    "seed_number": 130,
-    "lego_index": 1,
+    "id": "hin_for_eng:S0188L02C02",
+    "seed_number": 188,
+    "lego_index": 2,
     "position": 2,
     "phrase_role": "component",
-    "known_text": "surprise",
-    "target_text": "आश्चर्य",
-    "target_text_roman": "aashcharya",
-    "word_count": 7,
+    "known_text": "not",
+    "target_text": "नहीं",
+    "target_text_roman": "nahin",
+    "word_count": 4,
     "lego_count": 1,
     "lego_position": "middle",
     "introduce": true,
@@ -384,10 +270,40 @@
   },
   {
    "op": "phrase.delete",
-   "phrase_id": "hin_for_eng:S0149L01U01",
+   "phrase_id": "hin_for_eng:S0191L01U05",
    "expect": {
-    "known_text": "finish quickly now",
-    "target_text": "अब जल्दी ख़त्म करना है।"
+    "known_text": "not at all",
+    "target_text": "बिल्कुल नहीं।"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0201L02U06",
+   "expect": {
+    "known_text": "I'm about to go",
+    "target_text": "मैं जाने वाला हूँ।"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0213L01U06",
+    "seed_number": 213,
+    "lego_index": 1,
+    "position": 9,
+    "phrase_role": "use",
+    "known_text": "We don't know what they're trying to achieve",
+    "target_text": "हम नहीं जानते कि वे क्या हासिल करने की कोशिश कर रहे हैं।",
+    "target_text_roman": "hum nahin jaante ki ve kya haasil karne ki koshish kar rahe hain",
+    "word_count": 56,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use"
+    }
    }
   }
  ]

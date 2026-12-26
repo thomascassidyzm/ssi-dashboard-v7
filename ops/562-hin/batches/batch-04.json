@@ -115,17 +115,6 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0070L02U04",
-   "set": {
-    "known_text": "I started to tell her"
-   },
-   "expect": {
-    "known_text": "I started telling carefully",
-    "target_text": "मैंने ध्यान से बताना शुरू किया।"
-   }
-  },
-  {
-   "op": "phrase.update",
    "phrase_id": "hin_for_eng:S0070L02U05",
    "set": {
     "known_text": "or do you want to tell me?",

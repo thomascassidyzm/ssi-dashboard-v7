@@ -1,239 +1,179 @@
 {
  "ops": [
   {
-   "op": "phrase.insert",
-   "row": {
-    "id": "hin_for_eng:S0155L01U04",
-    "seed_number": 155,
-    "lego_index": 1,
-    "position": 9,
-    "phrase_role": "use",
-    "known_text": "I don't mind waiting for a few minutes tomorrow morning",
-    "target_text": "मुझे कल सुबह कुछ मिनट इंतज़ार करने में कोई आपत्ति नहीं।",
-    "target_text_roman": "mujhe kal subah kuch minat intazaar karne mein koi aapatti nahin",
-    "word_count": 55,
-    "lego_count": 1,
-    "lego_position": "middle",
-    "introduce": true,
-    "status": "draft",
-    "connected_lego_ids": [],
-    "metadata": {
-     "format": "build_use"
-    }
-   }
-  },
-  {
-   "op": "phrase.insert",
-   "row": {
-    "id": "hin_for_eng:S0159L01U01",
-    "seed_number": 159,
-    "lego_index": 1,
-    "position": 8,
-    "phrase_role": "use",
-    "known_text": "That isn't what I'm trying to say",
-    "target_text": "यह वो नहीं है जो मैं कहने की कोशिश कर रहा हूँ।",
-    "target_text_roman": "yeh vo nahin hai jo main kahne ki koshish kar raha hoon",
-    "word_count": 46,
-    "lego_count": 1,
-    "lego_position": "middle",
-    "introduce": true,
-    "status": "draft",
-    "connected_lego_ids": [],
-    "metadata": {
-     "format": "build_use"
-    }
-   }
-  },
-  {
-   "op": "phrase.delete",
-   "phrase_id": "hin_for_eng:S0173L03U02",
-   "expect": {
-    "known_text": "I can manage",
-    "target_text": "मैं संभाल सकता हूँ।"
-   }
-  },
-  {
-   "op": "phrase.insert",
-   "row": {
-    "id": "hin_for_eng:S0176L03U06",
-    "seed_number": 176,
-    "lego_index": 3,
-    "position": 9,
-    "phrase_role": "use",
-    "known_text": "I'll ask him if he'll be able to help next year",
-    "target_text": "मैं उससे पूछूँगा कि क्या वो अगले साल मदद कर पाएगा।",
-    "target_text_roman": "main usse poochhoonga ki kya vo agle saal madad kar paayega",
-    "word_count": 50,
-    "lego_count": 1,
-    "lego_position": "middle",
-    "introduce": true,
-    "status": "draft",
-    "connected_lego_ids": [],
-    "metadata": {
-     "format": "build_use"
-    }
-   }
-  },
-  {
-   "op": "phrase.delete",
-   "phrase_id": "hin_for_eng:S0181L01U01",
-   "expect": {
-    "known_text": "my mother is here",
-    "target_text": "अपनी माँ यहाँ है।"
-   }
-  },
-  {
-   "op": "phrase.insert",
-   "row": {
-    "id": "hin_for_eng:S0181L03U06",
-    "seed_number": 181,
-    "lego_index": 3,
-    "position": 10,
-    "phrase_role": "use",
-    "known_text": "But I have to take my mother to the doctor",
-    "target_text": "लेकिन मुझे अपनी माँ को डॉक्टर के पास ले जाना है।",
-    "target_text_roman": "lekin mujhe apni maan ko dauktar ke paas le jaana hai",
-    "word_count": 48,
-    "lego_count": 1,
-    "lego_position": "middle",
-    "introduce": true,
-    "status": "draft",
-    "connected_lego_ids": [],
-    "metadata": {
-     "format": "build_use"
-    }
-   }
-  },
-  {
-   "op": "phrase.delete",
-   "phrase_id": "hin_for_eng:S0188L02U02",
-   "expect": {
-    "known_text": "there's no need",
-    "target_text": "ज़रूरत नहीं है।"
-   }
-  },
-  {
    "op": "lego.update",
-   "lego_id": "S0188L02",
+   "lego_id": "S0216L02",
    "set": {
-    "known_text": "don't need",
-    "target_text": "ज़रूरत नहीं",
-    "target_text_roman": "zaroorat nahin",
+    "known_text": "saw a few friends",
+    "target_text": "कुछ दोस्तों से मुलाकात की",
+    "target_text_roman": "kuch doston se mulaakaat ki",
     "components": [
      {
-      "known": "need",
-      "target": "ज़रूरत"
+      "known": "a few",
+      "target": "कुछ"
      },
      {
-      "known": "not",
-      "target": "नहीं"
+      "known": "friends",
+      "target": "दोस्तों"
+     },
+     {
+      "known": "with",
+      "target": "से"
+     },
+     {
+      "known": "meeting",
+      "target": "मुलाकात"
+     },
+     {
+      "known": "did",
+      "target": "की"
      }
     ],
     "type": "M"
    },
    "expect": {
-    "known_text": "necessity",
-    "target_text": "ज़रूरत"
+    "known_text": "encounter",
+    "target_text": "मुलाकात"
    }
   },
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0188L02U05",
+   "phrase_id": "hin_for_eng:S0216L02U06",
    "set": {
-    "known_text": "I don't need this",
-    "target_text": "मुझे इसकी ज़रूरत नहीं है।",
-    "target_text_roman": "mujhe iski zaroorat nahin hai",
+    "known_text": "I saw a few friends here today",
+    "target_text": "मैंने आज यहाँ कुछ दोस्तों से मुलाकात की।",
+    "target_text_roman": "maine aaj yahaan kuch doston se mulaakaat ki",
+    "position": 14
+   },
+   "expect": {
+    "known_text": "a meeting here is needed",
+    "target_text": "यहाँ मुलाकात ज़रूरी है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0216L02U05",
+   "set": {
+    "known_text": "they saw a few friends on Saturday",
+    "target_text": "उन्होंने शनिवार को कुछ दोस्तों से मुलाकात की।",
+    "target_text_roman": "unhonne shanibaar ko kuch doston se mulaakaat ki",
+    "position": 13
+   },
+   "expect": {
+    "known_text": "meeting him was possible",
+    "target_text": "उससे मुलाकात संभव थी।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0216L02U04",
+   "set": {
+    "known_text": "did you see a few friends?",
+    "target_text": "क्या आपने कुछ दोस्तों से मुलाकात की?",
+    "target_text_roman": "kya aapne kuch doston se mulaakaat ki?",
+    "position": 12
+   },
+   "expect": {
+    "known_text": "the meeting was fine",
+    "target_text": "मुलाकात ठीक थी।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0216L02U03",
+   "set": {
+    "known_text": "we saw a few friends last week",
+    "target_text": "हमने पिछले हफ़्ते कुछ दोस्तों से मुलाकात की।",
+    "target_text_roman": "hamne pichhle hafte kuch doston se mulaakaat ki",
+    "position": 11
+   },
+   "expect": {
+    "known_text": "or this was a good meeting",
+    "target_text": "या यह मुलाकात अच्छी थी।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0216L02U02",
+   "set": {
+    "known_text": "she saw a few friends yesterday",
+    "target_text": "उसने कल कुछ दोस्तों से मुलाकात की।",
+    "target_text_roman": "usne kal kuch doston se mulaakaat ki",
     "position": 10
    },
    "expect": {
-    "known_text": "I need it for this",
-    "target_text": "मुझे इसकी ज़रूरत है।"
+    "known_text": "so this meeting is important",
+    "target_text": "तो यह मुलाकात ज़रूरी है।"
    }
   },
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0188L02U04",
+   "phrase_id": "hin_for_eng:S0216L02U01",
    "set": {
+    "known_text": "I saw a few friends",
+    "target_text": "मैंने कुछ दोस्तों से मुलाकात की।",
+    "target_text_roman": "maine kuch doston se mulaakaat ki",
     "position": 9
    },
    "expect": {
-    "known_text": "he doesn't need it",
-    "target_text": "उसे ज़रूरत नहीं है।"
+    "known_text": "a meeting with friends is good",
+    "target_text": "दोस्तों से मुलाकात अच्छी है।"
    }
   },
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0188L02U03",
+   "phrase_id": "hin_for_eng:S0216L02B03",
    "set": {
+    "known_text": "saw a few friends here",
+    "target_text": "यहाँ कुछ दोस्तों से मुलाकात की",
+    "target_text_roman": "yahaan kuch doston se mulaakaat ki",
     "position": 8
    },
    "expect": {
-    "known_text": "is there a need?",
-    "target_text": "क्या ज़रूरत है?"
+    "known_text": "a good meeting",
+    "target_text": "अच्छी मुलाकात"
    }
   },
   {
    "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0188L02U01",
+   "phrase_id": "hin_for_eng:S0216L02B02",
    "set": {
+    "known_text": "he saw a few friends",
+    "target_text": "उसने कुछ दोस्तों से मुलाकात की",
+    "target_text_roman": "usne kuch doston se mulaakaat ki",
+    "position": 7
+   },
+   "expect": {
+    "known_text": "a meeting",
+    "target_text": "एक मुलाकात"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0216L02B01",
+   "set": {
+    "known_text": "saw a few friends",
+    "target_text": "कुछ दोस्तों से मुलाकात की",
+    "target_text_roman": "kuch doston se mulaakaat ki",
     "position": 6
    },
    "expect": {
-    "known_text": "so I don't need to change",
-    "target_text": "तो मुझे बदलने की ज़रूरत नहीं है।"
-   }
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0188L02B03",
-   "set": {
-    "position": 5
-   },
-   "expect": {
-    "known_text": "there's no need",
-    "target_text": "ज़रूरत नहीं है"
-   }
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0188L02B02",
-   "set": {
-    "known_text": "don't need this",
-    "target_text": "इसकी ज़रूरत नहीं",
-    "target_text_roman": "iski zaroorat nahin",
-    "position": 4
-   },
-   "expect": {
-    "known_text": "no need",
-    "target_text": "ज़रूरत नहीं"
-   }
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0188L02B01",
-   "set": {
-    "known_text": "don't need",
-    "target_text": "ज़रूरत नहीं",
-    "target_text_roman": "zaroorat nahin",
-    "position": 3
-   },
-   "expect": {
-    "known_text": "need",
-    "target_text": "ज़रूरत"
+    "known_text": "meeting",
+    "target_text": "मुलाकात"
    }
   },
   {
    "op": "phrase.insert",
    "row": {
-    "id": "hin_for_eng:S0188L02C01",
-    "seed_number": 188,
+    "id": "hin_for_eng:S0216L02C01",
+    "seed_number": 216,
     "lego_index": 2,
     "position": 1,
     "phrase_role": "component",
-    "known_text": "need",
-    "target_text": "ज़रूरत",
-    "target_text_roman": "zaroorat",
-    "word_count": 6,
+    "known_text": "a few",
+    "target_text": "कुछ",
+    "target_text_roman": "kuch",
+    "word_count": 3,
     "lego_count": 1,
     "lego_position": "middle",
     "introduce": true,
@@ -248,15 +188,15 @@
   {
    "op": "phrase.insert",
    "row": {
-    "id": "hin_for_eng:S0188L02C02",
-    "seed_number": 188,
+    "id": "hin_for_eng:S0216L02C02",
+    "seed_number": 216,
     "lego_index": 2,
     "position": 2,
     "phrase_role": "component",
-    "known_text": "not",
-    "target_text": "नहीं",
-    "target_text_roman": "nahin",
-    "word_count": 4,
+    "known_text": "friends",
+    "target_text": "दोस्तों",
+    "target_text_roman": "doston",
+    "word_count": 7,
     "lego_count": 1,
     "lego_position": "middle",
     "introduce": true,
@@ -269,44 +209,159 @@
    }
   },
   {
-   "op": "phrase.delete",
-   "phrase_id": "hin_for_eng:S0191L01U05",
-   "expect": {
-    "known_text": "not at all",
-    "target_text": "बिल्कुल नहीं।"
-   }
-  },
-  {
-   "op": "phrase.delete",
-   "phrase_id": "hin_for_eng:S0201L02U06",
-   "expect": {
-    "known_text": "I'm about to go",
-    "target_text": "मैं जाने वाला हूँ।"
-   }
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "hin_for_eng:S0209L02B01",
-   "set": {
-    "known_text": "meeting up"
-   },
-   "expect": {
-    "known_text": "meeting",
-    "target_text": "मिलने"
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0216L02C03",
+    "seed_number": 216,
+    "lego_index": 2,
+    "position": 3,
+    "phrase_role": "component",
+    "known_text": "with",
+    "target_text": "से",
+    "target_text_roman": "se",
+    "word_count": 2,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "buildup": "component",
+     "component_index": 2
+    }
    }
   },
   {
    "op": "phrase.insert",
    "row": {
-    "id": "hin_for_eng:S0213L01U06",
-    "seed_number": 213,
+    "id": "hin_for_eng:S0216L02C04",
+    "seed_number": 216,
+    "lego_index": 2,
+    "position": 4,
+    "phrase_role": "component",
+    "known_text": "meeting",
+    "target_text": "मुलाकात",
+    "target_text_roman": "mulaakaat",
+    "word_count": 7,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "buildup": "component",
+     "component_index": 3
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0216L02C05",
+    "seed_number": 216,
+    "lego_index": 2,
+    "position": 5,
+    "phrase_role": "component",
+    "known_text": "did",
+    "target_text": "की",
+    "target_text_roman": "ki",
+    "word_count": 2,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "buildup": "component",
+     "component_index": 4
+    }
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0216L03B01",
+   "expect": {
+    "known_text": "did",
+    "target_text": "की।"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0216L03B02",
+   "expect": {
+    "known_text": "she did",
+    "target_text": "उसने की।"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0216L03B03",
+   "expect": {
+    "known_text": "so she met",
+    "target_text": "तो उसने मुलाकात की।"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0216L03U01",
+   "expect": {
+    "known_text": "I saw a few friends",
+    "target_text": "मैंने कुछ दोस्तों से मुलाकात की।"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0216L03U02",
+   "expect": {
+    "known_text": "she met someone",
+    "target_text": "उसने किसी से मुलाकात की।"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0216L03U03",
+   "expect": {
+    "known_text": "he met someone",
+    "target_text": "उसने मुलाकात की।"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0216L03U04",
+   "expect": {
+    "known_text": "they met on Saturday",
+    "target_text": "उन्होंने शनिवार को मुलाकात की।"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0216L03U06",
+   "expect": {
+    "known_text": "we met here",
+    "target_text": "हमने यहाँ मुलाकात की।"
+   }
+  },
+  {
+   "op": "lego.delete",
+   "lego_id": "S0216L03",
+   "cascade_phrases": true,
+   "expect": {
+    "known_text": "I did",
+    "target_text": "की।"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0227L01U06",
+    "seed_number": 227,
     "lego_index": 1,
     "position": 9,
     "phrase_role": "use",
-    "known_text": "We don't know what they're trying to achieve",
-    "target_text": "हम नहीं जानते कि वे क्या हासिल करने की कोशिश कर रहे हैं।",
-    "target_text_roman": "hum nahin jaante ki ve kya haasil karne ki koshish kar rahe hain",
-    "word_count": 56,
+    "known_text": "That man is going to tell me something new",
+    "target_text": "वो आदमी मुझे कुछ नया बताने जा रहा है।",
+    "target_text_roman": "vo aadmi mujhe kuch naya bataane ja raha hai",
+    "word_count": 37,
     "lego_count": 1,
     "lego_position": "middle",
     "introduce": true,
