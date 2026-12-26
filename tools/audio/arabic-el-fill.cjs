@@ -7,7 +7,7 @@
  * a lane without a voiceId, or with "hold": true, never renders. Lanes render in `priority` order (1 first). A lane whose voice is
  * not cast yet, or whose course config does not name it on v4 Turbo / stability 1 / speed 1 (the route would then use the full
  * price model), is BLOCKED: skipped, re-asked once a minute with a free dry run, and never a reason to stop the others.
- * `slotsFrom` borrows another lane's slots; `onlyVoice` keeps the slots that voice speaks today (Urdu man / woman). Popty HTTP only. Files per lane: <EVIDENCE>/<name>/
+ * `slotsFrom` borrows another lane's slots; `onlyVoice` keeps the slots that voice speaks today, `speaker` (man / woman) first sends a gendered "I" line to its own voice; skip.json leaves rows out. Popty HTTP only. Files per lane: <EVIDENCE>/<name>/
  *   slots  <lane>            [kind, id, text, current clip] from /seeds + /script-view (components skipped)
  *   plan   <lane>            distinct texts and characters
  *   fill   [--parallel 5] [--limit N] [--idle-min M]   one render call per text; M = how long to wait on blocked lanes with nothing else
@@ -121,13 +121,33 @@ async function presentationSlots(lane) {
   console.log(JSON.stringify({ intros: rows.length, noText: rows.filter((r) => !r.text).length, spliced: rows.filter((r) => r.spliced).length, withLatinLetters: latin.length, humanAuthored: rows.filter((r) => r.human).length }))
   plan(lane)
 }
+/** Rows an open, unapplied text plan would change or delete: never planned, rendered or linked until the plan is settled.
+ * skip.json beside the lanes file = { course: { reason: ["phrase:<id>", "seed:<n>", …] } }. */
+function skipOf(course) {
+  const f = path.join(path.dirname(LANES_FILE), 'skip.json')
+  return new Set(fs.existsSync(f) ? Object.values(JSON.parse(fs.readFileSync(f, 'utf8'))[course] || {}).flat() : [])
+}
+/** Whose words an Urdu line is, by its "I" verb: 'man', 'woman', 'both' (nobody may say it) or null (either may). میں is also "in", so
+ * the loose past-tense patterns catch some lines about others; a man or woman may say those, so that costs nothing. */
+function speakerOf(text) {
+  const end = '(?![\\u0600-\\u06ff])', has = (p) => new RegExp(p + end).test(text)
+  const man = has('ا ہوں') || has('وں گا'), woman = has('ی ہوں') || has('وں گی')
+  if (man && woman) return 'both'
+  if (man || woman) return man ? 'man' : 'woman'
+  if (has('(^|\\s)میں .*(ا تھا|گیا|آیا|سکا|ملا|پایا|لگا)')) return 'man'
+  return has('(^|\\s)میں .*ی تھی') ? 'woman' : null
+}
 function slotsOf(lane) {
   const f = slotsFile(lane)
   if (!fs.existsSync(f)) return []
-  const all = JSON.parse(fs.readFileSync(f, 'utf8'))
+  const skip = skipOf(lane.course), all = JSON.parse(fs.readFileSync(f, 'utf8')).filter((s) => !skip.has(`${s[0]}:${s[1]}`))
   if (!lane.onlyVoice) return all
+  // The words decide first; a line either may say stays with whoever speaks it today, and one with no clip goes to the woman.
   const voiceOf = new Map(readJsonl(censusFile(lane)).map((r) => [r.audioId, r.voiceId]))
-  return all.filter((s) => s[3] && voiceOf.get(s[3]) === lane.onlyVoice)
+  return all.filter((s) => {
+    const who = lane.speaker ? speakerOf(s[2]) : null
+    return who ? who === lane.speaker : s[3] ? voiceOf.get(s[3]) === lane.onlyVoice : lane.speaker === 'woman'
+  })
 }
 const textsOf = (lane) => [...new Set(slotsOf(lane).map((s) => s[2]))]
 /** The English lines a text is paired with, so the route's gender prep can place the speaker. */
@@ -345,7 +365,7 @@ async function status() {
   }
   console.log(JSON.stringify(await usage()))
 }
-module.exports = { linksFor }
+module.exports = { linksFor, speakerOf }
 if (require.main === module) {
   const cmd = process.argv[2], perLane = { slots, plan, census, link }[cmd], fn = perLane ? async () => perLane(laneOf(process.argv[3])) : { ready, fill, status }[cmd]
   if (!fn) { console.error('usage: arabic-el-fill.cjs slots|plan|census|link <lane> | fill | status'); process.exit(64) }
