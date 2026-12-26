@@ -23,7 +23,7 @@
  *   TOM_SAID_APPROVE=yes node tools/tts-cap.cjs approve "#NNN" <capChars<=3000000> <days<=31> "<why, in Tom's words>"
  */
 const db = require('../services/shared/agent-db.cjs')
-const { DEFAULT_BUDGETS } = require('../services/shared/tts-spend-guard.cjs')
+const { DEFAULT_BUDGETS, loadLimits } = require('../services/shared/tts-spend-guard.cjs')
 
 const CEILING = 3000000
 const signed = (t = '') => `${t}by ~* '^\\s*tom\\M' and nullif(btrim(${t}why), '') is not null and ${t}until > now() and ${t}until <= ${t}at + interval '31 days'`
@@ -38,6 +38,8 @@ async function main() {
     const quote = (s) => `'${String(s).replace(/'/g, "''")}'`
     const DAY = `date_trunc('day', now() at time zone 'UTC') at time zone 'UTC'`
     const status = async () => {
+      const raises = loadLimits({ budgetPath: require('path').join(__dirname, '../ops/tts-spend-budgets.json'), nowMs: Date.now() }).notes.filter(n => n.kind === 'raise')
+      console.log(raises.length ? raises.map(n => `limit raised: ${n.label}.${n.field} = ${n.value}, by ${n.by}, until ${n.until}`).join('\n') : 'no limits raised')
       console.log(await queryScalar(`select 'UTC day ' || to_char(now() at time zone 'UTC','YYYY-MM-DD') || ': ' || coalesce(sum(chars),0) || ' chars spent across all providers; automatic cap ' || least(${CEILING}, greatest(1000000, (select coalesce(max(cap_chars),0) from tts_spend_total_cap_raises where job is null and ${signed()}))) || ', hard ceiling ${CEILING}' from tts_spend_ledger where kind='call' and at >= ${DAY}`))
       console.log(await queryScalar(`select coalesce(string_agg(provider || ' ' || chars_sum, ', ' order by provider), 'nothing rendered yet') from (select provider, sum(chars) chars_sum from tts_spend_ledger where kind='call' and at >= ${DAY} group by 1) x`))
       console.log(await queryScalar(`select coalesce(string_agg('Tom-approved run ' || r.job || ': ' || coalesce((select sum(chars) from tts_spend_ledger l where l.kind='call' and l.at >= ${DAY} and l.job ~ (r.job || '(?![0-9])')),0) || ' of ' || least(r.cap_chars, ${CEILING}) || ' chars today, until ' || to_char(r.until at time zone 'UTC','YYYY-MM-DD HH24:MI') || 'Z (' || r.why || ')', E'\\n'), 'no Tom-approved run in force') from tts_spend_total_cap_raises r where r.job is not null and ${signed('r.')}`))

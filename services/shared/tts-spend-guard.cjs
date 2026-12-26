@@ -32,9 +32,9 @@
  *   3. LIMITS    the committed baseline (DEFAULT_BUDGETS, in this file) holds
  *                unless ops/tts-spend-budgets.json lowers it — or raises it
  *                with a signed, dated, expiring raise (by / why / until, at most
- *                RAISE_MAX_DAYS out). An unsigned raise is ignored and alerted;
+ *                RAISE_MAX_DAYS out). An unsigned raise is ignored and logged;
  *                an override file from TTS_SPEND_BUDGETS is ignored unless it is
- *                signed. Every change in the limits in force is alerted here and
+ *                signed. Every change in the limits in force is logged here and
  *                logged in the DB (tts_spend_limit_log) with the host.
  *   4. PROVIDER  where the provider reports its own usage (ElevenLabs
  *                /v1/user/subscription; Cartesia /usage/credits with an ADMIN
@@ -44,9 +44,10 @@
  *                CANNOT be read, the guard fails closed past a small allowance
  *                (tiny calls pass, runs stop) and says so.
  *   5. ALERT     any refusal, any first crossing of a daily alert line or of
- *                50% / 80% of a pool, any limits change, posts ONE line to a
- *                human (the command surface's needs-you), logs it loudly, and
- *                appends it to an alerts file beside the mirror.
+ *                50% / 80% of a pool, any limits change, is logged loudly
+ *                and appended to an alerts file beside the mirror. Tom gets a
+ *                needs-you card only for money beyond a prepaid plan or usage
+ *                past the limit in force (raiseNeedsTom, LIMIT_PASSED).
  *
  * A refusal throws TtsSpendGuardError, whose message carries "(402)" so the
  * door's retry classifier treats it as a non-retriable client error — a
@@ -306,6 +307,32 @@ const TOTAL_DAILY_CEILING_CHARS = 3_000_000 // Tom 2026-10-12 (jobs #813/#836: "
 const dayKey = (ms) => new Date(ms).toISOString().slice(0, 10)
 const sha = (s) => crypto.createHash('sha256').update(s).digest('hex')
 
+/**
+ * WHO HEARS ABOUT IT (cs #559, Tom 2026-12-26: "I don't like the idea of gate keeping other people"). Every alert is
+ * written to the alerts file and the log. Tom gets a card only when real money beyond a prepaid plan would be spent, or
+ * when usage passes the limit in force. This decides who is TOLD; it never changes what is refused.
+ */
+const LIMIT_SIGNER = /^\s*(?:watson\s+for\s+)?(?:tom|kai|imdad|nimesh|aran)\b/i
+const signedByPerson = (by) => LIMIT_SIGNER.test(String(by || ''))
+/** Prepaid or free, and the provider itself stops at zero: no raise here can cost money. */
+const NEVER_OVERDRAWS = new Set(['elevenlabs', 'abair'])
+/** A prepaid plan that bills past its end: only a bigger monthly pool goes beyond it (the overage line tells the rest). */
+const PREPAID_WITH_OVERAGE = new Set(['cartesia'])
+const isPayAsYouGo = (provider) => !NEVER_OVERDRAWS.has(provider) && !PREPAID_WITH_OVERAGE.has(provider)
+/** Refusals that mean "usage passed a limit"; every other refusal is a fault or a rule, and is logged. */
+const LIMIT_PASSED = new Set(['DAILY_CAP', 'POOL_SHARE', 'PROVIDER_POOL', 'PROVIDER_DIVERGENCE', 'REPEAT', 'DAILY_TOTAL_CAP'])
+
+/** Why Tom should hear of a raise in force, or null when it only belongs in the log. Pure. */
+function raiseNeedsTom(note) {
+  if (note.kind === 'ignored') return null
+  if (!signedByPerson(note.by)) return 'not recorded by Tom, Kai, Imdad, Nimesh or Aran'
+  const provider = (/^providers\.(.+)$/.exec(note.label) || [])[1]
+  if (!provider || note.field === 'alertDailyChars') return null
+  if (isPayAsYouGo(provider)) return `${provider} has no prepaid plan, so this is real money`
+  if (PREPAID_WITH_OVERAGE.has(provider) && note.field === 'monthlyPoolChars') return `past ${provider}'s prepaid plan, so this is real money`
+  return null
+}
+
 /** The start (ms, UTC) of the billing cycle containing `ms`. */
 function cycleStart(ms, startDay = 1) {
   const d = new Date(ms)
@@ -358,7 +385,7 @@ function applyLimits(base, block, nowMs, label) {
     if (!isLooser(k, v, base[k])) { limits[k] = v; continue }
     const raisedHere = raise && (k in raise || (k === 'stopAtShareOfPool' && typeof raise.share === 'number'))
     if (raisedHere && rs.ok && typeof v === 'number' && Number.isFinite(v)) { limits[k] = v; notes.push({ kind: 'raise', label, field: k, value: v, by: raise.by, why: raise.why, until: raise.until }); continue }
-    notes.push({ kind: 'ignored', label, field: k, value: v, why: raisedHere ? rs.why : 'looser than the committed baseline without a signed raise' })
+    notes.push({ kind: 'ignored', label, field: k, value: v, why: raisedHere ? rs.why : 'looser than the committed baseline without a signed raise', expired: !!(raisedHere && rs.expired) })
   }
   if (limits.stopAtShareOfPool > 1) limits.stopAtShareOfPool = 1
   return { limits, notes }
@@ -388,7 +415,7 @@ function loadLimits({ budgetPath, envOverride, nowMs }) {
     const f = readBudgetFile(envOverride)
     const rs = raiseInForce(f.signed, nowMs)
     if (rs.ok) { file = f; source = envOverride; notes.push({ kind: 'override', label: 'file', value: envOverride, by: f.signed.by, why: f.signed.why, until: f.signed.until }) }
-    else { notes.push({ kind: 'ignored', label: 'file', field: 'TTS_SPEND_BUDGETS', value: envOverride, why: `an override budget file must carry signed: { by, why, until } in date (${rs.why}) — using the committed file` }); source = budgetPath }
+    else { notes.push({ kind: 'ignored', label: 'file', field: 'TTS_SPEND_BUDGETS', value: envOverride, why: `an override budget file must carry signed: { by, why, until } in date (${rs.why}) — using the committed file`, expired: !!rs.expired }); source = budgetPath }
   }
   if (source === budgetPath && budgetPath && fs.existsSync(budgetPath)) file = readBudgetFile(budgetPath)
   const providers = {}
@@ -421,7 +448,7 @@ function loadLimits({ budgetPath, envOverride, nowMs }) {
   if (file.hold && file.hold.raise) {
     const hr = file.hold.raise, rs = raiseInForce(hr, nowMs)
     if (rs.ok && Number.isFinite(hr.combinedDailyCapChars) && hr.combinedDailyCapChars > 0) { combined = Math.max(combined || 0, hr.combinedDailyCapChars); notes.push({ kind: 'raise', label: 'hold', field: 'combinedDailyCapChars', value: hr.combinedDailyCapChars, by: hr.by, why: hr.why, until: hr.until }) }
-    else notes.push({ kind: 'ignored', label: 'hold', field: 'combinedDailyCapChars', value: hr.combinedDailyCapChars, why: rs.ok ? 'a combined raise needs a positive combinedDailyCapChars' : rs.why })
+    else notes.push({ kind: 'ignored', label: 'hold', field: 'combinedDailyCapChars', value: hr.combinedDailyCapChars, why: rs.ok ? 'a combined raise needs a positive combinedDailyCapChars' : rs.why, expired: !!rs.expired })
   }
   const hold = file.hold && typeof file.hold.message === 'string' ? { by: file.hold.by || null, since: file.hold.since || null, message: file.hold.message, combinedDailyCapChars: combined } : null
   // JOB-SCOPED RAISES (Tom 2026-09-28, job #578): Tom's explicit go for ONE
@@ -440,7 +467,7 @@ function loadLimits({ budgetPath, envOverride, nowMs }) {
       jobRaises.push({ job: r.job.trim(), extraDailyChars: r.extraDailyChars, by: r.by, why: r.why, until: r.until })
       notes.push({ kind: 'raise', label: `jobRaises[${r.job.trim()}]`, field: 'extraDailyChars', value: r.extraDailyChars, by: r.by, why: r.why, until: r.until })
     } else {
-      notes.push({ kind: 'ignored', label: 'jobRaises', field: String(r && r.job), value: r && r.extraDailyChars, why: rs.ok ? 'a job raise needs job "#NNN" and a positive extraDailyChars' : rs.why })
+      notes.push({ kind: 'ignored', label: 'jobRaises', field: String(r && r.job), value: r && r.extraDailyChars, why: rs.ok ? 'a job raise needs job "#NNN" and a positive extraDailyChars' : rs.why, expired: !!rs.expired })
     }
   }
   // REPEAT EXEMPTIONS (Tom 2026-09-29, job #700): Tom's explicit go for ONE job to
@@ -458,10 +485,11 @@ function loadLimits({ budgetPath, envOverride, nowMs }) {
       repeatExemptions.push({ job: r.job.trim(), texts: new Set(r.texts.map(repeatTextKey)), maxCallsPerText, since: Number.isFinite(Date.parse(r.since)) ? Date.parse(r.since) : 0, by: r.by, why: r.why, until: r.until })
       notes.push({ kind: 'raise', label: `repeatExemptions[${r.job.trim()}]`, field: 'texts', value: r.texts.length, by: r.by, why: r.why, until: r.until })
     } else {
-      notes.push({ kind: 'ignored', label: 'repeatExemptions', field: String(r && r.job), value: r && Array.isArray(r.texts) ? r.texts.length : 0, why: !rs.ok ? rs.why : !byTom ? 'a repeat exemption must be signed by Tom' : 'a repeat exemption needs job "#NNN" and a non-empty texts list' })
+      notes.push({ kind: 'ignored', label: 'repeatExemptions', field: String(r && r.job), value: r && Array.isArray(r.texts) ? r.texts.length : 0, why: !rs.ok ? rs.why : !byTom ? 'a repeat exemption must be signed by Tom' : 'a repeat exemption needs job "#NNN" and a non-empty texts list', expired: !!rs.expired })
     }
   }
-  return { providers, repeat: rep.limits, divergence: div.limits, notes, source, hold, jobRaises, repeatExemptions }
+  // An expired raise is simply over: the baseline holds and it is never listed again (cs #559).
+  return { providers, repeat: rep.limits, divergence: div.limits, notes: notes.filter(n => !n.expired), source, hold, jobRaises, repeatExemptions }
 }
 function readBudgetFile(p) {
   try { return JSON.parse(fs.readFileSync(p, 'utf8')) } catch (e) {
@@ -816,16 +844,21 @@ function createSpendGuard(opts = {}) {
 
   function limitsNow() {
     const cfg = loadLimits({ budgetPath, envOverride, nowMs: now() })
-    const h = sha(JSON.stringify({ p: cfg.providers, r: cfg.repeat, d: cfg.divergence, j: cfg.jobRaises, x: cfg.repeatExemptions.map(e => [e.job, [...e.texts], e.maxCallsPerText, e.since]), hd: cfg.hold && cfg.hold.combinedDailyCapChars, n: cfg.notes }))   // hold + notes in the hash: the combined cap dropping back when its raise expires is a limits change that must be told (lane review #878)
+    const h = sha(JSON.stringify({ p: cfg.providers, r: cfg.repeat, d: cfg.divergence, j: cfg.jobRaises, x: cfg.repeatExemptions.map(e => [e.job, [...e.texts], e.maxCallsPerText, e.since]), hd: cfg.hold && cfg.hold.combinedDailyCapChars, n: cfg.notes }))   // hold + notes in the hash: the combined cap dropping back when its raise expires is a limits change that must be logged (lane review #878)
     if (h !== lastLimitsHash) {
       // Every change in the limits in force, and every raise or ignored
-      // loosening, is told — ONCE PER HOST per distinct change (limits + notes),
+      // loosening, is LOGGED — ONCE PER HOST per distinct change (limits + notes),
       // so a service restart does not re-raise the same raise (job #533: the
       // Cartesia 125% raise re-carded on every Popty auto-deploy restart).
       if (lastLimitsHash !== null || cfg.notes.length) {
         const said = cfg.notes.map(n => n.kind === 'ignored' ? `IGNORED ${n.label}.${n.field}=${n.value} (${n.why})` : n.kind === 'override' ? `override file ${n.value} signed by ${n.by} until ${n.until} (${n.why})` : `RAISED ${n.label}.${n.field}=${n.value} by ${n.by} until ${n.until} (${n.why})`).join('; ')
         const changeKey = sha(JSON.stringify({ h, n: cfg.notes }))
-        alert(`limits:${changeKey}`, cfg.notes.some(n => n.kind === 'ignored') ? 'trip' : 'warn', `spend limits in force changed${lastLimitsHash ? '' : ' (at start)'} on ${os.hostname()} — ${said || 'back to the committed baseline'}`, { limitsHash: h }, { oncePerHost: true })
+        alert(`limits:${changeKey}`, cfg.notes.some(n => n.kind === 'ignored') ? 'trip' : 'warn', `spend limits in force changed${lastLimitsHash ? '' : ' (at start)'} on ${os.hostname()} — ${said || 'back to the committed baseline'}`, { limitsHash: h, tellTom: false }, { oncePerHost: true })
+      }
+      // Keyed on the limit itself, so rewording a raise or restarting Popty says nothing new.
+      for (const n of cfg.notes) {
+        const why = raiseNeedsTom(n)
+        if (why) alert(`raise:${n.label}.${n.field}=${n.value}:${String(n.until).slice(0, 7)}`, 'warn', `${n.label}.${n.field} raised to ${typeof n.value === 'number' ? n.value.toLocaleString() : n.value} by ${n.by} until ${n.until} — ${why}. ${n.why}`, {}, { oncePerHost: true })
       }
       lastLimitsHash = h
     }
@@ -878,7 +911,7 @@ function createSpendGuard(opts = {}) {
   function refuse(code, provider, message, detail) {
     const t = tripAlertKey(code, provider, detail)
     const said = t.cycle ? `${provider}: ${message} Caller: ${t.caller}. Said once for this caller this cycle; its further refusals are logged, not raised.` : `${provider}: ${message}`
-    alert(t.key, 'trip', said, { provider, code, ...detail }, { oncePerHost: t.cycle || !!t.once })
+    alert(t.key, 'trip', said, { provider, code, ...detail, tellTom: LIMIT_PASSED.has(code) }, { oncePerHost: t.cycle || !!t.once })
     throw new TtsSpendGuardError(code, message, { provider, ...detail })
   }
 
@@ -911,7 +944,7 @@ function createSpendGuard(opts = {}) {
       let saidBefore = false
       try { saidBefore = fs.readFileSync(alertsPath, 'utf8').includes(`"key":"${key}"`) } catch { /* no log yet */ }
       if (saidBefore) { alerted.add(key); return }
-      alert(key, 'warn', `${provider}: ${KNOWN_USAGE_LIMITS[provider] || NO_READER_LIMIT}`, { provider })
+      alert(key, 'warn', `${provider}: ${KNOWN_USAGE_LIMITS[provider] || NO_READER_LIMIT}`, { provider, tellTom: false })
       return
     }
     const st = usage.get(provider) || { checkedAt: 0, ok: false, base: null, unverifiedChars: 0, everRead: false }
@@ -924,7 +957,7 @@ function createSpendGuard(opts = {}) {
       if (!err && (!u || typeof u.usedChars !== 'number' || !Number.isFinite(u.usedChars))) err = new Error(`reader answered ${JSON.stringify(u)}`)
       if (err) {
         st.ok = false
-        alert(`usage-unreadable:${provider}:${dayKey(now())}`, 'trip', `${provider}: provider usage could not be read (${err.message}) — calls continue only up to ${cfg.divergence.unverifiedAllowanceChars.toLocaleString()} chars per process until it can be read`, { provider })
+        alert(`usage-unreadable:${provider}:${dayKey(now())}`, 'trip', `${provider}: provider usage could not be read (${err.message}) — calls continue only up to ${cfg.divergence.unverifiedAllowanceChars.toLocaleString()} chars per process until it can be read`, { provider, tellTom: false })
       } else {
         st.ok = true; st.unverifiedChars = 0
         const t = await ledgerTotals(provider, b)
@@ -1106,10 +1139,10 @@ function createSpendGuard(opts = {}) {
   function crossingAlerts(provider, b, res) {
     const today = Number(res.today) || 0; const cycle = Number(res.cycle) || 0
     if (today >= b.alertDailyChars) {
-      alert(`daily:${provider}:${dayKey(now())}`, 'warn', dailyLineMessage(provider, today, b), { provider }, { oncePerHost: true })
+      alert(`daily:${provider}:${dayKey(now())}`, 'warn', dailyLineMessage(provider, today, b), { provider, tellTom: false }, { oncePerHost: true })
     }
     for (const s of POOL_ALERT_SHARES) {
-      if (cycle >= s * b.monthlyPoolChars) alert(`pool:${provider}:${s}:${cycleStart(now(), b.cycleStartDay)}`, 'warn', `${provider} has used ${Math.round(100 * cycle / b.monthlyPoolChars)}% of its ${b.monthlyPoolChars.toLocaleString()}-char pool this cycle (line ${s * 100}%)`, { provider }, { oncePerHost: true })
+      if (cycle >= s * b.monthlyPoolChars) alert(`pool:${provider}:${s}:${cycleStart(now(), b.cycleStartDay)}`, 'warn', `${provider} has used ${Math.round(100 * cycle / b.monthlyPoolChars)}% of its ${b.monthlyPoolChars.toLocaleString()}-char pool this cycle (line ${s * 100}%)`, { provider, tellTom: false }, { oncePerHost: true })
     }
     if (b.overageAllowed && cycle > b.monthlyPoolChars) {
       alert(`overage:${provider}:${cycleStart(now(), b.cycleStartDay)}`, 'warn', `${provider} has passed its ${b.monthlyPoolChars.toLocaleString()}-char allowance this cycle (${cycle.toLocaleString()} used since the ${b.cycleStartDay}th): overage billing has begun. No stop — this is a notice`, { provider, code: POOL_OVERAGE }, { oncePerHost: true })
@@ -1283,7 +1316,8 @@ function dailyLineMessage(provider, today, b) {
 
 /**
  * Where an alert goes (job #525). Pure. A free-allowance provider's alerts go to its owner's room as a surface notice
- * (toPerson) and are labelled ALLOWANCE / FAIR-USE GUARD; every other provider keeps the needs-you card (Tom's board).
+ * (toPerson) and are labelled ALLOWANCE / FAIR-USE GUARD; anything marked
+ * tellTom: false stays in the log; the rest keeps the needs-you card (Tom's board).
  */
 function noticeRoute(entry, host = os.hostname()) {
   const a = entry && ALLOWANCE_PROVIDERS[entry.provider]
@@ -1291,6 +1325,7 @@ function noticeRoute(entry, host = os.hostname()) {
     return { kind: 'person', toPerson: a.owner, relay: a.relay,
       text: `${a.label} ${entry.level === 'trip' ? 'FAIR-USE GUARD STOPPED' : 'ALLOWANCE NOTICE'} on ${host}: ${entry.message}` }
   }
+  if (entry && entry.tellTom === false) return { kind: 'log' }   // already in the alerts file and the log (cs #559)
   return { kind: 'needs-you', text: `TTS SPEND ${entry.level === 'trip' ? 'GUARD TRIPPED' : 'ALERT'} on ${host}: ${entry.message}` }
 }
 
@@ -1303,6 +1338,7 @@ async function defaultNotify(entry) {
   if (process.env.TTS_SPEND_ALERTS === '0' || process.env.VITEST) return
   const surface = process.env.CS_SURFACE || 'http://localhost:4317'
   const route = noticeRoute(entry)
+  if (route.kind === 'log') return
   if (route.kind === 'person') return tellPerson(surface, route)
   const text = route.text
   const headers = { 'Content-Type': 'application/json', Origin: surface }
@@ -1460,4 +1496,5 @@ module.exports = {
   isAllowanceProvider,
   dailyLineMessage,
   noticeRoute,
+  raiseNeedsTom,
 }

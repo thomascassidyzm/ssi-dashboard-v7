@@ -55,7 +55,7 @@ describe('#3+4 concurrent callers cannot overshoot a cap or the repeat limit', (
 })
 
 describe('#6 limits above the committed baseline need a signed, expiring raise', () => {
-  it('an unsigned raise of the daily cap is ignored — the baseline 1,000,000 holds — and a human is told', async () => {
+  it('an unsigned raise of the daily cap is ignored — the baseline 1,000,000 holds — and it is logged', async () => {
     const sent = []
     const g = guard({ notify: (e) => sent.push(e), budgetPath: budgets({ providers: { cartesia: { dailyCapChars: 5_000_000 } } }) })
     await expect(call(g, 'x'.repeat(1_500_000))).rejects.toThrow(/DAILY_CAP/)

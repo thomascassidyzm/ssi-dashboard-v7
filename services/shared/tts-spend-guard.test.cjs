@@ -7,7 +7,7 @@ import { describe, it, expect, beforeEach } from 'vitest'
 const fs = require('fs')
 const os = require('os')
 const path = require('path')
-const { createSpendGuard, cycleStart, effectiveStopShare, repeatKey } = require('./tts-spend-guard.cjs')
+const { createSpendGuard, cycleStart, effectiveStopShare, repeatKey, noticeRoute } = require('./tts-spend-guard.cjs')
 
 let dir
 let clock
@@ -212,7 +212,7 @@ describe('(e2) a provider whose usage cannot be read is a known limit, said once
 describe('(f) a human is told — once — when a guard trips or a line is crossed', () => {
   it('alerts on the trip, on the daily line and on 50% of the pool, each only once', async () => {
     const sent = []
-    const g = guard({ notify: (e) => sent.push(e), budgetPath: budgets({ providers: { cartesia: { monthlyPoolChars: 100, dailyCapChars: 60, alertDailyChars: 10, raise: { stopAtShareOfPool: 0.9, by: 'test', why: 'alert lines below the stop', until: '2026-10-01' } } } }) })
+    const g = guard({ notify: (e) => sent.push(e), budgetPath: budgets({ providers: { cartesia: { monthlyPoolChars: 100, dailyCapChars: 60, alertDailyChars: 10, raise: { stopAtShareOfPool: 0.9, by: 'Tom', why: 'alert lines below the stop', until: '2026-10-01' } } } }) })
     await call(g, 'x'.repeat(12))     // daily line
     await call(g, 'y'.repeat(40))     // 52% of pool
     await call(g, 'z')                // nothing new
@@ -252,7 +252,7 @@ describe('(f2) a pool stop is raised once per caller per cycle, not on every ref
   })
 })
 
-describe('(f3) a limits change is said once per host, not on every restart (job #533)', () => {
+describe('(f3) a limits change is logged once per host, not on every restart (job #533)', () => {
   it('a restarted process with the same raise says nothing; a new raise is said', async () => {
     const sent = []
     const b = (share) => budgets({ providers: { cartesia: { monthlyPoolChars: 10 ** 6, dailyCapChars: 10 ** 6, raise: { stopAtShareOfPool: share, by: 'Tom', why: 'test', until: '2026-10-28' } } } })
@@ -280,6 +280,44 @@ describe('(f4) the combined cap falling back when its raise expires is a limits 
       await call(g, 'after expiry')
       expect(limitCards().length).toBe(before + 1)
     } finally { clock = saved }
+  })
+})
+
+describe("(f5) who is told: Tom hears of money beyond a plan or usage past a limit, not of a colleague's raise (cs #559)", () => {
+  const toTom = (sent) => sent.filter(e => noticeRoute(e, 'h').kind === 'needs-you')
+  const KAI = "Kai (26 Dec 2026, relayed by Kai's Watson, cs #478, #479)"
+  const el = { provider: 'elevenlabs', voiceId: 'elevenlabs_v' }
+  const withRaise = (provider, raise, more = {}) => budgets({ ...more, providers: { [provider]: { raise: { by: KAI, why: 'three-course fill', until: '2026-10-05', ...raise } } } })
+
+  it("Kai's raise within the prepaid plan, edited three times with a restart each: logged each time, Tom hears nothing, the raised cap still stops", async () => {
+    const sent = []
+    const start = (raise) => guard({ notify: (e) => sent.push(e), budgetPath: withRaise('elevenlabs', raise, { hold: { by: 'Tom', message: 'held', raise: { combinedDailyCapChars: 3e6, by: 'Tom', why: 'old', until: '2026-09-01' } } }) })
+    await call(start({ monthlyPoolChars: 2e6, dailyCapChars: 640_000 }), 'one', el)
+    await call(start({ monthlyPoolChars: 2e6, dailyCapChars: 900_000 }), 'two', el)
+    const g = start({ monthlyPoolChars: 2e6, dailyCapChars: 900_000, until: '2026-10-08' })
+    await call(g, 'three', el)
+    expect(toTom(sent)).toEqual([])
+    const logged = fs.readFileSync(path.join(dir, 'ledger.alerts.jsonl'), 'utf8').trim().split('\n').map(JSON.parse).filter(e => e.key.startsWith('limits:'))
+    expect(logged).toHaveLength(3)
+    expect(JSON.stringify(logged)).not.toMatch(/expired|IGNORED/)
+    // Past the limit in force, which nobody has raised further: refused, and Tom is told.
+    await expect(call(g, 'x'.repeat(900_001), el)).rejects.toThrow(/DAILY_CAP/)
+    expect(toTom(sent).map(e => e.code)).toEqual(['DAILY_CAP'])
+  })
+
+  it('money beyond a prepaid plan is told once, however often the raise is reworded', async () => {
+    const sent = []
+    for (const [provider, raise] of [['cartesia', { monthlyPoolChars: 12e6 }], ['cartesia', { monthlyPoolChars: 12e6, why: 'reworded' }], ['azure', { dailyCapChars: 600_000 }]]) {
+      await call(guard({ notify: (e) => sent.push(e), budgetPath: withRaise(provider, raise) }), `hello ${raise.why}`, { provider, voiceId: `${provider}_v` })
+    }
+    expect(toTom(sent).map(e => e.key.split('=')[0])).toEqual(['raise:providers.cartesia.monthlyPoolChars', 'raise:providers.azure.dailyCapChars'])
+  })
+
+  it('usage past an unraised limit is told; a raise by a name we do not know is told', async () => {
+    const sent = []
+    await expect(call(guard({ notify: (e) => sent.push(e) }), 'x'.repeat(200_001), el)).rejects.toThrow(/DAILY_CAP/)
+    await call(guard({ notify: (e) => sent.push(e), budgetPath: withRaise('elevenlabs', { dailyCapChars: 300_000, by: 'render-agent' }) }), 'hi', el)
+    expect(toTom(sent).map(e => e.key.split(':')[0])).toEqual(['trip', 'raise'])
   })
 })
 
