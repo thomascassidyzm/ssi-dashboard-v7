@@ -34,10 +34,10 @@
     "elevenlabs": {
       "raise": {
         "monthlyPoolChars": 2000000,
-        "dailyCapChars": 400000,
-        "by": "Kai (approved 17 Dec 2026, relayed by Kai's Watson 18 Dec, cs #799)",
-        "why": "ara_eg_for_eng target1 ElevenLabs fill: guard counts ~4.4-5.5x real credits; ElevenLabs never overdraws (Kai: \"they just stop when the credits run out. So you can run it with a high cap\"). Real floor 220,000 enforced by the runner.",
-        "until": "2026-12-26T00:00:00Z"
+        "dailyCapChars": 250000,
+        "by": "Kai (26 Dec 2026 12:27Z, relayed by Kai\'s Watson, cs #478)",
+        "why": "ara_eg_for_eng target2 (Egyptian male) re-voice off Azure onto ElevenLabs before the monthly credits lapse. Kai: \"we need to get to at least 50% usage in elevenlabs today or it's lost\"; \"We don't need elevenlabs for English side. Focus on languages that are currently on azure, that don't have cartesia options.\" The guard over-counts real credits; ElevenLabs never overdraws, it stops at zero.",
+        "until": "2026-12-27T12:00:00Z"
       }
     },
     "xai": {},
