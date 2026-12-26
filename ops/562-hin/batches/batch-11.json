@@ -1,0 +1,396 @@
+{
+ "ops": [
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0229L01U06",
+   "expect": {
+    "known_text": "Woman.",
+    "target_text": "औरत।"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0231L01",
+   "set": {
+    "known_text": "an old man",
+    "target_text": "एक बुज़ुर्ग आदमी",
+    "target_text_roman": "ek buzurg aadmi",
+    "components": [
+     {
+      "known": "a",
+      "target": "एक"
+     },
+     {
+      "known": "elderly",
+      "target": "बुज़ुर्ग"
+     },
+     {
+      "known": "man",
+      "target": "आदमी"
+     }
+    ],
+    "type": "M"
+   },
+   "expect": {
+    "known_text": "elderly",
+    "target_text": "बुज़ुर्ग"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0231L01U05",
+   "set": {
+    "position": 11
+   },
+   "expect": {
+    "known_text": "I know an old man who wanted to ask for help",
+    "target_text": "मैं एक बुज़ुर्ग आदमी को जानता हूँ जो मदद माँगना चाहता था।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0231L01U04",
+   "set": {
+    "known_text": "is that old man good?",
+    "position": 10
+   },
+   "expect": {
+    "known_text": "is the elderly man good?",
+    "target_text": "क्या वो बुज़ुर्ग आदमी अच्छा है?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0231L01U03",
+   "set": {
+    "known_text": "that old man is important",
+    "position": 9
+   },
+   "expect": {
+    "known_text": "the elderly man is important",
+    "target_text": "वो बुज़ुर्ग आदमी ज़रूरी है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0231L01U02",
+   "set": {
+    "known_text": "is that old man fine?",
+    "target_text": "क्या वो बुज़ुर्ग आदमी ठीक है?",
+    "target_text_roman": "kya vo buzurg aadmi theek hai?",
+    "position": 8
+   },
+   "expect": {
+    "known_text": "or is the elderly man fine?",
+    "target_text": "या वो बुज़ुर्ग आदमी ठीक है?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0231L01U01",
+   "set": {
+    "known_text": "so that old man is here",
+    "position": 7
+   },
+   "expect": {
+    "known_text": "so that elderly man is here",
+    "target_text": "तो वो बुज़ुर्ग आदमी यहाँ है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0231L01B03",
+   "set": {
+    "known_text": "or an old man",
+    "target_text": "या एक बुज़ुर्ग आदमी",
+    "target_text_roman": "ya ek buzurg aadmi",
+    "position": 6
+   },
+   "expect": {
+    "known_text": "or elderly",
+    "target_text": "या बुज़ुर्ग"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0231L01B02",
+   "set": {
+    "known_text": "with an old man",
+    "target_text": "एक बुज़ुर्ग आदमी के साथ",
+    "target_text_roman": "ek buzurg aadmi ke saath",
+    "position": 5
+   },
+   "expect": {
+    "known_text": "an elderly man",
+    "target_text": "एक बुज़ुर्ग आदमी"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0231L01B01",
+   "set": {
+    "known_text": "an old man",
+    "target_text": "एक बुज़ुर्ग आदमी",
+    "target_text_roman": "ek buzurg aadmi",
+    "position": 4
+   },
+   "expect": {
+    "known_text": "elderly",
+    "target_text": "बुज़ुर्ग"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0231L01C01",
+    "seed_number": 231,
+    "lego_index": 1,
+    "position": 1,
+    "phrase_role": "component",
+    "known_text": "a",
+    "target_text": "एक",
+    "target_text_roman": "ek",
+    "word_count": 2,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "buildup": "component",
+     "component_index": 0
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0231L01C02",
+    "seed_number": 231,
+    "lego_index": 1,
+    "position": 2,
+    "phrase_role": "component",
+    "known_text": "elderly",
+    "target_text": "बुज़ुर्ग",
+    "target_text_roman": "buzurg",
+    "word_count": 8,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "buildup": "component",
+     "component_index": 1
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0231L01C03",
+    "seed_number": 231,
+    "lego_index": 1,
+    "position": 3,
+    "phrase_role": "component",
+    "known_text": "man",
+    "target_text": "आदमी",
+    "target_text_roman": "aadmi",
+    "word_count": 4,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "buildup": "component",
+     "component_index": 2
+    }
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0240L01",
+   "set": {
+    "known_text": "my father",
+    "target_text": "मेरे पिताजी",
+    "target_text_roman": "mere pitaji",
+    "components": [
+     {
+      "known": "my",
+      "target": "मेरे"
+     },
+     {
+      "known": "dad",
+      "target": "पिताजी"
+     }
+    ],
+    "type": "M"
+   },
+   "expect": {
+    "known_text": "dad",
+    "target_text": "पिताजी"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0240L01U05",
+   "set": {
+    "position": 10
+   },
+   "expect": {
+    "known_text": "my father doesn't like to stop talking",
+    "target_text": "मेरे पिताजी को बात करना बंद करना पसंद नहीं।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0240L01U04",
+   "set": {
+    "known_text": "is my father fine?",
+    "target_text": "क्या मेरे पिताजी ठीक हैं?",
+    "target_text_roman": "kya mere pitaji theek hain?",
+    "position": 9
+   },
+   "expect": {
+    "known_text": "is your father fine?",
+    "target_text": "आपके पिताजी ठीक हैं?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0240L01U03",
+   "set": {
+    "known_text": "my father wants to stop talking",
+    "target_text": "मेरे पिताजी बात करना बंद करना चाहते हैं।",
+    "target_text_roman": "mere pitaji baat karna band karna chaahte hain",
+    "position": 8
+   },
+   "expect": {
+    "known_text": "my father is good",
+    "target_text": "मेरे पिताजी अच्छे हैं।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0240L01U02",
+   "set": {
+    "known_text": "my father isn't here",
+    "target_text": "मेरे पिताजी यहाँ नहीं हैं।",
+    "target_text_roman": "mere pitaji yahaan nahin hain",
+    "position": 7
+   },
+   "expect": {
+    "known_text": "my father is important",
+    "target_text": "मेरे पिताजी ज़रूरी हैं।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0240L01U01",
+   "set": {
+    "position": 6
+   },
+   "expect": {
+    "known_text": "so my father is here",
+    "target_text": "तो मेरे पिताजी यहाँ हैं।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0240L01B03",
+   "set": {
+    "position": 5
+   },
+   "expect": {
+    "known_text": "so my father",
+    "target_text": "तो मेरे पिताजी"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0240L01B02",
+   "set": {
+    "known_text": "with my father",
+    "target_text": "मेरे पिताजी के साथ",
+    "target_text_roman": "mere pitaji ke saath",
+    "position": 4
+   },
+   "expect": {
+    "known_text": "my father",
+    "target_text": "मेरे पिताजी"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0240L01B01",
+   "set": {
+    "known_text": "my father",
+    "target_text": "मेरे पिताजी",
+    "target_text_roman": "mere pitaji",
+    "position": 3
+   },
+   "expect": {
+    "known_text": "father",
+    "target_text": "पिताजी"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0240L01C01",
+    "seed_number": 240,
+    "lego_index": 1,
+    "position": 1,
+    "phrase_role": "component",
+    "known_text": "my",
+    "target_text": "मेरे",
+    "target_text_roman": "mere",
+    "word_count": 4,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "buildup": "component",
+     "component_index": 0
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0240L01C02",
+    "seed_number": 240,
+    "lego_index": 1,
+    "position": 2,
+    "phrase_role": "component",
+    "known_text": "dad",
+    "target_text": "पिताजी",
+    "target_text_roman": "pitaji",
+    "word_count": 6,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "buildup": "component",
+     "component_index": 1
+    }
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0248L01",
+   "set": {
+    "known_text": "rubbish"
+   },
+   "expect": {
+    "known_text": "useless",
+    "target_text": "बेकार"
+   }
+  }
+ ]
+}

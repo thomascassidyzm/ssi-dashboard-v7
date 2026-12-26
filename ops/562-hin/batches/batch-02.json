@@ -1,0 +1,360 @@
+{
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0020L01U04",
+   "set": {
+    "target_text": "उसका जवाब क्या है?",
+    "target_text_roman": "uska jawaab kya hai?"
+   },
+   "expect": {
+    "known_text": "what is his answer?",
+    "target_text": "उसका जवाब क्या है।"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0026L02U07",
+   "expect": {
+    "known_text": "I like it when I speak Hindi with you",
+    "target_text": "मुझे अच्छा लगता है जब आपके साथ हिंदी बोलता हूँ।"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0038L01",
+   "set": {
+    "known_text": "about a week",
+    "target_text": "करीब एक हफ़्ते",
+    "target_text_roman": "kareeb ek hafte",
+    "components": [
+     {
+      "known": "about",
+      "target": "करीब"
+     },
+     {
+      "known": "a",
+      "target": "एक"
+     },
+     {
+      "known": "week",
+      "target": "हफ़्ते"
+     }
+    ],
+    "type": "M"
+   },
+   "expect": {
+    "known_text": "approximately",
+    "target_text": "करीब"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0038L01U05",
+   "set": {
+    "position": 11
+   },
+   "expect": {
+    "known_text": "he wanted to stay for about a month",
+    "target_text": "वो करीब एक महीने यहाँ रहना चाहता था।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0038L01U04",
+   "set": {
+    "known_text": "I want to learn Hindi for about a week",
+    "target_text": "मैं करीब एक हफ़्ते हिंदी सीखना चाहता हूँ।",
+    "target_text_roman": "main kareeb ek hafte hindi seekhna chahta hoon",
+    "position": 10
+   },
+   "expect": {
+    "known_text": "I want to learn Hindi for about a month",
+    "target_text": "मैं करीब एक महीने हिंदी सीखना चाहता हूँ।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0038L01U02",
+   "set": {
+    "known_text": "he was here for about a week",
+    "target_text": "वो करीब एक हफ़्ते यहाँ था।",
+    "target_text_roman": "vo kareeb ek hafte yahaan tha",
+    "position": 8
+   },
+   "expect": {
+    "known_text": "he was here for about a month",
+    "target_text": "वो करीब एक महीने यहाँ था।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0038L01U01",
+   "set": {
+    "position": 7
+   },
+   "expect": {
+    "known_text": "I've been learning for about a month",
+    "target_text": "मैं करीब एक महीने से हिंदी सीख रहा हूँ।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0038L01B03",
+   "set": {
+    "known_text": "about a week here",
+    "target_text": "करीब एक हफ़्ते यहाँ",
+    "target_text_roman": "kareeb ek hafte yahaan",
+    "position": 6
+   },
+   "expect": {
+    "known_text": "about here",
+    "target_text": "करीब यहाँ"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0038L01B02",
+   "set": {
+    "position": 5
+   },
+   "expect": {
+    "known_text": "about a month",
+    "target_text": "करीब एक महीने"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0038L01B01",
+   "set": {
+    "known_text": "about a week",
+    "target_text": "करीब एक हफ़्ते",
+    "target_text_roman": "kareeb ek hafte",
+    "position": 4
+   },
+   "expect": {
+    "known_text": "about",
+    "target_text": "करीब"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0038L01C01",
+    "seed_number": 38,
+    "lego_index": 1,
+    "position": 1,
+    "phrase_role": "component",
+    "known_text": "about",
+    "target_text": "करीब",
+    "target_text_roman": "kareeb",
+    "word_count": 4,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "buildup": "component",
+     "component_index": 0
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0038L01C02",
+    "seed_number": 38,
+    "lego_index": 1,
+    "position": 2,
+    "phrase_role": "component",
+    "known_text": "a",
+    "target_text": "एक",
+    "target_text_roman": "ek",
+    "word_count": 2,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "buildup": "component",
+     "component_index": 1
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0038L01C03",
+    "seed_number": 38,
+    "lego_index": 1,
+    "position": 3,
+    "phrase_role": "component",
+    "known_text": "week",
+    "target_text": "हफ़्ते",
+    "target_text_roman": "hafte",
+    "word_count": 6,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "buildup": "component",
+     "component_index": 2
+    }
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0040L02U05",
+   "expect": {
+    "known_text": "how are you feeling?",
+    "target_text": "आप कैसा महसूस कर रहे हैं?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0044L01U09",
+   "expect": {
+    "known_text": "or I want to start now",
+    "target_text": "या अभी शुरू करना चाहता हूँ।"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0049L02U08",
+   "expect": {
+    "known_text": "if you understand it's good",
+    "target_text": "अगर आप समझते हैं तो अच्छा है।"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0049L02U10",
+   "expect": {
+    "known_text": "if you understand that's fine",
+    "target_text": "अगर आप समझते हैं तो ठीक है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0049L02U05",
+   "set": {
+    "known_text": "it's good if you understand",
+    "target_text": "अच्छा है अगर आप समझते हैं।",
+    "target_text_roman": "achchha hai agar aap samajhte hain"
+   },
+   "expect": {
+    "known_text": "if you understand that's good",
+    "target_text": "अगर आप समझते हैं तो अच्छा है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0049L02U06",
+   "set": {
+    "known_text": "it's fine if you understand",
+    "target_text": "ठीक है अगर आप समझते हैं।",
+    "target_text_roman": "theek hai agar aap samajhte hain"
+   },
+   "expect": {
+    "known_text": "if you understand that's fine",
+    "target_text": "अगर आप समझते हैं तो ठीक है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0049L02U07",
+   "set": {
+    "known_text": "I want to start if you understand",
+    "target_text": "मैं शुरू करना चाहता हूँ अगर आप समझते हैं।",
+    "target_text_roman": "main shuru karna chahta hoon agar aap samajhte hain"
+   },
+   "expect": {
+    "known_text": "if you understand you can start",
+    "target_text": "अगर आप समझते हैं तो शुरू कर सकते हैं।"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0056L04U01",
+    "seed_number": 56,
+    "lego_index": 4,
+    "position": 11,
+    "phrase_role": "use",
+    "known_text": "So I can remember how to say a few words",
+    "target_text": "तो मैं याद कर सकता हूँ कि कुछ शब्द कैसे कहते हैं।",
+    "target_text_roman": "to main yaad kar sakta hoon ki kuch shabd kaise kahte hain",
+    "word_count": 49,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use"
+    }
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0058L01B03",
+   "set": {
+    "known_text": "enough Hindi",
+    "target_text": "काफ़ी हिंदी",
+    "target_text_roman": "kaafi hindi"
+   },
+   "expect": {
+    "known_text": "enough time",
+    "target_text": "काफ़ी समय"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0058L02U01",
+    "seed_number": 58,
+    "lego_index": 2,
+    "position": 4,
+    "phrase_role": "use",
+    "known_text": "It's interesting when you understand enough words",
+    "target_text": "यह दिलचस्प है जब आप काफ़ी शब्द समझते हैं।",
+    "target_text_roman": "yeh dilchasp hai jab aap kaafi shabd samajhte hain",
+    "word_count": 41,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0059L02U01",
+    "seed_number": 59,
+    "lego_index": 2,
+    "position": 12,
+    "phrase_role": "use",
+    "known_text": "I know how to do what I need to do next week",
+    "target_text": "मुझे पता है कि अगले हफ़्ते मुझे जो करना है वो कैसे करना है।",
+    "target_text_roman": "mujhe pata hai ki agle hafte mujhe jo karna hai vo kaise karna hai",
+    "word_count": 59,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use"
+    }
+   }
+  }
+ ]
+}

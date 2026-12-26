@@ -1,0 +1,348 @@
+{
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0069L03B03",
+   "set": {
+    "known_text": "with the young dog",
+    "target_text": "छोटे कुत्ते के साथ",
+    "target_text_roman": "chhote kutte ke saath"
+   },
+   "expect": {
+    "known_text": "young friend",
+    "target_text": "छोटे दोस्त"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0069L03U01",
+   "set": {
+    "known_text": "he was with the young dog"
+   },
+   "expect": {
+    "known_text": "he had a young dog",
+    "target_text": "वो छोटे कुत्ते के साथ था।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0069L03U02",
+   "set": {
+    "known_text": "I want to start with the young dog",
+    "target_text": "मैं छोटे कुत्ते के साथ शुरू करना चाहता हूँ।",
+    "target_text_roman": "main chhote kutte ke saath shuru karna chahta hoon"
+   },
+   "expect": {
+    "known_text": "I think young friends are good",
+    "target_text": "मुझे लगता है कि छोटे दोस्त फायदेमंद हैं।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0069L03U03",
+   "set": {
+    "known_text": "or he was with the young dog",
+    "target_text": "या वो छोटे कुत्ते के साथ था।",
+    "target_text_roman": "ya vo chhote kutte ke saath tha"
+   },
+   "expect": {
+    "known_text": "or a young dog",
+    "target_text": "या छोटे कुत्ते के साथ था।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0069L03U04",
+   "set": {
+    "known_text": "he wanted to start with the young dog",
+    "target_text": "वो छोटे कुत्ते के साथ शुरू करना चाहता था।",
+    "target_text_roman": "vo chhote kutte ke saath shuru karna chahta tha"
+   },
+   "expect": {
+    "known_text": "he wanted to start with young friends",
+    "target_text": "वो छोटे दोस्तों के साथ शुरू करना चाहता था।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0069L03U05",
+   "set": {
+    "known_text": "were you with the young dog?",
+    "target_text": "क्या आप छोटे कुत्ते के साथ थे?",
+    "target_text_roman": "kya aap chhote kutte ke saath the?"
+   },
+   "expect": {
+    "known_text": "I don't care about young things",
+    "target_text": "मुझे छोटे की परवाह नहीं है।"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0069L03",
+   "set": {
+    "known_text": "young"
+   },
+   "expect": {
+    "known_text": "small",
+    "target_text": "छोटे"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0070L02B03",
+   "set": {
+    "known_text": "to tell you",
+    "target_text": "आपको बताना",
+    "target_text_roman": "aapko bataana"
+   },
+   "expect": {
+    "known_text": "tell where",
+    "target_text": "कहाँ बताना"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0070L02U02",
+   "set": {
+    "known_text": "I want to tell you",
+    "target_text": "मैं आपको बताना चाहता हूँ।",
+    "target_text_roman": "main aapko bataana chahta hoon"
+   },
+   "expect": {
+    "known_text": "I think telling is useful",
+    "target_text": "मुझे लगता है कि बताना फायदेमंद है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0070L02U04",
+   "set": {
+    "known_text": "I started to tell her"
+   },
+   "expect": {
+    "known_text": "I started telling carefully",
+    "target_text": "मैंने ध्यान से बताना शुरू किया।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0070L02U05",
+   "set": {
+    "known_text": "or do you want to tell me?",
+    "target_text": "या क्या आप मुझे बताना चाहते हैं?",
+    "target_text_roman": "ya kya aap mujhe bataana chaahte hain?"
+   },
+   "expect": {
+    "known_text": "so tell me where",
+    "target_text": "तो मुझे कहाँ बताना है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0076L03U05",
+   "set": {
+    "target_text": "तो वो कितना जानना चाहता था?",
+    "target_text_roman": "to vo kitna jaanna chahta tha?"
+   },
+   "expect": {
+    "known_text": "so how much did he want to know?",
+    "target_text": "तो वो कितना जानना चाहता था।"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0077L01",
+   "set": {
+    "known_text": "I'm surprised",
+    "target_text": "मुझे हैरानी है",
+    "target_text_roman": "mujhe hairaani hai",
+    "components": [
+     {
+      "known": "to me",
+      "target": "मुझे"
+     },
+     {
+      "known": "amazement",
+      "target": "हैरानी"
+     },
+     {
+      "known": "is",
+      "target": "है"
+     }
+    ],
+    "type": "M"
+   },
+   "expect": {
+    "known_text": "amazement",
+    "target_text": "हैरानी"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0077L01U05",
+   "set": {
+    "known_text": "I'm very surprised that he was here",
+    "target_text": "मुझे बहुत हैरानी है कि वो यहाँ था।",
+    "target_text_roman": "mujhe bahut hairaani hai ki vo yahaan tha",
+    "position": 11
+   },
+   "expect": {
+    "known_text": "so it's very surprising",
+    "target_text": "तो यह बहुत हैरानी है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0077L01U04",
+   "set": {
+    "known_text": "I'm surprised that it's interesting",
+    "target_text": "मुझे हैरानी है कि यह दिलचस्प है।",
+    "target_text_roman": "mujhe hairaani hai ki yeh dilchasp hai",
+    "position": 10
+   },
+   "expect": {
+    "known_text": "or it's a surprise",
+    "target_text": "या यह हैरानी है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0077L01U03",
+   "set": {
+    "known_text": "I'm surprised that you're here",
+    "target_text": "मुझे हैरानी है कि आप यहाँ हैं।",
+    "target_text_roman": "mujhe hairaani hai ki aap yahaan hain",
+    "position": 9
+   },
+   "expect": {
+    "known_text": "I think it's surprising",
+    "target_text": "मुझे लगता है कि हैरानी है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0077L01U01",
+   "set": {
+    "known_text": "so I'm surprised",
+    "target_text": "तो मुझे हैरानी है।",
+    "target_text_roman": "to mujhe hairaani hai",
+    "position": 7
+   },
+   "expect": {
+    "known_text": "I'm surprised",
+    "target_text": "मुझे हैरानी है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0077L01B03",
+   "set": {
+    "known_text": "I'm very surprised",
+    "target_text": "मुझे बहुत हैरानी है",
+    "target_text_roman": "mujhe bahut hairaani hai",
+    "position": 6
+   },
+   "expect": {
+    "known_text": "very surprising",
+    "target_text": "बहुत हैरानी"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0077L01B02",
+   "set": {
+    "known_text": "I'm surprised that",
+    "target_text": "मुझे हैरानी है कि",
+    "target_text_roman": "mujhe hairaani hai ki",
+    "position": 5
+   },
+   "expect": {
+    "known_text": "it surprises",
+    "target_text": "हैरानी है"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0077L01B01",
+   "set": {
+    "known_text": "I'm surprised",
+    "target_text": "मुझे हैरानी है",
+    "target_text_roman": "mujhe hairaani hai",
+    "position": 4
+   },
+   "expect": {
+    "known_text": "surprise",
+    "target_text": "हैरानी"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0077L01C01",
+    "seed_number": 77,
+    "lego_index": 1,
+    "position": 1,
+    "phrase_role": "component",
+    "known_text": "to me",
+    "target_text": "मुझे",
+    "target_text_roman": "mujhe",
+    "word_count": 4,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "buildup": "component",
+     "component_index": 0
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0077L01C02",
+    "seed_number": 77,
+    "lego_index": 1,
+    "position": 2,
+    "phrase_role": "component",
+    "known_text": "amazement",
+    "target_text": "हैरानी",
+    "target_text_roman": "hairaani",
+    "word_count": 6,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "buildup": "component",
+     "component_index": 1
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0077L01C03",
+    "seed_number": 77,
+    "lego_index": 1,
+    "position": 3,
+    "phrase_role": "component",
+    "known_text": "is",
+    "target_text": "है",
+    "target_text_roman": "hai",
+    "word_count": 2,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "buildup": "component",
+     "component_index": 2
+    }
+   }
+  }
+ ]
+}

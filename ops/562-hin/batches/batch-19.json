@@ -1,0 +1,26 @@
+{
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0621L02U01",
+   "set": {
+    "target_text": "किसने उसे यह बताने की कोशिश की?"
+   },
+   "expect": {
+    "known_text": "who tried to tell her this?",
+    "target_text": "किसने उसे यह बताने की कोशिश की"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0633L02U03",
+   "set": {
+    "known_text": "would monday be fine for them?"
+   },
+   "expect": {
+    "known_text": "would monday be fine for them",
+    "target_text": "उनके लिए सोमवार को ठीक रहेगा?"
+   }
+  }
+ ]
+}

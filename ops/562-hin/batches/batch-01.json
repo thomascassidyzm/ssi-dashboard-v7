@@ -1,0 +1,313 @@
+{
+ "ops": [
+  {
+   "op": "seed.update",
+   "seed_number": 325,
+   "set": {
+    "known_text": "I think that he needs to consider ten potential problems."
+   },
+   "expect": {
+    "known_text": "I think that he needs to consider ten possible problems.",
+    "target_text": "मुझे लगता है उसे दस संभावित समस्याओं पर विचार करना है।"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 356,
+   "set": {
+    "known_text": "Yes they had something important to talk about."
+   },
+   "expect": {
+    "known_text": "Yes they had something important to discuss.",
+    "target_text": "हाँ उनके पास कुछ ज़रूरी बात करने के लिए थी।"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 461,
+   "set": {
+    "known_text": "A shop where I could buy some postcards."
+   },
+   "expect": {
+    "known_text": "A shop where I can buy some postcards.",
+    "target_text": "एक दुकान जहाँ मैं कुछ पोस्टकार्ड ख़रीद सकूँ।"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 474,
+   "set": {
+    "known_text": "I don't want it even for free."
+   },
+   "expect": {
+    "known_text": "I don't even want it as a free offer.",
+    "target_text": "मुझे यह मुफ़्त में भी नहीं चाहिए।"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 478,
+   "set": {
+    "known_text": "She has a very kind heart."
+   },
+   "expect": {
+    "known_text": "She has such a kind heart.",
+    "target_text": "उसका दिल बहुत दयालु है।"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 514,
+   "set": {
+    "target_text": "मुझे पहले दिन परफेक्ट घर मिल गया।"
+   },
+   "expect": {
+    "known_text": "I found the perfect house on the first day.",
+    "target_text": "मुझे पहले दिन ही परफेक्ट घर मिल गया।"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 527,
+   "set": {
+    "known_text": "Take a guess who told me that funny story."
+   },
+   "expect": {
+    "known_text": "Guess who told me that funny story.",
+    "target_text": "अनुमान लगाइए किसने मुझे वो मज़ेदार कहानी सुनाई।"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 536,
+   "set": {
+    "known_text": "I used to think that being crazy was a bad thing."
+   },
+   "expect": {
+    "known_text": "I used to think that being crazy was bad.",
+    "target_text": "मैं सोचता था कि पागल होना बुरी बात है।"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 548,
+   "set": {
+    "known_text": "I am feeling sad at this moment."
+   },
+   "expect": {
+    "known_text": "I am feeling sad at the moment.",
+    "target_text": "मैं इस वक़्त उदास महसूस कर रहा हूँ।"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 563,
+   "set": {
+    "known_text": "I couldn't keep going any longer."
+   },
+   "expect": {
+    "known_text": "I wouldn't have been able to keep going any longer.",
+    "target_text": "मैं और अधिक समय तक चलता नहीं रह सकता था।"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 581,
+   "set": {
+    "known_text": "He'd like to know a little more about what it's like here."
+   },
+   "expect": {
+    "known_text": "He'd like to know a little more about what it's like.",
+    "target_text": "वो यहाँ का जीवन कैसा है इसके बारे में थोड़ा और जानना चाहेगा।"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 584,
+   "set": {
+    "known_text": "How does it feel to wake up every morning and see the mountains?"
+   },
+   "expect": {
+    "known_text": "What's it like to wake up every morning and see the mountains?",
+    "target_text": "हर सुबह उठकर पहाड़ देखना कैसा लगता है?"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 614,
+   "set": {
+    "known_text": "It's near the place where your family live."
+   },
+   "expect": {
+    "known_text": "It's near where your family live.",
+    "target_text": "यह उस जगह के पास है जहाँ आपका परिवार रहता है।"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 620,
+   "set": {
+    "known_text": "We haven't seen each other for a very long time."
+   },
+   "expect": {
+    "known_text": "It's a very long time since we last saw each other.",
+    "target_text": "बहुत लंबे समय से हमने एक-दूसरे को नहीं देखा।"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0001L01B01",
+    "seed_number": 1,
+    "lego_index": 1,
+    "position": 1,
+    "phrase_role": "build",
+    "known_text": "I",
+    "target_text": "मैं",
+    "target_text_roman": "main",
+    "word_count": 3,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use"
+    }
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0008L01",
+   "set": {
+    "target_text": "मेरा मतलब क्या है",
+    "target_text_roman": "mera matlab kya hai",
+    "components": [
+     {
+      "known": "my",
+      "target": "मेरा"
+     },
+     {
+      "known": "meaning",
+      "target": "मतलब"
+     },
+     {
+      "known": "what",
+      "target": "क्या"
+     },
+     {
+      "known": "is",
+      "target": "है"
+     }
+    ]
+   },
+   "expect": {
+    "known_text": "what I mean",
+    "target_text": "मेरा मतलब क्या"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0008L01U06",
+   "set": {
+    "target_text": "मैं हिंदी में बोलने की कोशिश कर रहा हूँ मेरा मतलब क्या है।",
+    "target_text_roman": "main hindi mein bolne ki koshish kar raha hoon mera matlab kya hai",
+    "position": 13
+   },
+   "expect": {
+    "known_text": "I'm trying to say what I mean in Hindi",
+    "target_text": "मेरा मतलब क्या बोलने की कोशिश कर रहा हूँ।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0008L01U05",
+   "set": {
+    "target_text": "मैं याद करने की कोशिश कर रहा हूँ मेरा मतलब क्या है।",
+    "target_text_roman": "main yaad karne ki koshish kar raha hoon mera matlab kya hai",
+    "position": 12
+   },
+   "expect": {
+    "known_text": "I'm trying to remember what I mean",
+    "target_text": "मेरा मतलब क्या याद करने की कोशिश कर रहा हूँ।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0008L01B01",
+   "set": {
+    "target_text": "मेरा मतलब क्या है",
+    "target_text_roman": "mera matlab kya hai",
+    "position": 5
+   },
+   "expect": {
+    "known_text": "what I mean",
+    "target_text": "मेरा मतलब क्या"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0008L01C04",
+    "seed_number": 8,
+    "lego_index": 1,
+    "position": 4,
+    "phrase_role": "component",
+    "known_text": "is",
+    "target_text": "है",
+    "target_text_roman": "hai",
+    "word_count": 2,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "buildup": "component",
+     "component_index": 3
+    }
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0008L02B01",
+   "expect": {
+    "known_text": "is",
+    "target_text": "है।"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0008L02U01",
+   "expect": {
+    "known_text": "what I mean is",
+    "target_text": "मेरा मतलब क्या है।"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0008L02U02",
+   "expect": {
+    "known_text": "what is it in Hindi?",
+    "target_text": "हिंदी में क्या है।"
+   }
+  },
+  {
+   "op": "lego.delete",
+   "lego_id": "S0008L02",
+   "cascade_phrases": true,
+   "expect": {
+    "known_text": "is",
+    "target_text": "है।"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0013L02U07",
+   "expect": {
+    "known_text": "I'm trying to speak Hindi very well",
+    "target_text": "मैं हिंदी बहुत अच्छी बोलने की कोशिश कर रहा हूँ।"
+   }
+  }
+ ]
+}

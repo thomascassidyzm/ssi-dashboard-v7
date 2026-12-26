@@ -1,0 +1,339 @@
+{
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0077L03",
+   "set": {
+    "known_text": "how quickly",
+    "target_text": "कितनी जल्दी",
+    "target_text_roman": "kitni jaldi",
+    "components": [
+     {
+      "known": "how much",
+      "target": "कितनी"
+     },
+     {
+      "known": "quickly",
+      "target": "जल्दी"
+     }
+    ],
+    "type": "M"
+   },
+   "expect": {
+    "known_text": "how much",
+    "target_text": "कितनी"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0077L03U05",
+   "set": {
+    "known_text": "how quickly did he want to finish?",
+    "target_text": "वो कितनी जल्दी ख़त्म करना चाहता था?",
+    "target_text_roman": "vo kitni jaldi khatm karna chahta tha?",
+    "position": 10
+   },
+   "expect": {
+    "known_text": "he finished how quickly",
+    "target_text": "तो वो कितनी जल्दी ख़त्म करना था।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0077L03U04",
+   "set": {
+    "known_text": "I know how quickly he wants to finish",
+    "target_text": "मुझे पता है कि वो कितनी जल्दी ख़त्म करना चाहता है।",
+    "target_text_roman": "mujhe pata hai ki vo kitni jaldi khatm karna chahta hai",
+    "position": 9
+   },
+   "expect": {
+    "known_text": "I know how quickly",
+    "target_text": "मुझे पता है कि कितनी जल्दी है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0077L03U03",
+   "set": {
+    "known_text": "how quickly do you want to start?",
+    "target_text": "आप कितनी जल्दी शुरू करना चाहते हैं?",
+    "target_text_roman": "aap kitni jaldi shuru karna chaahte hain?",
+    "position": 8
+   },
+   "expect": {
+    "known_text": "or how quickly",
+    "target_text": "या कितनी जल्दी करना है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0077L03B03",
+   "set": {
+    "known_text": "how quickly you understand",
+    "target_text": "आप कितनी जल्दी समझते हैं",
+    "target_text_roman": "aap kitni jaldi samajhte hain",
+    "position": 5
+   },
+   "expect": {
+    "known_text": "how quickly understand",
+    "target_text": "कितनी जल्दी समझना"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0077L03B02",
+   "set": {
+    "known_text": "how quickly to start",
+    "target_text": "कितनी जल्दी शुरू करना है",
+    "target_text_roman": "kitni jaldi shuru karna hai",
+    "position": 4
+   },
+   "expect": {
+    "known_text": "how quickly",
+    "target_text": "कितनी जल्दी"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0077L03B01",
+   "set": {
+    "known_text": "how quickly",
+    "target_text": "कितनी जल्दी",
+    "target_text_roman": "kitni jaldi",
+    "position": 3
+   },
+   "expect": {
+    "known_text": "how much",
+    "target_text": "कितनी"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0077L03C01",
+    "seed_number": 77,
+    "lego_index": 3,
+    "position": 1,
+    "phrase_role": "component",
+    "known_text": "how much",
+    "target_text": "कितनी",
+    "target_text_roman": "kitni",
+    "word_count": 5,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "buildup": "component",
+     "component_index": 0
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0077L03C02",
+    "seed_number": 77,
+    "lego_index": 3,
+    "position": 2,
+    "phrase_role": "component",
+    "known_text": "quickly",
+    "target_text": "जल्दी",
+    "target_text_roman": "jaldi",
+    "word_count": 5,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "buildup": "component",
+     "component_index": 1
+    }
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0078L03",
+   "set": {
+    "known_text": "I don't understand",
+    "target_text": "समझ नहीं पाया",
+    "target_text_roman": "samajh nahin paaya",
+    "components": [
+     {
+      "known": "understand",
+      "target": "समझ"
+     },
+     {
+      "known": "not",
+      "target": "नहीं"
+     },
+     {
+      "known": "managed",
+      "target": "पाया"
+     }
+    ],
+    "type": "M"
+   },
+   "expect": {
+    "known_text": "grasp",
+    "target_text": "समझ"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0078L03U03",
+   "set": {
+    "known_text": "I don't understand how to say this",
+    "target_text": "मैं समझ नहीं पाया कि यह कैसे कहना है।",
+    "target_text_roman": "main samajh nahin paaya ki yeh kaise kahna hai",
+    "position": 9
+   },
+   "expect": {
+    "known_text": "or I want to understand it",
+    "target_text": "या समझ लेना चाहता हूँ।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0078L03U02",
+   "set": {
+    "known_text": "I don't understand what you want",
+    "target_text": "मैं समझ नहीं पाया कि आप क्या चाहते हैं।",
+    "target_text_roman": "main samajh nahin paaya ki aap kya chaahte hain",
+    "position": 8
+   },
+   "expect": {
+    "known_text": "I think understanding is useful",
+    "target_text": "मुझे लगता है कि समझ लेना फायदेमंद है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0078L03U01",
+   "set": {
+    "known_text": "I don't understand what you said",
+    "target_text": "मैं समझ नहीं पाया आपने क्या कहा।",
+    "target_text_roman": "main samajh nahin paaya aapne kya kaha",
+    "position": 7
+   },
+   "expect": {
+    "known_text": "he wanted to understand",
+    "target_text": "वो समझ लेना चाहता था।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0078L03B03",
+   "set": {
+    "known_text": "I don't understand the answer",
+    "target_text": "मैं जवाब समझ नहीं पाया",
+    "target_text_roman": "main jawaab samajh nahin paaya",
+    "position": 6
+   },
+   "expect": {
+    "known_text": "understand this",
+    "target_text": "समझ लेना"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0078L03B02",
+   "set": {
+    "known_text": "I don't understand this",
+    "target_text": "मैं यह समझ नहीं पाया",
+    "target_text_roman": "main yeh samajh nahin paaya",
+    "position": 5
+   },
+   "expect": {
+    "known_text": "couldn't understand",
+    "target_text": "समझ नहीं"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0078L03B01",
+   "set": {
+    "known_text": "I don't understand",
+    "target_text": "समझ नहीं पाया",
+    "target_text_roman": "samajh nahin paaya",
+    "position": 4
+   },
+   "expect": {
+    "known_text": "grasp",
+    "target_text": "समझ"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0078L03C01",
+    "seed_number": 78,
+    "lego_index": 3,
+    "position": 1,
+    "phrase_role": "component",
+    "known_text": "understand",
+    "target_text": "समझ",
+    "target_text_roman": "samajh",
+    "word_count": 3,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "buildup": "component",
+     "component_index": 0
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0078L03C02",
+    "seed_number": 78,
+    "lego_index": 3,
+    "position": 2,
+    "phrase_role": "component",
+    "known_text": "not",
+    "target_text": "नहीं",
+    "target_text_roman": "nahin",
+    "word_count": 4,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "buildup": "component",
+     "component_index": 1
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0078L03C03",
+    "seed_number": 78,
+    "lego_index": 3,
+    "position": 3,
+    "phrase_role": "component",
+    "known_text": "managed",
+    "target_text": "पाया",
+    "target_text_roman": "paaya",
+    "word_count": 4,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "buildup": "component",
+     "component_index": 2
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,279 @@
+{
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0356L01U01",
+   "set": {
+    "known_text": "the old man is sitting down to talk about something important"
+   },
+   "expect": {
+    "known_text": "the elderly man is sitting down to talk about something important",
+    "target_text": "बुज़ुर्ग आदमी कुछ ज़रूरी बात करने के लिए बैठा है"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0356L01U05",
+   "set": {
+    "known_text": "why is the old man sitting down to talk about something difficult?"
+   },
+   "expect": {
+    "known_text": "why is the elderly man sitting down to talk about something difficult?",
+    "target_text": "बुज़ुर्ग आदमी कुछ मुश्किल बात करने के लिए क्यों बैठा है?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0359L02U01",
+   "set": {
+    "known_text": "your friend said that the old man is sitting to the left"
+   },
+   "expect": {
+    "known_text": "your friend said that the elderly man is sitting to the left",
+    "target_text": "आपके दोस्त ने कहा कि बुज़ुर्ग आदमी बाईं तरफ बैठा है"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0359L02U03",
+   "set": {
+    "known_text": "why is the old man sitting to the left"
+   },
+   "expect": {
+    "known_text": "why is the elderly man sitting to the left",
+    "target_text": "बुज़ुर्ग आदमी बाईं तरफ क्यों बैठा है"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0359L02U05",
+   "set": {
+    "known_text": "the young man is sitting to the left but the old man is sitting alone"
+   },
+   "expect": {
+    "known_text": "the young man is sitting to the left but the elderly man is sitting alone",
+    "target_text": "नौजवान बाईं तरफ बैठा है लेकिन बुज़ुर्ग आदमी अकेला बैठा है"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0360L01U03",
+   "set": {
+    "known_text": "can the old man add anything else?"
+   },
+   "expect": {
+    "known_text": "can the elderly man add anything else?",
+    "target_text": "बुज़ुर्ग आदमी कुछ और जोड़ सकता है?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0362L01U03",
+   "set": {
+    "known_text": "why did the old man become quiet after you left?"
+   },
+   "expect": {
+    "known_text": "why did the elderly man become quiet after you left?",
+    "target_text": "आपके जाने के बाद बुज़ुर्ग आदमी क्यों चुप हो गया?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0366L01U07",
+   "set": {
+    "known_text": "it would be great to grow something valuable"
+   },
+   "expect": {
+    "known_text": "it would be wonderful to grow something valuable",
+    "target_text": "कुछ मूल्यवान उगाना शानदार होता।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0368L01U05",
+   "set": {
+    "known_text": "the old woman didn't want to tell them about the tomatoes"
+   },
+   "expect": {
+    "known_text": "the elderly woman didn't want to tell them about the tomatoes",
+    "target_text": "बुज़ुर्ग औरत उन्हें टमाटर के बारे में नहीं बताना चाहती थी"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0369L03B04",
+   "set": {
+    "known_text": "the old man is sitting on the road"
+   },
+   "expect": {
+    "known_text": "the elderly man is sitting on the road",
+    "target_text": "बुज़ुर्ग आदमी सड़क पर बैठा है"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0369L03U06",
+   "set": {
+    "known_text": "I think that the old man is sitting on the road"
+   },
+   "expect": {
+    "known_text": "I think that the elderly man is sitting on the road",
+    "target_text": "मुझे लगता है कि बुज़ुर्ग आदमी सड़क पर बैठा है"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0369L03U07",
+   "set": {
+    "known_text": "the old man is sitting on the road all day"
+   },
+   "expect": {
+    "known_text": "the elderly man is sitting on the road all day",
+    "target_text": "बुज़ुर्ग आदमी पूरे दिन सड़क पर बैठा है"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0371L02U03",
+   "set": {
+    "known_text": "after you left the old man went to see the film"
+   },
+   "expect": {
+    "known_text": "after you left the elderly man went to see the film",
+    "target_text": "आपके जाने के बाद बुज़ुर्ग आदमी फ़िल्म देखने गया"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0376L02U01",
+   "set": {
+    "known_text": "i think that the old man didn't go anywhere last month"
+   },
+   "expect": {
+    "known_text": "i think that the elderly man didn't go anywhere last month",
+    "target_text": "मुझे लगता है कि बुज़ुर्ग आदमी पिछले महीने कहीं नहीं गया"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0376L02U02",
+   "set": {
+    "known_text": "the old man didn't go anywhere but is happy to help"
+   },
+   "expect": {
+    "known_text": "the elderly man didn't go anywhere but is happy to help",
+    "target_text": "बुज़ुर्ग आदमी कहीं नहीं गया लेकिन मदद करके ख़ुश है"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0377L01U05",
+   "set": {
+    "known_text": "why are people in the world worried about the economy?"
+   },
+   "expect": {
+    "known_text": "why are people in the world worried about the economy",
+    "target_text": "दुनिया में लोगों को अर्थव्यवस्था की चिंता क्यों है?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0379L01U01",
+   "set": {
+    "known_text": "I think that the old man has become very lucky"
+   },
+   "expect": {
+    "known_text": "I think that the elderly man has become very lucky",
+    "target_text": "मुझे लगता है कि बुज़ुर्ग आदमी बहुत भाग्यशाली हो गया है"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0379L01U03",
+   "set": {
+    "known_text": "the old man seems very lucky because he's going to be okay"
+   },
+   "expect": {
+    "known_text": "the elderly man seems very lucky because he's going to be okay",
+    "target_text": "बुज़ुर्ग आदमी बहुत भाग्यशाली लग रहा है क्योंकि ठीक हो जाएगा"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0379L01U05",
+   "set": {
+    "known_text": "this time the old man seems less lucky"
+   },
+   "expect": {
+    "known_text": "this time the elderly man seems less lucky",
+    "target_text": "इस बार बुज़ुर्ग आदमी कम भाग्यशाली लग रहा है"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0379L02U02",
+   "set": {
+    "known_text": "the old man went to see Africa last month"
+   },
+   "expect": {
+    "known_text": "the elderly man went to see Africa last month",
+    "target_text": "बुज़ुर्ग आदमी पिछले महीने अफ्रीका देखने गया"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0384L01U05",
+   "set": {
+    "known_text": "I think that the old man couldn't agree with those people"
+   },
+   "expect": {
+    "known_text": "I think that the elderly man couldn't agree with those people",
+    "target_text": "मुझे लगता है कि बुज़ुर्ग आदमी उन लोगों से सहमत नहीं हो सका"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0386L01U05",
+   "set": {
+    "known_text": "last month the old man agreed with us"
+   },
+   "expect": {
+    "known_text": "last month the elderly man agreed with us",
+    "target_text": "पिछले महीने बुज़ुर्ग आदमी हमसे सहमत था"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0390L02U01",
+   "set": {
+    "known_text": "the old man is standing but the young man is sitting"
+   },
+   "expect": {
+    "known_text": "the elderly man is standing but the young man is sitting",
+    "target_text": "बुज़ुर्ग आदमी खड़ा है लेकिन नौजवान बैठा है"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0390L02U06",
+   "set": {
+    "known_text": "today the old man is standing alone in the garden"
+   },
+   "expect": {
+    "known_text": "today the elderly man is standing alone in the garden",
+    "target_text": "आज बुज़ुर्ग आदमी बग़ीचे में अकेला खड़ा है"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0391L01U04",
+   "set": {
+    "known_text": "last night an old woman came towards the bus angry"
+   },
+   "expect": {
+    "known_text": "last night an elderly woman came towards the bus angry",
+    "target_text": "कल रात बुज़ुर्ग औरत गुस्से में बस की तरफ आई"
+   }
+  }
+ ]
+}

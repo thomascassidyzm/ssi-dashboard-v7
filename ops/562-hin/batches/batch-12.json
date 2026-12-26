@@ -1,0 +1,348 @@
+{
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0259L02U02",
+   "set": {
+    "known_text": "a very good idea"
+   },
+   "expect": {
+    "known_text": "a great idea",
+    "target_text": "बहुत अच्छा विचार।"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0260L01",
+   "set": {
+    "known_text": "the faintest idea",
+    "target_text": "ज़रा भी अंदाज़ा",
+    "target_text_roman": "zara bhi andaaza",
+    "components": [
+     {
+      "known": "a little",
+      "target": "ज़रा"
+     },
+     {
+      "known": "even",
+      "target": "भी"
+     },
+     {
+      "known": "idea",
+      "target": "अंदाज़ा"
+     }
+    ],
+    "type": "M"
+   },
+   "expect": {
+    "known_text": "the slightest",
+    "target_text": "ज़रा"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0260L01U06",
+   "set": {
+    "known_text": "she doesn't have the faintest idea what I mean",
+    "target_text": "उसे ज़रा भी अंदाज़ा नहीं है कि मेरा मतलब क्या है।",
+    "target_text_roman": "use zara bhi andaaza nahin hai ki mera matlab kya hai",
+    "position": 12
+   },
+   "expect": {
+    "known_text": "not at all",
+    "target_text": "ज़रा भी नहीं है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0260L01U05",
+   "set": {
+    "known_text": "do you have any idea?",
+    "target_text": "क्या आपको कोई अंदाज़ा है?",
+    "target_text_roman": "kya aapko koi andaaza hai?",
+    "position": 11
+   },
+   "expect": {
+    "known_text": "not at all important",
+    "target_text": "ज़रा भी ज़रूरी नहीं है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0260L01U04",
+   "set": {
+    "known_text": "I don't have the faintest idea where he is",
+    "target_text": "मुझे ज़रा भी अंदाज़ा नहीं है कि वो कहाँ है।",
+    "target_text_roman": "mujhe zara bhi andaaza nahin hai ki vo kahaan hai",
+    "position": 10
+   },
+   "expect": {
+    "known_text": "not at all fine",
+    "target_text": "ज़रा भी ठीक नहीं है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0260L01U03",
+   "set": {
+    "known_text": "you don't have the faintest idea",
+    "target_text": "आपको ज़रा भी अंदाज़ा नहीं है।",
+    "target_text_roman": "aapko zara bhi andaaza nahin hai",
+    "position": 9
+   },
+   "expect": {
+    "known_text": "is it not at all possible?",
+    "target_text": "क्या यह ज़रा भी संभव नहीं है?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0260L01U02",
+   "set": {
+    "known_text": "I didn't have the faintest idea",
+    "target_text": "मुझे ज़रा भी अंदाज़ा नहीं था।",
+    "target_text_roman": "mujhe zara bhi andaaza nahin tha",
+    "position": 8
+   },
+   "expect": {
+    "known_text": "not even a little",
+    "target_text": "ज़रा भी नहीं।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0260L01U01",
+   "set": {
+    "known_text": "I don't have the faintest idea",
+    "target_text": "मुझे ज़रा भी अंदाज़ा नहीं है।",
+    "target_text_roman": "mujhe zara bhi andaaza nahin hai",
+    "position": 7
+   },
+   "expect": {
+    "known_text": "not at all good",
+    "target_text": "ज़रा भी अच्छा नहीं है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0260L01B03",
+   "set": {
+    "known_text": "he doesn't have the faintest idea",
+    "target_text": "उसे ज़रा भी अंदाज़ा नहीं है",
+    "target_text_roman": "use zara bhi andaaza nahin hai",
+    "position": 6
+   },
+   "expect": {
+    "known_text": "so not at all",
+    "target_text": "तो ज़रा नहीं"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0260L01B02",
+   "set": {
+    "known_text": "not the faintest idea",
+    "target_text": "ज़रा भी अंदाज़ा नहीं",
+    "target_text_roman": "zara bhi andaaza nahin",
+    "position": 5
+   },
+   "expect": {
+    "known_text": "not at all",
+    "target_text": "ज़रा नहीं"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0260L01B01",
+   "set": {
+    "known_text": "the faintest idea",
+    "target_text": "ज़रा भी अंदाज़ा",
+    "target_text_roman": "zara bhi andaaza",
+    "position": 4
+   },
+   "expect": {
+    "known_text": "at all",
+    "target_text": "ज़रा"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0260L01C01",
+    "seed_number": 260,
+    "lego_index": 1,
+    "position": 1,
+    "phrase_role": "component",
+    "known_text": "a little",
+    "target_text": "ज़रा",
+    "target_text_roman": "zara",
+    "word_count": 4,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "buildup": "component",
+     "component_index": 0
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0260L01C02",
+    "seed_number": 260,
+    "lego_index": 1,
+    "position": 2,
+    "phrase_role": "component",
+    "known_text": "even",
+    "target_text": "भी",
+    "target_text_roman": "bhi",
+    "word_count": 2,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "buildup": "component",
+     "component_index": 1
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0260L01C03",
+    "seed_number": 260,
+    "lego_index": 1,
+    "position": 3,
+    "phrase_role": "component",
+    "known_text": "idea",
+    "target_text": "अंदाज़ा",
+    "target_text_roman": "andaaza",
+    "word_count": 7,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "buildup": "component",
+     "component_index": 2
+    }
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0260L02B01",
+   "expect": {
+    "known_text": "guess",
+    "target_text": "अंदाज़ा"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0260L02B02",
+   "expect": {
+    "known_text": "no idea",
+    "target_text": "अंदाज़ा नहीं"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0260L02B03",
+   "expect": {
+    "known_text": "so no idea",
+    "target_text": "तो अंदाज़ा नहीं"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0260L02U01",
+   "expect": {
+    "known_text": "I don't have the faintest idea",
+    "target_text": "मुझे ज़रा भी अंदाज़ा नहीं है।"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0260L02U02",
+   "expect": {
+    "known_text": "do you have any idea?",
+    "target_text": "क्या आपको कोई अंदाज़ा है?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0260L02U03",
+   "expect": {
+    "known_text": "I have no idea",
+    "target_text": "मुझे कोई अंदाज़ा नहीं है।"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0260L02U04",
+   "expect": {
+    "known_text": "she has no idea",
+    "target_text": "उसे कोई अंदाज़ा नहीं है।"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0260L02U05",
+   "expect": {
+    "known_text": "do you have an idea?",
+    "target_text": "क्या आपको अंदाज़ा है?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0260L02U06",
+   "expect": {
+    "known_text": "I had no idea",
+    "target_text": "मुझे कोई अंदाज़ा नहीं था।"
+   }
+  },
+  {
+   "op": "lego.delete",
+   "lego_id": "S0260L02",
+   "cascade_phrases": true,
+   "expect": {
+    "known_text": "guess",
+    "target_text": "अंदाज़ा"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0264L01",
+   "set": {
+    "known_text": "an old man",
+    "target_text": "एक बुज़ुर्ग आदमी",
+    "target_text_roman": "ek buzurg aadmi",
+    "components": [
+     {
+      "known": "a",
+      "target": "एक"
+     },
+     {
+      "known": "elderly",
+      "target": "बुज़ुर्ग"
+     },
+     {
+      "known": "man",
+      "target": "आदमी"
+     }
+    ],
+    "type": "M",
+    "is_new": false
+   },
+   "expect": {
+    "known_text": "elderly",
+    "target_text": "बुज़ुर्ग"
+   }
+  }
+ ]
+}

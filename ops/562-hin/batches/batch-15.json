@@ -1,0 +1,345 @@
+{
+ "ops": [
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0322L02B",
+    "seed_number": 322,
+    "lego_index": 2,
+    "position": 14,
+    "phrase_role": "build",
+    "known_text": "she needs to read",
+    "target_text": "उसे पढ़नी है",
+    "target_text_roman": null,
+    "word_count": 12,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0322L02B",
+    "seed_number": 322,
+    "lego_index": 2,
+    "position": 15,
+    "phrase_role": "build",
+    "known_text": "she needs to read the book",
+    "target_text": "उसे किताब पढ़नी है",
+    "target_text_roman": null,
+    "word_count": 18,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use"
+    }
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0323L02U01",
+   "set": {
+    "known_text": "the old woman will go walking to the party"
+   },
+   "expect": {
+    "known_text": "the elderly woman will go walking to the party",
+    "target_text": "बुज़ुर्ग औरत पार्टी चल कर जाएगी।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0325L02B04",
+   "set": {
+    "known_text": "about the potential problem"
+   },
+   "expect": {
+    "known_text": "regarding the potential problem",
+    "target_text": "संभावित समस्या के बारे में"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0325L02U03",
+   "set": {
+    "known_text": "before going I will ask about the potential problem"
+   },
+   "expect": {
+    "known_text": "before going I will ask regarding the potential problem",
+    "target_text": "जाने से पहले संभावित समस्या के बारे में पूछूँगा"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0325L03U03",
+   "set": {
+    "known_text": "when do you want to start the discussion on problems?"
+   },
+   "expect": {
+    "known_text": "when do you want to start the discussion on problems",
+    "target_text": "समस्याओं पर चर्चा आप कब शुरू करना चाहते हैं?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0327L02B04",
+   "set": {
+    "known_text": "to offer a great idea"
+   },
+   "expect": {
+    "known_text": "to offer a wonderful idea",
+    "target_text": "एक शानदार विचार पेश करना"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0332L01U03",
+   "set": {
+    "known_text": "the old man isn't working for his sister"
+   },
+   "expect": {
+    "known_text": "the elderly man isn't working for his sister",
+    "target_text": "बुज़ुर्ग आदमी अपनी बहन के लिए काम नहीं कर रहा"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0332L02U05",
+   "set": {
+    "known_text": "I think that the old woman doesn't want a new life"
+   },
+   "expect": {
+    "known_text": "I think that the elderly woman doesn't want a new life",
+    "target_text": "मुझे लगता है कि बुज़ुर्ग औरत एक नई ज़िंदगी नहीं चाहती"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0335L02U01",
+   "set": {
+    "known_text": "I think that he can add a great idea"
+   },
+   "expect": {
+    "known_text": "I think that he can add a wonderful idea",
+    "target_text": "मुझे लगता है कि एक शानदार विचार जोड़ सकता है"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0339L01U01",
+   "set": {
+    "known_text": "the old man who's hurt himself is sitting"
+   },
+   "expect": {
+    "known_text": "the elderly man who's hurt himself is sitting",
+    "target_text": "बुज़ुर्ग आदमी जिसने ख़ुद को चोट लगा ली बैठा है"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0339L01U03",
+   "set": {
+    "known_text": "the old man has hurt himself again"
+   },
+   "expect": {
+    "known_text": "the elderly man has hurt himself again",
+    "target_text": "बुज़ुर्ग आदमी ने दोबारा ख़ुद को चोट लगा ली"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0339L01B",
+    "seed_number": 339,
+    "lego_index": 1,
+    "position": 15,
+    "phrase_role": "build",
+    "known_text": "he's hurt himself",
+    "target_text": "ख़ुद को चोट लगा ली",
+    "target_text_roman": null,
+    "word_count": 18,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0339L01B",
+    "seed_number": 339,
+    "lego_index": 1,
+    "position": 16,
+    "phrase_role": "build",
+    "known_text": "today he's hurt himself",
+    "target_text": "आज ख़ुद को चोट लगा ली",
+    "target_text_roman": null,
+    "word_count": 21,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use"
+    }
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0340L01U01",
+   "set": {
+    "known_text": "i hope that the old man is going to be okay"
+   },
+   "expect": {
+    "known_text": "i hope that the elderly man is going to be okay",
+    "target_text": "उम्मीद है कि बुज़ुर्ग आदमी ठीक हो जाएगा।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0344L01U05",
+   "set": {
+    "known_text": "until then the old man is happy to help"
+   },
+   "expect": {
+    "known_text": "until then the elderly man is happy to help",
+    "target_text": "तब तक बुज़ुर्ग आदमी मदद करके ख़ुश है"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0345L01U04",
+   "set": {
+    "known_text": "i'll be ready to leave at about six o'clock"
+   },
+   "expect": {
+    "known_text": "i'll be ready to leave at approximately six o'clock",
+    "target_text": "करीब छह बजे जाने के लिए तैयार होऊँगा।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0351L01B03",
+   "set": {
+    "known_text": "the old man sitting alone"
+   },
+   "expect": {
+    "known_text": "the elderly man sitting alone",
+    "target_text": "अकेला बैठा बुज़ुर्ग आदमी"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0351L01U02",
+   "set": {
+    "known_text": "i think that the old man is sitting alone"
+   },
+   "expect": {
+    "known_text": "i think that the elderly man is sitting alone",
+    "target_text": "मुझे लगता है कि बुज़ुर्ग आदमी अकेला बैठा है"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0351L01U04",
+   "set": {
+    "known_text": "the old man sitting alone couldn't believe"
+   },
+   "expect": {
+    "known_text": "the elderly man sitting alone couldn't believe",
+    "target_text": "अकेला बैठा बुज़ुर्ग आदमी यक़ीन नहीं कर सका।"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0351L02B",
+    "seed_number": 351,
+    "lego_index": 2,
+    "position": 14,
+    "phrase_role": "build",
+    "known_text": "to leave me on my own",
+    "target_text": "मुझे अकेला छोड़ना",
+    "target_text_roman": null,
+    "word_count": 17,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0351L02B",
+    "seed_number": 351,
+    "lego_index": 2,
+    "position": 15,
+    "phrase_role": "build",
+    "known_text": "he wants to leave me on my own",
+    "target_text": "वो मुझे अकेला छोड़ना चाहता है",
+    "target_text_roman": null,
+    "word_count": 29,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use"
+    }
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0353L01U03",
+   "set": {
+    "known_text": "the old man is sitting in the middle of the field"
+   },
+   "expect": {
+    "known_text": "the elderly man is sitting in the middle of the field",
+    "target_text": "बुज़ुर्ग आदमी मैदान के बीच में बैठा है"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0353L01U04",
+   "set": {
+    "target_text": "मैदान के बीच में क्या हो रहा था?"
+   },
+   "expect": {
+    "known_text": "what was happening in the middle of the field?",
+    "target_text": "मैदान के बीच में क्या हो रहा था"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0354L01U01",
+   "set": {
+    "known_text": "the old man is sitting angry"
+   },
+   "expect": {
+    "known_text": "the elderly man is sitting angry",
+    "target_text": "बुज़ुर्ग आदमी गुस्से में बैठा है"
+   }
+  }
+ ]
+}

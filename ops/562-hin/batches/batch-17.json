@@ -1,0 +1,329 @@
+{
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0398L02U06",
+   "set": {
+    "known_text": "the old woman doesn't want to become more patient"
+   },
+   "expect": {
+    "known_text": "the elderly woman doesn't want to become more patient",
+    "target_text": "बुज़ुर्ग औरत और धैर्यवान होना नहीं चाहती"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0399L01B",
+    "seed_number": 399,
+    "lego_index": 1,
+    "position": 12,
+    "phrase_role": "build",
+    "known_text": "to lose hope",
+    "target_text": "उम्मीद खोना",
+    "target_text_roman": null,
+    "word_count": 11,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0399L01B",
+    "seed_number": 399,
+    "lego_index": 1,
+    "position": 13,
+    "phrase_role": "build",
+    "known_text": "he doesn't want to lose hope",
+    "target_text": "वो उम्मीद खोना नहीं चाहता",
+    "target_text_roman": null,
+    "word_count": 25,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use"
+    }
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0411L01B02",
+   "set": {
+    "known_text": "enough for four people"
+   },
+   "expect": {
+    "known_text": "sufficient for four people",
+    "target_text": "चार लोगों के लिए पर्याप्त"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0413L01B",
+    "seed_number": 413,
+    "lego_index": 1,
+    "position": 15,
+    "phrase_role": "build",
+    "known_text": "near the edge",
+    "target_text": "किनारे के पास",
+    "target_text_roman": null,
+    "word_count": 13,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0413L01B",
+    "seed_number": 413,
+    "lego_index": 1,
+    "position": 16,
+    "phrase_role": "build",
+    "known_text": "he's near the edge",
+    "target_text": "वो किनारे के पास है",
+    "target_text_roman": null,
+    "word_count": 19,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use"
+    }
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0460L01U04",
+   "set": {
+    "known_text": "the old man is still sitting near the hotel"
+   },
+   "expect": {
+    "known_text": "the elderly man is still sitting near the hotel",
+    "target_text": "बुज़ुर्ग आदमी अभी भी होटल के पास बैठा है"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0483L01U08",
+   "set": {
+    "known_text": "your friend said life could be great"
+   },
+   "expect": {
+    "known_text": "your friend said life could be wonderful",
+    "target_text": "आपके दोस्त ने कहा कि ज़िंदगी शानदार हो सकती है"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0483L02U05",
+   "set": {
+    "known_text": "why is the company meant to be ready on monday?"
+   },
+   "expect": {
+    "known_text": "why is the company meant to be ready on monday",
+    "target_text": "कंपनी सोमवार को तैयार क्यों होनी चाहिए?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0510L02B04",
+   "set": {
+    "known_text": "are you looking for somewhere safe?"
+   },
+   "expect": {
+    "known_text": "are you looking for somewhere safe",
+    "target_text": "कोई सुरक्षित जगह ढूँढ रहे हैं?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0510L02U02",
+   "set": {
+    "known_text": "are you looking for somewhere safe for four people?"
+   },
+   "expect": {
+    "known_text": "are you looking for somewhere safe for four people",
+    "target_text": "चार लोगों के लिए कोई सुरक्षित जगह ढूँढ रहे हैं?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0514L01C03",
+   "expect": {
+    "known_text": "already",
+    "target_text": "ही"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0514L01B01",
+   "set": {
+    "target_text": "पहले दिन तैयार हो जाएँगे"
+   },
+   "expect": {
+    "known_text": "on the first day they'll be ready",
+    "target_text": "पहले दिन ही तैयार हो जाएँगे"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0514L01B02",
+   "set": {
+    "target_text": "मैंने सुना कि पहले दिन"
+   },
+   "expect": {
+    "known_text": "I heard that on the first day",
+    "target_text": "मैंने सुना कि पहले दिन ही"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0514L01B03",
+   "set": {
+    "target_text": "पहले दिन थक गए थे"
+   },
+   "expect": {
+    "known_text": "were tired on the first day",
+    "target_text": "पहले दिन ही थक गए थे"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0514L01B04",
+   "set": {
+    "target_text": "मैंने सुना कि पहले दिन थक गए थे"
+   },
+   "expect": {
+    "known_text": "I heard that they were tired on the first day",
+    "target_text": "मैंने सुना कि पहले दिन ही थक गए थे"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0514L01U01",
+   "set": {
+    "target_text": "पहले दिन हमें जाना पड़ा"
+   },
+   "expect": {
+    "known_text": "we had to leave on the first day",
+    "target_text": "पहले दिन ही हमें जाना पड़ा"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0514L01U02",
+   "set": {
+    "target_text": "मुझे लगा पहले दिन थक गए थे"
+   },
+   "expect": {
+    "known_text": "I thought they were tired on the first day",
+    "target_text": "मुझे लगा पहले दिन ही थक गए थे"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0514L01U03",
+   "set": {
+    "target_text": "उन्होंने कहा कि पहले दिन तैयार हो जाएँगे"
+   },
+   "expect": {
+    "known_text": "they said that they'll be ready on the first day",
+    "target_text": "उन्होंने कहा कि पहले दिन ही तैयार हो जाएँगे"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0514L01U04",
+   "set": {
+    "target_text": "मुझे नहीं लगा पहले दिन तैयार हो जाएँगे"
+   },
+   "expect": {
+    "known_text": "I didn't think they would be ready on the first day",
+    "target_text": "मुझे नहीं लगा पहले दिन ही तैयार हो जाएँगे"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0514L01U05",
+   "set": {
+    "target_text": "मुझे नहीं पता था पहले दिन क्या हो रहा था"
+   },
+   "expect": {
+    "known_text": "I didn't know what was happening on the first day",
+    "target_text": "मुझे नहीं पता था पहले दिन ही क्या हो रहा था"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0514L01U06",
+   "set": {
+    "target_text": "मेरे हिसाब से पहले दिन हमें बुकिंग करनी है"
+   },
+   "expect": {
+    "known_text": "if you ask me we have to book on the first day",
+    "target_text": "मेरे हिसाब से पहले दिन ही हमें बुकिंग करनी है"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0514L01",
+   "set": {
+    "target_text": "पहले दिन",
+    "components": [
+     {
+      "known": "first",
+      "target": "पहले"
+     },
+     {
+      "known": "day",
+      "target": "दिन"
+     }
+    ]
+   },
+   "expect": {
+    "known_text": "on the first day",
+    "target_text": "पहले दिन ही"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0515L02",
+   "set": {
+    "components": [
+     {
+      "known": "first",
+      "target": "पहले"
+     },
+     {
+      "known": "day",
+      "target": "दिन"
+     }
+    ],
+    "is_new": false
+   },
+   "expect": {
+    "known_text": "on the first day",
+    "target_text": "पहले दिन"
+   }
+  }
+ ]
+}

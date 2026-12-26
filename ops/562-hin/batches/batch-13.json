@@ -1,0 +1,332 @@
+{
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0266L01B02",
+   "set": {
+    "known_text": "a friend of my father",
+    "target_text": "मेरे पिता का दोस्त",
+    "target_text_roman": "mere pitaa ka dost"
+   },
+   "expect": {
+    "known_text": "my father",
+    "target_text": "मेरे पिता"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0270L01U01",
+   "expect": {
+    "known_text": "I'm afraid",
+    "target_text": "मुझे डर है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0272L01B01",
+   "set": {
+    "known_text": "great"
+   },
+   "expect": {
+    "known_text": "wonderful",
+    "target_text": "शानदार"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0272L01B02",
+   "set": {
+    "known_text": "a great idea"
+   },
+   "expect": {
+    "known_text": "a wonderful idea",
+    "target_text": "एक शानदार विचार"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0272L01B03",
+   "set": {
+    "known_text": "a great film",
+    "target_text": "एक शानदार फ़िल्म",
+    "target_text_roman": "ek shaandaar film"
+   },
+   "expect": {
+    "known_text": "so wonderful",
+    "target_text": "तो शानदार"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0272L01U02",
+   "set": {
+    "known_text": "that's great"
+   },
+   "expect": {
+    "known_text": "that's wonderful",
+    "target_text": "यह शानदार है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0272L01U03",
+   "set": {
+    "known_text": "is that great?"
+   },
+   "expect": {
+    "known_text": "is that wonderful?",
+    "target_text": "क्या यह शानदार है?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0272L01U05",
+   "set": {
+    "known_text": "he's great"
+   },
+   "expect": {
+    "known_text": "he's wonderful",
+    "target_text": "वो शानदार है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0272L01U06",
+   "set": {
+    "known_text": "he's a great friend"
+   },
+   "expect": {
+    "known_text": "that's a wonderful friend",
+    "target_text": "वो एक शानदार दोस्त है।"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0272L01",
+   "set": {
+    "known_text": "great"
+   },
+   "expect": {
+    "known_text": "wonderful",
+    "target_text": "शानदार"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0277L02",
+   "set": {
+    "known_text": "meeting"
+   },
+   "expect": {
+    "known_text": "session",
+    "target_text": "बैठक"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0291L01U01",
+   "expect": {
+    "known_text": "I have hope",
+    "target_text": "मुझे उम्मीद है।"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0294L02",
+   "set": {
+    "known_text": "enough time",
+    "target_text": "पर्याप्त समय",
+    "target_text_roman": "paryaapt samay",
+    "components": [
+     {
+      "known": "enough",
+      "target": "पर्याप्त"
+     },
+     {
+      "known": "time",
+      "target": "समय"
+     }
+    ],
+    "type": "M"
+   },
+   "expect": {
+    "known_text": "sufficient",
+    "target_text": "पर्याप्त"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0294L02U06",
+   "set": {
+    "known_text": "is there enough time?",
+    "target_text": "क्या पर्याप्त समय है?",
+    "target_text_roman": "kya paryaapt samay hai?",
+    "position": 11
+   },
+   "expect": {
+    "known_text": "that's enough",
+    "target_text": "वो पर्याप्त है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0294L02U05",
+   "set": {
+    "known_text": "do you have enough time?",
+    "target_text": "क्या आपके पास पर्याप्त समय है?",
+    "target_text_roman": "kya aapke paas paryaapt samay hai?",
+    "position": 10
+   },
+   "expect": {
+    "known_text": "this isn't enough",
+    "target_text": "यह पर्याप्त नहीं है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0294L02U04",
+   "set": {
+    "known_text": "I don't have enough time",
+    "target_text": "मेरे पास पर्याप्त समय नहीं है।",
+    "target_text_roman": "mere paas paryaapt samay nahin hai",
+    "position": 9
+   },
+   "expect": {
+    "known_text": "I don't have enough",
+    "target_text": "मेरे पास पर्याप्त नहीं है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0294L02U03",
+   "set": {
+    "position": 8
+   },
+   "expect": {
+    "known_text": "there's enough time",
+    "target_text": "पर्याप्त समय है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0294L02U02",
+   "set": {
+    "position": 7
+   },
+   "expect": {
+    "known_text": "there's not enough time",
+    "target_text": "पर्याप्त समय नहीं है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0294L02U01",
+   "set": {
+    "position": 6
+   },
+   "expect": {
+    "known_text": "I don't have enough time to call you tonight",
+    "target_text": "मेरे पास आज रात आपको कॉल करने के लिए पर्याप्त समय नहीं है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0294L02B03",
+   "set": {
+    "known_text": "so enough time",
+    "target_text": "तो पर्याप्त समय",
+    "target_text_roman": "to paryaapt samay",
+    "position": 5
+   },
+   "expect": {
+    "known_text": "so enough",
+    "target_text": "तो पर्याप्त"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0294L02B02",
+   "set": {
+    "known_text": "not enough time",
+    "target_text": "पर्याप्त समय नहीं",
+    "target_text_roman": "paryaapt samay nahin",
+    "position": 4
+   },
+   "expect": {
+    "known_text": "enough time",
+    "target_text": "पर्याप्त समय"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0294L02B01",
+   "set": {
+    "known_text": "enough time",
+    "target_text": "पर्याप्त समय",
+    "target_text_roman": "paryaapt samay",
+    "position": 3
+   },
+   "expect": {
+    "known_text": "sufficient",
+    "target_text": "पर्याप्त"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0294L02C01",
+    "seed_number": 294,
+    "lego_index": 2,
+    "position": 1,
+    "phrase_role": "component",
+    "known_text": "enough",
+    "target_text": "पर्याप्त",
+    "target_text_roman": "paryaapt",
+    "word_count": 8,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "buildup": "component",
+     "component_index": 0
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0294L02C02",
+    "seed_number": 294,
+    "lego_index": 2,
+    "position": 2,
+    "phrase_role": "component",
+    "known_text": "time",
+    "target_text": "समय",
+    "target_text_roman": "samay",
+    "word_count": 3,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "buildup": "component",
+     "component_index": 1
+    }
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0301L01U05",
+   "set": {
+    "known_text": "the old man wants to show them the old pub today"
+   },
+   "expect": {
+    "known_text": "the elderly man wants to show them the old pub today",
+    "target_text": "बुज़ुर्ग आदमी आज उन्हें पुराना पब दिखाना चाहता है"
+   }
+  }
+ ]
+}

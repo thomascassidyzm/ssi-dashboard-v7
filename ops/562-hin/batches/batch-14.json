@@ -1,0 +1,279 @@
+{
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0302L01B01",
+   "set": {
+    "known_text": "a great city"
+   },
+   "expect": {
+    "known_text": "a wonderful city",
+    "target_text": "एक शानदार शहर"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0302L01U04",
+   "set": {
+    "known_text": "why do you want to read about the city?"
+   },
+   "expect": {
+    "known_text": "why do you want to read about the city",
+    "target_text": "आप क्यों शहर के बारे में पढ़ना चाहते हैं?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0303L01U01",
+   "set": {
+    "known_text": "I think that the old man wants to sit down"
+   },
+   "expect": {
+    "known_text": "I think that the elderly man wants to sit down",
+    "target_text": "मुझे लगता है कि बुज़ुर्ग आदमी बैठना चाहता है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0303L01U03",
+   "set": {
+    "known_text": "why do you want to sit down?"
+   },
+   "expect": {
+    "known_text": "why do you want to sit down",
+    "target_text": "आप बैठना क्यों चाहते हैं?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0303L01U04",
+   "set": {
+    "known_text": "do you want to sit down with me?"
+   },
+   "expect": {
+    "known_text": "do you want to sit down with me",
+    "target_text": "आप मेरे साथ बैठना चाहते हैं?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0304L01U05",
+   "set": {
+    "known_text": "the old woman doesn't want to work from home"
+   },
+   "expect": {
+    "known_text": "the elderly woman doesn't want to work from home",
+    "target_text": "बुज़ुर्ग औरत घर से काम नहीं करना चाहती।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0309L01U01",
+   "set": {
+    "known_text": "the old man never told anyone"
+   },
+   "expect": {
+    "known_text": "the elderly man never told anyone",
+    "target_text": "बुज़ुर्ग आदमी ने किसी को कभी नहीं बताया"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0310L01U01",
+   "set": {
+    "known_text": "she could write a story about the old man"
+   },
+   "expect": {
+    "known_text": "she could write a story about the elderly man",
+    "target_text": "बुज़ुर्ग आदमी के बारे में एक कहानी लिख सकती है"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0310L01U02",
+   "set": {
+    "known_text": "I think the old woman could write a book"
+   },
+   "expect": {
+    "known_text": "I think the elderly woman could write a book",
+    "target_text": "मुझे लगता है कि बुज़ुर्ग औरत एक किताब लिख सकती है"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0310L01U04",
+   "set": {
+    "known_text": "next month she could write a great story"
+   },
+   "expect": {
+    "known_text": "next month she could write a wonderful story",
+    "target_text": "अगले महीने एक शानदार कहानी लिख सकती है"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0312L02U06",
+   "set": {
+    "known_text": "this morning the old man woke up in the other room"
+   },
+   "expect": {
+    "known_text": "this morning the elderly man woke up in the other room",
+    "target_text": "आज सुबह बुज़ुर्ग आदमी दूसरे कमरे में उठ गया"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0312L03U04",
+   "set": {
+    "known_text": "the old woman could use the vehicle all day"
+   },
+   "expect": {
+    "known_text": "the elderly woman could use the vehicle all day",
+    "target_text": "बुज़ुर्ग औरत पूरे दिन गाड़ी का इस्तेमाल कर सकती है"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0313L02U02",
+   "set": {
+    "known_text": "i think that the games will be great"
+   },
+   "expect": {
+    "known_text": "i think that the games will be wonderful",
+    "target_text": "मुझे लगता है कि मैच शानदार होंगे"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0313L02U04",
+   "set": {
+    "known_text": "the games will be long but great"
+   },
+   "expect": {
+    "known_text": "the games will be long but wonderful",
+    "target_text": "मैच लंबे होंगे लेकिन शानदार"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0313L03U01",
+   "set": {
+    "known_text": "i think that the old man couldn't watch the whole film"
+   },
+   "expect": {
+    "known_text": "i think that the elderly man couldn't watch the whole film",
+    "target_text": "मुझे लगता है कि बुज़ुर्ग आदमी पूरी फ़िल्म नहीं देख सका।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0313L03U05",
+   "set": {
+    "known_text": "the old man couldn't watch football last week"
+   },
+   "expect": {
+    "known_text": "the elderly man couldn't watch football last week",
+    "target_text": "बुज़ुर्ग आदमी पिछले हफ़्ते फुटबॉल नहीं देख सका।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0314L01U05",
+   "set": {
+    "known_text": "I think that the old man is sitting on the table"
+   },
+   "expect": {
+    "known_text": "I think that the elderly man is sitting on the table",
+    "target_text": "मुझे लगता है कि बुज़ुर्ग आदमी मेज़ पर बैठा है"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0314L01U07",
+   "set": {
+    "known_text": "the old man is sitting on the table with me"
+   },
+   "expect": {
+    "known_text": "the elderly man is sitting on the table with me",
+    "target_text": "बुज़ुर्ग आदमी मेरे साथ मेज़ पर बैठा है"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0314L02B04",
+   "set": {
+    "known_text": "the old woman could put the glass"
+   },
+   "expect": {
+    "known_text": "the elderly woman could put the glass",
+    "target_text": "बुज़ुर्ग औरत गिलास रख सकती है"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0314L02U06",
+   "set": {
+    "known_text": "she could put the glass down because the old woman doesn't want to"
+   },
+   "expect": {
+    "known_text": "she could put the glass down because the elderly woman doesn't want to",
+    "target_text": "गिलास रख सकती है क्योंकि बुज़ुर्ग औरत नहीं चाहती"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0315L01B03",
+   "set": {
+    "known_text": "enough ability"
+   },
+   "expect": {
+    "known_text": "sufficient ability",
+    "target_text": "पर्याप्त क्षमता"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0315L01U01",
+   "set": {
+    "known_text": "i think that his ability isn't enough"
+   },
+   "expect": {
+    "known_text": "i think that his ability is not sufficient",
+    "target_text": "मुझे लगता है कि उसकी क्षमता पर्याप्त नहीं है"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0315L01U02",
+   "set": {
+    "known_text": "i hope that his ability will be enough"
+   },
+   "expect": {
+    "known_text": "i hope that his ability will be sufficient",
+    "target_text": "मुझे उम्मीद है कि उसकी क्षमता पर्याप्त होगी"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0315L01U06",
+   "set": {
+    "known_text": "the work is difficult but his ability is great"
+   },
+   "expect": {
+    "known_text": "the work is difficult but his ability is wonderful",
+    "target_text": "काम मुश्किल है लेकिन उसकी क्षमता शानदार है"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0315L01U07",
+   "set": {
+    "known_text": "last night his ability was great"
+   },
+   "expect": {
+    "known_text": "last night his ability was wonderful",
+    "target_text": "कल रात उसकी क्षमता शानदार थी"
+   }
+  }
+ ]
+}

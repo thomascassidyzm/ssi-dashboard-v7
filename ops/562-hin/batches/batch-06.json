@@ -1,0 +1,242 @@
+{
+ "ops": [
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0078L04C01",
+   "expect": {
+    "known_text": "not",
+    "target_text": "नहीं"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0078L04C02",
+   "expect": {
+    "known_text": "managed",
+    "target_text": "पाया"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0078L04B01",
+   "expect": {
+    "known_text": "I couldn't",
+    "target_text": "नहीं पाया"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0078L04B02",
+   "expect": {
+    "known_text": "I couldn't understand",
+    "target_text": "समझ नहीं पाया"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0078L04B03",
+   "expect": {
+    "known_text": "couldn't understand it well",
+    "target_text": "समझ नहीं पाया था"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0078L04U01",
+   "expect": {
+    "known_text": "I don't understand what you said",
+    "target_text": "मैं समझ नहीं पाया आपने क्या कहा।"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0078L04U02",
+   "expect": {
+    "known_text": "I couldn't understand how",
+    "target_text": "मैं समझ नहीं पाया कि कैसे कहूँ।"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0078L04U05",
+   "expect": {
+    "known_text": "or I couldn't understand yesterday",
+    "target_text": "या मैं पहले समझ नहीं पाया था।"
+   }
+  },
+  {
+   "op": "lego.delete",
+   "lego_id": "S0078L04",
+   "cascade_phrases": true,
+   "expect": {
+    "known_text": "I couldn't",
+    "target_text": "नहीं पाया"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0083L01",
+   "set": {
+    "known_text": "I agree",
+    "target_text": "सहमत हूँ",
+    "target_text_roman": "sahmat hoon",
+    "components": [
+     {
+      "known": "agree",
+      "target": "सहमत"
+     },
+     {
+      "known": "am",
+      "target": "हूँ"
+     }
+    ],
+    "type": "M"
+   },
+   "expect": {
+    "known_text": "agreement",
+    "target_text": "सहमत"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0083L01U05",
+   "set": {
+    "known_text": "or I agree with you about this",
+    "target_text": "या मैं इसके बारे में आपसे सहमत हूँ।",
+    "target_text_roman": "ya main iske baare mein aapse sahmat hoon",
+    "position": 10
+   },
+   "expect": {
+    "known_text": "or I agree with that",
+    "target_text": "या मैं सहमत हूँ।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0083L01U04",
+   "set": {
+    "position": 9
+   },
+   "expect": {
+    "known_text": "so I agree",
+    "target_text": "तो मैं सहमत हूँ।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0083L01U02",
+   "set": {
+    "known_text": "I don't agree with you",
+    "target_text": "मैं आपसे सहमत नहीं हूँ।",
+    "target_text_roman": "main aapse sahmat nahin hoon",
+    "position": 7
+   },
+   "expect": {
+    "known_text": "he agreed with what I said",
+    "target_text": "वो सहमत था कि मैंने क्या कहा।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0083L01U01",
+   "set": {
+    "known_text": "or I agree",
+    "target_text": "या मैं सहमत हूँ।",
+    "target_text_roman": "ya main sahmat hoon",
+    "position": 6
+   },
+   "expect": {
+    "known_text": "I agree",
+    "target_text": "मैं सहमत हूँ।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0083L01B03",
+   "set": {
+    "known_text": "I agree with you",
+    "target_text": "आपसे सहमत हूँ",
+    "target_text_roman": "aapse sahmat hoon",
+    "position": 5
+   },
+   "expect": {
+    "known_text": "agree with",
+    "target_text": "सहमत हूँ कि"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0083L01B02",
+   "set": {
+    "known_text": "I agree with this",
+    "target_text": "इससे सहमत हूँ",
+    "target_text_roman": "isse sahmat hoon",
+    "position": 4
+   },
+   "expect": {
+    "known_text": "I agree",
+    "target_text": "सहमत हूँ"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0083L01B01",
+   "set": {
+    "known_text": "I agree",
+    "target_text": "सहमत हूँ",
+    "target_text_roman": "sahmat hoon",
+    "position": 3
+   },
+   "expect": {
+    "known_text": "agree",
+    "target_text": "सहमत"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0083L01C01",
+    "seed_number": 83,
+    "lego_index": 1,
+    "position": 1,
+    "phrase_role": "component",
+    "known_text": "agree",
+    "target_text": "सहमत",
+    "target_text_roman": "sahmat",
+    "word_count": 4,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "buildup": "component",
+     "component_index": 0
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "hin_for_eng:S0083L01C02",
+    "seed_number": 83,
+    "lego_index": 1,
+    "position": 2,
+    "phrase_role": "component",
+    "known_text": "am",
+    "target_text": "हूँ",
+    "target_text_roman": "hoon",
+    "word_count": 3,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "metadata": {
+     "buildup": "component",
+     "component_index": 1
+    }
+   }
+  }
+ ]
+}
