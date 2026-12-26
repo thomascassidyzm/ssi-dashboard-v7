@@ -5954,7 +5954,7 @@ function buildRenderDeps({ verifiedApproval = null } = {}) {
         const providerConfig =
           provider === 'azure' ? { subscriptionKey: process.env.AZURE_SPEECH_KEY, region: process.env.AZURE_SPEECH_REGION || 'westeurope', voiceName: held, speed }
           // The slot's cast settings (model, stability) ride along only when the voice rendering IS the slot's cast voice (job #76·AA).
-          : provider === 'elevenlabs' ? { apiKey: process.env.ELEVENLABS_API_KEY, voiceId: held, speed, ...(String(settings.voiceId || '').replace(/^elevenlabs_/, '') === held ? courseVoiceConfig.elevenLabsCastSettings(settings) : {}) }
+          : provider === 'elevenlabs' ? { apiKey: process.env.ELEVENLABS_API_KEY, voiceId: held, speed, ...courseVoiceConfig.elevenLabsSlotSettings(settings, held) }
           : provider === 'xai' ? { voiceId: held, language: toBcp47(lang) }
           : provider === 'cartesia' ? { apiKey: process.env.CARTESIA_API_KEY, voiceId: held, locale: ttsLocaleForRole(course, role, lang), speed, wordTimings: true /* #643: word-by-word display needs timings on every Cartesia clip */ }
           // ABAIR (job #525): its own voice's natural speed — the course slot's speed setting belongs to the cast voice, not an audition.

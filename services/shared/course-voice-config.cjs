@@ -155,6 +155,7 @@ function elevenLabsCastSettings(voice) {
  * ElevenLabs arm sent no model and no stability, so a whole-course fill rendered the cast voice on
  * eleven_multilingual_v2 at 0.5 — the wrong sound AND ~2x the credits of the eleven_v4_turbo the cast names.
  * The settings apply only when the voice being rendered IS the slot's cast voice; any other voice keeps the house defaults.
+ * A slot with two known voices (`byGender`) casts both: the second one takes its own entry's settings, else the slot's (cs #479).
  *
  * @param {object} slotVoice  voice_config.voices[role]
  * @param {string} renderingVoiceId  the voice the item renders in, bare or provider-prefixed
@@ -162,8 +163,9 @@ function elevenLabsCastSettings(voice) {
 function elevenLabsSlotSettings(slotVoice, renderingVoiceId) {
   const bare = (v) => String(v || '').replace(/^elevenlabs_/, '')
   if (!slotVoice || typeof slotVoice !== 'object' || !renderingVoiceId) return {}
-  if (bare(slotVoice.voiceId) !== bare(renderingVoiceId)) return {}
-  return elevenLabsCastSettings(slotVoice)
+  if (bare(slotVoice.voiceId) === bare(renderingVoiceId)) return elevenLabsCastSettings(slotVoice)
+  const second = Object.values(slotVoice.byGender || {}).find((v) => v && bare(v.voiceId) === bare(renderingVoiceId))
+  return second ? elevenLabsCastSettings(second.settings ? second : slotVoice) : {}
 }
 
 module.exports = {
