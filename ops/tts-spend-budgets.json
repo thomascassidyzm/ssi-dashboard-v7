@@ -36,8 +36,8 @@
         "monthlyPoolChars": 2000000,
         "dailyCapChars": 900000,
         "by": "Kai (26 Dec 2026 12:27Z, 12:30Z and 12:41Z, relayed by Kai's Watson, cs #478, #479)",
-        "why": "ara_eg_for_eng target2 (Egyptian male, ~224k chars) and ara_lb_for_eng target1 + target2 (Lebanese, ~206k chars each) re-voice off Azure onto ElevenLabs before the monthly credits lapse. Kai: \"we need to get to at least 50% usage in elevenlabs today or it's lost\"; \"We don't need elevenlabs for English side. Focus on languages that are currently on azure, that don't have cartesia options.\" \"Use turbo, just launch another one at the same time\". 12:41Z: \"go ahead and generate all these 3 courses then, as fast as you can while following the method and rate limits\": eng_for_urd Urdu speech (Saira, Naqsh; ~354k chars) added. Whole job ~985k characters over two or more days; the daily cap stays under the 1,000,000 combined cap, which is not raised. The guard over-counts real credits; ElevenLabs never overdraws, it stops at zero.",
-        "until": "2026-12-29T12:00:00Z"
+        "why": "ara_eg_for_eng target2 (Egyptian male, ~224k chars) and ara_lb_for_eng target1 + target2 (Lebanese, ~206k chars each) re-voice off Azure onto ElevenLabs before the monthly credits lapse. Kai: \"we need to get to at least 50% usage in elevenlabs today or it's lost\"; \"We don't need elevenlabs for English side. Focus on languages that are currently on azure, that don't have cartesia options.\" \"Use turbo, just launch another one at the same time\". 12:41Z: \"go ahead and generate all these 3 courses then, as fast as you can while following the method and rate limits\": eng_for_urd Urdu speech (Saira, Naqsh; ~354k chars) added. Whole job ~985k characters over two or more days; the daily cap stays under the 1,000,000 combined cap, which is not raised. The guard over-counts real credits; ElevenLabs never overdraws, it stops at zero. End moved from 29 Dec 12:00Z to 31 Dec 23:00Z, same caps, because the database hours stretch the run (Kai's Watson, 26 Dec, under the same go).",
+        "until": "2026-12-31T23:00:00Z"
       }
     },
     "xai": {},
