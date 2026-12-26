@@ -2,6 +2,14 @@
   "evidence": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/tools/audio/arabic-el-fill-479",
   "dayMaxChars": 700000,
   "creditFloor": 10000,
+  "rateBatch": 200,
+  "rateMax": 0.3,
+  "db": {
+    "why": "#528·BC 26 Dec: hours UTC, none on 28 Dec or 1 Jan; ask again for 4 Jan or later",
+    "hours": [["2026-12-27T06:00Z","2026-12-27T22:45Z"],["2026-12-29T06:00Z","2026-12-29T22:45Z"],["2026-12-30T06:00Z","2026-12-30T22:45Z"],["2026-12-31T06:00Z","2026-12-31T22:45Z"]],
+    "rowsPerHour": 1000, "startMB": 1200, "pauseMB": 1000, "stopMB": 500,
+    "memoryDir": "/home/tomcassidy/.local/state/ssi-db-memory"
+  },
   "lanes": [
     {"name":"eg-t2","hold":"#527·BC records the before-visit and #528 clears bulk writes first (26 Dec)","course":"ara_eg_for_eng","role":"target2","voiceId":"elevenlabs_EGYKu1CV0vikeTYK5zoc","purpose":"Kai GO 2026-12-26 12:27Z (cs #479): ara_eg target2 re-voiced on ElevenLabs EGYKu1CV0vikeTYK5zoc, v4 Turbo","priority":1},
     {"name":"lb-t1","hold":"#527·BC records the before-visit and #528 clears bulk writes first (26 Dec)","course":"ara_lb_for_eng","role":"target1","voiceId":"elevenlabs_NQyF5U0t336unYhQXcuv","purpose":"Kai GO 2026-12-26 12:41Z (cs #479): ara_lb target1 re-voiced on ElevenLabs Mimi, v4 Turbo (Kai 12:47Z: Mimi instead of Jasmine)","priority":2},
