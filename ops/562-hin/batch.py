@@ -82,7 +82,7 @@ for o in sorted(O,key=lambda o:(0 if o['k'].startswith('seed') else 1,o['id'][:8
 extra=0
 for g,ops in groups.items():
     ci=[o for o in ops if o['op']=='phrase.insert' and o['row']['phrase_role']=='component']
-    if not ci or g not in G: continue
+    if not ci: continue
     gone={o['phrase_id'] for o in ops if o['op']=='phrase.delete'}
     rows=[p for k,p in P.items() if k[:8]==g and p['id'] not in gone]
     old=[p for p in rows if p['phrase_role']=='component'];rest=sorted([p for p in rows if p['phrase_role']!='component'],key=lambda p:-p['position'])
