@@ -1392,7 +1392,7 @@ function liveUsageReaders(env = process.env, { now = () => Date.now(), cycleStar
       try { r = await ask(10000) } catch (e) { if (e && (e.name === 'TimeoutError' || e.name === 'AbortError')) r = await ask(25000); else throw e }
       if (!r.ok) throw new Error(`elevenlabs subscription ${r.status}`)
       const j = await r.json()
-      return { usedChars: j.character_count, limitChars: j.character_limit }
+      return { usedChars: j.character_count, limitChars: j.character_limit, resetAt: j.next_character_count_reset_unix ? new Date(j.next_character_count_reset_unix * 1000).toISOString() : null }
     }
   }
   if (env.CARTESIA_ADMIN_API_KEY) {

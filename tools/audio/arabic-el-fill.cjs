@@ -1,0 +1,233 @@
+#!/usr/bin/env node
+'use strict'
+/**
+ * arabic-el-fill.cjs — cs #479 (Kai GO 2026-12-26 12:27Z / 12:30Z "Use turbo"). From ara-eg-t1-fill.cjs, for several lanes
+ * (course + role + voice) sharing ONE queue of at most five requests (Kai's ElevenLabs plan), longest texts first.
+ * Lanes live in LANES_FILE and are re-read while rendering, so a lane whose `voiceId` arrives later joins the running queue;
+ * a lane without a voiceId, or with "hold": true, never renders. Popty HTTP only. Files per lane: <EVIDENCE>/<name>/
+ *   slots  <lane>            [kind, id, text, current clip] from /seeds + /script-view (components skipped)
+ *   plan   <lane>            distinct texts and characters
+ *   fill   [--parallel 5] [--limit N] [--idle-min M]   one render call per text; M = wait for a late lane before finishing
+ *   census <lane>            who speaks each current clip (dry-run link-clip; no write) — link holds anything unread
+ *   link   <lane> [--dry]    replace + expectCurrent, never an approval; human clips held; link.jsonl = the rollback file
+ *   status
+ */
+const fs = require('fs')
+const path = require('path')
+const LANES_FILE = process.env.LANES_FILE || path.join(__dirname, '../../ops/arabic-el-fill-479/lanes.json')
+const POPTY = (process.env.POPTY_URL || 'http://localhost:3470').replace(/\/$/, '')
+const AGENT = 'kai-479'
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
+const readJsonl = (f) => (fs.existsSync(f) ? fs.readFileSync(f, 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l)) : [])
+const append = (f, o) => fs.appendFileSync(f, JSON.stringify({ at: new Date().toISOString(), ...o }) + '\n')
+const arg = (n, d) => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : d }
+const conf = () => JSON.parse(fs.readFileSync(LANES_FILE, 'utf8'))
+const file = (lane, f) => path.join(conf().evidence, lane.name, f)
+const laneOf = (name) => { const l = conf().lanes.find((x) => x.name === name); if (!l) throw new Error(`no lane "${name}"`); fs.mkdirSync(path.dirname(file(l, 'x')), { recursive: true }); return l }
+const len = (t) => [...t].length
+const slotField = ([kind, id]) => (kind === 'seed' ? { seedNumber: id } : kind === 'lego' ? { legoId: id } : { phraseId: id })
+const isHuman = (v) => /^human_/.test(String(v || ''))
+
+async function http(method, p, body) {
+  const r = await fetch(POPTY + p, { method, headers: { 'Content-Type': 'application/json', 'x-agent-id': AGENT }, body: body ? JSON.stringify(body) : undefined, signal: AbortSignal.timeout(600000) })
+  return { status: r.status, json: await r.json().catch(() => null) }
+}
+let gate = null
+/** Red (or an unreadable /health) holds; the answer is shared for 5 s so five workers do not each ask. */
+async function waitGate() {
+  for (let i = 0; ; i++) {
+    if (gate && Date.now() - gate < 5000) return
+    try { const h = await http('GET', '/health'); if (h.json && h.json.dbLoadGate && h.json.dbLoadGate.level !== 'red') { gate = Date.now(); return } } catch {}
+    if (i % 10 === 0) console.log(new Date().toISOString(), '[gate] red or unreadable, waiting')
+    await sleep(15000)
+  }
+}
+async function usage() {
+  try { const u = (await http('GET', '/api/audio/provider-usage/elevenlabs')).json; return Number.isFinite(u.usedChars) ? u : null } catch { return null }
+}
+
+/** Seeds first (one quick call, and the longest texts), then script-view in small ranges, each kept in slots-parts/ so a
+ * stopped read resumes. slots.json is rewritten after every range, so a running fill starts on what is known already. */
+async function slots(lane) {
+  const dir = file(lane, 'slots-parts'), step = 10, par = Math.min(3, Number(arg('--parallel', 2)))
+  fs.mkdirSync(dir, { recursive: true })
+  const seeds = (await http('GET', `/api/production/${lane.course}/seeds`)).json.seeds
+  const seedSlots = seeds.map((s) => ['seed', s.seed_number, s.target_text, s[`${lane.role}_audio_id`] || null, s.known_text])
+  const max = Math.max(...seeds.map((s) => s.seed_number)), ranges = []
+  for (let a = 1; a <= max; a += step) ranges.push(a)
+  const part = (a) => path.join(dir, `${a}.json`)
+  const save = () => {
+    const seen = new Set(), out = [...seedSlots]
+    for (const a of ranges) if (fs.existsSync(part(a))) for (const s of JSON.parse(fs.readFileSync(part(a), 'utf8'))) { const k = `${s[0]}:${s[1]}`; if (!seen.has(k)) { seen.add(k); out.push(s) } }
+    fs.writeFileSync(file(lane, 'slots.json.tmp'), JSON.stringify(out)); fs.renameSync(file(lane, 'slots.json.tmp'), file(lane, 'slots.json'))
+  }
+  save()
+  const todo = ranges.filter((a) => !fs.existsSync(part(a))), total = todo.length
+  await Promise.all(Array.from({ length: par }, async () => {
+    for (let a; (a = todo.shift()) !== undefined;) {
+      await waitGate()
+      const t0 = Date.now(), r = await http('GET', `/api/production/${lane.course}/script-view?seedStart=${a}&seedEnd=${Math.min(a + step - 1, max)}`)
+      if (!r.json || !r.json.seeds) throw new Error(`script-view ${a}: ${r.status}`)
+      const out = []
+      for (const sd of r.json.seeds) for (const l of sd.legos || []) for (const p of l.phrases || []) {
+        if (p.type === 'component' || !p.target_text) continue
+        const lego = p.type === 'lego_debut'
+        out.push([lego ? 'lego' : 'phrase', lego ? l.lego_id : p.id, p.target_text, p[`${lane.role}_audio_uuid`] || null, p.known_text])
+      }
+      fs.writeFileSync(part(a), JSON.stringify(out)); save()
+      console.log(new Date().toISOString(), `slots ${lane.name} seed ${a}: ${out.length} rows ${Date.now() - t0}ms, ${todo.length}/${total} ranges left`)
+    }
+  }))
+  fs.writeFileSync(file(lane, 'slots-complete.txt'), new Date().toISOString())
+  plan(lane)
+}
+function textsOf(lane) {
+  const f = file(lane, 'slots.json')
+  return fs.existsSync(f) ? [...new Set(JSON.parse(fs.readFileSync(f, 'utf8')).map((s) => s[2]))] : []
+}
+/** The English lines a text is paired with, so the route's gender prep can place the speaker. */
+function knownOf(lane, text) {
+  return [...new Set(JSON.parse(fs.readFileSync(file(lane, 'slots.json'), 'utf8')).filter((s) => s[2] === text && s[4]).map((s) => s[4]))].slice(0, 10)
+}
+function plan(lane) {
+  const t = textsOf(lane)
+  console.log(JSON.stringify({ lane: lane.name, voice: lane.voiceId || null, slots: JSON.parse(fs.readFileSync(file(lane, 'slots.json'), 'utf8')).length, texts: t.length, chars: t.reduce((a, x) => a + len(x), 0) }))
+}
+
+async function fill() {
+  const par = Math.min(5, Number(arg('--parallel', 5))), limit = Number(arg('--limit', Infinity)), idleMin = Number(arg('--idle-min', 0))
+  const taken = new Set()
+  let queue = [], n = 0, chars = 0, stop = null, code = 2, idleSince = null, lastUsed = null
+  const key = (l, t) => l.name + '\u0000' + t
+  const refresh = () => {
+    const next = []
+    for (const lane of conf().lanes) {
+      if (!lane.voiceId || lane.hold) continue
+      const have = new Set([...readJsonl(file(lane, 'render.jsonl')), ...readJsonl(file(lane, 'held.jsonl'))].map((r) => r.text))
+      for (const text of textsOf(lane)) if (!have.has(text) && !taken.has(key(lane, text))) next.push({ lane, text })
+    }
+    queue = next.sort((a, b) => len(b.text) - len(a.text))
+  }
+  // The billing cycle turning over (usage falling) ends the run: the credits this run is for are gone, the new month's are not ours.
+  const checkUsage = async () => {
+    const u = await usage(); if (!u) return
+    append(path.join(conf().evidence, 'usage.jsonl'), { used: u.usedChars, limit: u.limitChars, runChars: chars, runTexts: n })
+    console.log(new Date().toISOString(), `used ${u.usedChars}/${u.limitChars} | run ${n} texts ${chars} chars | queue ${queue.length}`)
+    if (lastUsed !== null && u.usedChars < lastUsed - 1000) { stop = `RENEWED: usage fell ${lastUsed} -> ${u.usedChars}`; code = 3 }
+    lastUsed = u.usedChars
+  }
+  const one = async ({ lane, text }) => {
+    const body = { courseCode: lane.course, role: lane.role, text, voiceId: lane.voiceId, voiceBound: true, purpose: lane.purpose, knownText: knownOf(lane, text) }
+    const t0 = Date.now()
+    for (let i = 0; !stop; i++) {
+      let r = null, err = null
+      try { r = await http('POST', '/api/audio/render', body) } catch (e) { err = e.message }
+      const j = (r && r.json) || {}
+      if (r && r.status < 300 && j.ok) {
+        // An unexpected voice is a wrong cast: stop rather than fill a course with it.
+        if (j.voiceId && String(j.voiceId).replace(/^elevenlabs_/, '') !== lane.voiceId.replace(/^elevenlabs_/, '')) { stop = `voice ${j.voiceId} came back for ${lane.name}`; return }
+        n++; chars += j.charsSpent || 0
+        append(file(lane, 'render.jsonl'), { text, audioId: j.audioId, source: j.source, charsSpent: j.charsSpent || 0, voiceId: j.voiceId || null, durationMs: j.durationMs || null, ms: Date.now() - t0 }); return
+      }
+      const msg = `${r ? r.status : 'network'} ${j.code || ''} ${String(j.error || err || '').slice(0, 400)}`
+      append(file(lane, 'errors.jsonl'), { text, msg })
+      if (/quota_exceeded/i.test(msg)) { stop = `ELEVENLABS EMPTY: ${msg}`; code = 4; return }
+      if (j.code === 'GENDER_PREP_MISSING') { append(file(lane, 'held.jsonl'), { text, msg }); return }
+      const transient = err || [429, 502, 503, 504].includes(r.status) || /re-record gate|schema cache/.test(msg)
+      if (!transient || i >= 60) { stop = `${msg} on "${text}" (${lane.name})`; return }
+      await sleep(Math.min(60000, 5000 * (i + 1)))
+      await waitGate()
+    }
+  }
+  const worker = async () => {
+    while (!stop && n < limit) {
+      const item = queue.shift()
+      if (!item) {
+        if (!idleSince) idleSince = Date.now()
+        if (Date.now() - idleSince > idleMin * 60000) return
+        await sleep(5000); continue
+      }
+      idleSince = null
+      if (taken.has(key(item.lane, item.text))) continue
+      taken.add(key(item.lane, item.text))
+      await waitGate()
+      if (!stop) await one(item)
+    }
+  }
+  refresh(); await checkUsage()
+  const tick = setInterval(() => { try { refresh() } catch (e) { console.log('lanes:', e.message) } checkUsage() }, 60000)
+  await Promise.all(Array.from({ length: par }, worker))
+  clearInterval(tick); await checkUsage()
+  console.log(stop ? `STOPPED: ${stop}` : 'fill finished', `| ${n} texts, ${chars} chars this run`)
+  fs.writeFileSync(path.join(conf().evidence, 'last-stop.txt'), stop || 'fill finished')
+  if (stop) process.exitCode = code
+}
+
+async function census(lane) {
+  const f = file(lane, 'census.jsonl'), done = new Set(readJsonl(f).map((r) => r.audioId)), one = new Map()
+  for (const s of JSON.parse(fs.readFileSync(file(lane, 'slots.json'), 'utf8'))) if (s[3] && !done.has(s[3])) one.set(s[3], s)
+  const todo = [...one.values()]
+  for (let i = 0; i < todo.length; i += 200) {
+    await waitGate()
+    const b = todo.slice(i, i + 200)
+    const r = await http('POST', `/api/production/${lane.course}/link-clip`, { dryRun: true, links: b.map((s) => ({ ...slotField(s), role: lane.role, audioId: s[3] })) })
+    if (!r.json || !Array.isArray(r.json.results)) throw new Error(`census ${i}: ${r.status} ${JSON.stringify(r.json).slice(0, 300)}`)
+    r.json.results.forEach((x, k) => append(f, { audioId: b[k][3], voiceId: x.voiceId || null, code: x.code || null }))
+    console.log(`census ${lane.name} ${i + b.length}/${todo.length}`)
+  }
+  const v = {}; for (const r of readJsonl(f)) v[r.voiceId] = (v[r.voiceId] || 0) + 1
+  console.log(JSON.stringify(v))
+}
+
+/** Pure: which slots to repoint. A slot whose current clip is human, or whose voice was not read, is held. */
+function linksFor(lane, slotRows, renderRows, voiceOf) {
+  const clip = new Map(renderRows.map((r) => [r.text, r.audioId])), links = [], held = {}
+  const hold = (w) => { held[w] = (held[w] || 0) + 1 }
+  for (const s of slotRows) {
+    const to = clip.get(s[2]), base = { ...slotField(s), role: lane.role, audioId: to }
+    if (!to) { hold('not-rendered'); continue }
+    if (s[3] === to) { hold('already-linked'); continue }
+    if (!s[3]) { links.push({ s, l: base }); continue }
+    const v = voiceOf.get(s[3])
+    if (!v) { hold('current-voice-unknown'); continue }
+    if (isHuman(v)) { hold('human'); continue }
+    links.push({ s, l: { ...base, replace: true, expectCurrent: s[3] } })
+  }
+  return { links, held }
+}
+async function link(lane) {
+  const dry = process.argv.includes('--dry'), f = file(lane, 'link.jsonl'), B = Number(arg('--batch', 500))
+  const done = new Set(readJsonl(f).filter((r) => r.ok).map((r) => r.key))
+  const voiceOf = new Map(readJsonl(file(lane, 'census.jsonl')).filter((r) => r.voiceId).map((r) => [r.audioId, r.voiceId]))
+  const { links: all, held } = linksFor(lane, JSON.parse(fs.readFileSync(file(lane, 'slots.json'), 'utf8')), readJsonl(file(lane, 'render.jsonl')), voiceOf)
+  const links = all.filter((x) => !done.has(`${x.s[0]}:${x.s[1]}`)), codes = {}
+  console.log(`link ${lane.name}: ${links.length} slots${dry ? ' (dry)' : ''}; held ${JSON.stringify(held)}`)
+  for (let i = 0; i < links.length; i += B) {
+    const b = links.slice(i, i + B); let r
+    for (let t = 0; t < 60; t++) {
+      await waitGate()
+      try { r = await http('POST', `/api/production/${lane.course}/link-clip`, { dryRun: dry, links: b.map((x) => x.l) }) } catch (e) { r = { status: 0, json: { error: e.message } } }
+      if (![0, 429, 502, 503, 504].includes(r.status)) break
+      await sleep(30000)
+    }
+    if (!r.json || !Array.isArray(r.json.results)) throw new Error(`link ${i}: ${r.status} ${JSON.stringify(r.json).slice(0, 300)}`)
+    r.json.results.forEach((x, k) => {
+      const c = x.ok ? (x.changed ? 'changed' : 'same') : x.code; codes[c] = (codes[c] || 0) + 1
+      if (!dry) append(f, { key: `${b[k].s[0]}:${b[k].s[1]}`, before: x.before ?? b[k].s[3], after: b[k].l.audioId, ok: !!x.ok, changed: !!x.changed, code: x.code || null, error: x.error || null, eventId: r.json.eventId || null })
+    })
+    console.log(`link ${i + b.length}/${links.length} event ${r.json.eventId || '-'} ${JSON.stringify(codes)}`)
+  }
+}
+async function status() {
+  for (const lane of conf().lanes) {
+    const r = readJsonl(file(lane, 'render.jsonl')), k = readJsonl(file(lane, 'link.jsonl'))
+    console.log(JSON.stringify({ lane: lane.name, texts: textsOf(lane).length, rendered: r.length, chars: r.reduce((a, x) => a + x.charsSpent, 0), held: readJsonl(file(lane, 'held.jsonl')).length, linked: k.filter((x) => x.ok && x.changed).length, linkRefused: k.filter((x) => !x.ok).length, events: [...new Set(k.map((x) => x.eventId).filter(Boolean))].length }))
+  }
+  console.log(JSON.stringify(await usage()))
+}
+module.exports = { linksFor }
+if (require.main === module) {
+  const cmd = process.argv[2], perLane = { slots, plan, census, link }[cmd], fn = perLane ? async () => perLane(laneOf(process.argv[3])) : { fill, status }[cmd]
+  if (!fn) { console.error('usage: arabic-el-fill.cjs slots|plan|census|link <lane> | fill | status'); process.exit(64) }
+  Promise.resolve().then(fn).catch((e) => { console.error(e); process.exit(1) })
+}

@@ -7896,7 +7896,7 @@ app.get('/api/audio/provider-usage/:provider', async (req, res) => {
     const read = readers[req.params.provider]
     if (!read) return res.status(404).json({ error: `no usage reader for ${req.params.provider}` })
     const u = await read()
-    res.json({ provider: req.params.provider, usedChars: u.usedChars, limitChars: u.limitChars, remaining: u.limitChars != null ? u.limitChars - u.usedChars : null, at: new Date().toISOString() })
+    res.json({ provider: req.params.provider, usedChars: u.usedChars, limitChars: u.limitChars, remaining: u.limitChars != null ? u.limitChars - u.usedChars : null, resetAt: u.resetAt || null, at: new Date().toISOString() })
   } catch (e) { res.status(502).json({ error: e.message }) }
 })
 
