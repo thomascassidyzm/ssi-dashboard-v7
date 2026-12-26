@@ -166,6 +166,21 @@ async function fill() {
   const taken = new Set()
   let queue = [], n = 0, chars = 0, stop = null, code = 2, idleSince = null, lastUsed = null
   const laneCount = {}
+  // Tom's Watson 26 Dec: the 1,000,000 combined daily cap is shared and the nightly Welsh run and new-phrase recordings come first,
+  // so this fill counts its own UTC day (over restarts too) and rests at dayMaxChars; prepaid credits only, so it ends creditFloor short of the plan.
+  const { dayMaxChars, creditFloor } = conf()
+  if (!(dayMaxChars > 0) || !(creditFloor > 0)) throw new Error('lanes.json needs dayMaxChars and creditFloor')
+  const utcDay = () => new Date().toISOString().slice(0, 10)
+  let day = utcDay(), resting = false, usageAt = 0
+  let dayChars = conf().lanes.flatMap((l) => readJsonl(file(l, 'render.jsonl'))).filter((x) => x.at.startsWith(day)).reduce((a, x) => a + (x.charsSpent || 0), 0)
+  const mayspend = () => {
+    if (utcDay() !== day) { day = utcDay(); dayChars = 0 }
+    const why = dayChars >= dayMaxChars ? `own daily limit ${dayMaxChars} reached, rest until 00:00Z` : Date.now() - usageAt > 600000 ? 'no credit reading for 10 min' : null
+    if (why && !resting) tell(`fill resting: ${why}`)
+    if (!why && resting) console.log(new Date().toISOString(), 'fill goes on')
+    resting = !!why
+    return !why
+  }
   const key = (l, t) => l.name + '\u0000' + t
   const blocked = new Map()
   const recheck = async () => {
@@ -194,7 +209,9 @@ async function fill() {
   // Its clock is known (resetAt), so the run stops 20 s short of it rather than up to a minute after.
   let resetTimer = null
   const checkUsage = async () => {
-    const u = await usage(); if (!u) return
+    const u = await usage(); if (!u || !(u.limitChars > 0)) return
+    usageAt = Date.now()
+    if (u.limitChars - u.usedChars < creditFloor) { stop = `PREPAID CREDITS NEARLY USED: ${u.usedChars}/${u.limitChars}`; code = 4 }
     const left = u.resetAt ? Date.parse(u.resetAt) - Date.now() - 20000 : null
     if (left !== null && left < 3600000 * 24 && !resetTimer) resetTimer = setTimeout(() => { stop = `RENEWAL DUE ${u.resetAt}`; code = 3 }, Math.max(0, left))
     append(path.join(conf().evidence, 'usage.jsonl'), { used: u.usedChars, limit: u.limitChars, runChars: chars, runTexts: n })
@@ -212,7 +229,7 @@ async function fill() {
       if (r && r.status < 300 && j.ok) {
         // An unexpected voice is a wrong cast: stop rather than fill a course with it.
         if (j.voiceId && String(j.voiceId).replace(/^elevenlabs_/, '') !== lane.voiceId.replace(/^elevenlabs_/, '')) { stop = `voice ${j.voiceId} came back for ${lane.name}`; return }
-        n++; chars += j.charsSpent || 0
+        n++; chars += j.charsSpent || 0; dayChars += j.charsSpent || 0
         laneCount[lane.name] = (laneCount[lane.name] || 0) + 1
         if (laneCount[lane.name] === 40 && !fs.existsSync(file(lane, 'started.txt'))) { fs.writeFileSync(file(lane, 'started.txt'), new Date().toISOString()); tell(`first 40 clips of lane ${lane.name} are rendered`) }
         append(file(lane, 'render.jsonl'), { text, audioId: j.audioId, source: j.source, charsSpent: j.charsSpent || 0, voiceId: j.voiceId || null, durationMs: j.durationMs || null, ms: Date.now() - t0 }); return
@@ -233,6 +250,7 @@ async function fill() {
   }
   const worker = async () => {
     while (!stop && n < limit) {
+      if (!mayspend()) { idleSince = null; await sleep(15000); continue }
       const item = queue.shift()
       if (!item) {
         if (!idleSince) idleSince = Date.now()
