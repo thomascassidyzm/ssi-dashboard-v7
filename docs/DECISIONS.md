@@ -2255,3 +2255,10 @@ S3, real sends, no tracking SDK). audio-store.cjs's stale "production still read
 ## 2026-12-22 — Resemble: raw results are kept after a clip goes live (cs #769)
 Linking a clip used to delete its raw enhancer result. It is now kept (about 0.4 MB a clip, 2 GB for the whole list), so a
 different finish is made from it without running the enhancer again. A different enhancer setting still needs a new run.
+
+## 2026-12-27 — End-of-clip clicks in fra_for_eng: faded copies, flagged (not altered) at render (cs #673)
+Clips with an isolated burst after the last sound are replaced by a copy faded over 8 ms just before the burst: new
+course_audio id, original object and row kept, undo from `ops/673-click-tail/`. The copy takes its original's slot in the
+voice that slot already plays, although the course cast has since moved to Cartesia. New renders are only flagged in the
+log, never altered (Tom's 2026-08-05 ruling on tail repair stands). Cause: the xAI voice's own render; the compressor that
+made it louder left mastering on 17 Aug.

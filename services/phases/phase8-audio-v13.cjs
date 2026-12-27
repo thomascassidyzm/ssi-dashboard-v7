@@ -2042,6 +2042,12 @@ async function masterAudio(audioBuffer, ttsText, opts = {}) {
     if (tail.defect) {
       logger.warn(`masterAudio: tail flag (${tail.defect.kind} ${tail.defect.peakDb}dB at ${tail.defect.trimSec}s) — SUSPECT ONLY, ${tail.precision}. Clip shipped exactly as rendered.`)
     }
+    // The end-of-clip click (cs #673): an instant-attack burst after the voice has died away, present in some xAI voices'
+    // raw renders. Same rule as above: say so, never alter the render. Existing clips are repaired by click-tail-repair.
+    try {
+      const click = require('../../tools/audio/click-tail-lib.cjs')
+      if (click.classify(click.decode(await fs.readFile(masteredPath)), ttsText).verdict === 'click') logger.warn(`masterAudio: end click (cs #673) in "${ttsText}" — listen before using this voice further`)
+    } catch (e) { logger.debug(`masterAudio: end-click check skipped — ${e.message}`) }
 
     // Extract duration
     const metadata = await audioProcessor.getAudioMetadata(masteredPath)
