@@ -93,6 +93,7 @@ const boothNextPod = require('./booth-next-pod.cjs')
 const boothActorQueue = require('./booth-actor-queue.cjs')
 const boothRerecord = require('./booth-rerecord.cjs')
 const { createRecentVoices } = require('./booth-recent-voices.cjs')
+const { createBoothWarmer } = require('./booth-warm.cjs')
 const { createSavedQueues } = require('./booth-queue-saved.cjs')
 const takeReview = require('./take-review.cjs')
 const { sharedTakeQualityDrift } = require('./take-quality-drift.cjs')
@@ -740,37 +741,19 @@ module.exports = function createRecordistRouter({
     }
     return ids
   }
-  let warming = false
-  async function warmBooths(reason) {
-    if (warming) return
-    warming = true
-    const t0 = Date.now()
-    let built = 0
-    let skipped = 0
-    try {
-      for (const voiceId of await warmVoiceIds()) {
-        const held = boothQueue.ageOf(voiceId)
-        if (held && (held.building || held.ageMs < WARM_REFRESH_MS)) { skipped += 1; continue }
-        const t1 = Date.now()
-        try {
-          // In the one line scripts wait in too (cs #857·BD): never a warm build and a script's list at once.
-          await backgroundLane(() => asBackgroundWarm(async () => {
-            const got = await homeQueueFor(voiceId)
-            if (got && got.value) await rerecordListFor(got.value)
-          }))
-          built += 1
-          logger.info(`[Recordist] booth warm ${voiceId} (${reason}${held ? `, copy ${Math.round(held.ageMs / 60000)} min old` : ', no copy'}): ${Date.now() - t1} ms`)
-        } catch (e) {
-          logger.warn(`[Recordist] booth warm ${voiceId} failed: ${e.message}`)
-        }
-      }
-    } catch (e) {
-      logger.warn(`[Recordist] booth warm (${reason}) skipped: ${e.message}`)
-    } finally {
-      warming = false
-    }
-    if (built) logger.info(`[Recordist] booth warm (${reason}) done: ${built} built, ${skipped} current, ${Date.now() - t0} ms`)
-  }
+  // Before EACH booth it checks the database's free memory, and stands down while it is low (cs #961·BD).
+  const boothWarmer = createBoothWarmer({
+    voiceIds: warmVoiceIds,
+    ageOf: (voiceId) => boothQueue.ageOf(voiceId),
+    lane: backgroundLane,
+    refreshMs: WARM_REFRESH_MS,
+    logger,
+    build: (voiceId) => asBackgroundWarm(async () => {
+      const got = await homeQueueFor(voiceId)
+      if (got && got.value) await rerecordListFor(got.value)
+    }),
+  })
+  const warmBooths = (reason) => boothWarmer.turn(reason)
   if (recentBoothVoices) {
     const w = setTimeout(() => {
       if (savedLoad) savedLoad.then(() => warmBooths('boot'), () => warmBooths('boot'))
