@@ -236,13 +236,21 @@ async function fill() {
   }
   const key = (l, t) => l.name + '\u0000' + t
   const blocked = new Map()
+  // #528-BC 27 Dec: opening lanes counts as recording work. Only the next lane to record is opened, the one after it when that
+  // lane has nothing left to start; each check waits for the gate and takes one of the `par` places (see worker).
   const recheck = async () => {
     if (!inHours()) return
-    for (const lane of conf().lanes) {
-      if (!lane.voiceId || lane.hold || (blocked.has(lane.name) && !blocked.get(lane.name))) continue
-      const why = await whyBlocked(lane)
+    for (const lane of [...conf().lanes].sort((a, b) => (a.priority || 9) - (b.priority || 9))) {
+      if (!lane.voiceId || lane.hold) continue
+      if (blocked.get(lane.name) === null) { if (queue.some((q) => q.lane.name === lane.name)) return; continue }
+      while (inFlight >= par && !stop) await sleep(500)
+      if (stop) return
+      inFlight++
+      let why
+      try { await waitGate(); why = await whyBlocked(lane) } catch (e) { stop = e.message; code = 6; return } finally { inFlight-- }
       if (blocked.get(lane.name) !== why) console.log(new Date().toISOString(), why ? `BLOCKED ${lane.name}: ${why}` : `OPEN ${lane.name}`)
       blocked.set(lane.name, why)
+      if (!why) { refresh(); if (queue.some((q) => q.lane.name === lane.name)) return }
     }
   }
   const refresh = () => {
@@ -350,6 +358,7 @@ async function fill() {
       // Each day opens with 200 rows at two at once.
       if (queue.length && w >= 2 && dayRows < 200) { idleSince = null; await sleep(5000); continue }
       if (queue.length && !await mayStart()) { idleSince = null; await sleep(1000); continue }
+      if (inFlight >= par) { await sleep(500); continue }
       const item = queue.shift()
       if (!item) {
         if (!idleSince) idleSince = Date.now()
@@ -379,7 +388,11 @@ async function fill() {
 }
 
 async function ready() {
-  for (const lane of conf().lanes) console.log(lane.name, !lane.voiceId ? 'no voice' : lane.hold ? 'hold' : (await whyBlocked(lane)) || 'open')
+  for (const lane of conf().lanes) {
+    const shut = !lane.voiceId ? 'no voice' : lane.hold ? 'hold' : null
+    if (!shut) await waitGate()
+    console.log(lane.name, shut || (await whyBlocked(lane)) || 'open')
+  }
 }
 
 async function census(lane) {
