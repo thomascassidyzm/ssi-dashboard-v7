@@ -343,3 +343,10 @@ it('--orders scopes the pass to named global_orders; empty means the whole pod',
   assert.strictEqual(T.filterByOrders(work, new Set()).length, 3)
   assert.strictEqual(T.filterByOrders(work, null).length, 3)
 })
+
+it('the translation is counted in its own script: Hindi, Urdu, Chinese (cs #963)', () => {
+  assert.strictEqual(T.splitOn('नमस्ते। आप कैसे हैं?', T.KNOWN_SPLIT).length, 2)
+  assert.strictEqual(T.splitOn('سلام۔ آپ کیسے ہیں؟', T.KNOWN_SPLIT).length, 2)
+  assert.strictEqual(T.splitOn('你好。你好吗？', T.KNOWN_SPLIT).length, 2)
+  assert.strictEqual(T.splitOn('Hello. It costs 3.5 pounds.', T.KNOWN_SPLIT).length, 2)
+})

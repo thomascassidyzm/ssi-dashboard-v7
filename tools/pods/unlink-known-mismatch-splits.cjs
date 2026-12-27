@@ -72,9 +72,8 @@ const APPLY = process.argv.includes('--apply')
  */
 const FROM_LOGS = (process.argv.find((a) => a.startsWith('--from-splice-logs=')) || '').split('=')[1] || null
 
-// Must stay identical to the app's POD_SENTENCE_BOUNDARY (known side is always
-// English here) and to splice-sentence-clips.cjs's known-side split.
-const KNOWN_SPLIT = /(?<=[.!?…])\s+/
+// Must stay identical to the app's POD_SENTENCE_BOUNDARY and to splice-sentence-clips.cjs's known-side split.
+const { KNOWN_SPLIT } = require('./splice-gates.cjs')
 const splitOn = (t, re) => String(t || '').split(re).map((s) => s.trim()).filter(Boolean)
 
 ;(async () => {

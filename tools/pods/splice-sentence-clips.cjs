@@ -75,12 +75,12 @@
  * is made — which also means this tool can never overwrite a properly rendered
  * sentence clip with a spliced one.
  *
- * TARGET SIDE ONLY. `sentence_known_audio_ids` is out of scope for this pass
- * and is not touched; 1,796 of the 2,144 multi-sentence turns have no known
- * split today and the app degrades gracefully (it pairs the regex-split known
- * TEXT by index and simply has no per-sentence known audio). Splicing the
- * known side is the same free method and is a follow-on pass, not a silent
- * extension of this one.
+ * BOTH SIDES OR NEITHER (cs #963, 2026-12-27). This pass used to cut the target
+ * only. The app has no whole-turn fallback for the translation once the target
+ * is split, so those turns played with the spoken translation missing (Tom,
+ * 2026-08-25: "a couple of phrases didn't exist"). The turn's own whole-turn
+ * translation clip is now cut by the same gates and both arrays are written in
+ * one update; if either side cannot be cut cleanly the turn stays whole.
  *
  *   node tools/pods/splice-sentence-clips.cjs <course> [--pod=pod-1]
  *        [--apply] [--conc=4] [--limit=N] [--margin=1.5]
@@ -157,7 +157,7 @@ const spliceAndGate = (src, n, outbase, cue) => gate(src, n, outbase, cue, MARGI
 const supabase = createClient(process.env.SUPABASE_URL, process.env.SUPABASE_SERVICE_KEY)
 
 /** Put one spliced piece in S3 and give it a course_audio row. Returns its id. */
-async function publishPiece (file, { text, language, role, voiceId }) {
+async function publishPiece (file, { text, language, role, voiceId, origin = 'tts' }) {
   const body = fs.readFileSync(file)
   const durationMs = Math.round((await ffprobeDur(file)) * 1000)
   const audioId = randomUUID().toUpperCase()
@@ -184,7 +184,7 @@ async function publishPiece (file, { text, language, role, voiceId }) {
     language,
     role,
     voice_id: voiceId,
-    origin: 'tts',      // it IS TTS audio — the same take, cut. Never 'human'.
+    origin,             // the origin of the take it was cut from
     s3_key: s3Key,
     duration_ms: durationMs,
     file_size_bytes: body.length,
@@ -195,13 +195,19 @@ async function publishPiece (file, { text, language, role, voiceId }) {
   return data.id
 }
 
+/** Same words, ignoring case, punctuation and the pause marks a stored clip's text carries. */
+const sameWords = (a, b) => {
+  const w = (t) => String(t || '').toLowerCase().normalize('NFC').replace(/\[pause\]/g, ' ').replace(/[^\p{L}\p{M}\p{N}]+/gu, '')
+  return w(a) === w(b)
+}
+
 // Exported so the tests can drive the split and the measurement directly.
 // Both are pure enough to test and both are places where a wrong answer is
 // SILENT — the seam gate shipped fail-open twice during this tool's build.
 module.exports = {
   SENTENCE_SPLIT, KNOWN_SPLIT, SENTENCE_SPLIT_NO_ELLIPSIS, CUE_SPLIT,
   ELLIPSIS_IS_HESITATION, cueMap,
-  splitOn, peakDb, ffprobeDur, spliceAndGate, filterByOrders,
+  splitOn, peakDb, ffprobeDur, spliceAndGate, filterByOrders, sameWords,
 }
 
 // Only run the fleet job when invoked as a command, never on require().
@@ -223,7 +229,7 @@ if (!COURSE) {
   const targetLang = vc.target1?.language || COURSE.split('_')[0]
 
   const { data: sents, error } = await supabase.from('listening_pod_sentences')
-    .select('id, global_order, speaker, target_text, known_text, target_audio_id, sentence_audio_ids')
+    .select('id, global_order, speaker, target_text, known_text, target_audio_id, sentence_audio_ids, known_audio_id, sentence_known_audio_ids')
     .eq('pod_id', POD_ID).order('global_order')
   if (error) { console.error(error.message); process.exit(1) }
 
@@ -348,18 +354,59 @@ if (!COURSE) {
       // clip and is exactly as it was — the safe direction.
       // On a hesitation-ellipsis course the KNOWN side is read with the same
       // demoted "…" so the two sides are counted by one rule, not two.
-      const kParts = splitOn(row.known_text,
-        cue ? /(?<=[.!?])\s+/ : KNOWN_SPLIT).length
-      if (kParts !== n) {
+      const kSents = splitOn(row.known_text,
+        cue ? SENTENCE_SPLIT_NO_ELLIPSIS : KNOWN_SPLIT)
+      if (kSents.length !== n) {
         stats.known_count_mismatch++
         refusals.push({
           id: row.id, order: row.global_order, n, reason: 'known_count_mismatch',
           text: row.target_text, known_text: row.known_text,
-          sentences: tSents, known_parts: kParts,
+          sentences: tSents, known_parts: kSents.length,
           mid_ellipsis: /… /.test(row.target_text || ''),
         })
         stats.refused++
         return
+      }
+
+      // GATE 6 — the spoken translation must split with it. Its pieces are cut
+      // from the row's own whole-turn translation clip, in that clip's own voice
+      // and language. Runs before anything is published, on either side.
+      const refuseKnown = (reason, measure) => {
+        refusals.push({
+          id: row.id, order: row.global_order, n, reason, text: row.target_text,
+          known_text: row.known_text, known_audio_id: row.known_audio_id, measure,
+        })
+        stats.refused++
+      }
+      const curKnown = (row.sentence_known_audio_ids || []).filter(Boolean)
+      let knownIds = curKnown.length === n ? curKnown : null
+      if (!knownIds) {
+        if (!row.known_audio_id) return refuseKnown('known_no_whole_turn_clip')
+        const { data: kc, error: kerr } = await supabase.from('course_audio')
+          .select('id, text, voice_id, language, origin').eq('id', row.known_audio_id).single()
+        if (kerr || !kc) return refuseKnown('known_no_whole_turn_clip')
+        if (!sameWords(kc.text, row.known_text)) return refuseKnown('known_clip_other_words')
+        const have = []
+        for (const t of kSents) have.push(await p8.findExistingAudio(COURSE, t, kc.language, kc.voice_id))
+        let cut = null
+        if (have.some((id) => !id)) {
+          const ksrc = path.join(scratch, `${row.id.replace(/[^A-Za-z0-9_-]/g, '_')}_known.mp3`)
+          files.push(ksrc)
+          await execFileP('curl', ['-sL', '--fail', '--max-time', '60', '-o', ksrc,
+            `https://saysomethingin.app/api/audio/${row.known_audio_id}`])
+          cut = await spliceAndGate(ksrc, n, ksrc.replace(/\.mp3$/, ''), null)
+          files.push(...(cut.files || []))
+          if (!cut.ok) return refuseKnown(`known_${cut.reason}`, cut.measure)
+        }
+        knownIds = []
+        for (let i = 0; i < n; i++) {
+          if (have[i]) { knownIds.push(have[i]); stats.reused_clips++; continue }
+          stats.spliced_clips++
+          if (!APPLY) { knownIds.push(`<would-splice:k${i}>`); continue }
+          knownIds.push(await publishPiece(cut.files[i], {
+            text: kSents[i], language: kc.language, role: 'known', voiceId: kc.voice_id, origin: kc.origin || 'tts',
+          }))
+        }
       }
 
       const ids = []
@@ -374,11 +421,12 @@ if (!COURSE) {
 
       if (APPLY) {
         const { error: werr } = await supabase.from('listening_pod_sentences')
-          .update({ sentence_audio_ids: ids }).eq('id', row.id)
+          .update({ sentence_audio_ids: ids, sentence_known_audio_ids: knownIds }).eq('id', row.id)
         if (werr) throw new Error(`[link] ${werr.message}`)
       }
       applied.push({
         id: row.id, order: row.global_order, n, sentences: tSents, ids,
+        known_sentences: kSents, known_ids: knownIds,
         margin: result ? result.measure.margin : null,
         piece_durs: result ? result.measure.piece_durs : null,
         // The loudest thing at any internal seam. Kept on the SUCCESS path too,

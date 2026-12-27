@@ -56,7 +56,13 @@ const MIN_PIECE = 0.35    // seconds
  * onto the clip. Verified against the app's real code, not assumed.
  */
 const SENTENCE_SPLIT = /(?<=[。！？])\s*(?=\S)|(?<=[.!?…؟])\s+(?=\S)/
-const KNOWN_SPLIT = /(?<=[.!?…])\s+/
+/** The translation, in any script (cs #963, 2026-12-27). It was Latin-only while every pod was *_for_eng; on
+ *  eng_for_hin/ben/pan/urd/zho/jpn it saw a whole turn as one sentence and refused every split. The app pairs the
+ *  translation the same way (podSentenceSplit.ts, KNOWN_SENTENCE_BOUNDARY): change the two together.
+ *  '।' and '۔' are here and NOT in SENTENCE_SPLIT: the generator puts no pause cue after them, and its stored-text
+ *  lookup depends on that, so adding them on the target side could make it pay to render clips it already has. The
+ *  same missing cue means a cut translation in those scripts leans on the margin gate alone: listen before applying. */
+const KNOWN_SPLIT = /(?<=[。！？])\s*(?=\S)|(?<=[.!?…؟।۔])\s+(?=\S)/
 const splitOn = (t, re) => String(t || '').split(re).map((s) => s.trim()).filter(Boolean)
 
 /**
