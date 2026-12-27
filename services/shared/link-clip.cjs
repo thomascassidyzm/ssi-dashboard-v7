@@ -234,7 +234,8 @@ async function arrayLink(db, link, row, arrayCol, clip, base, { dryRun, table })
     const lineWords = wordsOnly(link.role === 'knownsegment' ? row.known_text : row.target_text)
     coversLine = lineWords !== '' && next.every((id) => textOf.has(id)) && next.map((id) => wordsOnly(textOf.get(id))).join('') === lineWords
   }
-  if (!saysOwnSentence && !coversLine && (!was || !sameRecordedWords(was.text || '', clip.text || ''))) {
+  // "[pause]" in an old xAI clip's text is a delivery cue, not a word (cs #673: 22 dialogue re-records were refused).
+  if (!saysOwnSentence && !coversLine && (!was || !sameRecordedWords(String(was.text || '').replace(/\s*\[pause\]/g, ''), clip.text || ''))) {
     return { ...out, ok: false, code: 'TEXT_MISMATCH', error: `clip says "${clip.text}", the clip it replaces says "${was ? was.text : '(missing)'}"` }
   }
   if (dryRun) return { ...out, ok: true, changed: true, dryRun: true }
