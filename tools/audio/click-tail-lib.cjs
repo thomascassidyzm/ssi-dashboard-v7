@@ -20,12 +20,12 @@ const median = (a) => [...a].sort((p, q) => p - q)[a.length >> 1]
 const argmin = (a, from, to) => { let b = from; for (let i = from + 1; i < to; i++) if (a[i] < a[b]) b = i; return b }
 
 /** The last burst that rises out of a dip, measured; null when there is none in the last 160 ms. */
-function lastBurst(x) {
+function lastBurst(x, floor = -30) {
   const { rms: r, peak: p, N, offset } = frames(x)
   let best = null
   for (let k = N - 2; k > Math.max(8, N - 32); k--) {
     const seg = r.slice(k + 1), pk = Math.max(...seg), depth = pk - r[k]
-    if (depth < 12 || pk <= -30) continue
+    if (depth < 12 || pk <= floor) continue
     const on = k + 1 + seg.findIndex((v) => v > pk - 10)
     let last = on
     for (let j = on; j < N; j++) if (r[j] >= pk - 20) last = j
@@ -57,10 +57,18 @@ const releases = (text, lang) => {
   return /(te|de|pe|be|que|gue|ke)$|[ckq]$|^(sept|huit|net|sud|est|ouest)$/.test(w)
 }
 
-/** 'click' (repair) · 'held' (looks like one, but the word ends in a sound that bursts, so a person decides) · 'clean'. */
+/**
+ * A quieter, longer burst out of near silence at the very end (German "der hier sitzt", which Tom heard as a click and
+ * the rule above missed: its level is under -30 dB and it lasts ~70 ms). Fitted on that ONE clip, so it is reported
+ * as 'quiet' and never repaired until a listener has judged a sample of them.
+ */
+const quietBurst = (b) => !!b && b.durMs <= 90 && b.fromEndMs <= 160 && b.peakDb > -20 && b.jump >= 20 && b.depth >= 20 && b.dip <= -50 && b.attackMs <= 8
+
+/** 'quiet' (German only, see quietBurst) · 'click' (repair) · 'held' (looks like one, but the word ends in a sound that bursts, so a person decides) · 'clean'. */
 function classify(x, text, lang) {
   const b = lastBurst(x)
   const hit = !!b && b.durMs <= 50 && b.fromEndMs <= 100 && b.peakDb > -20 && b.jump >= 10 && b.depth >= 13 && b.dip <= -27 && b.lead >= 8 && b.attackMs <= 8
+  if (!hit && /^deu/.test(lang || '')) { const q = lastBurst(x, -36); if (quietBurst(q)) return { verdict: 'quiet', burst: q } }
   return { verdict: !hit ? 'clean' : releases(text, lang) ? 'held' : 'click', burst: b }
 }
 
