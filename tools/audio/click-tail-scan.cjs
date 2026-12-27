@@ -19,7 +19,10 @@ const decode = (bytes) => new Promise((ok, bad) => {
 function measure (x, text) {
   const { verdict, burst } = L.classify(x, text)
   const r = L.frames(x).rms
-  return { verdict, endDb: Math.round(Math.max(...r.slice(-2))), peakDb: burst ? Math.round(burst.peakDb) : null }
+  // cliffDb: how loud the last audible 15 ms are. Speech that decays ends quietly; a cut-off stops while still loud.
+  let k = r.length - 1
+  while (k > 2 && r[k] < -60) k--
+  return { verdict, cliffDb: Math.round(Math.max(r[k], r[k - 1], r[k - 2])), endDb: Math.round(Math.max(...r.slice(-2))), peakDb: burst ? Math.round(burst.peakDb) : null }
 }
 
 async function main (argv) {

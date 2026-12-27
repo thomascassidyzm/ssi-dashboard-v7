@@ -7,7 +7,7 @@ const db = require('../../services/shared/agent-db.cjs')
 
 const CLIP = 'a.id AS audio_id, a.voice_id, a.origin, a.s3_key, a.duration_ms, a.audio_revision, a.text AS clip_text'
 const slot = (kind, table, label, role, where = '') => `
-  SELECT '${kind}' AS kind, '${role}' AS role, ${label} AS slot, s.target_text, ${CLIP}
+  SELECT '${kind}' AS kind, '${role}' AS role, ${label.includes(' AS slot') ? label + ' AS lego' : label + ' AS slot'}, s.target_text, ${CLIP}
     FROM ${table} s JOIN course_audio a ON a.id = s.${role}_audio_id
    WHERE s.course_code = $1 ${where}`
 
@@ -15,7 +15,7 @@ function queries () {
   const out = []
   for (const role of ['target1', 'target2']) {
     out.push(slot('lego', 'course_legos', 's.lego_id', role))
-    out.push(slot('phrase', 'course_practice_phrases', 's.id::text', role, "AND s.phrase_role IS DISTINCT FROM 'component'"))
+    out.push(slot('phrase', 'course_practice_phrases', "s.id::text AS slot, 'S' || lpad(s.seed_number::text, 4, '0') || 'L' || lpad(s.lego_index::text, 2, '0')", role, "AND s.phrase_role IS DISTINCT FROM 'component'"))
     out.push(slot('seed', 'course_seeds', "'S' || lpad(s.seed_number::text, 4, '0')", role))
   }
   const pod = (kind, join) => `
