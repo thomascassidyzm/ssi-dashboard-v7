@@ -93,11 +93,21 @@ async function repairClickTails ({ courseCode, audioIds, dryRun = true }, deps) 
       half.add(src.id)
     }
   }
+  // A slot still on a clip whose words carry the marker: a call stopped between relabelling it and storing the repaired row.
+  // Repairing it again would store the marker inside the new clip's words, so it is refused.
+  const marked = []
   for (let i = 0; i < ids.length; i += 8) {
     const fetched = await Promise.all(ids.slice(i, i + 8).map(async (id) => {
       if (half.has(id)) return null
       const src = rows.find((r) => r.id === id)
       if (!src || src.origin === 'human' || !/^target[12]$/.test(src.role) || !slots.get(id).length) { verdicts[id] = 'not-eligible'; return null }
+      if (src.text.includes('<break time="1ms"')) {
+        const k = slots.get(id)[0]
+        verdicts[id] = 'marked'
+        marked.push({ ok: false, audioId: id, slot: k.phraseId || k.legoId || k.seedNumber, role: k.role, code: 'MARKED_TEXT',
+          error: 'its words still carry the repair marker: an earlier repair stopped part-way. If a row with spliced_from.source_id = this id exists, a real (not dry) run finishes it; if none does, restore this row\'s words and verification first' })
+        return null
+      }
       try { return { src, bytes: await deps.fetchServed(src) } } catch (e) { verdicts[id] = `not-fetched: ${e.message}`; return null }
     }))
     for (const f of fetched) {
@@ -118,7 +128,7 @@ async function repairClickTails ({ courseCode, audioIds, dryRun = true }, deps) 
     }
   }
   const moved = links.length ? await move(db, courseCode, links, deps.recordEdit, new Set(rows.map((r) => r.voice_id))) : { linked: 0, refused: [] }
-  return { dryRun, verdicts, swaps, ...moved }
+  return { dryRun, verdicts, swaps, linked: moved.linked, refused: [...marked, ...moved.refused] }
 }
 
 /** Put the originals back: their words, their slots. The repaired rows stay, relabelled. */
