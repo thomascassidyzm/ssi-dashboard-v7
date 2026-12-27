@@ -348,4 +348,4 @@ function liveDeps({ sb, s3, bucket, logger = console, rollbackPath }) {
   }
 }
 
-module.exports = { liveDeps, cutSpan, durationOf, tailAuditBytes, ingestCut, refuseDescriptor, rollbackLine, undoBody, bareText, CutRefusal }
+module.exports = { liveDeps, cutSpan, durationOf, tailAuditBytes, lameMp3, ingestCut, refuseDescriptor, rollbackLine, undoBody, bareText, CutRefusal }
