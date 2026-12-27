@@ -10,6 +10,8 @@
 const crypto = require('crypto')
 const L = require('../../tools/audio/click-tail-lib.cjs')
 const { linkClips } = require('./link-clip.cjs')
+const { clipLanguageKey, clipTextKey, COURSE_LANGUAGE_FIELDS } = require('./clip-index.cjs')
+const { tryCanonicalVoiceId } = require('./clip-identity.cjs')
 
 const MARKER = ' <break time="1ms"/>'
 const MAX = 100
@@ -21,10 +23,11 @@ const SLOT_TABLES = [
 const must = ({ data, error }) => { if (error) throw new Error(error.message); return data }
 
 /** Classify and repair one clip's bytes. { verdict, bytes? }: bytes only when the repaired file itself reads clean. */
-function mend (source, text, encode, lang, includeHeld) {
+function mend (source, text, encode, lang, includeHeld, heard) {
   const x = L.decode(source), c = L.classify(x, text, lang)
   // includeHeld: clips a listener has approved although the word ends in a sound that bursts (Tom, 27 Dec, German).
-  if (c.verdict !== 'click' && !(includeHeld && c.verdict === 'held')) return { verdict: c.verdict }
+  // heard: a listener heard a click the rule misses, so the last burst is faded anyway.
+  if (c.verdict !== 'click' && !(includeHeld && c.verdict === 'held') && !(heard && c.burst)) return { verdict: c.verdict }
   const bytes = encode(L.wav(L.repair(x, c.burst.cutSample)))
   const after = L.classify(L.decode(bytes), text, lang).verdict
   return after === 'clean' ? { verdict: 'click', bytes, cutMs: Math.round(c.burst.cutSample / 48), peakDb: Math.round(c.burst.peakDb) } : { verdict: 'still-clicks' }
@@ -63,6 +66,23 @@ const sameVoice = (voices) => {
 
 /** Clips a listener judged clean although the rule flags them. Never repaired, whatever list names them. */
 const EXCLUDED = new Set(['d68ecd85-59ed-478d-81b1-b5e2a788de66']) // Tom, 27 Dec, German page 1b232327 clip 15
+
+/** Clips a listener heard click although the rule passes them. */
+const HEARD = new Set(['0b9b1c66-3d54-4ec8-8b8b-3cd87d59a00f']) // Tom, 27 Dec, repeat page b4e4e855 clip 16 (attack alone failed)
+
+/** What is stored for each clip asked for: its row, the clip its library index entry names, and its slots. */
+async function detailsOf (db, courseCode, ids) {
+  const rows = must(await db.from('course_audio').select('id, text, language, voice_id, veracity_pass, audio_revision, duration_ms, s3_key').in('id', ids).eq('course_code', courseCode))
+  const course = must(await db.from('courses').select(COURSE_LANGUAGE_FIELDS).eq('course_code', courseCode))[0]
+  const slots = await slotsOf(db, courseCode, ids)
+  const out = []
+  for (const { language, ...row } of rows) {
+    const named = must(await db.from('clip_index').select('audio_id').eq('language', clipLanguageKey(language, course))
+      .eq('text_key', clipTextKey(row.text)).eq('voice_id', tryCanonicalVoiceId(row.voice_id)))
+    out.push({ ...row, indexNames: named[0]?.audio_id ?? null, slots: slots.get(row.id) })
+  }
+  return out
+}
 
 async function move (db, courseCode, links, recordEdit, voices) {
   let linked = 0
@@ -133,7 +153,7 @@ async function repairClickTails ({ courseCode, audioIds, dryRun = true, includeH
     for (const f of fetched) {
       if (!f) continue
       const { src } = f
-      const m = mend(f.bytes, src.text, deps.encode, src.language, includeHeld)
+      const m = mend(f.bytes, src.text, deps.encode, src.language, includeHeld, HEARD.has(src.id))
       verdicts[src.id] = m.verdict
       if (!m.bytes || dryRun) continue
       const newId = crypto.randomUUID(), key = `mastered/${newId.toUpperCase()}.mp3`
@@ -152,23 +172,28 @@ async function repairClickTails ({ courseCode, audioIds, dryRun = true, includeH
     // A link call that dies may have moved some slots: count every one as refused, so each clip is put back below.
     try { moved = await move(db, courseCode, links, deps.recordEdit, new Set(rows.map((r) => r.voice_id))) } catch (e) { moved.refused = links.map((l) => ({ ...l, code: `LINK_FAILED ${e.message}` })) }
   }
-  // A clip any of whose slots refused is put back whole, in this call, and is not reported as a swap.
+  // A clip any of whose slots refused is put back whole, in this call, by the undo path, and is not reported as a swap.
   let linked = moved.linked
   const kept = [], refused = [...marked]
   for (const s of swaps) {
     const no = moved.refused.filter((r) => r.audioId === s.newId)
     if (!no.length) { kept.push(s); continue }
-    await putBack(db, s)
-    const mine = links.filter((l) => l.audioId === s.newId)
-    const now = await slotsOf(db, courseCode, [s.newId])
-    const back = now.get(s.newId).map((k) => ({ ...k, audioId: s.oldId, replace: true, expectCurrent: s.newId }))
-    const undone = back.length ? await move(db, courseCode, back, deps.recordEdit, new Set(rows.map((r) => r.voice_id))) : { linked: 0, refused: [] }
-    linked -= Math.min(mine.length - no.length, undone.linked)
     refused.push(...no.map((r) => ({ ...r, oldId: s.oldId })))
-    // A slot that will not come back off the new clip stays in the swap list, so the ledger can still undo it.
-    if (undone.refused.length) { kept.push(s); refused.push(...undone.refused.map((r) => ({ ...r, oldId: s.oldId, code: `PUT_BACK_REFUSED ${r.code}` }))) } else verdicts[s.oldId] = 'refused'
+    let failed = null
+    try {
+      const undone = await undoClickTails({ courseCode, swaps: [s] }, deps)
+      linked = Math.max(0, linked - undone.linked)
+      if (undone.refused.length) failed = undone.refused.map((r) => `${r.slot} ${r.role} ${r.code}`).join(', ')
+    } catch (e) { failed = e.message }
+    if (!failed) { verdicts[s.oldId] = 'put-back'; continue }
+    // The swap line stays, so --undo can still reach it.
+    kept.push(s)
+    verdicts[s.oldId] = 'put-back-failed'
+    refused.push({ ok: false, audioId: s.newId, oldId: s.oldId, slot: no[0].slot, role: no[0].role, code: 'PUT_BACK_FAILED', error: `old ${s.oldId}, new ${s.newId}: ${failed}` })
   }
-  return { dryRun, verdicts, swaps: kept, linked, refused }
+  let stored_
+  try { stored_ = { details: await detailsOf(db, courseCode, ids) } } catch (e) { stored_ = { detailsError: e.message } }
+  return { dryRun, verdicts, swaps: kept, linked, refused, ...stored_ }
 }
 
 /** Put the originals back: their words, their slots. The repaired rows stay, relabelled. */

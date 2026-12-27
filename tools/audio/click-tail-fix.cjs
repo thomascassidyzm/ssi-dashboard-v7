@@ -35,7 +35,7 @@ async function main (argv) {
       headers: { 'Content-Type': 'application/json', 'x-agent-id': 'click-tail-fix-673' }, signal: AbortSignal.timeout(600000) })
     const out = await res.json().catch(() => ({}))
     if (!res.ok) throw new Error(`HTTP ${res.status} ${out.error || ''}`)
-    for (const r of out.refused || []) { console.log('REFUSED', r.slot, r.role, r.code, r.error); log({ kind: 'refused', slot: r.slot, role: r.role, code: r.code, audioId: r.audioId, oldId: r.oldId }); process.exitCode = 1 }
+    for (const r of out.refused || []) { console.log('REFUSED', r.oldId || r.audioId, r.slot, r.role, r.code, r.error); log({ kind: 'refused', slot: r.slot, role: r.role, code: r.code, audioId: r.audioId, oldId: r.oldId }); process.exitCode = 1 }
     return out
   }
   if (has('--undo')) {
@@ -57,6 +57,7 @@ async function main (argv) {
   for (const some of chunk(todo, BATCH)) {
     const out = await call({ audioIds: some.map((s) => s.audio_id), dryRun, includeHeld: has('--include-held') })
     for (const s of out.swaps) log({ kind: 'swap', ...s })
+    if (todo.length <= 5) console.log(out.detailsError ? `details not read: ${out.detailsError}` : JSON.stringify(out.details, null, 1))
     for (const [id, v] of Object.entries(out.verdicts)) {
       tally[v] = (tally[v] || 0) + 1
       if (v === 'clean' || v === 'held' || v === 'still-clicks') log({ kind: 'verdict', oldId: id, verdict: v })
