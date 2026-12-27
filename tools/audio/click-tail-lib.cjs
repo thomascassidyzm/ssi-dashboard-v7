@@ -50,16 +50,18 @@ function lastBurst(x) {
 }
 
 /** Endings French releases as a short burst of their own (avec, vite, que): a burst there may be the word's last sound. */
-const releases = (text) => {
+const releases = (text, lang) => {
   const w = String(text || '').toLowerCase().replace(/[^\p{L}' -]/gu, ' ').trim().split(/[\s'-]+/).pop() || ''
+  // Not French: a final stop (German "nicht", English "look") releases as its own burst. "-ng" does not.
+  if (lang && !/^(fr|cym|bre)/.test(lang)) return /(?<!n)g$|[tkpdbcqxz]$/.test(w)
   return /(te|de|pe|be|que|gue|ke)$|[ckq]$|^(sept|huit|net|sud|est|ouest)$/.test(w)
 }
 
 /** 'click' (repair) · 'held' (looks like one, but the word ends in a sound that bursts, so a person decides) · 'clean'. */
-function classify(x, text) {
+function classify(x, text, lang) {
   const b = lastBurst(x)
   const hit = !!b && b.durMs <= 50 && b.fromEndMs <= 100 && b.peakDb > -20 && b.jump >= 10 && b.depth >= 13 && b.dip <= -27 && b.lead >= 8 && b.attackMs <= 8
-  return { verdict: !hit ? 'clean' : releases(text) ? 'held' : 'click', burst: b }
+  return { verdict: !hit ? 'clean' : releases(text, lang) ? 'held' : 'click', burst: b }
 }
 
 /** Fade out over 8 ms ending at cutSample, silence after it. Same length; every sample before the fade is untouched. */
