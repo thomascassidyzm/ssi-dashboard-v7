@@ -17,8 +17,8 @@ const decode = (bytes) => new Promise((ok, bad) => {
   p.stdin.end(bytes)
 })
 
-function measure (x, text) {
-  const { verdict, burst } = L.classify(x, text)
+function measure (x, text, lang) {
+  const { verdict, burst } = L.classify(x, text, lang)
   const r = L.frames(x).rms
   // cliffDb: how loud the last audible 15 ms are. Speech that decays ends quietly; a cut-off stops while still loud.
   let k = r.length - 1
@@ -45,6 +45,7 @@ async function main (argv) {
   if (!argv.includes('--in') || !argv.includes('--out')) throw new Error('use --in list.jsonl --out scan.jsonl')
   const done = new Set(readJsonl(opt('--out')).filter((l) => !l.error).map((l) => l.audio_id))
   const todo = [...new Map(readJsonl(opt('--in')).map((r) => [r.audio_id, r])).values()].filter((r) => !done.has(r.audio_id))
+  const lang = argv.includes('--lang') ? opt('--lang') : undefined // target language; without it the French endings are held
   const fetchBytes = argv.includes('--from-store') ? fromStore() : fromProxy()
   console.log(`${todo.length} clips to scan`)
   let next = 0, n = 0
@@ -54,7 +55,7 @@ async function main (argv) {
       let line
       try {
         const x = await decode(await fetchBytes(r))
-        line = { audio_id: r.audio_id, ...measure(x, r.clip_text) }
+        line = { audio_id: r.audio_id, ...measure(x, r.clip_text, lang) }
       } catch (e) { line = { audio_id: r.audio_id, error: e.message.slice(0, 200) } }
       fs.appendFileSync(opt('--out'), JSON.stringify(line) + '\n')
       if (++n % 1000 === 0) console.log(n)

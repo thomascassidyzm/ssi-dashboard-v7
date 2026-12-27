@@ -21,11 +21,11 @@ const SLOT_TABLES = [
 const must = ({ data, error }) => { if (error) throw new Error(error.message); return data }
 
 /** Classify and repair one clip's bytes. { verdict, bytes? }: bytes only when the repaired file itself reads clean. */
-function mend (source, text, encode) {
-  const x = L.decode(source), c = L.classify(x, text)
+function mend (source, text, encode, lang) {
+  const x = L.decode(source), c = L.classify(x, text, lang)
   if (c.verdict !== 'click') return { verdict: c.verdict }
   const bytes = encode(L.wav(L.repair(x, c.burst.cutSample)))
-  const after = L.classify(L.decode(bytes), text).verdict
+  const after = L.classify(L.decode(bytes), text, lang).verdict
   return after === 'clean' ? { verdict: 'click', bytes, cutMs: Math.round(c.burst.cutSample / 48), peakDb: Math.round(c.burst.peakDb) } : { verdict: 'still-clicks' }
 }
 
@@ -87,7 +87,7 @@ async function repairClickTails ({ courseCode, audioIds, dryRun = true }, deps) 
     const prior = must(await db.from('course_audio').select('id, text, spliced_from').eq('course_code', courseCode).in('spliced_from->>source_id', ids))
     for (const row of prior) {
       const src = rows.find((r) => r.id === row.spliced_from.source_id)
-      if (!src || row.spliced_from.job !== '#673' || row.text.endsWith(MARKER)) continue
+      if (!src || row.spliced_from.job !== '#673' || row.text.includes('<break time="1ms"')) continue
       await reindex(db, src.id, row.id)
       stored(src, row, { resumed: true })
       half.add(src.id)
@@ -103,7 +103,7 @@ async function repairClickTails ({ courseCode, audioIds, dryRun = true }, deps) 
     for (const f of fetched) {
       if (!f) continue
       const { src } = f
-      const m = mend(f.bytes, src.text, deps.encode)
+      const m = mend(f.bytes, src.text, deps.encode, src.language)
       verdicts[src.id] = m.verdict
       if (!m.bytes || dryRun) continue
       const newId = crypto.randomUUID(), key = `mastered/${newId.toUpperCase()}.mp3`
@@ -129,7 +129,8 @@ async function undoClickTails ({ courseCode, swaps }, deps) {
   const originals = must(await db.from('course_audio').select('voice_id').in('id', swaps.map((s) => s.oldId)).eq('course_code', courseCode))
   const links = []
   for (const s of swaps) {
-    await relabel(db, s.newId, s.text + MARKER, false)
+    // Its own label: the plain MARKER must stay free, or this clip could never be repaired again.
+    await relabel(db, s.newId, `${s.text} <break time="1ms" undone="${s.newId}"/>`, false)
     await relabel(db, s.oldId, s.text, s.veracity)
     await reindex(db, s.newId, s.oldId)
     for (const k of slots.get(s.newId)) links.push({ ...k, audioId: s.oldId, replace: true, expectCurrent: s.newId })
