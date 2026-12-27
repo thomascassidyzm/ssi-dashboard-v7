@@ -20,6 +20,7 @@
  */
 const fs = require('fs')
 const path = require('path')
+const { normalizeForAudio, audioKeyCandidates } = require('../../services/shared/text-normalize.cjs')
 const LANES_FILE = process.env.LANES_FILE || path.join(__dirname, '../../ops/arabic-el-fill-479/lanes.json')
 const POPTY = (process.env.POPTY_URL || 'http://localhost:3470').replace(/\/$/, '')
 const AGENT = 'kai-479'
@@ -178,7 +179,13 @@ function slotsOf(lane) {
     return who ? who === lane.speaker : s[3] ? voiceOf.get(s[3]) === lane.onlyVoice : lane.speaker === 'woman'
   })
 }
-const textsOf = (lane) => [...new Set(slotsOf(lane).map((s) => s[2]))]
+/** A lane with "leaveOutEmpty" records no words an empty slot holds: the render route fills an empty slot live by itself, before the voice is approved. */
+function textsOf(lane) {
+  const slots = slotsOf(lane)
+  if (!lane.leaveOutEmpty) return [...new Set(slots.map((s) => s[2]))]
+  const norm = (t) => audioKeyCandidates(normalizeForAudio(t)), empty = new Set(slots.filter((s) => !s[3]).flatMap((s) => norm(s[2])))
+  return [...new Set(slots.map((s) => s[2]))].filter((t) => !norm(t).some((k) => empty.has(k)))
+}
 /** The English lines a text is paired with, so the route's gender prep can place the speaker. */
 function knownOf(lane, text) {
   if (!/^target/.test(lane.role)) return undefined
