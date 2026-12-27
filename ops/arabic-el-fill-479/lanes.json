@@ -6,14 +6,14 @@
   "rateMax": 0.3,
   "db": {
     "why": "#528·BC 26 Dec: hours UTC, none on 28 Dec or 1 Jan; ask again for 4 Jan or later. Parent 27 Dec 13:10Z: also nothing 14:10-15:05Z on 27 Dec. Each window closes a minute early so the last call is done in time",
-    "hours": [["2026-12-27T06:00Z","2026-12-27T14:09Z"],["2026-12-27T15:05Z","2026-12-27T22:44Z"],["2026-12-29T06:00Z","2026-12-29T22:44Z"],["2026-12-30T06:00Z","2026-12-30T22:44Z"],["2026-12-31T06:00Z","2026-12-31T22:44Z"]],
+    "hours": [],
     "rowsPerHour": 1000, "startMB": 1200, "pauseMB": 1000, "stopMB": 500,
     "memoryDir": "/home/tomcassidy/.local/state/ssi-db-memory"
   },
   "lanes": [
-    {"name":"eg-t2","course":"ara_eg_for_eng","role":"target2","voiceId":"elevenlabs_EGYKu1CV0vikeTYK5zoc","purpose":"Kai GO 2026-12-26 12:27Z (cs #479): ara_eg target2 re-voiced on ElevenLabs EGYKu1CV0vikeTYK5zoc, v4 Turbo","priority":1},
-    {"name":"lb-t1","course":"ara_lb_for_eng","role":"target1","voiceId":"elevenlabs_NQyF5U0t336unYhQXcuv","purpose":"Kai GO 2026-12-26 12:41Z (cs #479): ara_lb target1 re-voiced on ElevenLabs Mimi, v4 Turbo (Kai 12:47Z: Mimi instead of Jasmine)","priority":3},
-    {"name":"lb-t2","course":"ara_lb_for_eng","role":"target2","voiceId":"elevenlabs_oJQlz7pz2yWd7MRmDUXm","purpose":"Kai GO 2026-12-26 12:41Z (cs #479): ara_lb target2 re-voiced on ElevenLabs Fadi, v4 Turbo","priority":2},
+    {"name":"eg-t2","hold":"paused 27 Dec by the parent: database memory 861 MB at 13:17Z; write nothing until its word","course":"ara_eg_for_eng","role":"target2","voiceId":"elevenlabs_EGYKu1CV0vikeTYK5zoc","purpose":"Kai GO 2026-12-26 12:27Z (cs #479): ara_eg target2 re-voiced on ElevenLabs EGYKu1CV0vikeTYK5zoc, v4 Turbo","priority":1},
+    {"name":"lb-t1","hold":"paused 27 Dec by the parent: database memory 861 MB at 13:17Z; write nothing until its word","course":"ara_lb_for_eng","role":"target1","voiceId":"elevenlabs_NQyF5U0t336unYhQXcuv","purpose":"Kai GO 2026-12-26 12:41Z (cs #479): ara_lb target1 re-voiced on ElevenLabs Mimi, v4 Turbo (Kai 12:47Z: Mimi instead of Jasmine)","priority":3},
+    {"name":"lb-t2","hold":"paused 27 Dec by the parent: database memory 861 MB at 13:17Z; write nothing until its word","course":"ara_lb_for_eng","role":"target2","voiceId":"elevenlabs_oJQlz7pz2yWd7MRmDUXm","purpose":"Kai GO 2026-12-26 12:41Z (cs #479): ara_lb target2 re-voiced on ElevenLabs Fadi, v4 Turbo","priority":2},
     {"name":"ur-known-f","hold":"Kai decides Urdu fix plan d/3479fffc first (parent, 26 Dec)","course":"eng_for_urd","role":"known","priority":4,"voiceId":"elevenlabs_hA0RyxVmITMttngSpcOF","speaker":"woman","onlyVoice":"azure_ur-PK-UzmaNeural","purpose":"Kai GO 2026-12-26 12:41Z (cs #479): eng_for_urd Urdu female re-voiced Uzma to ElevenLabs Saira, v4 Turbo"},
     {"name":"ur-known-m","hold":"Kai decides Urdu fix plan d/3479fffc first (parent, 26 Dec)","course":"eng_for_urd","role":"known","priority":4,"voiceId":"elevenlabs_L1f58R08RFtEqY28c3BT","slotsFrom":"ur-known-f","speaker":"man","onlyVoice":"azure_ur-PK-AsadNeural","purpose":"Kai GO 2026-12-26 12:41Z (cs #479): eng_for_urd Urdu male re-voiced Asad to ElevenLabs Naqsh, v4 Turbo"},
     {"name":"ur-intro","hold":"Kai decides Urdu fix plan d/3479fffc first (parent, 26 Dec)","course":"eng_for_urd","role":"presentation","priority":4,"voiceId":"elevenlabs_hA0RyxVmITMttngSpcOF","purpose":"Kai GO 2026-12-26 12:41Z (cs #479): eng_for_urd Urdu introductions re-voiced Uzma to ElevenLabs Saira, v4 Turbo"}
