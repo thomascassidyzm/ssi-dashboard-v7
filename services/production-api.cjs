@@ -4210,7 +4210,10 @@ app.post('/api/production/:courseCode/click-tail-repair', async (req, res) => {
       recordEdit: req.contentEdit ? (e) => req.contentEdit.record(e) : null,
     }
     const body = req.body || {}
-    const out = body.undo
+    // { restore:[link-clip links] } puts slots back on the clips a re-record took them off.
+    const out = body.restore
+      ? await door.restoreLinks({ courseCode, links: body.restore }, deps)
+      : body.undo
       ? await door.undoClickTails({ courseCode, swaps: body.undo }, deps)
       : await door.repairClickTails({ courseCode, audioIds: body.audioIds || [], dryRun: body.dryRun !== false }, deps)
     if (!out.linked && req.contentEdit) req.contentEdit.wroteNothing()

@@ -137,4 +137,12 @@ async function undoClickTails ({ courseCode, swaps }, deps) {
   return links.length ? move(db, courseCode, links, deps.recordEdit, new Set(originals.map((r) => r.voice_id))) : { linked: 0, refused: [] }
 }
 
-module.exports = { repairClickTails, undoClickTails, mend, MARKER, MAX }
+/** Put slots back on the clips a re-record took them off (tools/audio/click-tail-rerecord.cjs --undo): the old voice is allowed. */
+async function restoreLinks ({ courseCode, links }, deps) {
+  const { db } = deps
+  if (!links.length || links.length > MAX) throw new Error(`send 1 to ${MAX} links`)
+  const originals = must(await db.from('course_audio').select('voice_id').in('id', links.map((l) => l.audioId)).eq('course_code', courseCode))
+  return move(db, courseCode, links, deps.recordEdit, new Set(originals.map((r) => r.voice_id)))
+}
+
+module.exports = { repairClickTails, undoClickTails, restoreLinks, mend, MARKER, MAX }
