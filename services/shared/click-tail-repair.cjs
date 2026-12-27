@@ -10,6 +10,7 @@
 const crypto = require('crypto')
 const L = require('../../tools/audio/click-tail-lib.cjs')
 const { linkClips } = require('./link-clip.cjs')
+const { canonicalVoiceId } = require('./clip-identity.cjs')
 
 const MARKER = ' <break time="1ms"/>'
 const MAX = 100
@@ -52,7 +53,12 @@ const reindex = async (db, fromId, toId) => must(await db.from('clip_index').upd
  * The slot keeps the voice it already plays: these links swap a clip for a faded copy of itself (or put it back), and a course
  * whose cast has since moved to another voice would otherwise refuse every one. `voices` holds the replaced clips' voices.
  */
-const sameVoice = (voices) => async (_db, _course, _role, clip) => (voices.has(clip.voice_id) ? { ok: true } : { ok: false, message: 'not the voice of the clip it replaces' })
+// Compared as canonical ids: old rows say 'leo' and the database stores a new copy of them as 'xai_leo' (the one-clip proof, 27 Dec).
+const canon = (v) => { try { return canonicalVoiceId(v) } catch { return v } }
+const sameVoice = (voices) => {
+  const held = new Set([...voices].map(canon))
+  return async (_db, _course, _role, clip) => (held.has(canon(clip.voice_id)) ? { ok: true } : { ok: false, message: 'not the voice of the clip it replaces' })
+}
 
 async function move (db, courseCode, links, recordEdit, voices) {
   let linked = 0
