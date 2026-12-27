@@ -4215,7 +4215,7 @@ app.post('/api/production/:courseCode/click-tail-repair', async (req, res) => {
       ? await door.restoreLinks({ courseCode, links: body.restore }, deps)
       : body.undo
       ? await door.undoClickTails({ courseCode, swaps: body.undo }, deps)
-      : await door.repairClickTails({ courseCode, audioIds: body.audioIds || [], dryRun: body.dryRun !== false }, deps)
+      : await door.repairClickTails({ courseCode, audioIds: body.audioIds || [], dryRun: body.dryRun !== false, includeHeld: body.includeHeld === true }, deps)
     if (!out.linked && req.contentEdit) req.contentEdit.wroteNothing()
     res.json(out)
   } catch (error) {

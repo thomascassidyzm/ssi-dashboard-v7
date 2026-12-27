@@ -21,9 +21,10 @@ const SLOT_TABLES = [
 const must = ({ data, error }) => { if (error) throw new Error(error.message); return data }
 
 /** Classify and repair one clip's bytes. { verdict, bytes? }: bytes only when the repaired file itself reads clean. */
-function mend (source, text, encode, lang) {
+function mend (source, text, encode, lang, includeHeld) {
   const x = L.decode(source), c = L.classify(x, text, lang)
-  if (c.verdict !== 'click') return { verdict: c.verdict }
+  // includeHeld: clips a listener has approved although the word ends in a sound that bursts (Tom, 27 Dec, German).
+  if (c.verdict !== 'click' && !(includeHeld && c.verdict === 'held')) return { verdict: c.verdict }
   const bytes = encode(L.wav(L.repair(x, c.burst.cutSample)))
   const after = L.classify(L.decode(bytes), text, lang).verdict
   return after === 'clean' ? { verdict: 'click', bytes, cutMs: Math.round(c.burst.cutSample / 48), peakDb: Math.round(c.burst.peakDb) } : { verdict: 'still-clicks' }
@@ -69,7 +70,7 @@ async function move (db, courseCode, links, recordEdit, voices) {
  * @param deps db (supabase-js), put(key, bytes), encode(wav) → mp3, fetchServed(clip) → Buffer, recordEdit?
  * @returns { verdicts:{id:verdict}, swaps:[{oldId,newId,text,veracity,role,key,cutMs,peakDb}], linked, refused }
  */
-async function repairClickTails ({ courseCode, audioIds, dryRun = true }, deps) {
+async function repairClickTails ({ courseCode, audioIds, dryRun = true, includeHeld = false }, deps) {
   const { db } = deps
   const ids = [...new Set(audioIds)]
   if (!ids.length || ids.length > MAX) throw new Error(`send 1 to ${MAX} audioIds`)
@@ -113,7 +114,7 @@ async function repairClickTails ({ courseCode, audioIds, dryRun = true }, deps) 
     for (const f of fetched) {
       if (!f) continue
       const { src } = f
-      const m = mend(f.bytes, src.text, deps.encode, src.language)
+      const m = mend(f.bytes, src.text, deps.encode, src.language, includeHeld)
       verdicts[src.id] = m.verdict
       if (!m.bytes || dryRun) continue
       const newId = crypto.randomUUID(), key = `mastered/${newId.toUpperCase()}.mp3`

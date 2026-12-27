@@ -3,9 +3,10 @@
  * Repair the click at the end of target clips (cs #673): the client of POST /api/production/:courseCode/click-tail-repair
  * (services/shared/click-tail-repair.cjs does the work). Touches no database itself.
  *
- *   node tools/audio/click-tail-fix.cjs --course C --in list.jsonl --ledger L.jsonl [--role target2] [--limit N] [--dry-run]
+ *   node tools/audio/click-tail-fix.cjs --course C --in list.jsonl --ledger L.jsonl [--role target2] [--limit N] [--include-held] [--dry-run]
  *   node tools/audio/click-tail-fix.cjs --course C --ledger L.jsonl --undo [--dry-run]
- * list.jsonl is click-tail-list.cjs's output. The ledger holds every verdict and swap; verdict 'held' is left for a person.
+ * list.jsonl is click-tail-list.cjs's output.
+ * --include-held also repairs 'held' clips; only for a list a listener has approved. The ledger holds every verdict and swap; verdict 'held' is left for a person.
  */
 'use strict'
 const fs = require('fs')
@@ -53,7 +54,7 @@ async function main (argv) {
   const tally = {}
   console.log(`${todo.length} clips to check`)
   for (const some of chunk(todo, BATCH)) {
-    const out = await call({ audioIds: some.map((s) => s.audio_id), dryRun })
+    const out = await call({ audioIds: some.map((s) => s.audio_id), dryRun, includeHeld: has('--include-held') })
     for (const s of out.swaps) log({ kind: 'swap', ...s })
     for (const [id, v] of Object.entries(out.verdicts)) {
       tally[v] = (tally[v] || 0) + 1
