@@ -5,7 +5,7 @@
 //   node tools/audio/click-tail-inventory.cjs --course fra_for_eng > inventory.jsonl
 const db = require('../../services/shared/agent-db.cjs')
 
-const CLIP = 'a.id AS audio_id, a.voice_id, a.origin, a.s3_key, a.duration_ms, a.text AS clip_text'
+const CLIP = 'a.id AS audio_id, a.voice_id, a.origin, a.s3_key, a.duration_ms, a.audio_revision, a.text AS clip_text'
 const slot = (kind, table, label, role, where = '') => `
   SELECT '${kind}' AS kind, '${role}' AS role, ${label} AS slot, s.target_text, ${CLIP}
     FROM ${table} s JOIN course_audio a ON a.id = s.${role}_audio_id
