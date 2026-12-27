@@ -4190,6 +4190,37 @@ app.post('/api/production/:courseCode/sync-intro-links', async (req, res) => {
   }
 })
 
+// Repair the click at the end of target clips (cs #673): each repaired clip is a new recording, the original is kept.
+// Body: { audioIds:[≤100], dryRun? (default TRUE) } or { undo:[swaps the first call returned] }. services/shared/click-tail-repair.cjs.
+app.post('/api/production/:courseCode/click-tail-repair', async (req, res) => {
+  if (!supabaseClient.isInitialized()) return res.status(503).json({ error: 'Supabase not initialized' })
+  try {
+    const { S3Client, PutObjectCommand } = require('@aws-sdk/client-s3')
+    const s3 = require('./shared/audio-store.cjs').wrapAudioClient(new S3Client({ region: process.env.AWS_REGION || 'eu-west-1' }))
+    const { AUDIO_CACHE_CONTROL } = require('./shared/audio-cache-control.cjs')
+    const door = require('./shared/click-tail-repair.cjs')
+    const ingest = require('./shared/ingest-cut.cjs')
+    const db = supabaseClient.getClient()
+    const courseCode = req.params.courseCode
+    const deps = {
+      db,
+      put: (Key, Body) => s3.send(new PutObjectCommand({ Bucket: process.env.S3_BUCKET || 'ssi-audio-stage', Key, Body, ContentType: 'audio/mpeg', CacheControl: AUDIO_CACHE_CONTROL })),
+      encode: (wav) => ingest.lameMp3(wav, { bitrate: 96, channels: 1 }),
+      fetchServed: ingest.liveDeps({ sb: db }).fetchServed,
+      recordEdit: req.contentEdit ? (e) => req.contentEdit.record(e) : null,
+    }
+    const body = req.body || {}
+    const out = body.undo
+      ? await door.undoClickTails({ courseCode, swaps: body.undo }, deps)
+      : await door.repairClickTails({ courseCode, audioIds: body.audioIds || [], dryRun: body.dryRun !== false }, deps)
+    if (!out.linked && req.contentEdit) req.contentEdit.wroteNothing()
+    res.json(out)
+  } catch (error) {
+    logger.error('click-tail-repair failed:', error)
+    res.status(500).json({ error: error.message })
+  }
+})
+
 // Ingest a MACHINE CUT (job #374): one phrase cut out of a longer clip of a different text, audited, stored as its own clip
 // and linked through link-clip's rules. DRY RUN unless dryRun:false. Usage, rules and the undo: services/shared/ingest-cut.cjs.
 // Body: { seedNumber | legoId | phraseId, role, text, sourceAudioId, startSec, endSec, charStart, charEnd, replace?, expectCurrent?, dryRun? }
