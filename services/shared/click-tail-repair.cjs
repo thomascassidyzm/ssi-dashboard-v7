@@ -44,8 +44,8 @@ async function slotsOf (db, course, ids) {
 }
 
 const relabel = async (db, id, text, veracity) => must(await db.from('course_audio').update({ text, veracity_pass: veracity }).eq('id', id).select('id'))
-/** A library index entry that named the old object names the new one, so reuse never hands the click back. */
-const reindex = async (db, fromKey, toKey) => must(await db.from('clip_index').update({ s3_key: toKey }).eq('s3_key', fromKey).select('s3_key'))
+/** A library index entry that named the old row names the new one, so reuse never hands the click back. */
+const reindex = async (db, fromId, toId) => must(await db.from('clip_index').update({ audio_id: toId }).eq('audio_id', fromId).select('audio_id'))
 
 async function move (db, courseCode, links, recordEdit) {
   let linked = 0
@@ -61,7 +61,7 @@ async function move (db, courseCode, links, recordEdit) {
 
 /**
  * @param deps db (supabase-js), put(key, bytes), encode(wav) → mp3, fetchServed(clip) → Buffer, recordEdit?
- * @returns { verdicts:{id:verdict}, swaps:[{oldId,newId,text,veracity,role,oldKey,key,cutMs,peakDb}], linked, refused }
+ * @returns { verdicts:{id:verdict}, swaps:[{oldId,newId,text,veracity,role,key,cutMs,peakDb}], linked, refused }
  */
 async function repairClickTails ({ courseCode, audioIds, dryRun = true }, deps) {
   const { db } = deps
@@ -70,8 +70,26 @@ async function repairClickTails ({ courseCode, audioIds, dryRun = true }, deps) 
   const rows = must(await db.from('course_audio').select('*').in('id', ids).eq('course_code', courseCode))
   const slots = await slotsOf(db, courseCode, ids)
   const verdicts = {}, swaps = [], links = []
+  const stored = (src, row, extra) => {
+    swaps.push({ oldId: src.id, newId: row.id, text: row.text, veracity: row.spliced_from.source_veracity ?? null, role: src.role, ...extra })
+    for (const k of slots.get(src.id)) links.push({ ...k, audioId: row.id, replace: true, expectCurrent: src.id })
+    verdicts[src.id] = 'click'
+  }
+  // A call that stopped part-way left a repaired row holding the words and no slot moved: finish it, never make a second.
+  const half = new Set()
+  if (!dryRun) {
+    const prior = must(await db.from('course_audio').select('id, text, spliced_from').eq('course_code', courseCode).in('spliced_from->>source_id', ids))
+    for (const row of prior) {
+      const src = rows.find((r) => r.id === row.spliced_from.source_id)
+      if (!src || row.spliced_from.job !== '#673' || row.text.endsWith(MARKER)) continue
+      await reindex(db, src.id, row.id)
+      stored(src, row, { resumed: true })
+      half.add(src.id)
+    }
+  }
   for (let i = 0; i < ids.length; i += 8) {
     const fetched = await Promise.all(ids.slice(i, i + 8).map(async (id) => {
+      if (half.has(id)) return null
       const src = rows.find((r) => r.id === id)
       if (!src || src.origin === 'human' || !/^target[12]$/.test(src.role) || !slots.get(id).length) { verdicts[id] = 'not-eligible'; return null }
       try { return { src, bytes: await deps.fetchServed(src) } } catch (e) { verdicts[id] = `not-fetched: ${e.message}`; return null }
@@ -87,11 +105,10 @@ async function repairClickTails ({ courseCode, audioIds, dryRun = true }, deps) 
       await relabel(db, src.id, src.text + MARKER, false)
       const { id, text_normalized, text_stripped, created_at, updated_at, ...copy } = src
       const { error } = await db.from('course_audio').insert({ ...copy, id: newId, clip_id: null, s3_key: key, file_size_bytes: m.bytes.length, audio_revision: 1, veracity_pass: null,
-        spliced_from: { source_id: src.id, op: 'click-tail-fade-8ms', cut_ms: m.cutMs, job: '#673' } })
+        spliced_from: { source_id: src.id, op: 'click-tail-fade-8ms', cut_ms: m.cutMs, job: '#673', source_veracity: src.veracity_pass } })
       if (error) { await relabel(db, src.id, src.text, src.veracity_pass); verdicts[src.id] = `not-stored: ${error.message}`; continue }
-      await reindex(db, src.s3_key, key)
-      swaps.push({ oldId: src.id, newId, text: src.text, veracity: src.veracity_pass, role: src.role, oldKey: src.s3_key, key, cutMs: m.cutMs, peakDb: m.peakDb })
-      for (const k of slots.get(src.id)) links.push({ ...k, audioId: newId, replace: true, expectCurrent: src.id })
+      await reindex(db, src.id, newId)
+      stored(src, { id: newId, text: src.text, spliced_from: { source_veracity: src.veracity_pass } }, { cutMs: m.cutMs, peakDb: m.peakDb, key })
     }
   }
   const moved = links.length ? await move(db, courseCode, links, deps.recordEdit) : { linked: 0, refused: [] }
@@ -107,7 +124,7 @@ async function undoClickTails ({ courseCode, swaps }, deps) {
   for (const s of swaps) {
     await relabel(db, s.newId, s.text + MARKER, false)
     await relabel(db, s.oldId, s.text, s.veracity)
-    await reindex(db, s.key, s.oldKey)
+    await reindex(db, s.newId, s.oldId)
     for (const k of slots.get(s.newId)) links.push({ ...k, audioId: s.oldId, replace: true, expectCurrent: s.newId })
   }
   return links.length ? move(db, courseCode, links, deps.recordEdit) : { linked: 0, refused: [] }
