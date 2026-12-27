@@ -7,8 +7,15 @@
  *
  * So this asks the one question that covers them all: do the files carry the course's current version? The database
  * moves courses.content_stamp on every LEGO, phrase, clip and pod-sentence change, the app answers it at
- * bundle?head=1 (one small row, edge-cached), and the published head.json carries the version it was built from.
- * Both are public: no database access and no key here.
+ * bundle?head=1, and the published head.json carries the version and the stamp it was built from.
+ *
+ * bundle?head=1 is NOT cached: each answer costs the live database at least three small reads, and asking it for every
+ * course every tick was about 1,000 answers an hour (cs #528, 27 Dec 2026). So each tick makes ONE read of all the
+ * courses' stamps and asks head=1 only for a course being followed or whose stamp has moved since it was last in step.
+ * A version can also move without the stamp (the script shape, an app release, a published file put back), so a
+ * twelfth of the courses are looked at each tick whatever their stamp: every course within the hour. The first tick
+ * after a start looks at all of them. If the stamps cannot be read, only the followed courses and that tick's twelfth
+ * are looked at: a struggling database is not asked for more.
  *
  *   behind and still for SETTLE_MS   -> publish it (at most once per course per REPUBLISH_MS: each is a whole-course read)
  *   behind for ALARM_MS with the files not moving, or the publish failed, or it cannot be read
@@ -30,7 +37,8 @@ const SETTLE_MS = 10 * MIN
 const REPUBLISH_MS = 60 * MIN
 const ALARM_MS = 3 * 60 * MIN
 const REALARM_MS = 6 * 60 * MIN
-const FILES_ORIGIN = 'https://audio.ssicdn.com'
+const ROUND_TICKS = 12 // every course is looked at at least once in this many ticks, changed or not
+const FILES_ORIGIN ='https://audio.ssicdn.com'
 const MAX_PAGES = 20 // a publish that answers done:false is called again, as the Resemble queue does
 
 async function readVersion(url, fetchImpl = fetch) {
@@ -41,12 +49,21 @@ async function readVersion(url, fetchImpl = fetch) {
   return { version: String(contentVersion), stamp: Date.parse(contentStamp) || null, publishedAt: Date.parse(publishedAt) || null }
 }
 
+/** One read: course -> its content_stamp in ms (null when it has none). */
+async function readStamps(courses, db = require('../supabase-client.cjs').getClient()) {
+  const { data, error } = await db.from('courses').select('course_code, content_stamp').in('course_code', courses)
+  if (error) throw new Error(error.message)
+  return new Map(data.map((c) => [c.course_code, Date.parse(c.content_stamp) || null]))
+}
+
 function createPublishWatch({
   env = process.env, now = () => Date.now(), logger = console, publish = publishCourse,
   notify = (n) => require('../voice-engine/take-failure-alert.cjs').defaultNotify(n),
-  read = readVersion,
+  read = readVersion, stamps = readStamps,
 } = {}) {
   const seen = new Map() // course -> { behindSince, unreadableSince, files, wanted, wantedSince, triedAt, error, alarmedAt }
+  const inStep = new Map() // course -> the stamp its files carried when they last matched
+  let ticks = 0
   let running = false
   let timer = null
 
@@ -80,7 +97,9 @@ function createPublishWatch({
       return 'unreadable'
     }
     s.unreadableSince = null
+    inStep.delete(course)
     if (live.version === files.version) {
+      inStep.set(course, files.stamp)
       if (s.alarmedAt) await tell(`Popty: ${course}'s published files are up to date again.`)
       seen.delete(course)
       return 'in step'
@@ -117,7 +136,13 @@ function createPublishWatch({
     try {
       const cfg = publishConfig(env)
       if (!cfg.enabled) return out
-      for (const course of cfg.courses) {
+      const courses = [...cfg.courses]
+      const turn = ticks++ % ROUND_TICKS
+      let at = null
+      try { at = await stamps(courses) } catch (e) { logger.error(`[PublishWatch] course stamps not read: ${e.message}`) }
+      for (const [i, course] of courses.entries()) {
+        const moved = at !== null && (!inStep.has(course) || inStep.get(course) !== (at.get(course) ?? null))
+        if (!moved && !seen.has(course) && i % ROUND_TICKS !== turn) { out[course] = 'unchanged'; continue }
         try { out[course] = await checkCourse(course, cfg) } catch (e) { out[course] = 'error'; logger.error(`[PublishWatch] ${course}: ${e.message}`) }
       }
       return out
@@ -135,4 +160,4 @@ function createPublishWatch({
   return { tick, start, state: seen }
 }
 
-module.exports = { createPublishWatch, readVersion, TICK_MS, SETTLE_MS, REPUBLISH_MS, ALARM_MS, REALARM_MS }
+module.exports = { createPublishWatch, readVersion, readStamps, TICK_MS, SETTLE_MS, REPUBLISH_MS, ALARM_MS, REALARM_MS }

@@ -1,3 +1,10 @@
+## 2026-12-27 — The publish watch asks only about courses that changed (cs #528)
+Every five minutes it asked staging for all 86 courses' versions, one after another. That answer is not cached, so it was about 1,000 answers an hour, each at least three small reads of the live database.
+- `publish-watch.cjs` now makes one read of all the courses' `content_stamp`s and asks only about a course being followed or whose stamp moved: about 86 answers an hour when nothing changes.
+- Better: an edit is still noticed within five minutes. Simpler: one list says what moved. Cheaper: about a twelfth of the answers.
+- The cost: a change that does not move the stamp (script shape, an app release, a file put back) is noticed within the hour, not five minutes.
+- Unchanged: the 10-minute settle, hourly republish and 3-hour alarm.
+
 ## 2026-12-25 — The publish watch alarms only when a course's files stop moving (cs #527)
 Kai's Watson reported it and the log agrees: on two nights cym_sv2_for_eng alarmed at 180 and 185 minutes although its files had moved about hourly.
 Steady edits meant the two versions never matched, and only an exact match cleared the clock.
