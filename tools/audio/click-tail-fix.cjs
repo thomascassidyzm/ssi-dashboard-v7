@@ -17,9 +17,9 @@ const chunk = (a, n) => Array.from({ length: Math.ceil(a.length / n) }, (_, i) =
 const readJsonl = (f) => (fs.existsSync(f) ? fs.readFileSync(f, 'utf8').split('\n').filter(Boolean).map(JSON.parse) : [])
 
 /** The listed clips still to do: one per audio id, this role, without a verdict in the ledger (an undone one is redone). */
-function pending (list, ledger, role) {
+function pending (list, ledger, role, includeHeld) {
   const done = new Set()
-  for (const l of ledger) { if (l.kind === 'swap' || l.kind === 'verdict') done.add(l.oldId); if (l.kind === 'undo') done.delete(l.oldId) }
+  for (const l of ledger) { if (l.kind === 'swap' || (l.kind === 'verdict' && !(includeHeld && l.verdict === 'held'))) done.add(l.oldId); if (l.kind === 'undo') done.delete(l.oldId) }
   const seen = new Map()
   for (const r of list) if ((!role || r.role === role) && !done.has(r.audio_id) && !seen.has(r.audio_id)) seen.set(r.audio_id, r)
   return [...seen.values()]
@@ -35,7 +35,7 @@ async function main (argv) {
       headers: { 'Content-Type': 'application/json', 'x-agent-id': 'click-tail-fix-673' }, signal: AbortSignal.timeout(600000) })
     const out = await res.json().catch(() => ({}))
     if (!res.ok) throw new Error(`HTTP ${res.status} ${out.error || ''}`)
-    for (const r of out.refused || []) { console.log('REFUSED', r.slot, r.role, r.code, r.error); log({ kind: 'refused', slot: r.slot, role: r.role, code: r.code, audioId: r.audioId }) }
+    for (const r of out.refused || []) { console.log('REFUSED', r.slot, r.role, r.code, r.error); log({ kind: 'refused', slot: r.slot, role: r.role, code: r.code, audioId: r.audioId, oldId: r.oldId }); process.exitCode = 1 }
     return out
   }
   if (has('--undo')) {
@@ -45,12 +45,13 @@ async function main (argv) {
     if (dryRun) return
     for (const some of chunk(swaps, BATCH)) {
       const out = await call({ undo: some })
-      for (const s of some) log({ kind: 'undo', oldId: s.oldId, newId: s.newId })
+      const stuck = new Set((out.refused || []).map((r) => r.audioId))
+      for (const s of some) if (!stuck.has(s.oldId)) log({ kind: 'undo', oldId: s.oldId, newId: s.newId })
       console.log('relinked', out.linked)
     }
     return
   }
-  const todo = pending(readJsonl(opt('--in')), readJsonl(ledgerFile), opt('--role')).slice(0, Number(opt('--limit', 1e9)))
+  const todo = pending(readJsonl(opt('--in')), readJsonl(ledgerFile), opt('--role'), has('--include-held')).slice(0, Number(opt('--limit', 1e9)))
   const tally = {}
   console.log(`${todo.length} clips to check`)
   for (const some of chunk(todo, BATCH)) {
@@ -61,6 +62,7 @@ async function main (argv) {
       if (v === 'clean' || v === 'held' || v === 'still-clicks') log({ kind: 'verdict', oldId: id, verdict: v })
     }
     console.log(JSON.stringify(tally), `linked ${out.linked}`)
+    if ((out.refused || []).length) throw new Error('stopped: a slot refused (see REFUSED above and the ledger)')
   }
   console.log(`${dryRun ? 'dry run: ' : ''}done`, JSON.stringify(tally))
 }

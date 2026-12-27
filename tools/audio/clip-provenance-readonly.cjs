@@ -18,7 +18,7 @@ async function main() {
   const ids = [...new Set(fs.readFileSync(idsFile, 'utf8').split(/\s+/).filter((x) => UUID.test(x)))];
   const pg = await connect();
   try {
-    const clips = await clipsById(pg, ids, { cols: 'id::text AS id, course_code, role, language, voice_id, text, origin, created_at, audio_revision' });
+    const clips = await clipsById(pg, ids, { cols: 'id::text AS id, course_code, role, language, voice_id, text, origin, created_at, audio_revision, veracity_pass' });
     const revisions = [];
     for (let i = 0; i < ids.length; i += 2000) {
       revisions.push(...(await pg.query(

@@ -10,7 +10,6 @@
 const crypto = require('crypto')
 const L = require('../../tools/audio/click-tail-lib.cjs')
 const { linkClips } = require('./link-clip.cjs')
-const { canonicalVoiceId } = require('./clip-identity.cjs')
 
 const MARKER = ' <break time="1ms"/>'
 const MAX = 100
@@ -53,12 +52,17 @@ const reindex = async (db, fromId, toId) => must(await db.from('clip_index').upd
  * The slot keeps the voice it already plays: these links swap a clip for a faded copy of itself (or put it back), and a course
  * whose cast has since moved to another voice would otherwise refuse every one. `voices` holds the replaced clips' voices.
  */
-// Compared as canonical ids: old rows say 'leo' and the database stores a new copy of them as 'xai_leo' (the one-clip proof, 27 Dec).
-const canon = (v) => { try { return canonicalVoiceId(v) } catch { return v } }
+// Old rows say 'leo' and the database stores a new copy of them as 'xai_leo' (the one-clip proof, 27 Dec). Only the pairs
+// named here are one voice; every other name is compared as written.
+const VOICE_ALIASES = { leo: 'xai_leo', ara: 'xai_ara', eve: 'xai_eve' }
+const canon = (v) => (Object.hasOwn(VOICE_ALIASES, v) ? VOICE_ALIASES[v] : v)
 const sameVoice = (voices) => {
   const held = new Set([...voices].map(canon))
   return async (_db, _course, _role, clip) => (held.has(canon(clip.voice_id)) ? { ok: true } : { ok: false, message: 'not the voice of the clip it replaces' })
 }
+
+/** Clips a listener judged clean although the rule flags them. Never repaired, whatever list names them. */
+const EXCLUDED = new Set(['d68ecd85-59ed-478d-81b1-b5e2a788de66']) // Tom, 27 Dec, German page 1b232327 clip 15
 
 async function move (db, courseCode, links, recordEdit, voices) {
   let linked = 0
@@ -70,6 +74,14 @@ async function move (db, courseCode, links, recordEdit, voices) {
     refused.push(...res.results.filter((r) => !r.ok))
   }
   return { linked, refused }
+}
+
+/** Give a swap's original its words and verification back. The repaired row stays, under its own label: the plain MARKER
+ *  must stay free, or this clip could never be repaired again. */
+async function putBack (db, s) {
+  await relabel(db, s.newId, `${s.text} <break time="1ms" undone="${s.newId}"/>`, false)
+  await relabel(db, s.oldId, s.text, s.veracity)
+  await reindex(db, s.newId, s.oldId)
 }
 
 /**
@@ -94,7 +106,7 @@ async function repairClickTails ({ courseCode, audioIds, dryRun = true, includeH
     const prior = must(await db.from('course_audio').select('id, text, spliced_from').eq('course_code', courseCode).in('spliced_from->>source_id', ids))
     for (const row of prior) {
       const src = rows.find((r) => r.id === row.spliced_from.source_id)
-      if (!src || row.spliced_from.job !== '#673' || row.text.includes('<break time="1ms"')) continue
+      if (!src || EXCLUDED.has(src.id) || row.spliced_from.job !== '#673' || row.text.includes('<break time="1ms"')) continue
       await reindex(db, src.id, row.id)
       stored(src, row, { resumed: true })
       half.add(src.id)
@@ -106,6 +118,7 @@ async function repairClickTails ({ courseCode, audioIds, dryRun = true, includeH
   for (let i = 0; i < ids.length; i += 8) {
     const fetched = await Promise.all(ids.slice(i, i + 8).map(async (id) => {
       if (half.has(id)) return null
+      if (EXCLUDED.has(id)) { verdicts[id] = 'excluded'; return null }
       const src = rows.find((r) => r.id === id)
       if (!src || src.origin === 'human' || !/^target[12]$/.test(src.role) || !slots.get(id).length) { verdicts[id] = 'not-eligible'; return null }
       if (src.text.includes('<break time="1ms"')) {
@@ -134,8 +147,28 @@ async function repairClickTails ({ courseCode, audioIds, dryRun = true, includeH
       stored(src, { id: newId, text: src.text, spliced_from: { source_veracity: src.veracity_pass } }, { cutMs: m.cutMs, peakDb: m.peakDb, key })
     }
   }
-  const moved = links.length ? await move(db, courseCode, links, deps.recordEdit, new Set(rows.map((r) => r.voice_id))) : { linked: 0, refused: [] }
-  return { dryRun, verdicts, swaps, linked: moved.linked, refused: [...marked, ...moved.refused] }
+  let moved = { linked: 0, refused: [] }
+  if (links.length) {
+    // A link call that dies may have moved some slots: count every one as refused, so each clip is put back below.
+    try { moved = await move(db, courseCode, links, deps.recordEdit, new Set(rows.map((r) => r.voice_id))) } catch (e) { moved.refused = links.map((l) => ({ ...l, code: `LINK_FAILED ${e.message}` })) }
+  }
+  // A clip any of whose slots refused is put back whole, in this call, and is not reported as a swap.
+  let linked = moved.linked
+  const kept = [], refused = [...marked]
+  for (const s of swaps) {
+    const no = moved.refused.filter((r) => r.audioId === s.newId)
+    if (!no.length) { kept.push(s); continue }
+    await putBack(db, s)
+    const mine = links.filter((l) => l.audioId === s.newId)
+    const now = await slotsOf(db, courseCode, [s.newId])
+    const back = now.get(s.newId).map((k) => ({ ...k, audioId: s.oldId, replace: true, expectCurrent: s.newId }))
+    const undone = back.length ? await move(db, courseCode, back, deps.recordEdit, new Set(rows.map((r) => r.voice_id))) : { linked: 0, refused: [] }
+    linked -= Math.min(mine.length - no.length, undone.linked)
+    refused.push(...no.map((r) => ({ ...r, oldId: s.oldId })))
+    // A slot that will not come back off the new clip stays in the swap list, so the ledger can still undo it.
+    if (undone.refused.length) { kept.push(s); refused.push(...undone.refused.map((r) => ({ ...r, oldId: s.oldId, code: `PUT_BACK_REFUSED ${r.code}` }))) } else verdicts[s.oldId] = 'refused'
+  }
+  return { dryRun, verdicts, swaps: kept, linked, refused }
 }
 
 /** Put the originals back: their words, their slots. The repaired rows stay, relabelled. */
@@ -146,10 +179,7 @@ async function undoClickTails ({ courseCode, swaps }, deps) {
   const originals = must(await db.from('course_audio').select('voice_id').in('id', swaps.map((s) => s.oldId)).eq('course_code', courseCode))
   const links = []
   for (const s of swaps) {
-    // Its own label: the plain MARKER must stay free, or this clip could never be repaired again.
-    await relabel(db, s.newId, `${s.text} <break time="1ms" undone="${s.newId}"/>`, false)
-    await relabel(db, s.oldId, s.text, s.veracity)
-    await reindex(db, s.newId, s.oldId)
+    await putBack(db, s)
     for (const k of slots.get(s.newId)) links.push({ ...k, audioId: s.oldId, replace: true, expectCurrent: s.newId })
   }
   return links.length ? move(db, courseCode, links, deps.recordEdit, new Set(originals.map((r) => r.voice_id))) : { linked: 0, refused: [] }
