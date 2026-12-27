@@ -85,8 +85,8 @@ async function repairClickTails ({ courseCode, audioIds, dryRun = true }, deps) 
       const newId = crypto.randomUUID(), key = `mastered/${newId.toUpperCase()}.mp3`
       await deps.put(key, m.bytes)
       await relabel(db, src.id, src.text + MARKER, false)
-      const { id, text_normalized, created_at, updated_at, ...copy } = src
-      const { error } = await db.from('course_audio').insert({ ...copy, id: newId, s3_key: key, file_size_bytes: m.bytes.length, audio_revision: 1, veracity_pass: null,
+      const { id, text_normalized, text_stripped, created_at, updated_at, ...copy } = src
+      const { error } = await db.from('course_audio').insert({ ...copy, id: newId, clip_id: null, s3_key: key, file_size_bytes: m.bytes.length, audio_revision: 1, veracity_pass: null,
         spliced_from: { source_id: src.id, op: 'click-tail-fade-8ms', cut_ms: m.cutMs, job: '#673' } })
       if (error) { await relabel(db, src.id, src.text, src.veracity_pass); verdicts[src.id] = `not-stored: ${error.message}`; continue }
       await reindex(db, src.s3_key, key)
