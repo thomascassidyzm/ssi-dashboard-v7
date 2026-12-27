@@ -53,12 +53,79 @@ function noteBypass() {
     }, 60000).unref()
   }
 }
-/** Express middleware: mount in front of human-facing routes (the booth). Agent-identified callers stay governed. */
-function interactiveHumans(req, res, next) {
+
+// A SCRIPT ON THIS MACHINE IS NOT A PERSON AT THE BOOTH (cs #857·BD, 2026-12-27: a job read the booth lists and
+// /coverage with a bare fetch, got the pass above, and ~2,321 reads a minute took the live DB to 861 MB free).
+// Recorders often carry NO identity (a bare /r/<voice> link), so identity is never required of them. Instead a
+// caller is a script only when EVERY sign says so: a direct loopback socket, addressed to localhost, with no proxy
+// header (popty.app and the tunnel always add several), no browser header, no booth key or sign-in, and a
+// command-line client's user agent. Anything short of that is let through, and logged when it is a local caller.
+const PROXY_HEADERS = ['x-forwarded-for', 'x-real-ip', 'x-forwarded-host', 'x-forwarded-proto', 'forwarded', 'via', 'cf-ray', 'cf-connecting-ip', 'x-vercel-id']
+const PERSON_HEADERS = ['origin', 'referer', 'cookie', 'authorization', 'x-booth-key']
+const SCRIPT_UA = /^(node|undici|curl|wget|python|axios|got|node-fetch)\b/i
+const TAKE_SAVE = /^\/api\/recording\/voice\/[^/]+\/take\/?$/
+/** 'agent' | 'script' (both governed) | 'unsure' (passes, logged) | 'person' (passes). Pure. */
+function boothCaller(req) {
   const h = req.headers || {}
-  if (AGENT_HEADERS.some((k) => h[k])) return next()
-  bypass.lastPath = `${req.method} ${String(req.originalUrl || req.url || '').split('?')[0].slice(0, 80)}`
-  return humanCtx.run(true, next)
+  const url = String(req.originalUrl || req.url || '')
+  // Saving a take never waits behind the brake, whoever sends it.
+  if (req.method === 'POST' && TAKE_SAVE.test(url.split('?')[0])) return 'person'
+  if (AGENT_HEADERS.some((k) => h[k])) return 'agent'
+  if (req.method !== 'GET' && req.method !== 'HEAD') return 'person' // other booth writes: as before
+  const addr = (req.socket && req.socket.remoteAddress) || ''
+  const loopback = addr === '127.0.0.1' || addr === '::1' || addr === '::ffff:127.0.0.1'
+  if (PROXY_HEADERS.some((k) => h[k])) return 'person'
+  if (!loopback) return 'unsure'
+  if (h['x-agent-admin']) return 'agent' // tools/agent-admin/call.cjs signs with this header alone
+  const local = /^(localhost|127\.0\.0\.1|\[::1\])(:\d+)?$/i.test(String(h.host || ''))
+  const browser = PERSON_HEADERS.some((k) => h[k]) || /[?&]k=/.test(url) ||
+    Object.keys(h).some((k) => (k.startsWith('sec-fetch-') && k !== 'sec-fetch-mode') || k.startsWith('sec-ch-')) // node's own fetch sends sec-fetch-mode
+  return local && !browser && SCRIPT_UA.test(String(h['user-agent'] || '')) ? 'script' : 'unsure'
+}
+
+// ONE SCRIPT READ AT A TIME: the booth lists and /coverage each read a whole language or more, so agents, scripts
+// and the hourly warm take turns. A person is never in this line.
+let laneTail = Promise.resolve()
+let laneWaiting = 0
+const LANE_MAX_MS = 5 * 60_000 // a read that never answers gives up its turn
+const LANE_PATHS = /^\/api\/recording\/voice\/[^/]+(\/(rerecord|summary|tabs|review))?\/?$/ // /coverage joins the line in its own route, so callers can share one read
+function backgroundLane(fn) {
+  laneWaiting++
+  const run = laneTail.then(() => { laneWaiting--; return fn() })
+  let timer
+  const ceiling = run.then(() => {}, () => {})
+  laneTail = laneTail.then(() => Promise.race([ceiling, new Promise((r) => { timer = setTimeout(r, LANE_MAX_MS); timer.unref() })])).then(() => clearTimeout(timer))
+  return run
+}
+
+/** Is this work being done for a script or agent on a booth route? (Never true for a person or a timer.) */
+const inScriptRequest = () => humanCtx.getStore() === 'script'
+
+/** Express middleware: mount in front of human-facing routes (the booth). Scripts and agents stay governed. */
+function interactiveHumans(req, res, next) {
+  const who = boothCaller(req)
+  const path_ = String(req.originalUrl || req.url || '').split('?')[0].slice(0, 80)
+  const say = (line) => { try { process.stderr.write(`[BoothCaller] ${new Date().toISOString()} ${line}\n`) } catch {} }
+  const ua = JSON.stringify(String((req.headers || {})['user-agent'] || '').slice(0, 40))
+  if (who === 'person' || who === 'unsure') {
+    if (who === 'unsure') say(`unsure, let through: ${req.method} ${path_} ua=${ua}`)
+    bypass.lastPath = `${req.method} ${path_}`
+    return humanCtx.run(true, next)
+  }
+  if (req.method !== 'GET' || !LANE_PATHS.test(path_)) {
+    if (path_ === '/api/recording/coverage') say(`${who} behind the brake: GET ${path_} ua=${ua}`)
+    return humanCtx.run('script', next)
+  }
+  const t0 = Date.now()
+  const ahead = laneWaiting
+  backgroundLane(() => new Promise((done) => {
+    if (res.destroyed) return done() // gave up while waiting: never start its reads
+    say(`${who} behind the brake: GET ${path_} ua=${ua} waitedMs=${Date.now() - t0} ahead=${ahead}`)
+    // The turn ends when the route answers, not when the caller hangs up: its reads run on after a hang-up.
+    const end = res.end
+    res.end = function (...a) { done(); return end.apply(this, a) }
+    humanCtx.run('script', next)
+  })).catch(next)
 }
 
 const MARK = Symbol.for('popty.dbLoadGate')
@@ -235,4 +302,4 @@ function assertGoverned(where = 'this process') {
   if (!globalThis[MARK]) throw new Error(`db-load-gate: ${where} is about to reach the live SSi DB without the load gate — install it first (require('./shared/db-load-gate.cjs').install(...)) — cs #835, Tom's ruling r-2026-11-18-no-watson-or-worker-any-owner`)
 }
 
-module.exports = { install, status, admitBatch, interactiveHumans, inHumanRequest, assertGoverned, isLiveRestUrl, isLiveHost, loadGovernorModule }
+module.exports = { install, status, admitBatch, interactiveHumans, boothCaller, backgroundLane, inHumanRequest, inScriptRequest, assertGoverned, isLiveRestUrl, isLiveHost, loadGovernorModule }

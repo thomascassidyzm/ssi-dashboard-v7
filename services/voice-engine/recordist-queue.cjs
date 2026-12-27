@@ -4395,7 +4395,7 @@ async function assignedLanguages(db, { cache } = {}) {
   return { languages: [...byLang.entries()].map(([language, policy]) => ({ language, policy })), castVoices }
 }
 
-async function buildCoverage(db) {
+async function buildCoverage(db, { oneAtATime = false } = {}) {
   // ONE cache for this request, discarded with it. See memoRead.
   const cache = new Map()
   const { languages: assigned, castVoices } = await assignedLanguages(db, { cache })
@@ -4406,7 +4406,14 @@ async function buildCoverage(db) {
   // failed for whoever loaded it first with a cold cache. The languages share no
   // state, so the wall clock should be the slowest ONE, not the sum of all of
   // them. Same reasoning for the two voices inside a language.
-  const out = await Promise.all(assigned.map(async ({ language: langCode, policy }) => {
+  // A SCRIPT is not that page (cs #857·BD): it takes one language, and one voice, at a time.
+  const each = async (list, fn) => {
+    if (!oneAtATime) return Promise.all(list.map(fn))
+    const done = []
+    for (const item of list) done.push(await fn(item))
+    return done
+  }
+  const out = await each(assigned, async ({ language: langCode, policy }) => {
     const voices = (policy && policy.voices) || {}
     // ONE pass over the language's pods, whatever the cast size — and it runs
     // even when the language has no cast at all, which is the only way pdc's
@@ -4455,15 +4462,15 @@ async function buildCoverage(db) {
       }
     }
 
-    const policyVoices = await Promise.all(Object.keys(voices).map(async (slot) =>
-      tallyVoice(await resolveRecordist(db, voices[slot].voiceId, { cache }))))
+    const policyVoices = await each(Object.keys(voices), async (slot) =>
+      tallyVoice(await resolveRecordist(db, voices[slot].voiceId, { cache })))
     // The cast-only voices of THIS language, after the policy ones so a voice a
     // policy row also names is tallied once, as policy (seenVoices).
     const castVoiceIds = [...castVoices].filter(([, l]) => l === langCode).map(([id]) => id)
-    const castTallies = await Promise.all(castVoiceIds.map(async (id) => {
+    const castTallies = await each(castVoiceIds, async (id) => {
       const recordist = await resolveRecordist(db, id, { cache })
       return recordist && recordist.language === langCode ? tallyVoice(recordist) : null
-    }))
+    })
     const perVoice = [...policyVoices, ...castTallies].filter(Boolean)
 
     // Ordered so the bar does not reshuffle between two loads. Dialect first,
@@ -4503,7 +4510,7 @@ async function buildCoverage(db) {
       pct: total ? Math.round((recorded / total) * 1000) / 10 : 0,
       voices: perVoice,
     }
-  }))
+  })
 
   // Stable order for the dashboard.
   out.sort((a, b) => a.language.localeCompare(b.language))

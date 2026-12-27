@@ -98,6 +98,9 @@ function scheduleWarm(key) {
 function inHumanRequest() {
   try { return require('../shared/db-load-gate.cjs').inHumanRequest() } catch { return false }
 }
+function inScriptRequest() {
+  try { return require('../shared/db-load-gate.cjs').inScriptRequest() } catch { return false }
+}
 /** A timer's read: governed as background, so a person's request does not join it while it runs. */
 function backgroundEntry(promise) {
   const entry = { promise, expiresAt: Date.now() + LANGUAGE_LINES_TTL_MS, background: true, settled: false }
@@ -157,8 +160,9 @@ function cachedLanguageLines(db, language, quarryMaxSeed, read) {
   if (!forDb) { forDb = new Map(); BY_DB.set(db, forDb) }
   const key = languageLinesCacheKey(language, quarryMaxSeed)
   const now = Date.now()
-  // A REAL request: this, and only this, keeps the language warm.
-  if (!backgroundWarmCtx.getStore()) {
+  // A REAL request: this, and only this, keeps the language warm. A script's read is not one (cs #857·BD):
+  // renewing a warmer a recorder started would keep that recorder's free pass running on the script's behalf.
+  if (!backgroundWarmCtx.getStore() && !inScriptRequest()) {
     const warm = WARM.get(key)
     if (warm) { warm.db = db; warm.read = read; warm.lastAskedAt = now }
     else { WARM.set(key, { db, read, lastAskedAt: now, timer: null }); scheduleWarm(key) }

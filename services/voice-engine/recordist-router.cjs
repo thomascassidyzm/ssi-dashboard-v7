@@ -74,6 +74,7 @@ const {
 } = require('./recordist-queue.cjs')
 const { seedTextGrant, seedTextGrantApplies, applySeedTextGrant } = require('./seed-text-grant.cjs')
 const { asBackgroundWarm, enableRewarmAfterInvalidate, onLanguageQueueInvalidated, inHumanRequest } = require('./recordist-queue-cache.cjs')
+const { backgroundLane } = require('../shared/db-load-gate.cjs')
 const { invalidateArtistSummaries } = require('./booth-artists-summary-cache.cjs')
 const { createBoothQueueCache } = require('./booth-queue-cache.cjs')
 const phraseQueue = require('./phrase-queue.cjs')
@@ -752,10 +753,11 @@ module.exports = function createRecordistRouter({
         if (held && (held.building || held.ageMs < WARM_REFRESH_MS)) { skipped += 1; continue }
         const t1 = Date.now()
         try {
-          await asBackgroundWarm(async () => {
+          // In the one line scripts wait in too (cs #857·BD): never a warm build and a script's list at once.
+          await backgroundLane(() => asBackgroundWarm(async () => {
             const got = await homeQueueFor(voiceId)
             if (got && got.value) await rerecordListFor(got.value)
-          })
+          }))
           built += 1
           logger.info(`[Recordist] booth warm ${voiceId} (${reason}${held ? `, copy ${Math.round(held.ageMs / 60000)} min old` : ', no copy'}): ${Date.now() - t1} ms`)
         } catch (e) {
@@ -3931,9 +3933,17 @@ module.exports = function createRecordistRouter({
   })
 
   // ── 4. coverage ────────────────────────────────────────────────────────────
+  // One read shared by every caller who asks while it runs (cs #857·BD). A person never joins a script's:
+  // that one waits behind the database brake.
+  const coverageRunning = { person: null, script: null }
   router.get('/coverage', async (req, res) => {
     try {
-      res.json(await buildCoverage(db()))
+      const who = inHumanRequest() ? 'person' : 'script'
+      if (!coverageRunning[who]) {
+        const build = () => buildCoverage(db(), { oneAtATime: who === 'script' })
+        coverageRunning[who] = (who === 'script' ? backgroundLane(build) : build()).finally(() => { coverageRunning[who] = null })
+      }
+      res.json(await coverageRunning[who])
     } catch (err) {
       logger.error(`[Recordist] coverage: ${err.message}`)
       res.status(err.status || 500).json({ error: err.message })
