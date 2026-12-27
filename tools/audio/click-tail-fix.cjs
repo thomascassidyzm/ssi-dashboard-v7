@@ -57,7 +57,7 @@ async function main (argv) {
   for (const some of chunk(todo, BATCH)) {
     const out = await call({ audioIds: some.map((s) => s.audio_id), dryRun, includeHeld: has('--include-held') })
     for (const s of out.swaps) log({ kind: 'swap', ...s })
-    if (todo.length <= 5) console.log(out.detailsError ? `details not read: ${out.detailsError}` : JSON.stringify(out.details, null, 1))
+    if (todo.length <= 5) console.log(out.storedError ? `stored entries not read: ${out.storedError}` : JSON.stringify({ stored: out.stored }, null, 1))
     for (const [id, v] of Object.entries(out.verdicts)) {
       tally[v] = (tally[v] || 0) + 1
       if (v === 'clean' || v === 'held' || v === 'still-clicks') log({ kind: 'verdict', oldId: id, verdict: v })

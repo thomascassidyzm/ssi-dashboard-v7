@@ -70,7 +70,8 @@ const EXCLUDED = new Set(['d68ecd85-59ed-478d-81b1-b5e2a788de66']) // Tom, 27 De
 /** Clips a listener heard click although the rule passes them. */
 const HEARD = new Set(['0b9b1c66-3d54-4ec8-8b8b-3cd87d59a00f']) // Tom, 27 Dec, repeat page b4e4e855 clip 16 (attack alone failed)
 
-/** What is stored for each clip asked for: its row, the clip its library index entry names, and its slots. */
+/** What is stored for each clip asked for, as it stands after the call: its row, its slots, and the clip the library index
+ *  names for its words (looked up without any repair marker, which the index never carries). */
 async function detailsOf (db, courseCode, ids) {
   const rows = must(await db.from('course_audio').select('id, text, language, voice_id, veracity_pass, audio_revision, duration_ms, s3_key').in('id', ids).eq('course_code', courseCode))
   const course = must(await db.from('courses').select(COURSE_LANGUAGE_FIELDS).eq('course_code', courseCode))[0]
@@ -78,7 +79,7 @@ async function detailsOf (db, courseCode, ids) {
   const out = []
   for (const { language, ...row } of rows) {
     const named = must(await db.from('clip_index').select('audio_id').eq('language', clipLanguageKey(language, course))
-      .eq('text_key', clipTextKey(row.text)).eq('voice_id', tryCanonicalVoiceId(row.voice_id)))
+      .eq('text_key', clipTextKey(row.text.replace(/ <break time="1ms"[^>]*>/g, ''))).eq('voice_id', tryCanonicalVoiceId(row.voice_id)))
     out.push({ ...row, indexNames: named[0]?.audio_id ?? null, slots: slots.get(row.id) })
   }
   return out
@@ -191,9 +192,9 @@ async function repairClickTails ({ courseCode, audioIds, dryRun = true, includeH
     verdicts[s.oldId] = 'put-back-failed'
     refused.push({ ok: false, audioId: s.newId, oldId: s.oldId, slot: no[0].slot, role: no[0].role, code: 'PUT_BACK_FAILED', error: `old ${s.oldId}, new ${s.newId}: ${failed}` })
   }
-  let stored_
-  try { stored_ = { details: await detailsOf(db, courseCode, ids) } } catch (e) { stored_ = { detailsError: e.message } }
-  return { dryRun, verdicts, swaps: kept, linked, refused, ...stored_ }
+  let tail
+  try { tail = { stored: await detailsOf(db, courseCode, ids) } } catch (e) { tail = { storedError: e.message } }
+  return { dryRun, verdicts, swaps: kept, linked, refused, ...tail }
 }
 
 /** Put the originals back: their words, their slots. The repaired rows stay, relabelled. */
