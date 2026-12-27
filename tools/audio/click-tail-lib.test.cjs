@@ -23,6 +23,11 @@ describe('click-tail', () => {
     expect(classify(clip(), 'avec').verdict).toBe('held')
     expect(releases('prêt')).toBe(false)
   })
+  it('holds French plural and verb endings, and Korean final stops', () => {
+    for (const t of ['minutes', 'aides', 'battent']) expect(releases(t, 'fra')).toBe(true)
+    for (const t of ['밥', '있', '좋']) expect(releases(t, 'kor')).toBe(true)
+    for (const t of ['사람', '사람이', '강']) expect(releases(t, 'kor')).toBe(false)
+  })
 })
 
 describe('click-tail-fix pending', () => {

@@ -50,11 +50,15 @@ function lastBurst(x, floor = -30) {
 }
 
 /** Endings French releases as a short burst of their own (avec, vite, que): a burst there may be the word's last sound. */
+// Korean finals that are a k, t or p sound (ㄱㄲㄳㄺㅋ, ㄷㅅㅆㅈㅊㅌㅎ, ㄿㅂㅄㅍ), as jongseong numbers. Held until a listener or a strict check has passed them.
+const KO_STOPS = new Set([1, 2, 3, 9, 24, 7, 19, 20, 22, 23, 25, 27, 14, 17, 18, 26])
 const releases = (text, lang) => {
   const w = String(text || '').toLowerCase().replace(/[^\p{L}' -]/gu, ' ').trim().split(/[\s'-]+/).pop() || ''
+  const syl = w.normalize('NFC').charCodeAt(w.normalize('NFC').length - 1) - 0xAC00
+  if (syl >= 0 && syl < 11172) return KO_STOPS.has(syl % 28)
   // Not French: a final stop (German "nicht", English "look") releases as its own burst. "-ng" does not.
   if (lang && !/^(fr|cym|bre)/.test(lang)) return /(?<!n)g$|[tkpdbcqxz]$/.test(w)
-  return /(te|de|pe|be|que|gue|ke)$|[ckq]$|^(sept|huit|net|sud|est|ouest)$/.test(w)
+  return /(te|de|pe|be|que|gue|ke)$|(te|de)s$|tent$|[ckq]$|^(sept|huit|net|sud|est|ouest)$/.test(w)
 }
 
 /**
