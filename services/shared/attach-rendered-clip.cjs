@@ -52,7 +52,7 @@ async function bumpSoon(db, courseCode, bump = bumpCourseVersion, afterMs = BUMP
   if (pendingBumps.has(courseCode)) return null
   pendingBumps.set(courseCode, setTimeout(() => {
     pendingBumps.delete(courseCode)
-    Promise.resolve(bump(db, courseCode, 'patch')).catch((e) => console.error(`[render-attach] version bump ${courseCode}: ${e.message}`))
+    Promise.resolve().then(() => bump(db, courseCode, 'patch')).catch((e) => console.error(`[render-attach] version bump ${courseCode}: ${e.message}`))
   }, afterMs))
   return null
 }
@@ -65,7 +65,9 @@ async function attachRendered({ db, req, out, link = linkClips, recorder = recor
     const links = await emptySlots(db, { courseCode, role, text, audioId: out.audioId })
     if (!links.length) return { ...out, slotsLinked: 0 }
     const res = await link({
-      db, courseCode, links, bump: bumpSoon,
+      // linkClips calls bump(db, course, 'patch'): passed bare, 'patch' became bumpSoon's own `bump`, and the
+      // TypeError in its timer took the whole audio service down a minute after a render filled a slot (cs #836·BD).
+      db, courseCode, links, bump: (d, course) => bumpSoon(d, course),
       recordEdit: ({ scope, detail }) => recorder(db, {
         identity: serviceIdentity(ATTACH_SERVICE), courseCode, surface: 'phase8:POST /render', operation: 'audio-link', scope,
         detail: { ...detail, requestedBy: req.requestedBy || null, purpose: req.purpose || null, job: req.job || null },
