@@ -47,11 +47,17 @@ const relabel = async (db, id, text, veracity) => must(await db.from('course_aud
 /** A library index entry that named the old row names the new one, so reuse never hands the click back. */
 const reindex = async (db, fromId, toId) => must(await db.from('clip_index').update({ audio_id: toId }).eq('audio_id', fromId).select('audio_id'))
 
-async function move (db, courseCode, links, recordEdit) {
+/**
+ * The slot keeps the voice it already plays: these links swap a clip for a faded copy of itself (or put it back), and a course
+ * whose cast has since moved to another voice would otherwise refuse every one. `voices` holds the replaced clips' voices.
+ */
+const sameVoice = (voices) => async (_db, _course, _role, clip) => (voices.has(clip.voice_id) ? { ok: true } : { ok: false, message: 'not the voice of the clip it replaces' })
+
+async function move (db, courseCode, links, recordEdit, voices) {
   let linked = 0
   const refused = []
   for (let i = 0; i < links.length; i += 500) {
-    const res = await linkClips({ db, courseCode, links: links.slice(i, i + 500), recordEdit })
+    const res = await linkClips({ db, courseCode, links: links.slice(i, i + 500), recordEdit, checkVoice: sameVoice(voices) })
     if (!res.results) throw new Error(`${res.code}: ${res.error}`)
     linked += res.linked
     refused.push(...res.results.filter((r) => !r.ok))
@@ -111,7 +117,7 @@ async function repairClickTails ({ courseCode, audioIds, dryRun = true }, deps) 
       stored(src, { id: newId, text: src.text, spliced_from: { source_veracity: src.veracity_pass } }, { cutMs: m.cutMs, peakDb: m.peakDb, key })
     }
   }
-  const moved = links.length ? await move(db, courseCode, links, deps.recordEdit) : { linked: 0, refused: [] }
+  const moved = links.length ? await move(db, courseCode, links, deps.recordEdit, new Set(rows.map((r) => r.voice_id))) : { linked: 0, refused: [] }
   return { dryRun, verdicts, swaps, ...moved }
 }
 
@@ -120,6 +126,7 @@ async function undoClickTails ({ courseCode, swaps }, deps) {
   const { db } = deps
   if (!swaps.length || swaps.length > MAX) throw new Error(`send 1 to ${MAX} swaps`)
   const slots = await slotsOf(db, courseCode, swaps.map((s) => s.newId))
+  const originals = must(await db.from('course_audio').select('voice_id').in('id', swaps.map((s) => s.oldId)).eq('course_code', courseCode))
   const links = []
   for (const s of swaps) {
     await relabel(db, s.newId, s.text + MARKER, false)
@@ -127,7 +134,7 @@ async function undoClickTails ({ courseCode, swaps }, deps) {
     await reindex(db, s.newId, s.oldId)
     for (const k of slots.get(s.newId)) links.push({ ...k, audioId: s.oldId, replace: true, expectCurrent: s.newId })
   }
-  return links.length ? move(db, courseCode, links, deps.recordEdit) : { linked: 0, refused: [] }
+  return links.length ? move(db, courseCode, links, deps.recordEdit, new Set(originals.map((r) => r.voice_id))) : { linked: 0, refused: [] }
 }
 
 module.exports = { repairClickTails, undoClickTails, mend, MARKER, MAX }
