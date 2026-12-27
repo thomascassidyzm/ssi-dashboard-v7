@@ -5,9 +5,10 @@ cd "$(dirname "$0")/../.." || exit 1
 E=/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/tools/audio/arabic-el-fill-479
 T=tools/audio/arabic-el-fill.cjs
 export CS_WAKE_TO=21e89436-8fe2-4d6a-93d4-9c6d8ff1222a
+# Two at once (27 Dec 06:34Z): five at once took 43-85 s a clip after a memory pause and tripped the 60 s stop; two took 7-9 s.
 c=3
 while [ $c = 3 ]; do
-  node $T fill --parallel 5 --idle-min 2880; c=$?
+  node $T fill --parallel 2 --idle-min 2880; c=$?
   [ $c = 3 ] && sleep 140
 done
 S=$(node $T status | tr -d '\n' | cut -c1-900)
