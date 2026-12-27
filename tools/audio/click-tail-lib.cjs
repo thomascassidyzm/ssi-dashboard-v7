@@ -58,25 +58,17 @@ const releases = (text, lang) => {
 }
 
 /**
- * The two German shapes Tom heard and the click rule misses, fitted on his 20 blind answers (27 Dec, page 1b232327).
- * quietBurst: a longer, quieter burst out of near silence (clip 9, "der hier sitzt"). From 60 ms only: the shorter
- * ones of the same shape (clips 17 and 18) he heard as clean. slowClick: the click shape with a slower rise (clip 16).
- * ONE clip each, so both are reported as 'quiet' and never repaired until a listener has judged a sample of them.
- * Known limits: clip 10 (click, no burst at the end) is not found; clip 15 (clean) measures like clip 1 (click).
+ * A quieter, longer burst out of near silence at the very end (German "der hier sitzt", which Tom heard as a click and
+ * the rule above missed: its level is under -30 dB and it lasts ~70 ms). Fitted on that ONE clip, so it is reported
+ * as 'quiet' and never repaired until a listener has judged a sample of them.
  */
-const quietBurst = (b) => !!b && b.durMs >= 60 && b.durMs <= 90 && b.fromEndMs <= 160 && b.peakDb > -20 && b.jump >= 20 && b.depth >= 20 && b.dip <= -50 && b.attackMs <= 8
-const clickShape = (b) => !!b && b.durMs <= 50 && b.fromEndMs <= 100 && b.peakDb > -20 && b.jump >= 10 && b.depth >= 13 && b.dip <= -27 && b.lead >= 8
-const slowClick = (b) => clickShape(b) && b.attackMs <= 16 && b.dip <= -50 && b.lead >= 14
+const quietBurst = (b) => !!b && b.durMs <= 90 && b.fromEndMs <= 160 && b.peakDb > -20 && b.jump >= 20 && b.depth >= 20 && b.dip <= -50 && b.attackMs <= 8
 
 /** 'quiet' (German only, see quietBurst) · 'click' (repair) · 'held' (looks like one, but the word ends in a sound that bursts, so a person decides) · 'clean'. */
 function classify(x, text, lang) {
   const b = lastBurst(x)
-  const hit = clickShape(b) && b.attackMs <= 8
-  if (!hit && /^deu/.test(lang || '')) {
-    if (slowClick(b)) return { verdict: 'quiet', burst: b }
-    const q = lastBurst(x, -36)
-    if (quietBurst(q)) return { verdict: 'quiet', burst: q }
-  }
+  const hit = !!b && b.durMs <= 50 && b.fromEndMs <= 100 && b.peakDb > -20 && b.jump >= 10 && b.depth >= 13 && b.dip <= -27 && b.lead >= 8 && b.attackMs <= 8
+  if (!hit && /^deu/.test(lang || '')) { const q = lastBurst(x, -36); if (quietBurst(q)) return { verdict: 'quiet', burst: q } }
   return { verdict: !hit ? 'clean' : releases(text, lang) ? 'held' : 'click', burst: b }
 }
 
