@@ -1,0 +1,30 @@
+{
+ "ops": [
+  {
+   "op": "audio.update",
+   "audio_id": "3316fbcc-7ec2-40a1-af8e-69acc35e91cb",
+   "set": {
+    "rerecord_wanted": {
+     "requeue_for": "human_dan_cym_s",
+     "requeue_by": "Aran (cs #580)",
+     "new_text": "gallai hi sgwennu stori am y dyn ’na",
+     "expect_text": "gallai hi sgrifennu stori am y dyn ’na",
+     "seed_id": "fe63618a-c793-445b-b5d0-3d2355f5fbee"
+    }
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "8597ed61-c282-4887-907e-b917fb59597d",
+   "set": {
+    "rerecord_wanted": {
+     "requeue_for": "human_eleri_cym_s",
+     "requeue_by": "Aran (cs #580)",
+     "new_text": "gallai hi sgwennu stori am y dyn ’na",
+     "expect_text": "gallai hi sgrifennu stori am y dyn ’na",
+     "seed_id": "fe63618a-c793-445b-b5d0-3d2355f5fbee"
+    }
+   }
+  }
+ ]
+}

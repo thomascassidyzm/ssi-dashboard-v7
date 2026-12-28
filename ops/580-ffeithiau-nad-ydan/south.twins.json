@@ -1,0 +1,245 @@
+{
+ "ops": [
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_sv2_for_eng:S1310L04B05",
+    "course_code": "cym_sv2_for_eng",
+    "seed_number": 1310,
+    "lego_index": 4,
+    "known_text": "to write about that man",
+    "target_text": "sgwennu am y dyn ’na",
+    "known_audio_id": "1c9d6fc1-c35a-48a8-8cd9-9cd6cdb1636b",
+    "position": 11,
+    "lego_position": "end",
+    "phrase_role": "build",
+    "status": "draft",
+    "introduce": true,
+    "version": 1,
+    "word_count": 5,
+    "lego_count": 5,
+    "decomposition": [
+     {
+      "known": "to write",
+      "legoId": "S1052L02",
+      "target": "sgwennu",
+      "isGhost": false
+     },
+     {
+      "known": "about that man",
+      "legoId": "S1310L04",
+      "target": " am y dyn ’na",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "connected_lego_ids": [],
+    "metadata": {
+     "source": "cs #580 sgwennu twin",
+     "replaces": "S1310L04B02",
+     "job": "580"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_sv2_for_eng:S1310L04U07",
+    "course_code": "cym_sv2_for_eng",
+    "seed_number": 1310,
+    "lego_index": 4,
+    "known_text": "she could write about that man",
+    "target_text": "gallai hi sgwennu am y dyn ’na",
+    "known_audio_id": "1db8eb42-a208-4030-ae4b-c5e51f94ff2f",
+    "position": 12,
+    "lego_position": "end",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "version": 1,
+    "word_count": 7,
+    "lego_count": 6,
+    "decomposition": [
+     {
+      "known": "she could",
+      "legoId": "S1310L01",
+      "target": "gallai hi",
+      "isGhost": false
+     },
+     {
+      "known": "to write",
+      "legoId": "S1052L02",
+      "target": " sgwennu",
+      "isGhost": false
+     },
+     {
+      "known": "about that man",
+      "legoId": "S1310L04",
+      "target": " am y dyn ’na",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "connected_lego_ids": [],
+    "metadata": {
+     "source": "cs #580 sgwennu twin",
+     "replaces": "S1310L04U01",
+     "job": "580"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_sv2_for_eng:S1310L04U08",
+    "course_code": "cym_sv2_for_eng",
+    "seed_number": 1310,
+    "lego_index": 4,
+    "known_text": "I don’t want to write about that man",
+    "target_text": "dw i ddim yn moyn sgwennu am y dyn ’na",
+    "known_audio_id": "ccadf3f9-87b4-492a-acba-c8b8ac230092",
+    "position": 13,
+    "lego_position": "end",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "version": 1,
+    "word_count": 10,
+    "lego_count": 8,
+    "decomposition": [
+     {
+      "known": "I don’t want",
+      "legoId": "S0028L04",
+      "target": "dw i ddim yn moyn",
+      "isGhost": false
+     },
+     {
+      "known": "to write",
+      "legoId": "S1052L02",
+      "target": " sgwennu",
+      "isGhost": false
+     },
+     {
+      "known": "about that man",
+      "legoId": "S1310L04",
+      "target": " am y dyn ’na",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "connected_lego_ids": [],
+    "metadata": {
+     "source": "cs #580 sgwennu twin",
+     "replaces": "S1310L04U02",
+     "job": "580"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_sv2_for_eng:S1310L04U09",
+    "course_code": "cym_sv2_for_eng",
+    "seed_number": 1310,
+    "lego_index": 4,
+    "known_text": "he’s trying to write something new about that man",
+    "target_text": "ma fe’n trio sgwennu rhywbeth newydd am y dyn ’na",
+    "known_audio_id": "9cf41013-cc94-46a8-91da-ebc28f70a0af",
+    "position": 14,
+    "lego_position": "end",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "version": 1,
+    "word_count": 10,
+    "lego_count": 9,
+    "decomposition": [
+     {
+      "known": "he’s trying",
+      "legoId": "S0060L01",
+      "target": "ma fe’n trio",
+      "isGhost": false
+     },
+     {
+      "known": "to write",
+      "legoId": "S1052L02",
+      "target": " sgwennu",
+      "isGhost": false
+     },
+     {
+      "known": "something new",
+      "legoId": "S1111L03",
+      "target": " rhywbeth newydd",
+      "isGhost": false
+     },
+     {
+      "known": "about that man",
+      "legoId": "S1310L04",
+      "target": " am y dyn ’na",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "connected_lego_ids": [],
+    "metadata": {
+     "source": "cs #580 sgwennu twin",
+     "replaces": "S1310L04U05",
+     "job": "580"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_sv2_for_eng:S1310L04U10",
+    "course_code": "cym_sv2_for_eng",
+    "seed_number": 1310,
+    "lego_index": 4,
+    "known_text": "I’m trying to write about that man tonight",
+    "target_text": "dw i’n trio sgwennu am y dyn ’na heno",
+    "known_audio_id": "ab160fed-52a8-4edf-8e0e-359d05aa5e8b",
+    "position": 15,
+    "lego_position": "end",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "version": 1,
+    "word_count": 9,
+    "lego_count": 8,
+    "decomposition": [
+     {
+      "known": "I’m trying",
+      "legoId": "S0002L02",
+      "target": "dw i’n trio",
+      "isGhost": false
+     },
+     {
+      "known": "to write",
+      "legoId": "S1052L02",
+      "target": " sgwennu",
+      "isGhost": false
+     },
+     {
+      "known": "about that man",
+      "legoId": "S1310L04",
+      "target": " am y dyn ’na",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "tonight",
+      "legoId": "S0087L02",
+      "target": " heno",
+      "isGhost": false
+     }
+    ],
+    "connected_lego_ids": [],
+    "metadata": {
+     "source": "cs #580 sgwennu twin",
+     "replaces": "S1310L04U06",
+     "job": "580"
+    }
+   }
+  }
+ ]
+}

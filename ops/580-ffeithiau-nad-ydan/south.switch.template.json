@@ -1,0 +1,101 @@
+{
+ "ops": [
+  {
+   "op": "seed.update",
+   "seed_number": 1310,
+   "set": {
+    "target_text": "gallai hi sgwennu stori am y dyn ’na"
+   },
+   "expect": {
+    "target_text": "gallai hi sgrifennu stori am y dyn ’na"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "seed",
+   "seed_number": 1310,
+   "slot": "target1",
+   "audio_id": "<DAN_SEED_TAKE>"
+  },
+  {
+   "op": "audio.link",
+   "target": "seed",
+   "seed_number": 1310,
+   "slot": "target2",
+   "audio_id": "<ELERI_SEED_TAKE>"
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "3316fbcc-7ec2-40a1-af8e-69acc35e91cb",
+   "set": {
+    "rerecord_wanted": null
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "8597ed61-c282-4887-907e-b917fb59597d",
+   "set": {
+    "rerecord_wanted": null
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S1310L02",
+   "set": {
+    "target_text": "sgwennu"
+   },
+   "expect": {
+    "target_text": "sgrifennu"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S1310L02",
+   "slot": "target1",
+   "audio_id": "237b992d-3d5a-43b7-a88e-aabe673736d5"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S1310L02",
+   "slot": "target2",
+   "audio_id": "<ELERI_SGWENNU_TAKE>"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "cym_sv2_for_eng:S1310L04B02",
+   "expect": {
+    "target_text": "sgrifennu am y dyn ’na"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "cym_sv2_for_eng:S1310L04U01",
+   "expect": {
+    "target_text": "gallai hi sgrifennu am y dyn ’na"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "cym_sv2_for_eng:S1310L04U02",
+   "expect": {
+    "target_text": "dw i ddim yn moyn sgrifennu am y dyn ’na"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "cym_sv2_for_eng:S1310L04U05",
+   "expect": {
+    "target_text": "ma fe’n trio sgrifennu rhywbeth newydd am y dyn ’na"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "cym_sv2_for_eng:S1310L04U06",
+   "expect": {
+    "target_text": "dw i’n trio sgrifennu am y dyn ’na heno"
+   }
+  }
+ ]
+}
