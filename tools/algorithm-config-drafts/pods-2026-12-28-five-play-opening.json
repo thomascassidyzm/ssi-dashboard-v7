@@ -1,0 +1,21 @@
+{
+  "gapGluedMs": 0,
+  "gapTightMs": 0,
+  "gapBetweenMs": 0,
+  "gapSuperTightMs": 0,
+  "roundInterval": 5,
+  "podActivationRound": 6,
+  "stagePlaylist": {
+    "1": ["ps", "trans", "ps", "ps"],
+    "2": ["ps", "trans", "ps", "ps2x"],
+    "3": ["ps", "trans", "ps2x", "ps2x"],
+    "4": ["ps", "ps2x", "ps2x"],
+    "5": ["ps", "ps2x"],
+    "6": ["ps2x", "ps2x"],
+    "7": ["ps2x"],
+    "8": ["ps2x"]
+  },
+  "stageDuration": 5,
+  "stageDurations": { "1": 5, "2": 5, "3": 5, "4": 5, "5": 5, "6": 5, "7": 5 },
+  "retireAfterVisits": 37
+}

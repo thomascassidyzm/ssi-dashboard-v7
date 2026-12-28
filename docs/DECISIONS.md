@@ -1,3 +1,10 @@
+## 2026-12-28 — An agent can write the draft of a setting, and only the draft (cs #614)
+Aran's 5-play pod opening is to be heard on staging before learners get it, and drafts could only be saved from a signed-in browser.
+- `tools/algorithm-config-draft.mjs` sets or drops a setting's draft and records the live value as a version. It never writes `algorithm_config`, and checks afterwards that the live row and published pointer have not moved.
+- The learning app's staging website plays the `pods` draft; production and the store apps never ask for it.
+- The snapshot matters: the live `pods` value was not among the recorded versions, so an undo had nothing to name.
+- Way back: `node tools/algorithm-config-draft.mjs --key pods --drop`.
+
 ## 2026-12-28 — Popty's copy of the playback speed rule knows the current Welsh courses (cs #301)
 `services/shared/voice-pace.cjs` named only the retired Welsh codes, so asked about `cym_nv2_for_eng` or `cym_sv2_for_eng` it answered 0.8 / 0.9. Nothing asked it that way; the voice lab goes by language and already showed 1.0.
 - It now reads the current codes through `current-course.cjs`, the one table, and the voice lab asks about the current course.
