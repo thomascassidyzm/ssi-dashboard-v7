@@ -1,9 +1,14 @@
 /** Tom, 2026-10-18 (r-2026-10-18): playback speed is a flat multiplier
  * on the recording: Easy 0.8, Fast 0.9, known/listening 1.0.
  * No per-voice normalisation. Measurements remain data only.
- * Mirrored in packages/core/src/script/voicePace.ts and
- * ssi-dashboard-v7-clean/services/shared/voice-pace.cjs.
+ * The player's own rule is ssi-learning-app packages/core/src/script/voicePace.ts. This copy holds
+ * its Easy and Fast multipliers and the Welsh exception, NOT Turbo or the per-course, per-slot
+ * syllable factor (syllableRate.ts there, cs #367): Popty has no caller that asks for either, and a
+ * second copy of that measured table would drift. So on Fast, a slower voice in Italian, French or
+ * Chinese plays a little quicker in the app than the 0.9 given here.
  */
+const { SOURCE_OF } = require('./current-course.cjs');
+
 const MIN_SPEED = 0.7;
 
 /** Historical bounds, retained for API compatibility; playback does not clamp. */
@@ -135,11 +140,13 @@ function toNumber(v) {
 /**
  * Human-voiced languages: every clip plays at 1.0. Keyed by TARGET-language code
  * (course code before `_for_`). ONE list; mirrored in
- * ssi-learning-app/packages/core/src/script/voicePace.ts.
+ * ssi-learning-app/packages/core/src/script/voicePace.ts. A course rebuilt under a new code is the
+ * same language, so the current Welsh courses are read through current-course.cjs (cs #301).
  */
 const HUMAN_VOICED_LANGUAGES = Object.freeze(['cym_n', 'cym_s']);
 function isHumanVoicedCourse(courseCode) {
-  const target = String(courseCode == null ? '' : courseCode).toLowerCase().split('_for_')[0];
+  const code = String(courseCode == null ? '' : courseCode).toLowerCase();
+  const target = (Object.hasOwn(SOURCE_OF, code) ? SOURCE_OF[code] : code).split('_for_')[0];
   return !!target && HUMAN_VOICED_LANGUAGES.includes(target);
 }
 

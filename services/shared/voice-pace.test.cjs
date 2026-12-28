@@ -65,7 +65,7 @@ describe('combining per-language measurements into one figure', () => {
 
 describe('human-voiced languages are never slowed (Tom, 2026-10-18)', () => {
   it('Welsh North and South play every role at 1.0; Spanish keeps 0.8 Easy / 0.9 Fast', () => {
-    for (const code of ['cym_n_for_eng', 'cym_s_for_eng']) {
+    for (const code of ['cym_nv2_for_eng', 'cym_sv2_for_eng', 'cym_n_for_eng', 'cym_s_for_eng']) {
       for (const mode of ['easy', 'fast']) {
         for (const role of ['target', 'target1', 'target2', 'known', 'listening']) {
           expect(playbackSpeed(null, role, mode, code).speed).toBe(1)

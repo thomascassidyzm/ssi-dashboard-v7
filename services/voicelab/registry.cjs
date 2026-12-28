@@ -206,7 +206,7 @@ function paceOf (voice, language = null) {
   if (!voice) return null
   // A human-voiced language (Welsh) plays every clip at 1.0, never slowed (Tom, 2026-10-18):
   // the lab must show the number the player uses, not the flat 0.8/0.9 of everything else.
-  const course = isHumanVoicedLanguage(language) ? 'cym_n_for_eng' : undefined
+  const course = isHumanVoicedLanguage(language) ? 'cym_nv2_for_eng' : undefined
   const ratio = voice.natural_pace_ratio === null || voice.natural_pace_ratio === undefined
     ? null : Number(voice.natural_pace_ratio)
   const nudge = voice.natural_pace_nudge === null || voice.natural_pace_nudge === undefined

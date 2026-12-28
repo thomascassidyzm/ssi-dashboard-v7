@@ -1,3 +1,8 @@
+## 2026-12-28 — Popty's copy of the playback speed rule knows the current Welsh courses (cs #301)
+`services/shared/voice-pace.cjs` named only the retired Welsh codes, so asked about `cym_nv2_for_eng` or `cym_sv2_for_eng` it answered 0.8 / 0.9. Nothing asked it that way; the voice lab goes by language and already showed 1.0.
+- It now reads the current codes through `current-course.cjs`, the one table, and the voice lab asks about the current course.
+- Not copied: Turbo and the app's per-syllable table. No Popty code asks for them, and a second copy of measured numbers would drift. The file's header now says so.
+
 ## 2026-12-27 — The publish watch asks only about courses that changed (cs #528)
 Every five minutes it asked staging for all 86 courses' versions, one after another. That answer is not cached, so it was about 1,000 answers an hour, each at least three small reads of the live database.
 - `publish-watch.cjs` now makes one read of all the courses' `content_stamp`s and asks only about a course being followed or whose stamp moved: about 86 answers an hour when nothing changes.
