@@ -14,6 +14,9 @@
  *   node tools/algorithm-config-draft.mjs --key pods --config <file.json>  # make this the draft
  *   node tools/algorithm-config-draft.mjs --key pods --drop                # no draft: staging plays the live row again
  *
+ * @db-live-write: writes at most one algorithm_config_versions row and one 'draft' pointer row per run
+ *   (or deletes that pointer); staging reads the live database, so a draft on the read-only copy is no draft.
+ *
  * To put a snapshot back after a publish: POST /api/algorithm-config-versions { key, config_hash }.
  */
 
