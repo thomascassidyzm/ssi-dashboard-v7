@@ -7,7 +7,7 @@
  *
  * IT CANNOT CHANGE WHAT LEARNERS HEAR. It never writes `algorithm_config`, only ever moves
  * the 'draft' pointer, and re-reads the live row and the published pointer afterwards:
- * if either differs, it saves nothing, says so and exits 1. Publishing stays with the config pages.
+ * if either differs, it saves nothing, says so and exits 1. Publishing is algorithm-config-publish.mjs, or the config pages.
  *
  *   node tools/algorithm-config-draft.mjs --key pods --show
  *   node tools/algorithm-config-draft.mjs --key pods --snapshot-live       # keep today's live value as a version, so an undo can name it
@@ -20,7 +20,7 @@
  * It goes through pg (services/shared/agent-db.cjs), not supabase-js, so the load governor sees every
  * statement. Its writes are recordVersionAndPointer's (api/algorithm-config.js), for the draft only.
  *
- * To put a snapshot back after a publish: POST /api/algorithm-config-versions { key, config_hash }.
+ * To make a recorded version live, or put one back: tools/algorithm-config-publish.mjs.
  */
 
 import { readFileSync } from 'fs'

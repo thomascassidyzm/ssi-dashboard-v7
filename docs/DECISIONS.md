@@ -1,3 +1,9 @@
+## 2026-12-28 — An agreed setting can be made live without a login, if live is what was expected (cs #614)
+Tom said yes to the 5-play opening; the only publish route needs a signed-in browser and does not check what it is replacing.
+- `tools/algorithm-config-publish.mjs` makes a recorded version live. It is told which live value to expect and writes nothing if live is anything else, or if the live value was never recorded. Without `--go` it only checks.
+- Kept apart from `algorithm-config-draft.mjs`, which still never writes the live row.
+- Way back: the same command with the two hashes swapped; it prints it.
+
 ## 2026-12-28 — An agent can write the draft of a setting, and only the draft (cs #614)
 Aran's 5-play pod opening is to be heard on staging before learners get it, and drafts could only be saved from a signed-in browser.
 - `tools/algorithm-config-draft.mjs` sets or drops a setting's draft and records the live value as a version. It never writes `algorithm_config`, and checks afterwards that the live row and published pointer have not moved.
