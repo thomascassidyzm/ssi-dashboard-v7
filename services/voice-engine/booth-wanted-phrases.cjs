@@ -518,7 +518,11 @@ const NV2_FULLBUILD_PINS = Object.values(require('./booth-pins-nv2-fullbuild.jso
 const SV2_235_PINS = [['target1', 'human_dan_cym_s'], ['target2', 'human_eleri_cym_s']].map(([role, voiceId]) => Object.freeze({
   phraseId: 'cym_sv2_for_eng:S0116L02B01', role, voiceId, text: 'does neb yn moyn gofyn i fy nhad dy helpu di',
   pinReason: 'Record these first', pinnedAt: '2026-12-16' }))
-PINNED_PHRASE_LINES.push(...NV2_364_PINS, ...NV2_384_PINS, ...NV2_658_PINS, ...NV2_834_PINS, ...SV2_624_PINS, ...SV2_634_PINS, ...NV2_679_PINS, ...SV2_638_PINS, ...SV2_743_PINS, ...SV2_759_PINS, ...SV2_922_PINS, ...SV2_1274_PINS, ...SV2_941_PINS, ...SV2_949_PINS, ...SV2_175_PINS, ...SV2_235_PINS, ...SV2_FULLBUILD_PINS, ...NV2_FULLBUILD_PINS)
+// cs #585 (Aran 2026-12-28): 'unrhyw le' has no Welsh in either course; its 10 practice phrases per course, both voices.
+const PINS_585 = require('./booth-pins-585.json')
+const PHRASE_585_PINS = PINS_585.phrases.map(([phraseId, role, voiceId, text]) => Object.freeze({
+  phraseId, role, voiceId, text, pinReason: 'unrhyw le: not recorded yet, so learners never meet it', pinnedAt: '2026-12-28' }))
+PINNED_PHRASE_LINES.push(...PHRASE_585_PINS, ...NV2_364_PINS, ...NV2_384_PINS, ...NV2_658_PINS, ...NV2_834_PINS, ...SV2_624_PINS, ...SV2_634_PINS, ...NV2_679_PINS, ...SV2_638_PINS, ...SV2_743_PINS, ...SV2_759_PINS, ...SV2_922_PINS, ...SV2_1274_PINS, ...SV2_941_PINS, ...SV2_949_PINS, ...SV2_175_PINS, ...SV2_235_PINS, ...SV2_FULLBUILD_PINS, ...NV2_FULLBUILD_PINS)
 Object.freeze(PINNED_PHRASE_LINES)
 
 /**
@@ -550,6 +554,9 @@ const PINNED_INTRO_LINES = Object.freeze([
   // LEGO row's slot while it still holds that clip (expectCurrent); the old course keeps its clip.
   Object.freeze({ lineId: 'introsentence:a7261ca9-3174-46bb-9fe6-49c748221515', voiceId: 'human_aran_eng', text: 'The Welsh for <src>you didn’t get</src> is <tgt>chest ti ddim</tgt>.',
     replaces: 'c6cb22fd-7768-41fa-952c-880d05bdf04f', pinReason: "North v2: say 'didn't get', not 'didn't have' (your call)", pinnedAt: '2026-12-10' }),
+  // cs #585: live rounds with no whole introduction. The twin line of the other course (same words) is filled by the same take.
+  ...PINS_585.intros.map(([lineId, text]) => Object.freeze({
+    lineId, voiceId: 'human_aran_eng', text, pinReason: 'This round has no recorded introduction yet', pinnedAt: '2026-12-28' })),
 ])
 
 /**
@@ -653,7 +660,10 @@ const PINNED_LEGO_LINES = Object.freeze(require('./booth-pins-sv2-759.json').leg
     lineId: `lego:${rowId}:${role}`, role, voiceId, text: cy, pinReason: 'No Welsh clip yet (18 Dec)', pinnedAt: '2026-12-18' }))).concat(
   // cs #108 (Aran 19 Dec): the five nv2 LEGO Welsh slots with no clip, on Aran's / Catrin's 'Record these first'.
   require('./booth-pins-nv2-108.json').legos.map(([rowId, role, voiceId, cy]) => Object.freeze({
-    lineId: `lego:${rowId}:${role}`, role, voiceId, text: cy, pinReason: 'No recording yet: live course line', pinnedAt: '2026-12-19' }))))
+    lineId: `lego:${rowId}:${role}`, role, voiceId, text: cy, pinReason: 'No recording yet: live course line', pinnedAt: '2026-12-19' }))).concat(
+  // cs #585: the one LEGO Welsh slot with no clip that no earlier pin covers (Eleri, sv2 S0117L03).
+  PINS_585.legos.map(([rowId, role, voiceId, cy]) => Object.freeze({
+    lineId: `lego:${rowId}:${role}`, role, voiceId, text: cy, pinReason: 'No recording yet: live course line', pinnedAt: '2026-12-28' }))))
 
 /** The pin entry for this LEGO line, or null. */
 function pinnedLegoFor(line, spellings, pins = PINNED_LEGO_LINES) {
