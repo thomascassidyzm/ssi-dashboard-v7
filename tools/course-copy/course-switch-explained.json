@@ -13,15 +13,6 @@
    }
   },
   {
-   "why": "Playback pace: the rule for human-recorded Welsh names only the old courses (Tom's question)",
-   "open": true,
-   "files": {
-    "app:packages/core/src/script/voicePace.ts": 2,
-    "popty:services/voicelab/registry.cjs": 1,
-    "popty:services/shared/voice-pace.cjs": 1
-   }
-  },
-  {
    "why": "Social groups: the database function knows only the old courses until 20261228_social_variety_welsh_v2.sql is applied",
    "open": true,
    "files": {
@@ -397,6 +388,18 @@
     "popty:services/production-api.cjs": 6,
     "popty:services/shared/course-completeness.cjs": 2
    }
+  },
+  {
+   "why": "Playback pace: the list names the language, and the current Welsh courses are matched to it through the shared course table (fixed 28 Dec)",
+   "files": {
+    "app:packages/core/src/script/voicePace.ts": 3
+   }
+  },
+  {
+   "why": "Playback pace: the list names the language, and the current Welsh courses are matched to it through the shared course table (fixed 28 Dec)",
+   "files": {
+    "popty:services/shared/voice-pace.cjs": 3
+   }
   }
  ],
  "cym_s_for_eng": [
@@ -410,14 +413,6 @@
     "app:tools/script-welsh/cym-corpora.json": 2,
     "app:packages/player-vue/src/offline/deckStore.ts": 1,
     "app:tools/script-welsh/stats/cym_s_for_eng.json": 1
-   }
-  },
-  {
-   "why": "Playback pace: the rule for human-recorded Welsh names only the old courses (Tom's question)",
-   "open": true,
-   "files": {
-    "app:packages/core/src/script/voicePace.ts": 2,
-    "popty:services/shared/voice-pace.cjs": 1
    }
   },
   {
@@ -731,6 +726,18 @@
    "files": {
     "popty:services/production-api.cjs": 4,
     "popty:services/shared/course-completeness.cjs": 2
+   }
+  },
+  {
+   "why": "Playback pace: the list names the language, and the current Welsh courses are matched to it through the shared course table (fixed 28 Dec)",
+   "files": {
+    "app:packages/core/src/script/voicePace.ts": 3
+   }
+  },
+  {
+   "why": "Playback pace: the list names the language, and the current Welsh courses are matched to it through the shared course table (fixed 28 Dec)",
+   "files": {
+    "popty:services/shared/voice-pace.cjs": 3
    }
   }
  ]
