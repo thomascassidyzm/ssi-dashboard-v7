@@ -5,10 +5,19 @@
  * cym_sv2_for_eng. A retired code is refused unless the caller asks for it on purpose, and the
  * output then says "retired". Never silently swapped for the current code: the content differs.
  *
- * The learning app keeps the same pairs in packages/core/src/pricing/courseAliases.ts. A new
- * retirement is added in both repos.
+ * The pairs are in course-switches.json, Popty's one table. The learning app keeps the same pairs in
+ * packages/core/src/pricing/courseAliases.ts; tools/course-copy/course-switch.cjs reports any difference.
+ * To retire a course: add it in both, then work that tool's list down until --finish accepts it.
  */
-const CURRENT_OF = { cym_n_for_eng: 'cym_nv2_for_eng', cym_s_for_eng: 'cym_sv2_for_eng' }
+const SWITCHES = require('./course-switches.json')
+const CURRENT_OF = Object.fromEntries(Object.entries(SWITCHES).map(([old, s]) => [old, s.current]))
+/** The course each improved clone was made from. */
+const SOURCE_OF = Object.fromEntries(Object.entries(CURRENT_OF).map(([old, current]) => [current, old]))
+
+/** Why a retired course cannot be marked finished with yet, or null. For the person moving course statuses. */
+const switchUnfinished = (old) => (Object.hasOwn(SWITCHES, old) && !SWITCHES[old].finished
+  ? `The switch from ${old} to ${CURRENT_OF[old]} is not finished: some code may still read the old course. List it with: node tools/course-copy/course-switch.cjs ${old}`
+  : null)
 
 const NAMES = {
   'north welsh': 'cym_nv2_for_eng', 'welsh north': 'cym_nv2_for_eng', 'northern welsh': 'cym_nv2_for_eng',
@@ -41,4 +50,4 @@ function courseArg(name, allowRetired = process.argv.includes('--retired')) {
 
 const courseArgs = (list) => String(list ?? '').split(',').map((c) => c.trim()).filter(Boolean).map((c) => courseArg(c))
 
-module.exports = { CURRENT_OF, isRetired, resolveCourse, courseArg, courseArgs }
+module.exports = { CURRENT_OF, SOURCE_OF, switchUnfinished, isRetired, resolveCourse, courseArg, courseArgs }

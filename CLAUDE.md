@@ -40,6 +40,9 @@ never a new `.md` explaining the system. Reports to Tom are published, not commi
   with `serviceIdentity()` + `recordContentEdit()`; never backfill attribution.
 - **No hand-written code against the database** (Tom's HARD RULE 2026-10-14): only Popty routes, committed
   `services/shared` helpers and committed tools run unchanged. `.env.psql` is the capped `agent_script` login.
+- **"Welsh" means the current courses** (`cym_nv2_for_eng`, `cym_sv2_for_eng`); a retired one needs `--retired`. Ask
+  `services/shared/current-course.cjs`. A course switch is finished only when `node tools/course-copy/course-switch.cjs
+  <old course> --finish` accepts it: it lists everything in Popty and the learning app still reading the old one.
 - **Never restart Popty's units by hand**: `node tools/deploy/restart-hold.cjs request --why "…"`.
 - **Never use `@anthropic-ai/sdk`**: LLM calls go through the Claude CLI (`services/shared/claude-cli.cjs`).
 - Preference, not rule: Cartesia over Azure where a Cartesia voice exists; voice config is the course builder's call.

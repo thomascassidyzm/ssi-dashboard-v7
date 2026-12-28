@@ -1656,6 +1656,12 @@ app.patch('/api/courses/:courseCode/platform-status', async (req, res) => {
     if (status === 'testing') normalizedStatus = 'draft'
     if (status === 'live') normalizedStatus = 'released'
 
+    // A replaced course is not signed off while code still reads it (cs #301, r-2026-12-28). Learners on it are unaffected.
+    const { switchUnfinished } = require('./shared/current-course.cjs')
+    if (platform === 'new_app' && normalizedStatus === 'deprecated' && switchUnfinished(courseCode)) {
+      return res.status(409).json({ error: switchUnfinished(courseCode) })
+    }
+
     const supabase = supabaseClient.getClient()
 
     // Get current course to check previous status
@@ -1706,6 +1712,8 @@ app.patch('/api/courses/:courseCode/platform-status', async (req, res) => {
       let pg
       try { pg = await courseEditConnect(); const r = await cc.run(pg, cc.SOURCE_OF[courseCode], courseCode); completeness = { source: r.a, gaps: cc.readinessLines(r) } }
       catch (e) { completeness = { source: cc.SOURCE_OF[courseCode], error: e.message } } finally { if (pg) pg.end().catch(() => {}) }
+      const unfinished = switchUnfinished(cc.SOURCE_OF[courseCode])
+      if (unfinished && completeness.gaps) completeness.gaps.push(unfinished)
     }
 
     res.json({

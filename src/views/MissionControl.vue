@@ -106,6 +106,7 @@ async function handleNewAppStatusUpdate({ courseCode, status }) {
     await loadCourses(true)
   } catch (err) {
     console.error('Failed to update new app status:', err)
+    if (err.response?.status === 409) window.alert(err.response.data.error)
     await loadCourses(true)
   }
 }
@@ -116,6 +117,7 @@ async function handleDeployToProduction({ courseCode, platform, status }) {
     await loadCourses(true)
   } catch (err) {
     console.error('Failed to deploy to production:', err)
+    if (err.response?.status === 409) window.alert(err.response.data.error)
     await loadCourses(true)
   }
 }

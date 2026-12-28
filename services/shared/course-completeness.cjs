@@ -148,8 +148,8 @@ async function run(pg, a, b) {
   return { a, b, courseLevel: { source: la, clone: lb }, courseGaps, parity, rounds, phraseGaps: B.phraseGaps }
 }
 
-// The course each improved clone was made from (Welsh v2, r-2026-12-09). Add a line when a course is cloned.
-const SOURCE_OF = { cym_nv2_for_eng: 'cym_n_for_eng', cym_sv2_for_eng: 'cym_s_for_eng' }
+// The course each improved clone was made from: read off the one table, course-switches.json.
+const { SOURCE_OF } = require('./current-course.cjs')
 
 /** Pure: the practice phrases a learner never hears because a clip is missing, or null when there are none. */
 function phraseGapLine(g) {
