@@ -7,7 +7,7 @@
  *
  * IT CANNOT CHANGE WHAT LEARNERS HEAR. It never writes `algorithm_config`, only ever moves
  * the 'draft' pointer, and re-reads the live row and the published pointer afterwards:
- * if either differs, it says so and exits 1. Publishing stays with the config pages.
+ * if either differs, it saves nothing, says so and exits 1. Publishing stays with the config pages.
  *
  *   node tools/algorithm-config-draft.mjs --key pods --show
  *   node tools/algorithm-config-draft.mjs --key pods --snapshot-live       # keep today's live value as a version, so an undo can name it
@@ -17,66 +17,85 @@
  * @db-live-write: writes at most one algorithm_config_versions row and one 'draft' pointer row per run
  *   (or deletes that pointer); staging reads the live database, so a draft on the read-only copy is no draft.
  *
+ * It goes through pg (services/shared/agent-db.cjs), not supabase-js, so the load governor sees every
+ * statement. Its writes are recordVersionAndPointer's (api/algorithm-config.js), for the draft only.
+ *
  * To put a snapshot back after a publish: POST /api/algorithm-config-versions { key, config_hash }.
  */
 
-import 'dotenv/config'
 import { readFileSync } from 'fs'
+import { createRequire } from 'module'
 import { pathToFileURL } from 'url'
-import { getSupabase } from '../api/lib/supabase.js'
-import { recordVersionAndPointer } from '../api/algorithm-config.js'
 import { canonicalJSON, hashConfig } from '../api/lib/config-hash.js'
 
 const ACTOR = 'tools/algorithm-config-draft'
 
-async function one(query, what) {
-  const { data, error } = await query
-  if (error) throw new Error(`${what}: ${error.message}`)
-  return data
-}
+const READ_LIVE = 'SELECT config, updated_at::text AS updated_at FROM algorithm_config WHERE key = $1'
+const READ_POINTERS = 'SELECT channel, config_hash FROM algorithm_config_pointers WHERE key = $1'
+const READ_VERSION = 'SELECT config FROM algorithm_config_versions WHERE config_hash = $1'
+// A version is named by its own content, so saving the same one twice is a no-op.
+const ADD_VERSION = `INSERT INTO algorithm_config_versions (config_hash, key, config, created_by, note)
+  VALUES ($1, $2, $3::jsonb, $4, $5) ON CONFLICT (config_hash) DO NOTHING`
+const POINT_DRAFT = `INSERT INTO algorithm_config_pointers (key, channel, config_hash, updated_at, updated_by)
+  VALUES ($1, 'draft', $2, now(), $3)
+  ON CONFLICT (key, channel) DO UPDATE
+  SET config_hash = excluded.config_hash, updated_at = excluded.updated_at, updated_by = excluded.updated_by`
+const DROP_DRAFT = "DELETE FROM algorithm_config_pointers WHERE key = $1 AND channel = 'draft'"
 
-const pointerOf = (supabase, key, channel) => one(
-  supabase.from('algorithm_config_pointers').select('config_hash').eq('key', key).eq('channel', channel).maybeSingle(),
-  `${channel} pointer`)
-
-export async function readState(supabase, key) {
-  const live = await one(supabase.from('algorithm_config').select('key, config, updated_at').eq('key', key).maybeSingle(), 'live row')
+export async function readState(pg, key) {
+  const live = (await pg.query(READ_LIVE, [key])).rows[0]
   if (!live) throw new Error(`there is no live setting called "${key}"`)
+  const pointers = (await pg.query(READ_POINTERS, [key])).rows
+  const at = (channel) => pointers.find((p) => p.channel === channel)?.config_hash ?? null
   return {
     live: live.config,
     liveHash: hashConfig(key, live.config),
     liveUpdatedAt: live.updated_at,
-    published: (await pointerOf(supabase, key, 'published'))?.config_hash ?? null,
-    draft: (await pointerOf(supabase, key, 'draft'))?.config_hash ?? null,
+    published: at('published'),
+    draft: at('draft'),
   }
 }
 
-/** Do one thing to the draft side, then prove the live side did not move. */
-export async function run(supabase, { key, action, config, note }) {
-  const before = await readState(supabase, key)
+/** Record a config as a version and prove it reads back as itself. */
+async function addVersion(pg, key, config, note) {
+  const hash = hashConfig(key, config)
+  await pg.query(ADD_VERSION, [hash, key, JSON.stringify(config), ACTOR, note || null])
+  const saved = (await pg.query(READ_VERSION, [hash])).rows[0]
+  if (!saved || canonicalJSON(saved.config) !== canonicalJSON(config)) throw new Error('the saved version does not read back as what was sent')
+  return hash
+}
 
+async function act(pg, before, { key, action, config, note }) {
   if (action === 'snapshot-live') {
-    await one(supabase.from('algorithm_config_versions').upsert(
-      { config_hash: before.liveHash, key, config: before.live, created_by: ACTOR, note: note || 'the live value, recorded so it can be put back' },
-      { onConflict: 'config_hash', ignoreDuplicates: true }), 'snapshot')
-    const saved = await one(supabase.from('algorithm_config_versions').select('config').eq('config_hash', before.liveHash).maybeSingle(), 'snapshot read-back')
-    if (!saved || canonicalJSON(saved.config) !== canonicalJSON(before.live)) throw new Error('the snapshot does not read back as the live value')
+    await addVersion(pg, key, before.live, note || 'the live value, recorded so it can be put back')
   } else if (action === 'draft') {
     if (!config || typeof config !== 'object' || Array.isArray(config)) throw new Error('the draft must be a JSON object')
     // A draft replaces the whole setting, so a field missing from it, or misspelt, is a mistake.
     const wanted = Object.keys(before.live).sort().join(', ')
     const got = Object.keys(config).sort().join(', ')
     if (wanted !== got) throw new Error(`the draft's fields are not the live setting's.\n  live:  ${wanted}\n  draft: ${got}`)
-    await recordVersionAndPointer(supabase, { key, config, channel: 'draft', note, actor: ACTOR })
+    await pg.query(POINT_DRAFT, [key, await addVersion(pg, key, config, note), ACTOR])
   } else if (action === 'drop') {
-    await one(supabase.from('algorithm_config_pointers').delete().eq('key', key).eq('channel', 'draft'), 'drop')
+    await pg.query(DROP_DRAFT, [key])
   } else if (action !== 'show') {
     throw new Error(`unknown action ${action}`)
   }
+}
 
-  const after = await readState(supabase, key)
-  const liveMoved = after.liveHash !== before.liveHash || after.liveUpdatedAt !== before.liveUpdatedAt || after.published !== before.published
-  return { before, after, liveMoved }
+/** Do one thing to the draft side in one transaction, kept only if the live side did not move. */
+export async function run(pg, args) {
+  await pg.query('BEGIN')
+  try {
+    const before = await readState(pg, args.key)
+    await act(pg, before, args)
+    const after = await readState(pg, args.key)
+    const liveMoved = after.liveHash !== before.liveHash || after.liveUpdatedAt !== before.liveUpdatedAt || after.published !== before.published
+    await pg.query(liveMoved ? 'ROLLBACK' : 'COMMIT')
+    return { before, after, liveMoved }
+  } catch (e) {
+    await pg.query('ROLLBACK').catch(() => {})
+    throw e
+  }
 }
 
 async function main(argv) {
@@ -93,16 +112,21 @@ async function main(argv) {
     console.error('usage: --key <setting> (--show | --snapshot-live | --config <file.json> | --drop) [--note "why"]')
     return 2
   }
-  const supabase = getSupabase()
-  if (!supabase) { console.error('Supabase not configured.'); return 1 }
 
   const config = file ? JSON.parse(readFileSync(file, 'utf8')) : undefined
-  const { before, after, liveMoved } = await run(supabase, { key, action: actions[0], config, note: value('--note') })
+  const pg = await createRequire(import.meta.url)('../services/shared/agent-db.cjs').connect()
+  let result
+  try {
+    result = await run(pg, { key, action: actions[0], config, note: value('--note') })
+  } finally {
+    await pg.end()
+  }
+  const { before, after, liveMoved } = result
+  if (liveMoved) { console.error('THE LIVE SETTING MOVED while this ran. This tool does not write it: someone else did. Nothing was saved; run it again.'); return 1 }
   console.log(`live       ${after.liveHash} (saved ${after.liveUpdatedAt})`)
   console.log(`published  ${after.published ?? 'none'}`)
   console.log(`draft      ${before.draft ?? 'none'} -> ${after.draft ?? 'none'}`)
   if (actions[0] === 'snapshot-live') console.log(`snapshot   ${before.liveHash}`)
-  if (liveMoved) { console.error('THE LIVE SETTING MOVED while this ran. This tool does not write it: someone else did.'); return 1 }
   console.log('live setting unchanged')
   return 0
 }

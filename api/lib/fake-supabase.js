@@ -9,7 +9,7 @@
  *
  * Supports exactly what the endpoints under test use: select/eq/not/order/limit/
  * single/maybeSingle, insert(row).select().single(),
- * update(...).eq(...).select().single(), delete().eq(...), and
+ * update(...).eq(...).select().single(), and
  * upsert(row, { onConflict, ignoreDuplicates }). Anything else is deliberately
  * absent — a silently-ignored method is how a mock starts lying.
  *
@@ -70,7 +70,6 @@ class Query {
   insert(values) { this.op = 'insert'; this._values = values; return this }
   update(values) { this.op = 'update'; this._values = values; return this }
   upsert(values, opts = {}) { this.op = 'upsert'; this._values = values; this._opts = opts; return this }
-  delete() { this.op = 'delete'; return this }
 
   then(resolve, reject) {
     try { resolve(this._run()) } catch (e) { reject(e) }
@@ -99,11 +98,6 @@ class Query {
       const hit = rows.filter(r => this._matches(r))
       hit.forEach(r => Object.assign(r, this._values))
       return this._shape(hit)
-    }
-
-    if (this.op === 'delete') {
-      db.tables[table] = rows.filter(r => !this._matches(r))
-      return this._shape(rows.filter(r => this._matches(r)))
     }
 
     if (this.op === 'upsert') {
