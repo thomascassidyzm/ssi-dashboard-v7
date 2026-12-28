@@ -22,6 +22,7 @@
  *
  * READ-ONLY on the database. `plan` writes DRY-RUN lists (with every old clip id, for rollback); nothing applies them.
  */
+const { courseArg } = require('../../services/shared/current-course.cjs')
 const fs = require('fs')
 const path = require('path')
 const { normalizeForAudio } = require('../../services/shared/text-normalize.cjs')
@@ -171,7 +172,7 @@ async function main(argv) {
   const db = require('../../services/shared/agent-db.cjs')
   const pg = await db.connect()
   try {
-    if (cmd === 'which') console.log(JSON.stringify(await which(pg, db, { course: arg('course'), text: arg('text'), voice: arg('voice') }), null, 1))
+    if (cmd === 'which') console.log(JSON.stringify(await which(pg, db, { course: courseArg(arg('course')), text: arg('text'), voice: arg('voice') }), null, 1))
     else if (cmd === 'plan') console.log(JSON.stringify(await plan(pg, db, { census: arg('census'), out: arg('out', '.') }), null, 1))
     else throw new Error('usage: live-clip.cjs which --course C --text T [--voice V] | plan --census FILE --out DIR')
   } finally { await pg.end() }

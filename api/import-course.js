@@ -22,6 +22,7 @@ import { createClient } from '@supabase/supabase-js';
 // and .vercelignore excludes tools/ from the deployed function bundle, so a
 // manifest code like 'cy' would fail here and only here. canonicalVoiceId
 // reads no reference file, so it is safe in a Vercel function.
+import currentCourse from '../services/shared/current-course.cjs';
 import { canonicalVoiceId, tryCanonicalVoiceId, NON_VOICE_SENTINELS } from '../services/shared/clip-identity.cjs';
 
 const supabaseUrl = process.env.SUPABASE_URL;
@@ -583,6 +584,17 @@ export default async function handler(req, res) {
 
     const legacyId = manifest.id;
     const courseCode = courseCodeOverride || resolveCourseCode(legacyId);
+
+    // The old Welsh manifests hold the retired courses (cs #301): never import over one by accident.
+    const allowRetired = req.body?.allowRetired === true || req.body?.allowRetired === 'true';
+    const retired = currentCourse.isRetired(courseCode);
+    if (retired && !allowRetired) {
+      return res.status(409).json({
+        success: false,
+        error: `${courseCode} is a retired course. The current one is ${currentCourse.CURRENT_OF[courseCode]}. To import the retired course on purpose, send allowRetired: true.`
+      });
+    }
+    if (retired) console.log(`[Import] Importing ${courseCode}, a retired course, because allowRetired was sent.`);
 
     const supabase = getSupabase();
 

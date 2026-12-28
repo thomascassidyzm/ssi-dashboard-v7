@@ -24,6 +24,7 @@
  *     --md report.md
  */
 
+const { courseArg } = require('../../services/shared/current-course.cjs')
 require('dotenv').config({ quiet: true });
 const fs = require('fs');
 const { buildInventory } = require('./inventory.cjs');
@@ -162,7 +163,7 @@ function table(armNames, rows, role, agg) {
 async function main() {
   const argv = process.argv.slice(2);
   const arg = (k, d) => (argv.includes(k) ? argv[argv.indexOf(k) + 1] : d);
-  const courseCode = arg('--course');
+  const courseCode = courseArg(arg('--course'));
   const targets = JSON.parse(fs.readFileSync(arg('--targets'), 'utf8'));
   const mdOut = arg('--md');
   const armSpecs = argv.map((a, i) => (a === '--arm' ? argv[i + 1] : null)).filter(Boolean)

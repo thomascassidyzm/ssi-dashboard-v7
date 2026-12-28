@@ -294,7 +294,7 @@ import { getApiUrl } from '@/services/api'
 import { useCourses } from '@/composables/useCourses'
 
 const route = useRoute()
-const courseCode = computed(() => route.params.courseCode || 'cym_n_for_eng')
+const courseCode = computed(() => route.params.courseCode || 'cym_nv2_for_eng')
 const { getCourseName } = useCourses()
 
 // API base URL

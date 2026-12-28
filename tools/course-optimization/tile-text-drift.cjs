@@ -25,6 +25,7 @@
 //   ... --changeset --hold-for <other.changeset.jsonl>   hold back rows a pending changeset touches
 //   node tools/course-optimization/tile-text-drift.cjs --course <code> --out <dir> --verify          re-read live: touched
 //        rows' text/English/clips/LEGO-id sequence unchanged, tiles spell text; course-wide PUNCT drift must be 0
+const { courseArg } = require('../../services/shared/current-course.cjs')
 const fs = require('fs');
 const path = require('path');
 const { refitTilesToPunctuation } = require('../../services/shared/decomposition-refresh.cjs');
@@ -86,7 +87,7 @@ async function getJson(url) {
 
 async function main() {
   const arg = (k) => (process.argv.includes(k) ? process.argv[process.argv.indexOf(k) + 1] : null);
-  const C = arg('--course');
+  const C = courseArg(arg('--course'));
   if (!C || !/^[a-z_0-9]+$/.test(C)) throw new Error('--course <course_code>');
   const OUT = arg('--out') || path.join(__dirname, '../../ops/370-tile-punct');
   fs.mkdirSync(OUT, { recursive: true });

@@ -62,6 +62,7 @@
 // The undo asserts the row still holds the value this tool wrote before
 // restoring; a row someone else has since changed is left alone and reported.
 
+const { courseArg } = require('../../services/shared/current-course.cjs')
 require('dotenv').config({ path: require('path').join(__dirname, '..', '..', '.env.psql') });
 const fs = require('fs');
 const path = require('path');
@@ -77,7 +78,7 @@ const flag = (name) => {
 
 const APPLY = flag('apply') === true;
 const ALL = flag('all') === true;
-const ONE_COURSE = typeof flag('course') === 'string' ? flag('course') : null;
+const ONE_COURSE = typeof flag('course') === 'string' ? courseArg(flag('course')) : null;
 const LIMIT = flag('limit') ? parseInt(flag('limit'), 10) : null;
 const STAMP = '2026-08-12';
 const OUT_DIR = typeof flag('out') === 'string'

@@ -19,11 +19,12 @@
  *  - cutting needs course_audio.word_timings (words[2] ends "for"); this tool cannot read it through Popty routes.
  * Any render goes through POST /api/audio/render, never tts-service; any slot change only via link-clip, make-before-break.
  */
+const { courseArg } = require('../../../services/shared/current-course.cjs')
 const fs = require('fs'), path = require('path')
 const { planTwoPart, summariseTwoPart, parseIntro, norm, secondHalfText, T6 } = require('./as-in-store.cjs')
 const { evidencePath } = require('../../lib/evidence-path.cjs')
 const argv = process.argv.slice(2), opt = (f, d) => { const i = argv.indexOf(f); return i >= 0 ? argv[i + 1] : d }
-const course = opt('--course'); if (!course) { console.error('--course required'); process.exit(1) }
+const course = courseArg(opt('--course')); if (!course) { console.error('--course required'); process.exit(1) }
 const CB = (process.env.COURSE_BUILDER_URL || 'http://localhost:3471').replace(/\/$/, '')
 const POPTY = (process.env.POPTY_URL || 'http://localhost:3470').replace(/\/$/, '')
 const H = { 'x-agent-id': 'intro-reuse-plan', 'Content-Type': 'application/json' }

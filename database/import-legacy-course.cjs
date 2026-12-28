@@ -49,6 +49,7 @@ async function main() {
     console.error('  --max-seeds=N          Limit number of seeds to import');
     console.error('  --clear-first          Delete existing data before importing (use with caution)');
     console.error('  --course-code=CODE     Override auto-derived course code (e.g., cym_anthem_for_jpn)');
+    console.error('  --retired              Import a retired course (old Welsh) on purpose');
     console.error('  --display-name="Name"  Override auto-derived display name');
     console.error('');
     console.error('Supported course aliases:');
@@ -98,6 +99,7 @@ async function main() {
       maxSeeds,
       courseCodeOverride,
       displayNameOverride,
+      allowRetired: args.includes('--retired'),
       onProgress: dryRun ? null : onProgress
     });
 

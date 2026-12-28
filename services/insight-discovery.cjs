@@ -120,7 +120,7 @@ function buildDemoDigest() {
   let s = 0x5e1ec7ed
   const rnd = () => { s |= 0; s = (s + 0x6D2B79F5) | 0; let t = Math.imul(s ^ (s >>> 15), 1 | s); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296 }
   const ri = (a, b) => a + Math.floor(rnd() * (b - a + 1))
-  const courses = ['spa_for_eng','fra_for_eng','deu_for_eng','ita_for_eng','cym_s_for_eng','nld_for_eng','por_for_eng','zho_for_eng','jpn_for_eng','kor_for_eng','gle_for_eng','eus_for_eng']
+  const courses = ['spa_for_eng','fra_for_eng','deu_for_eng','ita_for_eng','cym_sv2_for_eng','nld_for_eng','por_for_eng','zho_for_eng','jpn_for_eng','kor_for_eng','gle_for_eng','eus_for_eng']
   const course_activity = courses.map((c, i) => {
     const enrolled = Math.max(8, Math.round(420 / (i + 1)) + ri(-10, 20))
     const active30 = Math.round(enrolled * (0.28 + rnd() * 0.3))

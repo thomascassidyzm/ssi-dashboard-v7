@@ -9,6 +9,7 @@
  * --include-held also repairs 'held' clips; only for a list a listener has approved. The ledger holds every verdict and swap; verdict 'held' is left for a person.
  */
 'use strict'
+const { courseArg } = require('../../services/shared/current-course.cjs')
 const fs = require('fs')
 
 const API = process.env.POPTY_API || 'http://localhost:3470'
@@ -27,7 +28,7 @@ function pending (list, ledger, role, includeHeld) {
 
 async function main (argv) {
   const opt = (f, d) => { const i = argv.indexOf(f); return i >= 0 ? argv[i + 1] : d }, has = (f) => argv.includes(f)
-  const course = opt('--course'), ledgerFile = opt('--ledger'), dryRun = has('--dry-run')
+  const course = courseArg(opt('--course')), ledgerFile = opt('--ledger'), dryRun = has('--dry-run')
   if (!course || !ledgerFile || (!has('--undo') && !opt('--in'))) throw new Error('use --course C --ledger L.jsonl (--in list.jsonl | --undo)')
   const log = (line) => { if (!dryRun) fs.appendFileSync(ledgerFile, JSON.stringify(line) + '\n') }
   async function call (body) {

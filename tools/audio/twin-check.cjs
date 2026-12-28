@@ -20,6 +20,7 @@
  *   set -a; . ~/ssi-restore/qa-copy.env; set +a
  *   node tools/audio/twin-check.cjs [--course ita_for_eng[,spa_for_eng]] [--json out.json] [--examples 3]
  */
+const { courseArgs } = require('../../services/shared/current-course.cjs')
 const fs = require('fs')
 const rv = require('../../services/shared/resolve-voice.cjs')
 const { windowedRead } = require('../qa/lib/windowed-read.cjs')
@@ -143,7 +144,7 @@ async function checkCourse(pg, course, cast, { examples = 3 } = {}) {
 
 async function main(argv = process.argv.slice(2)) {
   const opt = (f, d) => { const i = argv.indexOf(f); return i >= 0 ? argv[i + 1] : d }
-  const codes = opt('--course') ? String(opt('--course')).split(',').filter(Boolean) : null
+  const codes = opt('--course') ? courseArgs(opt('--course')) : null
   const examples = Number(opt('--examples', 3))
   const pg = await require('../../services/shared/agent-db.cjs').connect({ app: 'twin-check' })
   const out = []

@@ -28,6 +28,7 @@
  * under ~/ssi-evidence (tools/lib/evidence-path.cjs), goes through setSlotPointer (resolveVoice + before-state), and the course's
  * content_version is bumped every 100 moves and at the end. Nothing is ever deleted.
  */
+const { courseArg, courseArgs } = require('../../services/shared/current-course.cjs')
 const fs = require('fs'), path = require('path')
 for (const p of [path.join(__dirname, '../../.env.psql'), '/home/tomcassidy/ssi-dashboard-v7-clean/.env.psql']) if (fs.existsSync(p)) { require('dotenv').config({ path: p, quiet: true }); break }
 for (const p of [path.join(__dirname, '../../.env'), '/home/tomcassidy/ssi-dashboard-v7-clean/.env']) if (fs.existsSync(p) && !process.env.SUPABASE_URL) { require('dotenv').config({ path: p, quiet: true }); break }
@@ -471,7 +472,7 @@ async function main(argv = process.argv.slice(2)) {
     if (has('--undo')) return await undo(pg, db, opt('--undo'), { dryRun: has('--dry-run') })
     const cast = await rv.loadCast(db)
     if (has('--list-unplayable') || has('--repoint-unplayable')) {
-      const code = String(opt('--course', ''))
+      const code = String(courseArg(opt('--course', '')))
       if (!code || code.includes(',')) throw new Error('--list-unplayable / --repoint-unplayable take exactly one --course')
       if (has('--repoint-unplayable')) return await repointUnplayable(pg, db, code, cast, { dryRun: has('--dry-run'), maxChars: Number(opt('--max-chars', 0)) })
       const rows = await listUnplayable(pg, code)
@@ -480,13 +481,13 @@ async function main(argv = process.argv.slice(2)) {
       return rows
     }
     if (has('--clip-census')) {
-      const code = String(opt('--course', '')); if (!code || code.includes(',')) throw new Error('--clip-census takes exactly one --course')
+      const code = String(courseArg(opt('--course', ''))); if (!code || code.includes(',')) throw new Error('--clip-census takes exactly one --course')
       const rows = await clipCensus(pg, code)
       if (has('--json')) console.log(JSON.stringify(rows, null, 1))
       else for (const r of rows) console.log(`${r.role}\t${r.day}\t${r.voice_id}\t${r.origin}\tclips ${r.clips}\ttexts ${r.texts}\tpointed ${r.pointed}`)
       return rows
     }
-    const codes = has('--premium11') ? PREMIUM_11 : String(opt('--course', '')).split(',').filter(Boolean)
+    const codes = has('--premium11') ? PREMIUM_11 : courseArgs(opt('--course', ''))
     if (!codes.length) throw new Error('name --course <code>[,<code>] or --premium11')
     if (has('--fix')) {
       if (codes.length !== 1) throw new Error('--fix runs one course at a time')

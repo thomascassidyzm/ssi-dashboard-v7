@@ -21,6 +21,7 @@
  * splice that is not going to run, and --build answers INTRO_WAITING (kind 'sentence') for every LEGO without a take.
  */
 'use strict'
+const { courseArg } = require('../../services/shared/current-course.cjs')
 const db = require('../../services/shared/agent-db.cjs')
 const hi = require('../../services/shared/human-intro-splice.cjs')
 const { normalizeForAudio, audioKeyCandidates } = require('../../services/shared/text-normalize.cjs')
@@ -89,7 +90,7 @@ async function build(courseCode, row, { apply, base, agent }) {
 }
 
 async function main() {
-  const courseCodes = opt('--course') ? [opt('--course')] : Object.keys(config.humanSplicedIntros || {})
+  const courseCodes = opt('--course') ? [courseArg(opt('--course'))] : Object.keys(config.humanSplicedIntros || {})
   for (const c of courseCodes) if (!hi.humanIntroConfig(c)) throw new Error(`${c} has no humanSplicedIntros rule`)
   const pg = await db.connect()
   let result

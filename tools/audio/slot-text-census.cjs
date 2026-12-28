@@ -32,6 +32,7 @@
  *   other    anything else; read it
  */
 
+const { courseArg } = require('../../services/shared/current-course.cjs')
 const PUNCT = /[\p{P}\p{S}]/gu
 
 function fold (s) {
@@ -119,7 +120,7 @@ function summarise (rows) {
 
 async function main (argv) {
   const arg = (k) => { const i = argv.indexOf(k); return i >= 0 ? argv[i + 1] : null }
-  const course = arg('--course'); const out = arg('--json'); const key = arg('--key')
+  const course = courseArg(arg('--course')); const out = arg('--json'); const key = arg('--key')
   if (!process.env.DATABASE_URL) { console.error('DATABASE_URL not set (source ~/ssi-restore/qa-copy.env)'); process.exit(2) }
   const { Client } = require('pg')
   const pg = new Client({ connectionString: process.env.DATABASE_URL }); await pg.connect()

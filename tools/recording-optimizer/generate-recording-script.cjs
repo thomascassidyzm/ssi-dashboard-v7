@@ -967,7 +967,7 @@ Examples:
   node generate-recording-script.cjs spa_for_eng
   node generate-recording-script.cjs cym_for_eng --output recording-script.json
   node generate-recording-script.cjs bre_for_eng --verbose
-  node generate-recording-script.cjs cym_n_for_eng --gap --output gap.json
+  node generate-recording-script.cjs cym_nv2_for_eng --gap --output gap.json
 `);
     process.exit(0);
   }

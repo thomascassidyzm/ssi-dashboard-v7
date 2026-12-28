@@ -14,6 +14,7 @@
 const fs = require('fs');
 const { createClient } = require('@supabase/supabase-js');
 require('dotenv').config();
+const { courseArg } = require('../services/shared/current-course.cjs');
 
 // Course code aliases → canonical codes (from naming-conventions-v1.apml)
 const COURSE_ALIASES = {
@@ -45,7 +46,7 @@ async function main() {
 
   // Resolve alias to canonical code (e.g., 'en-cy-north' → 'cym_n_for_eng')
   const JSON_COURSE_ID = jsonData.id;
-  const COURSE_CODE = COURSE_ALIASES[JSON_COURSE_ID] || JSON_COURSE_ID;
+  const COURSE_CODE = courseArg(COURSE_ALIASES[JSON_COURSE_ID] || JSON_COURSE_ID);
   const slice = jsonData.slices[0];
 
   console.log('='.repeat(60));

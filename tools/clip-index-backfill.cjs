@@ -38,6 +38,7 @@
  * Counts printed at the end: rows read, entries inserted, canonical upgrades,
  * collisions (rows that share a key with an already-kept row), skipped by reason.
  */
+const { courseArg } = require('../services/shared/current-course.cjs')
 const path = require('path')
 const fs = require('fs')
 const { Client } = require('pg')
@@ -46,7 +47,7 @@ const { tryCanonicalLanguage } = require('../services/shared/clip-identity.cjs')
 
 const args = process.argv.slice(2)
 const arg = (name, dflt = null) => { const i = args.indexOf(name); return i >= 0 ? args[i + 1] : dflt }
-const COURSE = arg('--course')
+const COURSE = courseArg(arg('--course'))
 const ALL = args.includes('--all')
 const REKEY = args.includes('--region-rekey')
 const FROM = arg('--from')

@@ -26,7 +26,7 @@
  *
  * USAGE
  *   node tools/course-metrics/syllable-load.cjs --course kor_for_eng --seeds 1-8
- *   node tools/course-metrics/syllable-load.cjs --course cym_n_for_eng --lines 1-120 --worst 15
+ *   node tools/course-metrics/syllable-load.cjs --course cym_nv2_for_eng --lines 1-120 --worst 15
  *   node tools/course-metrics/syllable-load.cjs --course kor_for_eng --draft tools/course-metrics/kor-opening-draft.json
  *   options: --seeds A-B | --legos A-B | --lines A-B   (range; seeds/legos are running-order positions, 1-based)
  *            --draft <file>   measure a draft opening ({ lines: [{ pos, id, kind: lego|phrase, target, known, change }] };

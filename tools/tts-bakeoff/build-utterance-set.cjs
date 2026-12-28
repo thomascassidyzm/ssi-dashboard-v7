@@ -7,7 +7,7 @@
  *
  *   node tools/tts-bakeoff/build-utterance-set.cjs --language cym
  *   node tools/tts-bakeoff/build-utterance-set.cjs --language eng --out /tmp/eng.json
- *   node tools/tts-bakeoff/build-utterance-set.cjs --courses cym_n_for_eng,cym_s_for_eng
+ *   node tools/tts-bakeoff/build-utterance-set.cjs --courses cym_nv2_for_eng,cym_sv2_for_eng
  *
  * Re-runnable and deterministic: no randomness, no clock in the output beyond --date,
  * so two runs over an unchanged DB produce a byte-identical file.

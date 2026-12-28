@@ -21,6 +21,7 @@
  */
 
 require('dotenv').config();
+const { courseArg } = require('../services/shared/current-course.cjs');
 const fs = require('fs-extra');
 const path = require('path');
 const { createClient } = require('@supabase/supabase-js');
@@ -109,7 +110,7 @@ async function importCourse(manifestPath, dryRun = false) {
 
   // Extract course info
   const legacyId = manifest.id;
-  const courseCode = mapCourseId(legacyId);
+  const courseCode = courseArg(mapCourseId(legacyId));
   const { known: knownLang, target: targetLang } = extractLanguages(courseCode);
 
   console.log(`Legacy ID: ${legacyId}`);

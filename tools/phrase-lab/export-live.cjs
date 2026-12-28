@@ -14,6 +14,7 @@
  * Usage: node tools/phrase-lab/export-live.cjs --course ita_for_eng --targets targets.json --out out/live.json
  */
 
+const { courseArg } = require('../../services/shared/current-course.cjs')
 require('dotenv').config({ quiet: true });
 const fs = require('fs');
 const { fetchLivePhrases } = require('./score.cjs');
@@ -21,7 +22,7 @@ const { fetchLivePhrases } = require('./score.cjs');
 async function main() {
   const argv = process.argv.slice(2);
   const arg = (k) => (argv.includes(k) ? argv[argv.indexOf(k) + 1] : null);
-  const courseCode = arg('--course');
+  const courseCode = courseArg(arg('--course'));
   const targets = JSON.parse(fs.readFileSync(arg('--targets'), 'utf8'));
   const outFile = arg('--out');
   if (!courseCode || !outFile) { console.error('usage: --course <c> --targets <json> --out <json>'); process.exit(1); }

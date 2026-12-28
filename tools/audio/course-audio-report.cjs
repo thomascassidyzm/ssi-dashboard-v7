@@ -14,6 +14,7 @@
  *   EXPLAIN (--explain-day) why cast-voice clips made that day are unpointed: the slots that carry the same text, and what they play.
  * --publish posts the page through the surface publish route (one page per course); needs CS_CONV_TOKEN / CS_CONV_ID in the env.
  */
+const { courseArgs } = require('../../services/shared/current-course.cjs')
 const va = require('./voice-audit.cjs')
 const rv = require('../../services/shared/resolve-voice.cjs')
 
@@ -155,7 +156,7 @@ async function reportFor(pg, db, cast, code, { days, explainDay: ed }) {
 
 async function main(argv = process.argv.slice(2)) {
   const opt = (f, dflt) => { const i = argv.indexOf(f); return i >= 0 ? argv[i + 1] : dflt }, has = (f) => argv.includes(f)
-  const codes = has('--premium11') ? va.PREMIUM_11 : String(opt('--course', '')).split(',').filter(Boolean)
+  const codes = has('--premium11') ? va.PREMIUM_11 : courseArgs(opt('--course', ''))
   if (!codes.length) throw new Error('name --course <code> or --premium11')
   const { pg, db } = await va.connect()
   try {

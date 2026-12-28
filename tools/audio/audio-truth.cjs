@@ -26,6 +26,7 @@
  *   node tools/audio/audio-truth.cjs --course zho_for_eng --seeds 1-100 [--base https://saysomethingin.app]
  *        [--bundle file.json] [--token <learner bearer>] [--json out.json] [--md out.md]
  */
+const { courseArg } = require('../../services/shared/current-course.cjs')
 const fs = require('fs')
 const { tryCanonicalVoiceId } = require('../../services/shared/clip-identity.cjs')
 
@@ -156,7 +157,7 @@ function markdown({ course, range, base, bundleMeta, cast, agg, rows }) {
 
 async function main(argv) {
   const arg = (n, d) => { const i = argv.indexOf(`--${n}`); return i >= 0 ? argv[i + 1] : d }
-  const course = arg('course'); if (!course) throw new Error('--course required')
+  const course = courseArg(arg('course')); if (!course) throw new Error('--course required')
   const range = parseRange(arg('seeds', '1-100'))
   const base = arg('base', 'https://saysomethingin.app').replace(/\/$/, '')
   const popty = arg('popty', 'http://localhost:3470')

@@ -5,6 +5,7 @@
  * intro ineligible for the sample). The real assembly is services/shared/intro-splice.cjs, run by the render route and phase8 fill.
  *   node tools/audio/intro-splice-sample.cjs --course deu_for_eng --n 3 --out public/evidence/deu-splice
  */
+const { courseArg } = require('../../services/shared/current-course.cjs')
 const fs = require('fs'), os = require('os'), path = require('path')
 require('dotenv').config({ path: path.join(__dirname, '../../.env.psql') })
 require('dotenv').config({ path: path.join(__dirname, '../../.env') })
@@ -20,7 +21,7 @@ const argv = process.argv.slice(2)
 const opt = (f, d) => { const i = argv.indexOf(f); return i >= 0 ? argv[i + 1] : d }
 
 async function main() {
-  const course = opt('--course'), n = Number(opt('--n', 3)), out = path.resolve(opt('--out'))
+  const course = courseArg(opt('--course')), n = Number(opt('--n', 3)), out = path.resolve(opt('--out'))
   const pg = new Client({ connectionString: process.env.DATABASE_URL, ssl: { rejectUnauthorized: false } }); await pg.connect()
   const { rows: [crs] } = await pg.query('select course_code, known_lang, target_lang from courses where course_code=$1', [course])
   const { rows } = await pg.query(`select l.lego_id, ca.text from course_legos l join course_audio ca on ca.id = l.presentation_audio_id::uuid

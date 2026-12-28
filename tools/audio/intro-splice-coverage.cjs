@@ -5,6 +5,7 @@
  * course_audio. Spends nothing and writes nothing. Used for Tom's 2026-10-11 question (job #516).
  *   node tools/audio/intro-splice-coverage.cjs --course spa_for_eng [--seeds 100]
  */
+const { courseArg } = require('../../services/shared/current-course.cjs')
 const path = require('path')
 require('dotenv').config({ path: path.join(__dirname, '../../.env.psql') })
 const { Client } = require('pg')
@@ -16,7 +17,7 @@ const argv = process.argv.slice(2)
 const opt = (f, d) => { const i = argv.indexOf(f); return i >= 0 ? argv[i + 1] : d }
 
 async function main() {
-  const course = opt('--course'), maxSeed = Number(opt('--seeds', 100))
+  const course = courseArg(opt('--course')), maxSeed = Number(opt('--seeds', 100))
   const pg = new Client({ connectionString: process.env.DATABASE_URL, ssl: { rejectUnauthorized: false } }); await pg.connect()
   const { rows: [crs] } = await pg.query('select course_code, known_lang, target_lang from courses where course_code=$1', [course])
   const { rows } = await pg.query(`select l.lego_id, ca.text from course_legos l join course_audio ca on ca.id = l.presentation_audio_id::uuid

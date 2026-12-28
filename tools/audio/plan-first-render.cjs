@@ -28,6 +28,7 @@
 //   marks every clip it contains. Not optimal; an upper bound on the saving is not claimed, a feasible plan is.
 // HONEST LIMIT: the plan only knows the TEXT contains the span. Whether the audio cuts cleanly (tail clicks, onset bleed) is only
 //   settled by the #374 ingest-cut audit at apply time, so every cut count here is an upper bound until then.
+const { courseArg } = require('../../services/shared/current-course.cjs')
 const path = require('path');
 const fs = require('fs');
 
@@ -170,7 +171,7 @@ async function main() {
     console.log(r.rows.map((x) => `${x.course_code} (${x.known_lang}->${x.target_lang})`).join('\n'));
     return pg.end();
   }
-  const COURSE = arg('course'); if (!COURSE) throw new Error('--course required');
+  const COURSE = courseArg(arg('course')); if (!COURSE) throw new Error('--course required');
   const [from, to] = (arg('seeds', '1-100000')).split('-').map(Number);
   const { evidencePath } = require('../lib/evidence-path.cjs');
   const course = (await pg.query(`SELECT known_lang, target_lang FROM courses WHERE course_code=$1`, [COURSE])).rows[0];

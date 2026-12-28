@@ -51,6 +51,7 @@
  */
 'use strict'
 
+const { courseArg } = require('../../services/shared/current-course.cjs')
 require('dotenv').config({ path: require('path').join(__dirname, '..', '..', '.env.psql') })
 const fs = require('fs')
 const { Client } = require('pg')
@@ -277,7 +278,7 @@ async function main () {
     return a ? a.split('=').slice(1).join('=') : d
   }
   const pod = arg('pod')
-  const course = arg('course')
+  const course = courseArg(arg('course'))
   const limit = parseInt(arg('limit', '0'), 10) || null
   const concurrency = parseInt(arg('concurrency', '4'), 10)
   const jsonOut = arg('json')

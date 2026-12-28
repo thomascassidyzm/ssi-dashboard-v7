@@ -18,7 +18,7 @@ const { query, lit } = require('../v4/db.cjs');
 
 const PLAN = {
   fra_for_eng: 30, spa_for_eng: 20, deu_for_eng: 15, zho_for_eng: 15, ara_for_eng: 15, jpn_for_eng: 15,
-  cym_n_for_eng: 15, gle_for_eng: 10, hak_for_eng: 10, kor_for_eng: 10, por_br_for_eng: 10, tur_for_eng: 10, rus_for_eng: 10,
+  cym_nv2_for_eng: 15, gle_for_eng: 10, hak_for_eng: 10, kor_for_eng: 10, por_br_for_eng: 10, tur_for_eng: 10, rus_for_eng: 10,
   eng_for_hin: 15, kor_for_hin: 10, zho_for_tam: 10, eng_for_jpn: 10, spa_for_jpn: 10, cym_for_yor: 10,
   cat_for_spa: 10, deu_for_zho: 10, bre_for_fra: 10, ita_for_cym: 10, eng_for_ara: 10,
 };

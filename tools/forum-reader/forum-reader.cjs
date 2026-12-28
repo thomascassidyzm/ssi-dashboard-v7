@@ -40,6 +40,7 @@
 const fs = require('fs')
 const path = require('path')
 const os = require('os')
+const { isRetired } = require('../../services/shared/current-course.cjs')
 
 const FORUM = 'https://en.forum.saysomethingin.com'
 const POPTY = process.env.POPTY_URL || 'http://localhost:3470'
@@ -141,7 +142,7 @@ const NOT_CONTENT = 'app_not_content'
 const VOICE_GENERAL = 'voice_general'
 
 function buildPrompt(posts, courses) {
-  const courseLines = courses.map(c => `${c.code}: ${c.name}`).join('\n')
+  const courseLines = courses.filter(c => !isRetired(c.code)).map(c => `${c.code}: ${c.name}`).join('\n')
   const postBlocks = posts.map(p => [
     `=== post ${p.id} | topic "${p.topic_title}" | by ${p.username} | ${p.created_at.slice(0, 10)}`,
     clip(p.raw, 2500),
@@ -156,7 +157,7 @@ NEVER leave a post out because it seems to be about the legacy app or an older v
 
 Be inclusive about content: if a post plausibly reports a content problem, include it, even if vague.
 
-Popty course codes (known language last, e.g. hin_for_eng = Hindi for English speakers; cym_n_for_eng / cym_s_for_eng = North / South Welsh for English speakers):
+Popty course codes (known language last, e.g. hin_for_eng = Hindi for English speakers; cym_nv2_for_eng / cym_sv2_for_eng = North / South Welsh for English speakers):
 ${courseLines}
 
 For each post that reports a content problem, give:

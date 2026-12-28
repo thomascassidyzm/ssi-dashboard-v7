@@ -26,6 +26,7 @@
  *   node tools/course-optimization/regenerate-stamped-builds.cjs --all [--dry-run]
  */
 
+const { courseArg } = require('../../services/shared/current-course.cjs')
 const { execSync } = require('child_process');
 const fs = require('fs');
 const path = require('path');
@@ -52,7 +53,7 @@ const { isHumanVoiceCourse } = require(path.join(REPO, 'services/shared/human-vo
 const args = process.argv.slice(2);
 const getArg = (f) => { const i = args.indexOf(f); return i >= 0 ? args[i + 1] : null; };
 const DRY_RUN = args.includes('--dry-run');
-const COURSE = getArg('--course');
+const COURSE = courseArg(getArg('--course'));
 const ALL = args.includes('--all');
 const MAX_LEGOS = parseInt(getArg('--max-legos') || '0', 10) || Infinity;
 const CONCURRENCY = parseInt(getArg('--concurrency') || '3', 10);

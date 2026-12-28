@@ -27,6 +27,7 @@
  *     --targets targets.json --out opus.json
  */
 
+const { courseArg } = require('../../services/shared/current-course.cjs')
 require('dotenv').config({ quiet: true });
 const fs = require('fs');
 const { buildPrompt } = require('./build-prompt.cjs');
@@ -93,7 +94,7 @@ async function generateOne(supabase, courseCode, model, target) {
 async function main() {
   const argv = process.argv.slice(2);
   const arg = (k, d) => (argv.includes(k) ? argv[argv.indexOf(k) + 1] : d);
-  const courseCode = arg('--course');
+  const courseCode = courseArg(arg('--course'));
   const model = arg('--model');
   const targetsFile = arg('--targets');
   const outFile = arg('--out');

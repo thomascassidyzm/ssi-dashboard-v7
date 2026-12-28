@@ -29,6 +29,7 @@
  *   node tools/course-optimization/fix-empty-seed-clause-audio.cjs --course fra_for_jpn
  *   node tools/course-optimization/fix-empty-seed-clause-audio.cjs --course eng_for_tel --concurrency 4
  */
+const { courseArg } = require('../../services/shared/current-course.cjs')
 const fs = require('fs')
 const path = require('path')
 const { createClient } = require('@supabase/supabase-js')
@@ -67,7 +68,7 @@ const arg = (name, dflt) => {
 }
 
 async function main() {
-  const course = arg('--course')
+  const course = courseArg(arg('--course'))
   if (!course) throw new Error('--course <code> is required')
   const concurrency = Math.max(1, parseInt(arg('--concurrency', '3'), 10))
   const limit = parseInt(arg('--limit', '0'), 10) || 0

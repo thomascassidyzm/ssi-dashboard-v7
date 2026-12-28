@@ -18,6 +18,8 @@ function getLanguageNames(courseCode) {
     'spa_for_eng': { known: 'English', target: 'Spanish' },
     'cmn_for_eng': { known: 'English', target: 'Chinese' },
     'cym_for_eng': { known: 'English', target: 'Welsh' },
+    'cym_nv2_for_eng': { known: 'English', target: 'Welsh (North)' },
+    'cym_sv2_for_eng': { known: 'English', target: 'Welsh (South)' },
     'eng_for_spa': { known: 'Spanish', target: 'English' }
   };
 

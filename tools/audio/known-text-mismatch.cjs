@@ -10,6 +10,7 @@
  * Prints coverage (slots checked / with a clip / without) so a clean result is never a result that judged nothing.
  * Writes nothing and renders nothing; the fix goes through POST /api/audio/render + link-clip (replace + expectCurrent).
  */
+const { courseArg } = require('../../services/shared/current-course.cjs')
 const fs = require('fs')
 const { connect, clipMap } = require('../../services/shared/agent-db.cjs')
 const { normalizeForDb } = require('../../services/shared/text-normalize.cjs')
@@ -55,7 +56,7 @@ module.exports = { slotsOf, mismatches, census }
 
 if (require.main === module) {
   const argv = process.argv.slice(2), opt = (f, d) => { const i = argv.indexOf(f); return i >= 0 ? argv[i + 1] : d }
-  const course = opt('--course')
+  const course = courseArg(opt('--course'))
   if (!course) { console.error('usage: known-text-mismatch.cjs --course C [--json out.json] [--max-seed N]'); process.exit(1) }
   census(course, Number(opt('--max-seed', 668))).then((r) => {
     if (opt('--json')) fs.writeFileSync(opt('--json'), JSON.stringify(r, null, 1))

@@ -16,6 +16,7 @@
  */
 
 const { createClient } = require('@supabase/supabase-js');
+const { isRetired, resolveCourse } = require('../../services/shared/current-course.cjs');
 const langService = require('../../services/language-code-service.cjs');
 const {
   canonicalLanguage,
@@ -886,6 +887,7 @@ async function linkAudioToContent(supabase, courseCode, onProgress, manifest) {
  * @param {string} options.supabaseKey - Supabase service key
  * @param {boolean} options.dryRun - If true, only analyze without importing
  * @param {number} options.maxSeeds - Limit number of seeds to import
+ * @param {boolean} options.allowRetired - Import a retired course (old Welsh) on purpose
  * @param {Function} options.onProgress - Progress callback
  * @returns {Object} Import results
  */
@@ -898,12 +900,14 @@ async function importLegacyCourse(manifest, options = {}) {
     maxSeeds = null,
     onProgress = null,
     courseCodeOverride = null,
-    displayNameOverride = null
+    displayNameOverride = null,
+    allowRetired = false
   } = options;
 
   // Resolve course info (overrides take precedence)
   const legacyId = manifest.id;
-  const courseCode = courseCodeOverride || resolveCourseCode(legacyId);
+  const courseCode = resolveCourse(courseCodeOverride || resolveCourseCode(legacyId), { allowRetired });
+  if (isRetired(courseCode)) console.warn(`Importing ${courseCode}, a retired course, because it was asked for by name.`);
   const { knownLang, targetLang } = extractLanguages(manifest);
 
   // Analyze manifest

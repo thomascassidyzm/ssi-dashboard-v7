@@ -31,6 +31,7 @@
  * — so a second recording of a text can only appear in another voice, another course or another role. That is
  * exactly what B and D count.
  */
+const { courseArg } = require('../../services/shared/current-course.cjs')
 const fs = require('fs')
 const { normalizeForAudio } = require('../../services/shared/text-normalize.cjs')
 const { tryCanonicalVoiceId } = require('../../services/shared/clip-identity.cjs')
@@ -213,7 +214,7 @@ const DUPE_SQL = `WITH g AS (
 
 async function main(argv) {
   const arg = (n, d) => { const i = argv.indexOf(`--${n}`); return i >= 0 ? argv[i + 1] : d }
-  const course = arg('course', null)
+  const course = courseArg(arg('course', null))
   const db = require('../../services/shared/agent-db.cjs')
   const pg = await db.connect()
   let report

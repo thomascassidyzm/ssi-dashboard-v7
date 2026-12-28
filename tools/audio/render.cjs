@@ -43,10 +43,11 @@
  *
  * Env: POPTY_URL (default http://localhost:3470), AGENT_ID (who you are; default $USER), CS_CONV_TOKEN (only sent with --approval).
  */
+const { courseArg } = require('../../services/shared/current-course.cjs')
 const argv = process.argv.slice(2)
 const opt = f => { const i = argv.indexOf(f); return i >= 0 ? argv[i + 1] : undefined }
 const body = {
-  courseCode: opt('--course'), role: opt('--role'), text: opt('--text'), purpose: opt('--purpose'),
+  courseCode: courseArg(opt('--course')), role: opt('--role'), text: opt('--text'), purpose: opt('--purpose'),
   language: opt('--lang'), voiceId: opt('--voice'), legoId: opt('--lego'), dryRun: argv.includes('--dry-run'),
   // --known "English": the known text of the row this target clip is for, when the row is not written yet (cs #199·AO).
   knownText: opt('--known'),

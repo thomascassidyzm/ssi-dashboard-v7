@@ -13,6 +13,7 @@
 //   RENDER=1 MAX_CHARS=40000 node tools/audio/revoice-seeds-to-cast.cjs --course spa_for_eng    # real: renders in course order, links in batches
 //   node tools/audio/revoice-seeds-to-cast.cjs --course deu_at_for_eng --seeds 9999 --roles target1 --job "#NNN" --purpose "…"   # one role only; a CAST_ANY_PROVIDER course may be cast off Cartesia (job #76·AA)
 //   PARALLEL=N (default 5) asks in flight per run; Popty's process-wide provider cap (15 for Cartesia) bounds the total across runs
+const { courseArg } = require('../../services/shared/current-course.cjs')
 const path = require('path');
 require('dotenv').config({ path: path.join(__dirname, '..', '..', '.env.psql'), quiet: true });
 
@@ -187,7 +188,7 @@ async function runPool(asks, { parallel, budget, max, doAsk }) {
 
 async function main() {
   const arg = (n, d) => { const i = process.argv.indexOf(`--${n}`); return i > 0 ? process.argv[i + 1] : d; };
-  const COURSE = arg('course'); const SEEDS = +arg('seeds', 100); const FROM = +arg('from', 1); // --from N: a second run takes seeds N.. while another owns the lower ones (job #366 beside #339)
+  const COURSE = courseArg(arg('course')); const SEEDS = +arg('seeds', 100); const FROM = +arg('from', 1); // --from N: a second run takes seeds N.. while another owns the lower ones (job #366 beside #339)
   if (!COURSE) throw new Error('--course required');
   const RENDER = process.env.RENDER === '1', MAX = +(process.env.MAX_CHARS || 0);
   if (arg('roles')) ROLES = arg('roles').split(',').map((r) => { if (![...ALL_ROLES, ...OPT_IN_ROLES].includes(r)) throw new Error(`--roles: ${r} is not ${[...ALL_ROLES, ...OPT_IN_ROLES].join(' or ')}`); return r; });

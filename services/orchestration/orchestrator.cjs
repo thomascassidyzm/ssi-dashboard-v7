@@ -10406,7 +10406,7 @@ app.post('/api/import-course', async (req, res) => {
     // Dynamic require to avoid loading at startup if not needed
     const { importLegacyCourse, COURSE_ALIASES } = require('../../database/lib/import-legacy-course-core.cjs');
 
-    const { manifest, clearFirst, dryRun } = req.body;
+    const { manifest, clearFirst, dryRun, allowRetired } = req.body;
 
     if (!manifest || !manifest.id || !manifest.slices) {
       return res.status(400).json({
@@ -10426,6 +10426,7 @@ app.post('/api/import-course', async (req, res) => {
       supabaseUrl: process.env.SUPABASE_URL,
       supabaseKey: process.env.SUPABASE_SERVICE_KEY || process.env.SUPABASE_SERVICE_ROLE_KEY,
       dryRun: isDryRun,
+      allowRetired: allowRetired === true || allowRetired === 'true',
       clearFirst: !isDryRun && (clearFirst === true || clearFirst === 'true'),
       onProgress: isDryRun ? null : ({ step, message }) => {
         console.log(`[Import] Step ${step}/8: ${message}`);

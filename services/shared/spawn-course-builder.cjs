@@ -11,6 +11,7 @@
  *   node spawn-course-builder.cjs --course fra_for_eng --seeds 260 --terminal terminal
  */
 
+const { courseArg } = require('./current-course.cjs')
 const fs = require('fs-extra');
 const path = require('path');
 const { spawnClaudeCliAgent } = require('./spawn-agent-cli.cjs');
@@ -670,7 +671,7 @@ Examples:
   }
 
   const getArg = (name) => args.find((_, i) => args[i - 1] === name);
-  const courseCode = getArg('--course');
+  const courseCode = courseArg(getArg('--course'));
   const seedCount = parseInt(getArg('--seeds')) || 30;
   const terminal = getArg('--terminal') || 'iterm';
   const model = getArg('--model') || 'sonnet';

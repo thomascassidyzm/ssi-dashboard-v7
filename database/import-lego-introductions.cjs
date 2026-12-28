@@ -12,6 +12,7 @@
 const fs = require('fs');
 const { createClient } = require('@supabase/supabase-js');
 require('dotenv').config();
+const { courseArg } = require('../services/shared/current-course.cjs');
 
 // Course code aliases
 const COURSE_ALIASES = {
@@ -36,7 +37,7 @@ async function main() {
   const jsonData = JSON.parse(fs.readFileSync(JSON_PATH, 'utf8'));
 
   const JSON_COURSE_ID = jsonData.id;
-  const COURSE_CODE = COURSE_ALIASES[JSON_COURSE_ID] || JSON_COURSE_ID;
+  const COURSE_CODE = courseArg(COURSE_ALIASES[JSON_COURSE_ID] || JSON_COURSE_ID);
   const slice = jsonData.slices[0];
   const samples = slice.samples;
   const seeds = slice.seeds || [];

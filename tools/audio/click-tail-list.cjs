@@ -3,6 +3,7 @@
 // Read-only: every target clip a course's slots hold, as JSONL (cs #673, clicks at the end of French clips).
 //   node tools/audio/click-tail-list.cjs --course fra_for_eng --kind lego|phrase|seed [--role target2] > clips.jsonl
 // Set DATABASE_URL to read the nightly QA copy instead of live.
+const { courseArg } = require('../../services/shared/current-course.cjs')
 const db = require('../../services/shared/agent-db.cjs')
 
 const KINDS = {
@@ -13,7 +14,7 @@ const KINDS = {
 
 async function main (argv) {
   const opt = (f, d) => { const i = argv.indexOf(f); return i >= 0 ? argv[i + 1] : d }
-  const course = opt('--course'); const kind = KINDS[opt('--kind', 'lego')]
+  const course = courseArg(opt('--course')); const kind = KINDS[opt('--kind', 'lego')]
   const roles = opt('--role') ? [opt('--role')] : ['target2', 'target1']
   if (!course || !kind || roles.some(r => !/^target[12]$/.test(r))) throw new Error('use --course C --kind lego|phrase|seed [--role target1|target2]')
   const pg = await db.connect()

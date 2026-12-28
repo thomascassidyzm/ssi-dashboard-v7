@@ -16,6 +16,7 @@
 //   node tools/audio/cut-before-render.cjs --course zho_for_eng --from 600 --seeds 668 [--limit 5]   # plan: lists cuts, posts nothing
 //   CUT=1 node tools/audio/cut-before-render.cjs …          # posts ingest-cut as DRY RUNS (Popty cuts + audits, stores nothing)
 //   CUT=1 APPLY=1 ROLLBACK_FILE=… node tools/audio/cut-before-render.cjs …   # real: stores + links; one rollback line per link
+const { courseArg } = require('../../services/shared/current-course.cjs')
 const path = require('path');
 const fs = require('fs');
 require('dotenv').config({ path: path.join(__dirname, '..', '..', '.env.psql'), quiet: true });
@@ -75,7 +76,7 @@ function bestSource(sources, ask, voiceId) {
 
 async function main() {
   const arg = (n, d) => { const i = process.argv.indexOf(`--${n}`); return i > 0 ? process.argv[i + 1] : d; };
-  const COURSE = arg('course'); const SEEDS = +arg('seeds', 100); const FROM = +arg('from', 1); const LIMIT = +arg('limit', 0);
+  const COURSE = courseArg(arg('course')); const SEEDS = +arg('seeds', 100); const FROM = +arg('from', 1); const LIMIT = +arg('limit', 0);
   if (!COURSE) throw new Error('--course required');
   const CUT = process.env.CUT === '1', APPLY = process.env.APPLY === '1';
   const vc = await fetch(`${URL}/api/courses/${COURSE}/voice-config/resolved`).then((r) => r.json()).catch(() => ({}));

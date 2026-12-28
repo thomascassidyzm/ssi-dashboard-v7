@@ -6,7 +6,7 @@
  * that is part of the one Popty chain").
  *
  *   node tools/audio/add-recording.cjs --file take.wav --artist aran_cym_n --text "dw i isio siarad" \
- *        --purpose "why this is being added" [--lang cym_n] [--gender m] [--course cym_n_for_eng] [--role target1] [--replace]
+ *        --purpose "why this is being added" [--lang cym_n] [--gender m] [--course cym_nv2_for_eng] [--role target1] [--replace]
  *   # a NEW artist:
  *   node tools/audio/add-recording.cjs --file t.wav --text "…" --purpose "…" \
  *        --register-name "Cerys Matthews" --register-language cym_s --register-dialect south [--register-gender f]
@@ -16,6 +16,7 @@
  * a refusal is the answer, fix the request), 1 = bad usage.
  * Env: POPTY_URL (default http://localhost:3470), AGENT_ID (who you are; default $USER).
  */
+const { courseArg } = require('../../services/shared/current-course.cjs')
 const fs = require('fs')
 const argv = process.argv.slice(2)
 const opt = f => { const i = argv.indexOf(f); return i >= 0 ? argv[i + 1] : undefined }
@@ -23,7 +24,7 @@ const file = opt('--file')
 const registerName = opt('--register-name')
 const body = {
   artist: opt('--artist'), text: opt('--text'), purpose: opt('--purpose'), language: opt('--lang'), gender: opt('--gender'),
-  courseCode: opt('--course'), role: opt('--role'), replace: argv.includes('--replace'), mimeType: opt('--mime'),
+  courseCode: courseArg(opt('--course')), role: opt('--role'), replace: argv.includes('--replace'), mimeType: opt('--mime'),
   register: registerName ? { name: registerName, clip_language: opt('--register-language'), dialect: opt('--register-dialect'), gender: opt('--register-gender') } : undefined,
 }
 const missing = ['text', 'purpose'].filter(k => !body[k])

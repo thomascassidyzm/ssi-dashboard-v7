@@ -12,6 +12,7 @@
  * and only when every clip of that group passed. The ledger is the undo list (before → after per slot).
  * Without --go: counts only. Re-running resumes from the ledger.
  */
+const { courseArg } = require('../../services/shared/current-course.cjs')
 const fs = require('fs')
 const L = require('./click-tail-lib.cjs')
 const { measure } = require('./click-tail-scan.cjs')
@@ -75,7 +76,7 @@ async function undo (course, ledgerFile) {
 
 async function main (argv) {
   const opt = (f) => { const i = argv.indexOf(f); return i >= 0 ? argv[i + 1] : undefined }
-  const course = opt('--course'); const ledgerFile = opt('--ledger')
+  const course = courseArg(opt('--course')); const ledgerFile = opt('--ledger')
   if (course && ledgerFile && argv.includes('--undo')) return undo(course, ledgerFile)
   if (!course || !ledgerFile || !opt('--plan') || !opt('--inv')) throw new Error('use --course C --plan P --inv I --ledger L [--go]')
   const items = workList(course, readJsonl(opt('--plan')), readJsonl(opt('--inv')))

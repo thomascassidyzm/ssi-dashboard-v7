@@ -21,6 +21,8 @@ function getLanguageNames(courseCode) {
     'cym_for_eng': { known: 'English', target: 'Welsh' },
     'cym_n_for_eng': { known: 'English', target: 'Welsh (North)' },
     'cym_s_for_eng': { known: 'English', target: 'Welsh (South)' },
+    'cym_nv2_for_eng': { known: 'English', target: 'Welsh (North)' },
+    'cym_sv2_for_eng': { known: 'English', target: 'Welsh (South)' },
     'eng_for_spa': { known: 'Spanish', target: 'English' }
   };
 
