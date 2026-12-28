@@ -57,7 +57,7 @@ const reindex = async (db, fromId, toId) => must(await db.from('clip_index').upd
  */
 // Old rows say 'leo' and the database stores a new copy of them as 'xai_leo' (the one-clip proof, 27 Dec). Only the pairs
 // named here are one voice; every other name is compared as written.
-const VOICE_ALIASES = { leo: 'xai_leo', ara: 'xai_ara', eve: 'xai_eve' }
+const VOICE_ALIASES = { leo: 'xai_leo', ara: 'xai_ara', eve: 'xai_eve', gfzdpspr5fdp: 'xai_gfzdpspr5fdp', bedd6226: 'xai_bedd6226' }
 const canon = (v) => (Object.hasOwn(VOICE_ALIASES, v) ? VOICE_ALIASES[v] : v)
 const sameVoice = (voices) => {
   const held = new Set([...voices].map(canon))
