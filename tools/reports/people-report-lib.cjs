@@ -61,6 +61,8 @@ function when(t, now) {
   if (!Number.isFinite(ms)) return 'unknown'
   return now - ms < 180 * DAY_MS ? dayFmt.format(new Date(ms)) : dateFmt.format(new Date(ms))
 }
+/** "28 Dec 2026, 03:30 UTC": the copy's own time, said in full wherever its figures are. */
+const utc = (ms) => `${new Intl.DateTimeFormat('en-GB', { timeZone: 'UTC', day: 'numeric', month: 'short', year: 'numeric' }).format(new Date(ms))}, ${new Date(ms).toISOString().slice(11, 16)} UTC`
 const n = (x) => Number(x || 0).toLocaleString('en-GB')
 const pct = (done, total) => (total > 0 ? `${Math.floor((100 * done) / total)}%` : '–')
 const plural = (k, one, many = `${one}s`) => `${n(k)} ${k === 1 ? one : many}`
@@ -205,7 +207,7 @@ function recorderRows(overview, now, uploads = null) {
       done, total, remaining, last, first: act.firstActive ? Date.parse(act.firstActive) : null,
       stalled: remaining > 0 && (last == null || now - last >= STALL_MS),
       // Nothing assigned and nothing recorded this week: an old or parked voice, listed in one line.
-      dormant: total === 0 && !(act.takes7d > 0) && !(uploads && (sumFor(uploads.week, a) || {}).takes > 0),
+      dormant: total === 0 && !a.queueUnavailable && !(act.takes7d > 0) && !(uploads && (sumFor(uploads.week, a) || {}).takes > 0),
       noQueue: !!a.noQueue, queueUnavailable: !!a.queueUnavailable,
       projects: projects.map((p) => ({ label: p.label, courseCode: p.courseCode || null, done: p.recorded || 0, total: p.total, week: (p.activity && p.activity.takes7d) || 0 })),
     }
@@ -292,8 +294,10 @@ const weeksText = (w) => (w == null ? 'cannot be estimated (missing numbers, see
   : !Number.isFinite(w) ? 'no estimate: nothing recorded in the last 4 weeks' : `about ${w < 10 ? w.toFixed(1) : Math.round(w)} weeks`)
 
 /** The block Kai pastes into Slack for Aran: plain text, no markdown tables. */
-function cymSouthBlock(c, since, now) {
-  const L = [`South Welsh booth (cym_s), ${when(since, now)} – ${when(now, now)}`]
+function cymSouthBlock(c, booth) {
+  if (!booth || booth.error) return `South Welsh booth (cym_s)\nNot available this week: ${(booth && booth.error) || 'the nightly copy was not read'}.`
+  const { since, at } = booth
+  const L = [`South Welsh booth (cym_s), ${when(since, at)} – ${when(at, at)} (figures as at ${utc(at)}, from the nightly copy, not live)`]
   if (!c) return `${L[0]}\nNot available this week.`
   for (const r of c.rows) {
     const wk = r.week ? `${plural(r.week.clips, 'line')} recorded this week (${plural(r.week.takes, 'take')} incl. re-reads)` : 'this week\'s lines could not be read'
@@ -489,14 +493,17 @@ function surfaceLine(t) {
  */
 function renderReport(d) {
   const { now, since } = d
+  const boothNow = (d.booth && d.booth.at) || now
   const L = []
   const range = `${when(since, now)} – ${when(now, now)}`
   L.push(`# Popty people report, ${range}`, '')
-  L.push(`Last 7 days to ${new Date(now).toISOString().slice(0, 16).replace('T', ' ')} UTC, London dates. All-time = everything in the live database.`, '')
+  L.push(`Last 7 days to ${new Date(now).toISOString().slice(0, 16).replace('T', ' ')} UTC, London dates.`, '')
+  if (d.booth && d.booth.at) L.push(`**Booth figures (South Welsh booth and section 1) are as at ${utc(d.booth.at)}**: they come from the nightly copy of the database, not the live one, and their week is the 7 days to that time. Anything recorded since is not in them${now - d.booth.at <= DAY_MS ? ' and will be in next week\'s report' : '. That copy is not this morning\'s, so takes made between it and the next copy may be in no weekly report'}. Sections 2 and 3 and the agent edits were read live when the report ran.`, '')
+  else L.push(`**No booth figures this week:** ${(d.booth && d.booth.error) || 'the nightly copy was not read'}. They are read only from the nightly copy, never from the live database. Sections 2 and 3 and the agent edits were read live when the report ran.`, '')
 
   // 0 — always printed (Aran, job #513)
   L.push('## South Welsh booth (Eleri and Dan, for Aran)', '')
-  L.push('```', cymSouthBlock(d.cymSouth, since, now), '```', '')
+  L.push('```', cymSouthBlock(d.cymSouth, d.booth), '```', '')
   if (d.cymSouth) {
     for (const r of d.cymSouth.rows) {
       if (!r.progress) continue
@@ -519,16 +526,17 @@ function renderReport(d) {
     else L.push('- This week: booth uploads could not be read (see the end)')
     L.push(`- New clips stored under this voice this week: ${n(r.week)}${r.uploadsWeek && r.week > r.uploadsWeek.takes ? ' (more clips than takes: one take can be stored for several courses, or cut into several lines)' : ''}`)
     if (r.total) L.push(`- Done ${n(r.done)} of ${n(r.total)} assigned (${pct(r.done, r.total)}), ${n(r.remaining)} left`)
+    else if (r.queueUnavailable) L.push('- Lines done and assigned: could not be read (see the end)')
     else L.push(r.noQueue ? '- No queue in the booth now (an older voice with takes only)' : '- No lines assigned in the booth now')
-    L.push(`- All-time: ${r.uploadsAll ? `${plural(r.uploadsAll.takes, 'booth upload')}, ` : ''}${plural(r.allTime, 'clip')} stored${r.archived ? ` (${n(r.archived)} later archived by re-record all)` : ''}, since ${when(r.first, now)}`)
-    L.push(`- Last active: ${when(r.last, now)}${r.stalled ? ` — no takes for ${r.last ? Math.floor((now - r.last) / DAY_MS) + ' days' : 'ever'} with ${n(r.remaining)} lines left` : ''}`)
+    L.push(`- All-time: ${r.uploadsAll ? `${plural(r.uploadsAll.takes, 'booth upload')}, ` : ''}${plural(r.allTime, 'clip')} stored${r.archived ? ` (${n(r.archived)} later archived by re-record all)` : ''}, since ${when(r.first, boothNow)}`)
+    L.push(`- Last active: ${when(r.last, boothNow)}${r.stalled ? ` — no takes for ${r.last ? Math.floor((boothNow - r.last) / DAY_MS) + ' days' : 'ever'} with ${n(r.remaining)} lines left` : ''}`)
     for (const p of r.projects) L.push(`  - ${p.label}: ${n(p.done)}/${n(p.total)} (${pct(p.done, p.total)})${p.week ? `, ${n(p.week)} this week` : ''}`)
     if (r.queueUnavailable) L.push('  - (the booth could not build this queue today, so lines done/assigned are missing)')
     L.push('')
   }
   if (dormant.length) {
     L.push('Not recording now (no lines assigned, nothing this week):')
-    for (const r of dormant) L.push(`- ${r.name}${r.language ? ` (${r.language})` : ''}: ${plural(r.allTime, 'clip')} all-time, last ${when(r.last, now)}`)
+    for (const r of dormant) L.push(`- ${r.name}${r.language ? ` (${r.language})` : ''}: ${plural(r.allTime, 'clip')} all-time, last ${when(r.last, boothNow)}`)
     L.push('')
   }
 
@@ -616,8 +624,8 @@ function summaryLine(d) {
   const approvedNamed = pRows.reduce((s, r) => s + r.week.approved.size, 0)
   const approvedAnon = Object.values(d.proof.unattributed || {}).reduce((s, u) => s + u.week, 0)
   const bits = [
-    d.recorders.error ? 'recorders: not available'
-      : `${activeRec}/${rec.length} recorders active, ${haveUploads ? `${n(recTakes)} booth takes uploaded (${n(recClips)} clips stored)` : `${n(recClips)} clips stored (booth uploads unreadable)`}${stalled.length ? `, stalled: ${stalled.join(', ')}` : ''}`,
+    d.recorders.error ? `recorders: not available${d.booth && d.booth.error ? ` (${d.booth.error})` : ''}`
+      : `${activeRec}/${rec.length} recorders active, ${haveUploads ? `${n(recTakes)} booth takes uploaded (${n(recClips)} clips stored)` : `${n(recClips)} clips stored (booth uploads unreadable)`}${stalled.length ? `, stalled: ${stalled.join(', ')}` : ''}${d.booth && d.booth.at ? ` (booth figures as at ${utc(d.booth.at)})` : ''}`,
     d.builders.error ? 'builders: not available'
       : `${bRows.length ? bRows.map((b) => `${b.name} ${plural(b.week.seeds.size, 'seed')}`).join(', ') : 'no volunteer builder edits'}`,
     d.proof.error ? 'proofreading: not available'

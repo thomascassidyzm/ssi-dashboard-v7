@@ -6,10 +6,12 @@
  * overview), VOLUNTEER BUILDERS (Popty role 'editor', from the edit log) and PROOFREADING (approvals,
  * flags and checks). The rules live in people-report-lib.cjs; this file only reads and delivers.
  *
- * READ-ONLY. It reads: the booth overview (booth-artists-reader.cjs, the same code the God-admin
- * /admin/recording page uses), dashboard_users, content_edit_events (human actors), course_seeds
- * approvals, lego_proof_flags and phrase_proof_flags — through the agent login (agent-db.cjs, 5 s
- * cap) and Popty's own Supabase client. It writes nothing to the database.
+ * READ-ONLY. TWO SOURCES, and the report says which is which:
+ *   · every BOOTH figure — the overview (booth-artists-reader.cjs, the code the God-admin /admin/recording
+ *     page uses), booth coverage, booth uploads — from the NIGHTLY COPY only (tools/lib/nightly-copy-client.cjs,
+ *     cs #509). Copy missing, over 36 hours old or unreadable: the report says so. Never live;
+ *   · dashboard_users, content_edit_events, course_seeds approvals, lego_proof_flags and
+ *     phrase_proof_flags from the live database, through the agent login (agent-db.cjs, 5 s cap).
  *
  *   node tools/reports/weekly-people-report.cjs                  markdown to stdout
  *   node tools/reports/weekly-people-report.cjs --out FILE       markdown to FILE
@@ -51,12 +53,12 @@ const flag = (name) => process.argv.includes(name)
 
 // ── READS ─────────────────────────────────────────────────────────────────────────────────────────
 
-async function readRecorders() {
-  const supabaseClient = require('../../services/supabase-client.cjs')
-  if (!supabaseClient.isInitialized()) throw new Error('Popty\'s Supabase client is not configured on this machine (no SUPABASE_URL / SUPABASE_SERVICE_KEY in .env)')
+const quiet = { log() {}, info() {}, warn: (m) => process.stderr.write(`${m}\n`), error: (m) => process.stderr.write(`${m}\n`) }
+
+/** The booth overview, by the booth's own code, over the nightly copy. `now` is the copy's own time. */
+async function readRecorders(copy) {
   const { createArtistsReader } = require('../../services/voice-engine/booth-artists-reader.cjs')
-  const quiet = { log() {}, info() {}, warn: (m) => process.stderr.write(`${m}\n`), error: (m) => process.stderr.write(`${m}\n`) }
-  return createArtistsReader({ getDb: () => supabaseClient.getClient(), logger: quiet }).buildOverview()
+  return createArtistsReader({ getDb: () => copy.db, logger: quiet, now: () => copy.at }).buildOverview()
 }
 
 const EVENTS_SQL = `
@@ -119,7 +121,9 @@ const AGENT_EDITS_SQL = `
 async function gather({ now, days }) {
   const since = now - days * 24 * 3600 * 1000
   const gaps = []
-  const d = { now, since, gaps, recorders: {}, builders: {}, proof: {}, agents: null }
+  const d = { now, since, gaps, booth: null, recorders: {}, builders: {}, proof: {}, agents: null }
+
+  await gatherBooth(d, days) // first, so no live connection waits open while the copy is read
 
   const agentDb = require('../../services/shared/agent-db.cjs')
   let pg = null
@@ -128,30 +132,6 @@ async function gather({ now, days }) {
     d.builders = { error: msg }; d.proof = { error: msg }
   }
   try {
-    let uploads = null
-    let paceUploads = null
-    if (pg) {
-      // The South Welsh section's pace: booth uploads over the last 4 weeks (job #513).
-      const pace = await tryQuery(pg, 'Four-week booth uploads (recording_provenance)', UPLOADS_SQL, [new Date(now - 28 * 24 * 3600 * 1000).toISOString()], gaps)
-      if (pace) paceUploads = lib.uploadMap(pace)
-      const wk = await tryQuery(pg, 'Booth uploads (recording_provenance)', UPLOADS_SQL, [new Date(since).toISOString()], gaps)
-      const all = wk ? await tryQuery(pg, 'All-time booth uploads (recording_provenance)', UPLOADS_SQL, [new Date(0).toISOString()], gaps) : null
-      if (wk && all) {
-        uploads = { week: lib.uploadMap(wk), all: lib.uploadMap(all) }
-        const anon = wk.filter((r) => !r.voice_id).reduce((s, r) => s + r.takes, 0)
-        if (anon) gaps.push(`${n(anon)} booth uploads this week carry no voice in their provenance notes, so they are not credited to any recorder.`)
-      }
-    }
-    try { d.recorders = { rows: lib.recorderRows(await readRecorders(), now, uploads) } } catch (e) {
-      d.recorders = { error: `the booth overview could not be built (${e.message}).` }
-    }
-    if (d.recorders.rows && uploads) {
-      // Uploads whose voice is no artist the booth lists today: say so rather than drop them.
-      const known = new Set(d.recorders.rows.flatMap((r) => r.spellings || [r.voiceId]))
-      const stray = [...uploads.week.entries()].filter(([v, u]) => v && !known.has(v) && u.takes > 0)
-      if (stray.length) gaps.push(`Booth uploads this week under voices the booth does not list as an artist: ${stray.map(([v, u]) => `${v} ${n(u.takes)}`).join(', ')}.`)
-    }
-    await addCymSouth(d, uploads, paceUploads)
     if (!pg) return finishGaps(d)
 
     const users = await tryQuery(pg, 'Popty logins (dashboard_users)', 'SELECT email, name, role, courses, invited_at FROM dashboard_users', [], gaps)
@@ -179,19 +159,62 @@ async function gather({ now, days }) {
 }
 
 const n = (x) => Number(x || 0).toLocaleString('en-GB')
+const plural = (k, one) => `${n(k)} ${one}${k === 1 ? '' : 's'}`
 
-const POPTY = process.env.POPTY_API || 'http://localhost:3470'
-
-/** The booth's coverage bar, through Popty's own route (live, read-only): the fallback when the
- *  booth overview cannot be built here. */
-async function readCoverage() {
-  const r = await fetch(`${POPTY}/api/recording/coverage`, { headers: { 'x-agent-id': 'tool:weekly-people-report' }, signal: AbortSignal.timeout(120000) })
-  if (!r.ok) throw new Error(`GET /api/recording/coverage → ${r.status}`)
-  return r.json()
+/**
+ * Every booth figure (section 0 and section 1), from the NIGHTLY COPY and nowhere else (cs #509): building every
+ * recordist's queue on the live database is the sweep that starved it on 27 Dec. No copy, or one over 36 hours old,
+ * means no booth figures and a report that says so; there is deliberately no way back to live from here.
+ *
+ * The booth week ENDS AT THE COPY'S TIME, not at the run's: takes made between the copy (03:30 UTC) and the run
+ * (07:00) then fall in next week's report, instead of in nobody's.
+ */
+async function gatherBooth(d, days) {
+  const { openNightlyCopy } = require('../lib/nightly-copy-client.cjs')
+  const { gaps } = d
+  let copy = null
+  try { copy = await openNightlyCopy({ app: 'tool:weekly-people-report', now: d.now }) } catch (e) {
+    d.booth = { error: e.message }
+    d.recorders = { error: `${e.message}. The live database is never used instead.` }
+    gaps.push(`Booth figures: ${e.message}. They are read only from the nightly copy, never from the live database, so every recorder and South Welsh number is missing this week, not zero.`)
+    d.cymSouth = lib.cymSouthRows({})
+    return
+  }
+  try {
+    const at = copy.at
+    const since = at - days * 24 * 3600 * 1000
+    d.booth = { at, since }
+    let uploads = null
+    // The South Welsh section's pace: booth uploads over the last 4 weeks (job #513).
+    const pace = await tryQuery(copy.pg, 'Four-week booth uploads (recording_provenance, nightly copy)', UPLOADS_SQL, [new Date(at - 28 * 24 * 3600 * 1000).toISOString()], gaps)
+    const paceUploads = pace ? lib.uploadMap(pace) : null
+    const wk = await tryQuery(copy.pg, 'Booth uploads (recording_provenance, nightly copy)', UPLOADS_SQL, [new Date(since).toISOString()], gaps)
+    const all = wk ? await tryQuery(copy.pg, 'All-time booth uploads (recording_provenance, nightly copy)', UPLOADS_SQL, [new Date(0).toISOString()], gaps) : null
+    if (wk && all) {
+      uploads = { week: lib.uploadMap(wk), all: lib.uploadMap(all) }
+      const anon = wk.filter((r) => !r.voice_id).reduce((s, r) => s + r.takes, 0)
+      if (anon) gaps.push(`${n(anon)} booth uploads this week carry no voice in their provenance notes, so they are not credited to any recorder.`)
+    }
+    try { d.recorders = { rows: lib.recorderRows(await readRecorders(copy), at, uploads) } } catch (e) {
+      d.recorders = { error: `the booth overview could not be built from the nightly copy (${e.message}).` }
+      gaps.push(`Recorders: the booth overview could not be built from the nightly copy (${e.message}), so section 1 is missing, not zero.`)
+    }
+    const rows = d.recorders.rows
+    if (rows && uploads) {
+      // Uploads whose voice is no artist the booth lists today: say so rather than drop them.
+      const known = new Set(rows.flatMap((r) => r.spellings || [r.voiceId]))
+      const stray = [...uploads.week.entries()].filter(([v, u]) => v && !known.has(v) && u.takes > 0)
+      if (stray.length) gaps.push(`Booth uploads this week under voices the booth does not list as an artist: ${stray.map(([v, u]) => `${v} ${n(u.takes)}`).join(', ')}.`)
+    }
+    const unread = (rows || []).filter((r) => r.queueUnavailable).map((r) => r.name)
+    if (unread.length) gaps.push(`Recorders: the queue could not be read from the nightly copy for ${unread.join(', ')}, so their lines done and assigned are missing, not zero.`)
+    await addCymSouth(d, uploads, paceUploads, copy)
+    if (copy.failures.length) gaps.push(`Booth figures: ${plural(copy.failures.length, 'read')} of the nightly copy failed, so a booth figure may be too low (${[...new Set(copy.failures)].slice(0, 5).join('; ')}).`)
+  } finally { await copy.close() }
 }
 
 /** Section 0, South Welsh booth (Aran, job #513): always built; what is unread becomes a gap. */
-async function addCymSouth(d, uploads, paceUploads) {
+async function addCymSouth(d, uploads, paceUploads, copy) {
   const rows = d.recorders && d.recorders.rows ? d.recorders.rows : null
   const queued = rows && lib.CYM_SOUTH_VOICES.every((v) => {
     const r = rows.find((x) => x.voiceId === v.voiceId)
@@ -199,8 +222,9 @@ async function addCymSouth(d, uploads, paceUploads) {
   })
   let coverage = null
   if (!queued) {
-    try { coverage = await readCoverage() } catch (e) {
-      d.gaps.push(`South Welsh booth: neither the booth overview nor Popty's coverage route could be read (${e.message}), so Eleri's and Dan's totals and weeks left are missing, not zero.`)
+    // The booth's coverage count, by the booth's own code, over the same copy.
+    try { coverage = await require('../../services/voice-engine/recordist-queue.cjs').buildCoverage(copy.db) } catch (e) {
+      d.gaps.push(`South Welsh booth: neither the booth overview nor the booth coverage could be read from the nightly copy (${e.message}), so Eleri's and Dan's totals and weeks left are missing, not zero.`)
     }
   }
   const uploadsOk = uploads && paceUploads
@@ -268,7 +292,7 @@ async function main() {
   if (out) { fs.mkdirSync(path.dirname(out), { recursive: true }); fs.writeFileSync(out, md); fs.writeFileSync(summaryFile(out), `${summary}\n`) } else process.stdout.write(`${md}\n`)
   // The Slack block for Aran on its own (job #513), plain text, ready to paste.
   const slackOut = arg('--slack-out') || (out ? out.replace(/\.md$/, '') + '-cym-south.txt' : null)
-  if (slackOut) fs.writeFileSync(slackOut, `${lib.cymSouthBlock(d.cymSouth, d.since, now)}\n`)
+  if (slackOut) fs.writeFileSync(slackOut, `${lib.cymSouthBlock(d.cymSouth, d.booth)}\n`)
   process.stderr.write(`${summary}\n`)
   if (!publish) return 0
   await deliver(md, summary, arg('--to', 'Kai'))
