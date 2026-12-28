@@ -16,12 +16,16 @@
  *   node tools/reports/weekly-people-report.cjs --publish        write, publish as a surface doc and
  *                                                                post one summary line to Kai's Watson
  *     --to <person>   who gets the line (default Kai)   --days <n>   window (default 7)
+ *   node tools/reports/weekly-people-report.cjs --publish-saved FILE   deliver a report a failed run already
+ *                                                                wrote, WITHOUT reading the database again
  *     --slack-out FILE   the South Welsh booth block for Aran, plain text (default: beside --out)
  *
  * Identity for --publish: the conversation token in CS_CONV_TOKEN when run from a surface job, else
  * the cron fleet's session (command-surface/ops/cs-cron-identity.js) when run by the Monday timer
- * (ops/systemd/popty-people-report.timer). The doc is written under the shared Popty checkout's
- * gitignored scripts/ so Kai, whose workspace is that repo, can open it.
+ * (ops/systemd/popty-people-report.timer). A copy is kept under the shared Popty checkout's
+ * gitignored scripts/. The TEXT is sent, never its path: the timer runs on watson-1 and the surface on
+ * hetzner-1, which refuses a path it cannot see with a bare 403 (28 Dec 2026, cs #509). A doc sent as text
+ * has no repo to be read through, so the recipient is named as its reader.
  */
 
 'use strict'
@@ -234,7 +238,25 @@ async function post(route, body) {
   return json || {}
 }
 
+const summaryFile = (out) => `${out.replace(/\.md$/, '')}-summary.txt`
+
+/** Publish the report's text for one person and post them the one line. Nobody else is told. */
+async function deliver(md, summary, to) {
+  const title = (md.match(/^# (.+)$/m) || [])[1]
+  if (!title || !summary) throw new Error('nothing published: the report has no title or no summary line')
+  const doc = await post('/api/publish-doc', { content: md, title, internal: true, readers: [to.toLowerCase()] })
+  if (!doc.url) throw new Error(`publish-doc returned no url: ${JSON.stringify(doc).slice(0, 200)}`)
+  const sent = await post('/api/surface-notice', { toPerson: to, text: `${summary} ${doc.url}`, relay: 'people-report' })
+  process.stderr.write(`published ${doc.url}; line to ${to}: ${JSON.stringify(sent)}\n`)
+}
+
 async function main() {
+  const saved = arg('--publish-saved')
+  if (flag('--publish-saved')) {
+    if (!saved) throw new Error('--publish-saved needs the report file')
+    await deliver(fs.readFileSync(saved, 'utf8'), fs.readFileSync(summaryFile(saved), 'utf8').trim(), arg('--to', 'Kai'))
+    return 0
+  }
   const now = Date.now()
   const days = Number(arg('--days', 7)) || 7
   const d = await gather({ now, days })
@@ -243,17 +265,13 @@ async function main() {
   const publish = flag('--publish')
   let out = arg('--out')
   if (!out && publish) out = path.join(DEFAULT_OUT_DIR, `people-report-${new Date(now).toISOString().slice(0, 10)}.md`)
-  if (out) { fs.mkdirSync(path.dirname(out), { recursive: true }); fs.writeFileSync(out, md) } else process.stdout.write(`${md}\n`)
+  if (out) { fs.mkdirSync(path.dirname(out), { recursive: true }); fs.writeFileSync(out, md); fs.writeFileSync(summaryFile(out), `${summary}\n`) } else process.stdout.write(`${md}\n`)
   // The Slack block for Aran on its own (job #513), plain text, ready to paste.
   const slackOut = arg('--slack-out') || (out ? out.replace(/\.md$/, '') + '-cym-south.txt' : null)
   if (slackOut) fs.writeFileSync(slackOut, `${lib.cymSouthBlock(d.cymSouth, d.since, now)}\n`)
   process.stderr.write(`${summary}\n`)
   if (!publish) return 0
-  const doc = await post('/api/publish-doc', { path: out, title: `Popty people report, ${lib.when(d.since, now)} – ${lib.when(now, now)}`, internal: true })
-  if (!doc.url) throw new Error(`publish-doc returned no url: ${JSON.stringify(doc).slice(0, 200)}`)
-  const to = arg('--to', 'Kai')
-  const sent = await post('/api/surface-notice', { toPerson: to, text: `${summary} ${doc.url}`, relay: 'people-report' })
-  process.stderr.write(`published ${doc.url}; line to ${to}: ${JSON.stringify(sent)}\n`)
+  await deliver(md, summary, arg('--to', 'Kai'))
   return 0
 }
 
