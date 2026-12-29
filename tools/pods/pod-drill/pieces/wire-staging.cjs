@@ -10,6 +10,10 @@
 //     The second exception (cs #963, Tom 2026-12-29 "The splits MUST MUST MUST match in both languages"): a turn with no recorded
 //     pieces whose target already broke at a pause, with its known side cut to match in a measured silence
 //     (ops/pod-drill/spans/known-cuts/<course>.json, made by known-cuts.cjs). Recorded pieces always win over these.
+//     Small matched pieces (cs #963 roll-out, Tom 2026-12-29, r-2026-12-29-pod-pieces-drill-and-main-lessons):
+//     ops/pod-drill/small-pieces/*.json, recorded by record.cjs --plan. They win over a course's plan and over known cuts, turn
+//     by turn, once every piece of the turn is recorded; until then the turn plays what it plays today. pilot.json (heard by
+//     Tom) wins over a course's own file.
 //   ops/pod-drill/served/<course>.json   the SAME bytes, Popty's own copy of what the app serves: pod search reads it
 //   (Welsh span pieces keep their Welsh unchanged; their English clip follows spans/known-voice.json, job #891)
 //   ops/pod-drill/wired.json             the per-course count, what was left whole and why
@@ -73,16 +77,34 @@ function recastKnown(course, turns) {
 const KNOWN_CUTS = path.join(SPANS, 'known-cuts');
 const knownCutsOf = (c) => { const f = path.join(KNOWN_CUTS, `${c}.json`); return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')).turns || {} : {}; };
 const knownCutReasons = (c) => { const f = path.join(KNOWN_CUTS, `${c}.plan.json`); return fs.existsSync(f) ? Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync(f, 'utf8'))).map(([sid, p]) => [sid, p.why || {}])) : {}; };
+// SMALL PIECES (cs #963): course -> turn -> {pieces, clips}, only turns whose every side is in the ledger under that file's planUses.
+const SMALL = path.join(dir, 'small-pieces');
+function smallPieces(ledger) {
+  const out = {};
+  for (const f of fs.existsSync(SMALL) ? fs.readdirSync(SMALL).filter((x) => x.endsWith('.json')).sort((a, b) => (a === 'pilot.json') - (b === 'pilot.json')) : []) {
+    for (const t of JSON.parse(fs.readFileSync(path.join(SMALL, f), 'utf8')).turns) {
+      if (t.course.startsWith('cym')) continue;
+      const uses = (((ledger.planUses || {})[f] || {})[t.course] || []).filter((u) => u.turn === t.id);
+      const id = (side, text) => { const u = uses.find((x) => x.side === side && x.key.split('|').slice(1).join('|') === text); return u && (ledger.clips[u.key] || {}).audioId; };
+      const clips = t.pieces.map((p) => [id('target', p[0]), id('known', p[1])]);
+      const ready = clips.every((c) => c[0] && c[1]);
+      if (!ready && ((out[t.course] || {})[t.id] || {}).clips) continue;
+      (out[t.course] = out[t.course] || {})[t.id] = { pieces: t.pieces, clips: ready ? clips : null };
+    }
+  }
+  return out;
+}
 // --course=<c> wires that one course alone (job #865): its two files are written, every other course's files are left as
 // they are and wired.json keeps their last counts. A human-take course needs nothing from Popty's API this way.
 const ONLY = (process.argv.find((a) => a.startsWith('--course=')) || '').slice('--course='.length) || null;
 const WITH_KNOWN_CUTS = fs.existsSync(KNOWN_CUTS) ? fs.readdirSync(KNOWN_CUTS).filter((f) => f.endsWith('.json') && !f.endsWith('.plan.json')).map((f) => f.slice(0, -5)) : [];
-const ALL = [...new Set([...PLANNED, ...HUMAN_TAKES, ...WITH_KNOWN_CUTS])].sort();
+const recorded = JSON.parse(fs.readFileSync(path.join(dir, 'recorded.json'), 'utf8'));
+const small = smallPieces(recorded);
+const ALL = [...new Set([...PLANNED, ...HUMAN_TAKES, ...WITH_KNOWN_CUTS, ...Object.keys(small)])].sort();
 const COURSES = ALL.filter((c) => !ONLY || c === ONLY);
 if (ONLY && !COURSES.length) throw new Error(`--course=${ONLY}: not a planned, human-take or known-cuts course`);
 if (PLANNED.some((c) => c.startsWith('cym'))) throw new Error('Welsh has a plan folder: this tool must not wire it');
 const reused = new Set(); // ita's whole-take course clips (#82): wired, but not recorded pieces, so not counted as clips
-const recorded = JSON.parse(fs.readFileSync(path.join(dir, 'recorded.json'), 'utf8'));
 const ita = JSON.parse(fs.readFileSync(path.join(dir, 'ita/clips.json'), 'utf8'));
 
 // One [targetClip, knownClip] per planned piece of one turn, in plan order, or a reason there is not.
@@ -151,7 +173,20 @@ function checkSize(course, turns, why = {}) {
     const lines = new Map();
     for (const s of d.scenes) for (const l of s.lines) lines.set(l.id.split(':').pop(), l);
     const turns = {}, why = {}, s = { turns: plan.turns.length, whole: 0, split: 0, pieces: 0, unresolved: [] };
+    for (const [sid, t] of Object.entries(small[course] || {})) {
+      const l = lines.get(sid);
+      if (!t.clips) { s.smallWaiting = (s.smallWaiting || 0) + 1; continue; }
+      const bad = !l ? 'no such turn in the pod' : l.scene_number > 10 ? null
+        : [[0, l.target_text], [1, l.known_text]].some(([i, x]) => letters(t.pieces.map((p) => p[i]).join('')) !== letters(x)) ? 'small pieces do not join back to the turn' : null;
+      if (bad) { s.unresolved.push({ turn: sid, why: bad }); unresolved.push(`${course} ${sid}: ${bad}`); continue; }
+      if (l.scene_number > 10) continue;
+      turns[l.id] = t.pieces.map(([tg, kn], i) => [tg, kn, t.clips[i][0], t.clips[i][1]]);
+      why[l.id] = t.pieces.map((p) => p[2]);
+      for (const pair of t.clips) for (const c of pair) ids.add(c);
+      s.small = (s.small || 0) + 1; s.split++; s.pieces += t.pieces.length;
+    }
     for (const t of plan.turns) {
+      if (lines.get(t.id) && turns[lines.get(t.id).id]) continue; // small pieces win
       // The one cut master (job #577): a plan whose English is not the master's pieces or listed joins is refused.
       const ml = lines.get(t.id);
       if (ml) for (const r of master.checkTurn(course, plan, t, master.englishSide(course) === 0 ? ml.target_text : ml.known_text).red) masterRed.push(`${course} ${r}`);
