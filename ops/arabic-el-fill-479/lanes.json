@@ -5,8 +5,8 @@
   "rateBatch": 200,
   "rateMax": 0.3,
   "db": {
-    "why": "#528·BC 26 Dec: hours UTC, none on 28 Dec or 1 Jan; ask again for 4 Jan or later. Parent 27 Dec 13:10Z: also nothing 14:10-15:05Z on 27 Dec. Each window closes a minute early so the last call is done in time",
-    "hours": [["2026-12-29T06:00Z","2026-12-29T22:44Z"],["2026-12-30T06:00Z","2026-12-30T22:44Z"],["2026-12-31T06:00Z","2026-12-31T22:44Z"]],
+    "why": "#528·BC 29 Dec: one long run, 30 Dec 16:00Z, stopped by 01:30Z on 31 Dec (replaces every earlier window). Closes two minutes early so the last call is done in time. January hours come 3 Jan",
+    "hours": [["2026-12-30T16:00Z","2026-12-31T01:28Z"]],
     "rowsPerHour": 1000, "startMB": 1200, "pauseMB": 1000, "stopMB": 500,
     "memoryDir": "/home/tomcassidy/.local/state/ssi-db-memory"
   },
