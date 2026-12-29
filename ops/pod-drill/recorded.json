@@ -660,13 +660,24 @@
    }
   },
   "cartesia_b738fa95-b787-4529-9170-34be41e95b95|Hasta mañana.": {
-   "audioId": "trial_73369CF4-6035-4366-A0D8-C2681729738E",
-   "s3Key": "trial/73369CF4-6035-4366-A0D8-C2681729738E.mp3",
-   "playPath": "/api/audio/trial/trial_73369CF4-6035-4366-A0D8-C2681729738E",
+   "audioId": "dfbef85f-0f98-4f9f-ac6a-5869fff631aa",
+   "trialAudioId": "trial_E7AA648B-B226-472F-8C2A-94331CC5FDE4",
+   "podRole": "pod_atom",
+   "s3Key": "mastered/E7AA648B-B226-472F-8C2A-94331CC5FDE4.mp3",
+   "playPath": "/api/audio/trial/trial_E7AA648B-B226-472F-8C2A-94331CC5FDE4",
    "charsSpent": 13,
    "source": "rendered",
    "voice": "cartesia_b738fa95-b787-4529-9170-34be41e95b95",
-   "course": "spa_for_eng"
+   "course": "spa_for_eng",
+   "replaced": {
+    "audioId": "trial_73369CF4-6035-4366-A0D8-C2681729738E",
+    "s3Key": "trial/73369CF4-6035-4366-A0D8-C2681729738E.mp3",
+    "playPath": "/api/audio/trial/trial_73369CF4-6035-4366-A0D8-C2681729738E",
+    "charsSpent": 13,
+    "source": "rendered",
+    "voice": "cartesia_b738fa95-b787-4529-9170-34be41e95b95",
+    "course": "spa_for_eng"
+   }
   },
   "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121|See you tomorrow.": {
    "audioId": "a9305625-294d-4910-8c2d-446df2dd04af",
@@ -45036,6 +45047,510 @@
    "s3Key": "mastered/4C6B5425-0572-46DF-840C-0062F438AE41.mp3",
    "playPath": "/api/audio/trial/trial_4C6B5425-0572-46DF-840C-0062F438AE41",
    "charsSpent": 5,
+   "source": "rendered",
+   "voice": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9",
+   "course": "spa_for_eng"
+  },
+  "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|lo siento,": {
+   "audioId": "f43d971e-566d-4658-bd21-3003f62b9611",
+   "s3Key": "mastered/2430E15B-BBBA-4517-B39F-768AE5405A19.mp3",
+   "charsSpent": 10,
+   "source": "existing-pod-row",
+   "voice": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3",
+   "course": "spa_for_eng",
+   "note": "IDENTITY_TAKEN: adopted the existing pod row (job #671)"
+  },
+  "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Pero vamos": {
+   "audioId": "287a8ab7-87b1-4a71-8f33-a908b862d358",
+   "trialAudioId": "trial_DA05C48F-A5A5-40CB-90C3-03717FC71975",
+   "podRole": "pod_atom",
+   "s3Key": "mastered/DA05C48F-A5A5-40CB-90C3-03717FC71975.mp3",
+   "playPath": "/api/audio/trial/trial_DA05C48F-A5A5-40CB-90C3-03717FC71975",
+   "charsSpent": 10,
+   "source": "rendered",
+   "voice": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3",
+   "course": "spa_for_eng"
+  },
+  "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|el sábado.": {
+   "audioId": "2067b34f-0ca2-42fa-adf4-e6f357baeae3",
+   "trialAudioId": "trial_C7137EFA-CCE9-4B1A-940C-1182B87682C8",
+   "podRole": "pod_atom",
+   "s3Key": "mastered/C7137EFA-CCE9-4B1A-940C-1182B87682C8.mp3",
+   "playPath": "/api/audio/trial/trial_C7137EFA-CCE9-4B1A-940C-1182B87682C8",
+   "charsSpent": 10,
+   "source": "rendered",
+   "voice": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3",
+   "course": "spa_for_eng"
+  },
+  "cartesia_b738fa95-b787-4529-9170-34be41e95b95|Estoy muy cansada": {
+   "audioId": "7b675103-1796-454e-b91f-883782dd6fa9",
+   "trialAudioId": "trial_FC8C7738-5ED0-4AED-86C1-D66032B7704B",
+   "podRole": "pod_atom",
+   "s3Key": "mastered/FC8C7738-5ED0-4AED-86C1-D66032B7704B.mp3",
+   "playPath": "/api/audio/trial/trial_FC8C7738-5ED0-4AED-86C1-D66032B7704B",
+   "charsSpent": 17,
+   "source": "rendered",
+   "voice": "cartesia_b738fa95-b787-4529-9170-34be41e95b95",
+   "course": "spa_for_eng"
+  },
+  "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Perdón.": {
+   "audioId": "002735b4-d56f-4fee-92a2-7f78ef840742",
+   "trialAudioId": "trial_63D8D944-9B64-4620-9B78-08F6517E0E94",
+   "podRole": "pod_atom",
+   "s3Key": "mastered/63D8D944-9B64-4620-9B78-08F6517E0E94.mp3",
+   "playPath": "/api/audio/trial/trial_63D8D944-9B64-4620-9B78-08F6517E0E94",
+   "charsSpent": 7,
+   "source": "rendered",
+   "voice": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3",
+   "course": "spa_for_eng"
+  },
+  "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Hola.": {
+   "audioId": "d42a1d07-a0f4-4169-a5ae-dbf5abee3a13",
+   "trialAudioId": "trial_20E5E3AB-7F33-4991-9BAB-B69EE4DF940C",
+   "podRole": "pod_atom",
+   "s3Key": "mastered/20E5E3AB-7F33-4991-9BAB-B69EE4DF940C.mp3",
+   "playPath": "/api/audio/trial/trial_20E5E3AB-7F33-4991-9BAB-B69EE4DF940C",
+   "charsSpent": 5,
+   "source": "rendered",
+   "voice": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3",
+   "course": "spa_for_eng"
+  },
+  "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Uno.": {
+   "audioId": "d4691b81-c27c-4917-be91-3a12be575a41",
+   "trialAudioId": "trial_C7C1EC6B-927D-4B4A-A3F8-F59563927473",
+   "podRole": "pod_atom",
+   "s3Key": "mastered/C7C1EC6B-927D-4B4A-A3F8-F59563927473.mp3",
+   "playPath": "/api/audio/trial/trial_C7C1EC6B-927D-4B4A-A3F8-F59563927473",
+   "charsSpent": 4,
+   "source": "rendered",
+   "voice": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3",
+   "course": "spa_for_eng"
+  },
+  "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|1.": {
+   "audioId": "18f375ae-84a5-4794-b2c4-aa1fed3c7f89",
+   "trialAudioId": "trial_EBD71526-B3DD-4641-BDD2-B3076D857E5B",
+   "podRole": "pod_fine_known",
+   "s3Key": "mastered/EBD71526-B3DD-4641-BDD2-B3076D857E5B.mp3",
+   "playPath": "/api/audio/trial/trial_EBD71526-B3DD-4641-BDD2-B3076D857E5B",
+   "charsSpent": 2,
+   "source": "rendered",
+   "voice": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9",
+   "course": "spa_for_eng"
+  },
+  "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Dos.": {
+   "audioId": "633efbf1-f542-45eb-bc1d-2ee487534e53",
+   "trialAudioId": "trial_0C9B98B0-D34C-4103-831C-EF2919C586E6",
+   "podRole": "pod_atom",
+   "s3Key": "mastered/0C9B98B0-D34C-4103-831C-EF2919C586E6.mp3",
+   "playPath": "/api/audio/trial/trial_0C9B98B0-D34C-4103-831C-EF2919C586E6",
+   "charsSpent": 4,
+   "source": "rendered",
+   "voice": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3",
+   "course": "spa_for_eng"
+  },
+  "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|2.": {
+   "audioId": "7ae516dc-ec7a-4fa7-847d-e09606d53c9f",
+   "trialAudioId": "trial_EC010F2F-82AB-46A4-A506-DF9CCEF7A837",
+   "podRole": "pod_fine_known",
+   "s3Key": "mastered/EC010F2F-82AB-46A4-A506-DF9CCEF7A837.mp3",
+   "playPath": "/api/audio/trial/trial_EC010F2F-82AB-46A4-A506-DF9CCEF7A837",
+   "charsSpent": 2,
+   "source": "rendered",
+   "voice": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9",
+   "course": "spa_for_eng"
+  },
+  "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Tres.": {
+   "audioId": "f9137dec-cb59-45a6-b918-2606a9050ee1",
+   "trialAudioId": "trial_D2B569EE-44A8-4784-A708-341243261BBB",
+   "podRole": "pod_atom",
+   "s3Key": "mastered/D2B569EE-44A8-4784-A708-341243261BBB.mp3",
+   "playPath": "/api/audio/trial/trial_D2B569EE-44A8-4784-A708-341243261BBB",
+   "charsSpent": 5,
+   "source": "rendered",
+   "voice": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3",
+   "course": "spa_for_eng"
+  },
+  "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|3.": {
+   "audioId": "c006d499-0000-4068-88e1-b55827f57a67",
+   "trialAudioId": "trial_B99024FB-A2EA-4829-966E-C8FDB204D267",
+   "podRole": "pod_fine_known",
+   "s3Key": "mastered/B99024FB-A2EA-4829-966E-C8FDB204D267.mp3",
+   "playPath": "/api/audio/trial/trial_B99024FB-A2EA-4829-966E-C8FDB204D267",
+   "charsSpent": 2,
+   "source": "rendered",
+   "voice": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9",
+   "course": "spa_for_eng"
+  },
+  "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Blanco.": {
+   "audioId": "8222b136-a8e3-4087-b0dd-b731d2759043",
+   "trialAudioId": "trial_6F93E130-4300-4CDA-AAD1-8F0D8CD2A439",
+   "podRole": "pod_atom",
+   "s3Key": "mastered/6F93E130-4300-4CDA-AAD1-8F0D8CD2A439.mp3",
+   "playPath": "/api/audio/trial/trial_6F93E130-4300-4CDA-AAD1-8F0D8CD2A439",
+   "charsSpent": 7,
+   "source": "rendered",
+   "voice": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3",
+   "course": "spa_for_eng"
+  },
+  "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|White.": {
+   "audioId": "6b130551-7da0-4eff-8968-971d52120948",
+   "trialAudioId": "trial_4D920F8A-7708-495E-8F49-69463BE09776",
+   "podRole": "pod_fine_known",
+   "s3Key": "mastered/4D920F8A-7708-495E-8F49-69463BE09776.mp3",
+   "playPath": "/api/audio/trial/trial_4D920F8A-7708-495E-8F49-69463BE09776",
+   "charsSpent": 6,
+   "source": "rendered",
+   "voice": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9",
+   "course": "spa_for_eng"
+  },
+  "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Negro.": {
+   "audioId": "d97231b0-99f3-4fe6-b798-82ee06745fdd",
+   "trialAudioId": "trial_88DAC023-1030-42C5-93B4-4C2838E537DA",
+   "podRole": "pod_atom",
+   "s3Key": "mastered/88DAC023-1030-42C5-93B4-4C2838E537DA.mp3",
+   "playPath": "/api/audio/trial/trial_88DAC023-1030-42C5-93B4-4C2838E537DA",
+   "charsSpent": 6,
+   "source": "rendered",
+   "voice": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3",
+   "course": "spa_for_eng"
+  },
+  "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|Black.": {
+   "audioId": "e722b5fb-ba13-4247-8270-e7c37776f5e1",
+   "trialAudioId": "trial_F4C83D63-CA71-4C76-8912-3320ED59DD00",
+   "podRole": "pod_fine_known",
+   "s3Key": "mastered/F4C83D63-CA71-4C76-8912-3320ED59DD00.mp3",
+   "playPath": "/api/audio/trial/trial_F4C83D63-CA71-4C76-8912-3320ED59DD00",
+   "charsSpent": 6,
+   "source": "rendered",
+   "voice": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9",
+   "course": "spa_for_eng"
+  },
+  "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Cinco.": {
+   "audioId": "be08f7e2-2f57-4794-a538-f89d4f1e0339",
+   "trialAudioId": "trial_D2FE0A1E-769F-4698-AF3E-37B06D592D3B",
+   "podRole": "pod_atom",
+   "s3Key": "mastered/D2FE0A1E-769F-4698-AF3E-37B06D592D3B.mp3",
+   "playPath": "/api/audio/trial/trial_D2FE0A1E-769F-4698-AF3E-37B06D592D3B",
+   "charsSpent": 6,
+   "source": "rendered",
+   "voice": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3",
+   "course": "spa_for_eng"
+  },
+  "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|5.": {
+   "audioId": "a90f1ed9-1b95-46fe-aa37-9efbcc517272",
+   "trialAudioId": "trial_BC1792E6-6572-45DD-83C0-AA84EA0F8DBA",
+   "podRole": "pod_fine_known",
+   "s3Key": "mastered/BC1792E6-6572-45DD-83C0-AA84EA0F8DBA.mp3",
+   "playPath": "/api/audio/trial/trial_BC1792E6-6572-45DD-83C0-AA84EA0F8DBA",
+   "charsSpent": 2,
+   "source": "rendered",
+   "voice": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9",
+   "course": "spa_for_eng"
+  },
+  "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Diez.": {
+   "audioId": "05e042c8-38af-4e41-8cfd-33d5ce79e31a",
+   "trialAudioId": "trial_30C76EC7-E654-4415-913C-32DBCDC21CEA",
+   "podRole": "pod_atom",
+   "s3Key": "mastered/30C76EC7-E654-4415-913C-32DBCDC21CEA.mp3",
+   "playPath": "/api/audio/trial/trial_30C76EC7-E654-4415-913C-32DBCDC21CEA",
+   "charsSpent": 5,
+   "source": "rendered",
+   "voice": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3",
+   "course": "spa_for_eng"
+  },
+  "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|10.": {
+   "audioId": "e212d8ea-67e5-4ad1-918d-5dd486c89f2a",
+   "trialAudioId": "trial_2DCE16B9-8AB7-4E38-A53F-939CB351E77E",
+   "podRole": "pod_fine_known",
+   "s3Key": "mastered/2DCE16B9-8AB7-4E38-A53F-939CB351E77E.mp3",
+   "playPath": "/api/audio/trial/trial_2DCE16B9-8AB7-4E38-A53F-939CB351E77E",
+   "charsSpent": 3,
+   "source": "rendered",
+   "voice": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9",
+   "course": "spa_for_eng"
+  },
+  "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Quince.": {
+   "audioId": "229ffd54-f49c-4341-a4f2-034e376285bc",
+   "trialAudioId": "trial_6AC21F60-960B-40EE-A5E0-A8514F62EC16",
+   "podRole": "pod_atom",
+   "s3Key": "mastered/6AC21F60-960B-40EE-A5E0-A8514F62EC16.mp3",
+   "playPath": "/api/audio/trial/trial_6AC21F60-960B-40EE-A5E0-A8514F62EC16",
+   "charsSpent": 7,
+   "source": "rendered",
+   "voice": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3",
+   "course": "spa_for_eng"
+  },
+  "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|15.": {
+   "audioId": "34df3576-bc72-4f3e-96ee-d22a5b61a034",
+   "trialAudioId": "trial_1497D402-EA44-4872-ACDC-120D170D76DF",
+   "podRole": "pod_fine_known",
+   "s3Key": "mastered/1497D402-EA44-4872-ACDC-120D170D76DF.mp3",
+   "playPath": "/api/audio/trial/trial_1497D402-EA44-4872-ACDC-120D170D76DF",
+   "charsSpent": 3,
+   "source": "rendered",
+   "voice": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9",
+   "course": "spa_for_eng"
+  },
+  "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Rojo.": {
+   "audioId": "a27fb890-0993-42df-8b36-e7de11597c04",
+   "trialAudioId": "trial_4970D4CC-7C73-49BD-B7C0-E151301DD61E",
+   "podRole": "pod_atom",
+   "s3Key": "mastered/4970D4CC-7C73-49BD-B7C0-E151301DD61E.mp3",
+   "playPath": "/api/audio/trial/trial_4970D4CC-7C73-49BD-B7C0-E151301DD61E",
+   "charsSpent": 5,
+   "source": "rendered",
+   "voice": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3",
+   "course": "spa_for_eng"
+  },
+  "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|Red.": {
+   "audioId": "f35ac829-ec37-47d0-826f-274a37d69e60",
+   "trialAudioId": "trial_54B696B9-1431-40C7-BB50-FEA1BDCACE98",
+   "podRole": "pod_fine_known",
+   "s3Key": "mastered/54B696B9-1431-40C7-BB50-FEA1BDCACE98.mp3",
+   "playPath": "/api/audio/trial/trial_54B696B9-1431-40C7-BB50-FEA1BDCACE98",
+   "charsSpent": 4,
+   "source": "rendered",
+   "voice": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9",
+   "course": "spa_for_eng"
+  },
+  "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Verde.": {
+   "audioId": "e8461442-fbab-435b-9237-0df36e091822",
+   "trialAudioId": "trial_0DE4F4C0-5A0C-46CF-9216-1A8E49B6462C",
+   "podRole": "pod_atom",
+   "s3Key": "mastered/0DE4F4C0-5A0C-46CF-9216-1A8E49B6462C.mp3",
+   "playPath": "/api/audio/trial/trial_0DE4F4C0-5A0C-46CF-9216-1A8E49B6462C",
+   "charsSpent": 6,
+   "source": "rendered",
+   "voice": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3",
+   "course": "spa_for_eng"
+  },
+  "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|Green.": {
+   "audioId": "f7ee93a2-7715-4435-9094-da83044ef15a",
+   "trialAudioId": "trial_DBA85F9C-A581-4AC4-B683-1FA15717B1D8",
+   "podRole": "pod_fine_known",
+   "s3Key": "mastered/DBA85F9C-A581-4AC4-B683-1FA15717B1D8.mp3",
+   "playPath": "/api/audio/trial/trial_DBA85F9C-A581-4AC4-B683-1FA15717B1D8",
+   "charsSpent": 6,
+   "source": "rendered",
+   "voice": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9",
+   "course": "spa_for_eng"
+  },
+  "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Cuatro.": {
+   "audioId": "3ed91401-f700-416d-a86a-9ce13f92fa01",
+   "trialAudioId": "trial_39567D55-3D9B-43F5-A2F2-398F3C212D6F",
+   "podRole": "pod_atom",
+   "s3Key": "mastered/39567D55-3D9B-43F5-A2F2-398F3C212D6F.mp3",
+   "playPath": "/api/audio/trial/trial_39567D55-3D9B-43F5-A2F2-398F3C212D6F",
+   "charsSpent": 7,
+   "source": "rendered",
+   "voice": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3",
+   "course": "spa_for_eng"
+  },
+  "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|4.": {
+   "audioId": "afd88fe6-eaeb-44dd-9787-a24598bc5217",
+   "trialAudioId": "trial_121F1EC7-2EE6-4ABC-BD44-C51C6C4B061C",
+   "podRole": "pod_fine_known",
+   "s3Key": "mastered/121F1EC7-2EE6-4ABC-BD44-C51C6C4B061C.mp3",
+   "playPath": "/api/audio/trial/trial_121F1EC7-2EE6-4ABC-BD44-C51C6C4B061C",
+   "charsSpent": 2,
+   "source": "rendered",
+   "voice": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9",
+   "course": "spa_for_eng"
+  },
+  "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Seis.": {
+   "audioId": "c36658d0-feb5-4509-a90e-2d3c54dbcc9b",
+   "trialAudioId": "trial_814B800F-64A2-4B44-BE94-EAA316A7A2D6",
+   "podRole": "pod_atom",
+   "s3Key": "mastered/814B800F-64A2-4B44-BE94-EAA316A7A2D6.mp3",
+   "playPath": "/api/audio/trial/trial_814B800F-64A2-4B44-BE94-EAA316A7A2D6",
+   "charsSpent": 5,
+   "source": "rendered",
+   "voice": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3",
+   "course": "spa_for_eng"
+  },
+  "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|6.": {
+   "audioId": "0e8f8be7-01e5-49ef-bc7d-97826dbd8521",
+   "trialAudioId": "trial_EB1433EF-46D0-467F-8CF2-225D7CD1A66A",
+   "podRole": "pod_fine_known",
+   "s3Key": "mastered/EB1433EF-46D0-467F-8CF2-225D7CD1A66A.mp3",
+   "playPath": "/api/audio/trial/trial_EB1433EF-46D0-467F-8CF2-225D7CD1A66A",
+   "charsSpent": 2,
+   "source": "rendered",
+   "voice": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9",
+   "course": "spa_for_eng"
+  },
+  "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Ocho.": {
+   "audioId": "4e91fea6-e9bf-4995-81a5-90f804b588a0",
+   "trialAudioId": "trial_CFA13E68-73B5-456C-AC25-E1EAB23F3926",
+   "podRole": "pod_atom",
+   "s3Key": "mastered/CFA13E68-73B5-456C-AC25-E1EAB23F3926.mp3",
+   "playPath": "/api/audio/trial/trial_CFA13E68-73B5-456C-AC25-E1EAB23F3926",
+   "charsSpent": 5,
+   "source": "rendered",
+   "voice": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3",
+   "course": "spa_for_eng"
+  },
+  "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|8.": {
+   "audioId": "fbde72e8-4813-4229-a940-97616404cc4f",
+   "trialAudioId": "trial_CC5D7C09-CC06-49F0-9889-BFBFF1460A4C",
+   "podRole": "pod_fine_known",
+   "s3Key": "mastered/CC5D7C09-CC06-49F0-9889-BFBFF1460A4C.mp3",
+   "playPath": "/api/audio/trial/trial_CC5D7C09-CC06-49F0-9889-BFBFF1460A4C",
+   "charsSpent": 2,
+   "source": "rendered",
+   "voice": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9",
+   "course": "spa_for_eng"
+  },
+  "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Azul.": {
+   "audioId": "11818024-b408-4e29-8c79-fab12a92f0f7",
+   "trialAudioId": "trial_C2F55AA7-F534-44B8-B76D-11CDB6C59E1F",
+   "podRole": "pod_atom",
+   "s3Key": "mastered/C2F55AA7-F534-44B8-B76D-11CDB6C59E1F.mp3",
+   "playPath": "/api/audio/trial/trial_C2F55AA7-F534-44B8-B76D-11CDB6C59E1F",
+   "charsSpent": 5,
+   "source": "rendered",
+   "voice": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3",
+   "course": "spa_for_eng"
+  },
+  "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|Blue.": {
+   "audioId": "bb4bb0f2-f31b-47ff-b53d-a26e7655f7bc",
+   "trialAudioId": "trial_AFEAA3A5-D675-4AC4-B336-A01AC86E9763",
+   "podRole": "pod_fine_known",
+   "s3Key": "mastered/AFEAA3A5-D675-4AC4-B336-A01AC86E9763.mp3",
+   "playPath": "/api/audio/trial/trial_AFEAA3A5-D675-4AC4-B336-A01AC86E9763",
+   "charsSpent": 5,
+   "source": "rendered",
+   "voice": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9",
+   "course": "spa_for_eng"
+  },
+  "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Amarillo.": {
+   "audioId": "6a4284ac-c47f-4494-ac96-1e67a8db5ebd",
+   "trialAudioId": "trial_5D73388D-BE85-4547-B2FD-C59EFE699B43",
+   "podRole": "pod_atom",
+   "s3Key": "mastered/5D73388D-BE85-4547-B2FD-C59EFE699B43.mp3",
+   "playPath": "/api/audio/trial/trial_5D73388D-BE85-4547-B2FD-C59EFE699B43",
+   "charsSpent": 9,
+   "source": "rendered",
+   "voice": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3",
+   "course": "spa_for_eng"
+  },
+  "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|Yellow.": {
+   "audioId": "918c4eda-46ae-4ab0-acba-f7b553431b24",
+   "trialAudioId": "trial_35802D37-97D4-4CB1-A0CD-A4C3F88E9612",
+   "podRole": "pod_fine_known",
+   "s3Key": "mastered/35802D37-97D4-4CB1-A0CD-A4C3F88E9612.mp3",
+   "playPath": "/api/audio/trial/trial_35802D37-97D4-4CB1-A0CD-A4C3F88E9612",
+   "charsSpent": 7,
+   "source": "rendered",
+   "voice": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9",
+   "course": "spa_for_eng"
+  },
+  "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Siete.": {
+   "audioId": "ef2701a0-ae27-4ff3-82da-639e3329423b",
+   "trialAudioId": "trial_B568EDE0-3BED-4D92-9F17-A52F0486F9B0",
+   "podRole": "pod_atom",
+   "s3Key": "mastered/B568EDE0-3BED-4D92-9F17-A52F0486F9B0.mp3",
+   "playPath": "/api/audio/trial/trial_B568EDE0-3BED-4D92-9F17-A52F0486F9B0",
+   "charsSpent": 6,
+   "source": "rendered",
+   "voice": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3",
+   "course": "spa_for_eng"
+  },
+  "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|7.": {
+   "audioId": "f60e41cb-8d97-4957-b7c7-12f47af16aff",
+   "trialAudioId": "trial_CCBB78EC-FB11-4AC4-8BB3-C4DE095F88A6",
+   "podRole": "pod_fine_known",
+   "s3Key": "mastered/CCBB78EC-FB11-4AC4-8BB3-C4DE095F88A6.mp3",
+   "playPath": "/api/audio/trial/trial_CCBB78EC-FB11-4AC4-8BB3-C4DE095F88A6",
+   "charsSpent": 2,
+   "source": "rendered",
+   "voice": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9",
+   "course": "spa_for_eng"
+  },
+  "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Nueve.": {
+   "audioId": "bd51609a-dcba-4222-9751-d378be71aad9",
+   "trialAudioId": "trial_73A97DD3-DACE-487D-B57D-0AFA6C6B5B94",
+   "podRole": "pod_atom",
+   "s3Key": "mastered/73A97DD3-DACE-487D-B57D-0AFA6C6B5B94.mp3",
+   "playPath": "/api/audio/trial/trial_73A97DD3-DACE-487D-B57D-0AFA6C6B5B94",
+   "charsSpent": 6,
+   "source": "rendered",
+   "voice": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3",
+   "course": "spa_for_eng"
+  },
+  "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|9.": {
+   "audioId": "3c373c00-5807-4a64-936b-b2b9a5c29467",
+   "trialAudioId": "trial_1A3AB4B6-53A7-4FE0-8065-AB7BFA729A15",
+   "podRole": "pod_fine_known",
+   "s3Key": "mastered/1A3AB4B6-53A7-4FE0-8065-AB7BFA729A15.mp3",
+   "playPath": "/api/audio/trial/trial_1A3AB4B6-53A7-4FE0-8065-AB7BFA729A15",
+   "charsSpent": 2,
+   "source": "rendered",
+   "voice": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9",
+   "course": "spa_for_eng"
+  },
+  "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Once.": {
+   "audioId": "d87e32b5-8479-49c8-9c7e-3c16f9bfa428",
+   "trialAudioId": "trial_5252D315-7036-40F7-BBB8-711996391D96",
+   "podRole": "pod_atom",
+   "s3Key": "mastered/5252D315-7036-40F7-BBB8-711996391D96.mp3",
+   "playPath": "/api/audio/trial/trial_5252D315-7036-40F7-BBB8-711996391D96",
+   "charsSpent": 5,
+   "source": "rendered",
+   "voice": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3",
+   "course": "spa_for_eng"
+  },
+  "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|11.": {
+   "audioId": "7188701c-5b04-4770-8af9-5a117151be01",
+   "trialAudioId": "trial_4A582099-2840-4201-921F-5DD92AF67353",
+   "podRole": "pod_fine_known",
+   "s3Key": "mastered/4A582099-2840-4201-921F-5DD92AF67353.mp3",
+   "playPath": "/api/audio/trial/trial_4A582099-2840-4201-921F-5DD92AF67353",
+   "charsSpent": 3,
+   "source": "rendered",
+   "voice": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9",
+   "course": "spa_for_eng"
+  },
+  "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Naranja.": {
+   "audioId": "b21dbc31-2556-40ab-a28b-800e08ac844d",
+   "trialAudioId": "trial_CE33904F-1B47-473F-8AE8-7C4E392ECFBC",
+   "podRole": "pod_atom",
+   "s3Key": "mastered/CE33904F-1B47-473F-8AE8-7C4E392ECFBC.mp3",
+   "playPath": "/api/audio/trial/trial_CE33904F-1B47-473F-8AE8-7C4E392ECFBC",
+   "charsSpent": 8,
+   "source": "rendered",
+   "voice": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3",
+   "course": "spa_for_eng"
+  },
+  "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|Orange.": {
+   "audioId": "f8aa4747-3940-4a78-80e9-6f11a5c05560",
+   "trialAudioId": "trial_7890622D-ED2A-4D23-A62A-9D023089A70D",
+   "podRole": "pod_fine_known",
+   "s3Key": "mastered/7890622D-ED2A-4D23-A62A-9D023089A70D.mp3",
+   "playPath": "/api/audio/trial/trial_7890622D-ED2A-4D23-A62A-9D023089A70D",
+   "charsSpent": 7,
+   "source": "rendered",
+   "voice": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9",
+   "course": "spa_for_eng"
+  },
+  "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Morado.": {
+   "audioId": "92bf2d04-9387-4219-8bb3-83c11fc385fc",
+   "trialAudioId": "trial_8A733B95-F353-4A99-AFB9-981D79C4E988",
+   "podRole": "pod_atom",
+   "s3Key": "mastered/8A733B95-F353-4A99-AFB9-981D79C4E988.mp3",
+   "playPath": "/api/audio/trial/trial_8A733B95-F353-4A99-AFB9-981D79C4E988",
+   "charsSpent": 7,
+   "source": "rendered",
+   "voice": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3",
+   "course": "spa_for_eng"
+  },
+  "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|Purple.": {
+   "audioId": "76d44bed-71d9-46d8-bb1f-9066b59dc641",
+   "trialAudioId": "trial_B066A88C-9FEC-47B7-A533-C62C06DEF422",
+   "podRole": "pod_fine_known",
+   "s3Key": "mastered/B066A88C-9FEC-47B7-A533-C62C06DEF422.mp3",
+   "playPath": "/api/audio/trial/trial_B066A88C-9FEC-47B7-A533-C62C06DEF422",
+   "charsSpent": 7,
    "source": "rendered",
    "voice": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9",
    "course": "spa_for_eng"
@@ -95667,6 +96182,346 @@
      "turn": "SC10-S010",
      "side": "known",
      "key": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|Grey."
+    },
+    {
+     "turn": "SC04-S003",
+     "side": "target",
+     "key": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|No,"
+    },
+    {
+     "turn": "SC04-S003",
+     "side": "known",
+     "key": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|No,"
+    },
+    {
+     "turn": "SC04-S003",
+     "side": "target",
+     "key": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|lo siento,"
+    },
+    {
+     "turn": "SC04-S003",
+     "side": "known",
+     "key": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|I'm sorry,"
+    },
+    {
+     "turn": "SC04-S003",
+     "side": "target",
+     "key": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|mañana estoy ocupado."
+    },
+    {
+     "turn": "SC04-S003",
+     "side": "known",
+     "key": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|I'm busy tomorrow."
+    },
+    {
+     "turn": "SC04-S003",
+     "side": "target",
+     "key": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Pero vamos"
+    },
+    {
+     "turn": "SC04-S003",
+     "side": "known",
+     "key": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|But let's go"
+    },
+    {
+     "turn": "SC04-S003",
+     "side": "target",
+     "key": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|el sábado."
+    },
+    {
+     "turn": "SC04-S003",
+     "side": "known",
+     "key": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|on Saturday."
+    },
+    {
+     "turn": "SC04-S003",
+     "side": "target",
+     "key": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Hasta luego."
+    },
+    {
+     "turn": "SC04-S003",
+     "side": "known",
+     "key": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|See you then."
+    },
+    {
+     "turn": "SC05-S002",
+     "side": "target",
+     "key": "cartesia_b738fa95-b787-4529-9170-34be41e95b95|Sí, muy largo."
+    },
+    {
+     "turn": "SC05-S002",
+     "side": "known",
+     "key": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121|Yes, very."
+    },
+    {
+     "turn": "SC05-S002",
+     "side": "target",
+     "key": "cartesia_b738fa95-b787-4529-9170-34be41e95b95|Estoy muy cansada"
+    },
+    {
+     "turn": "SC05-S002",
+     "side": "known",
+     "key": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121|I'm very tired"
+    },
+    {
+     "turn": "SC05-S002",
+     "side": "target",
+     "key": "cartesia_b738fa95-b787-4529-9170-34be41e95b95|ahora."
+    },
+    {
+     "turn": "SC05-S002",
+     "side": "known",
+     "key": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121|now."
+    },
+    {
+     "turn": "SC05-S002",
+     "side": "target",
+     "key": "cartesia_b738fa95-b787-4529-9170-34be41e95b95|Buenas noches."
+    },
+    {
+     "turn": "SC05-S002",
+     "side": "known",
+     "key": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121|Good night."
+    },
+    {
+     "turn": "SC05-S002",
+     "side": "target",
+     "key": "cartesia_b738fa95-b787-4529-9170-34be41e95b95|Hasta mañana."
+    },
+    {
+     "turn": "SC05-S002",
+     "side": "known",
+     "key": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121|See you tomorrow."
+    },
+    {
+     "turn": "SC06-S001",
+     "side": "target",
+     "key": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Perdón."
+    },
+    {
+     "turn": "SC06-S001",
+     "side": "known",
+     "key": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|Excuse me."
+    },
+    {
+     "turn": "SC06-S001",
+     "side": "target",
+     "key": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Hola."
+    },
+    {
+     "turn": "SC06-S001",
+     "side": "known",
+     "key": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|Hello."
+    },
+    {
+     "turn": "SC06-S001",
+     "side": "target",
+     "key": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|¿Cómo te llamas?"
+    },
+    {
+     "turn": "SC06-S001",
+     "side": "known",
+     "key": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|What's your name?"
+    },
+    {
+     "turn": "SC06-S013",
+     "side": "target",
+     "key": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Uno."
+    },
+    {
+     "turn": "SC06-S013",
+     "side": "known",
+     "key": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|1."
+    },
+    {
+     "turn": "SC06-S013",
+     "side": "target",
+     "key": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Dos."
+    },
+    {
+     "turn": "SC06-S013",
+     "side": "known",
+     "key": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|2."
+    },
+    {
+     "turn": "SC06-S013",
+     "side": "target",
+     "key": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Tres."
+    },
+    {
+     "turn": "SC06-S013",
+     "side": "known",
+     "key": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|3."
+    },
+    {
+     "turn": "SC06-S013",
+     "side": "target",
+     "key": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Blanco."
+    },
+    {
+     "turn": "SC06-S013",
+     "side": "known",
+     "key": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|White."
+    },
+    {
+     "turn": "SC06-S013",
+     "side": "target",
+     "key": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Negro."
+    },
+    {
+     "turn": "SC06-S013",
+     "side": "known",
+     "key": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|Black."
+    },
+    {
+     "turn": "SC07-S015",
+     "side": "target",
+     "key": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Cinco."
+    },
+    {
+     "turn": "SC07-S015",
+     "side": "known",
+     "key": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|5."
+    },
+    {
+     "turn": "SC07-S015",
+     "side": "target",
+     "key": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Diez."
+    },
+    {
+     "turn": "SC07-S015",
+     "side": "known",
+     "key": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|10."
+    },
+    {
+     "turn": "SC07-S015",
+     "side": "target",
+     "key": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Quince."
+    },
+    {
+     "turn": "SC07-S015",
+     "side": "known",
+     "key": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|15."
+    },
+    {
+     "turn": "SC07-S015",
+     "side": "target",
+     "key": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Rojo."
+    },
+    {
+     "turn": "SC07-S015",
+     "side": "known",
+     "key": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|Red."
+    },
+    {
+     "turn": "SC07-S015",
+     "side": "target",
+     "key": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Verde."
+    },
+    {
+     "turn": "SC07-S015",
+     "side": "known",
+     "key": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|Green."
+    },
+    {
+     "turn": "SC08-S016",
+     "side": "target",
+     "key": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Cuatro."
+    },
+    {
+     "turn": "SC08-S016",
+     "side": "known",
+     "key": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|4."
+    },
+    {
+     "turn": "SC08-S016",
+     "side": "target",
+     "key": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Seis."
+    },
+    {
+     "turn": "SC08-S016",
+     "side": "known",
+     "key": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|6."
+    },
+    {
+     "turn": "SC08-S016",
+     "side": "target",
+     "key": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Ocho."
+    },
+    {
+     "turn": "SC08-S016",
+     "side": "known",
+     "key": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|8."
+    },
+    {
+     "turn": "SC08-S016",
+     "side": "target",
+     "key": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Azul."
+    },
+    {
+     "turn": "SC08-S016",
+     "side": "known",
+     "key": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|Blue."
+    },
+    {
+     "turn": "SC08-S016",
+     "side": "target",
+     "key": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Amarillo."
+    },
+    {
+     "turn": "SC08-S016",
+     "side": "known",
+     "key": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|Yellow."
+    },
+    {
+     "turn": "SC09-S018",
+     "side": "target",
+     "key": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Siete."
+    },
+    {
+     "turn": "SC09-S018",
+     "side": "known",
+     "key": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|7."
+    },
+    {
+     "turn": "SC09-S018",
+     "side": "target",
+     "key": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Nueve."
+    },
+    {
+     "turn": "SC09-S018",
+     "side": "known",
+     "key": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|9."
+    },
+    {
+     "turn": "SC09-S018",
+     "side": "target",
+     "key": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Once."
+    },
+    {
+     "turn": "SC09-S018",
+     "side": "known",
+     "key": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|11."
+    },
+    {
+     "turn": "SC09-S018",
+     "side": "target",
+     "key": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Naranja."
+    },
+    {
+     "turn": "SC09-S018",
+     "side": "known",
+     "key": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|Orange."
+    },
+    {
+     "turn": "SC09-S018",
+     "side": "target",
+     "key": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3|Morado."
+    },
+    {
+     "turn": "SC09-S018",
+     "side": "known",
+     "key": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9|Purple."
     }
    ]
   }
