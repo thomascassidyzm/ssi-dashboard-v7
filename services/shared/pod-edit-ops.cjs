@@ -78,6 +78,13 @@
 //     with it (split audio belongs to a row's text; the player falls back to the whole-turn clip). Refused on a serving pod.
 //     Built for eng_for_spa Pod 1 lines 21-22 (Scene 4's coffee invitation, the English canon since job #799) and line 12's
 //     Spanish known text (it duplicated line 157's, which makes the switchover's progress migration a guess).
+//
+//   pod.line.respell {line_id, from, to, expect?}                                (cs #97, 2026-12-29)
+//     ONE TARGET WORD SPELT DIFFERENTLY BUT SAID THE SAME, takes kept. Only the pairs in RESPELLINGS (rulings), whole word,
+//     capitals carried; every other character stays. Clips first: the line's target clips, and this course's unlinked human
+//     takes of exactly the old line (the booth decides "recorded" by words, so a take left on the old spelling would be
+//     asked for again). Then target_text and the row's stored pieces of it (RESPELL_JSON_COLS), then CLIP_LINKS_MOVED.
+//     A clip of another course is never renamed (CLIP_ELSEWHERE: relink it first). The known side is never touched.
 
 const crypto = require('crypto');
 const { servesLearners } = require('../../tools/pods/serving-slug.cjs');
@@ -106,6 +113,31 @@ function sameWords(a, b) {
   return norm(a) === norm(b);
 }
 
+// Spellings ruled to be the same spoken word; each pair works both ways, so an undo is the same op reversed.
+// jyst/jesd: Aran, 2026-10-27 and 2026-12-29 (always write 'jesd').
+const RESPELLINGS = [['jyst', 'jesd']];
+const isRespelling = (from, to) => RESPELLINGS.some(([a, b]) => (a === from && b === to) || (a === to && b === from));
+// Row columns besides target_text that store pieces of the target line.
+const RESPELL_JSON_COLS = ['atom_map', 'atom_map_fine', 'window_known_map', 'explainer_decomposition'];
+const RESPELL_COLS = ['target_text', ...RESPELL_JSON_COLS];
+
+const wholeWord = (w) => new RegExp(`(?<![\\p{L}\\p{N}\\p{M}])${w}(?![\\p{L}\\p{N}\\p{M}])`, 'giu');
+const hasWord = (text, w) => wholeWord(w).test(String(text == null ? '' : text));
+/** "Jyst picio" → "Jesd picio"; "jystio" is another word and stays. */
+function respell(text, from, to) {
+  return String(text).replace(wholeWord(from), (m) => {
+    if (m === m.toUpperCase()) return to.toUpperCase();
+    return m[0] === m[0].toUpperCase() ? to[0].toUpperCase() + to.slice(1) : to;
+  });
+}
+/** respell over every string VALUE of a JSON value (keys are left alone). */
+function respellJson(v, from, to) {
+  if (typeof v === 'string') return respell(v, from, to);
+  if (Array.isArray(v)) return v.map((x) => respellJson(x, from, to));
+  if (v && typeof v === 'object') return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, respellJson(x, from, to)]));
+  return v;
+}
+
 const clipKey = (row) => JSON.stringify(LINE_CLIP_COLS.map(c => row[c] ?? null));
 const digest = (rows) => crypto.createHash('sha256').update(rows.map(r => `${r.id}=${clipKey(r)}`).sort().join('\n')).digest('hex').slice(0, 16);
 
@@ -128,6 +160,17 @@ function planPodOp(op, index, courseCode, EditOpError) {
     if (!sides.length || sides.some(c => !['target_text', 'known_text'].includes(c))) throw new EditOpError(index, 'pod.line.text set may hold target_text and/or known_text only');
     for (const c of sides) if (typeof set[c] !== 'string' || !set[c].trim()) throw new EditOpError(index, `pod.line.text ${c} must be non-empty text`);
     return { index, name: op.op, kind: 'pod', podOp: 'text', lineId, set, expect: null };
+  }
+  if (op.op === 'pod.line.respell') {
+    const lineId = String(op.line_id || '');
+    if (!lineId.startsWith(`${courseCode}:`)) throw new EditOpError(index, `pod.line.respell needs line_id starting "${courseCode}:"`);
+    if (!isRespelling(op.from, op.to)) throw new EditOpError(index, `pod.line.respell: "${op.from}" → "${op.to}" is not a ruled respelling (${RESPELLINGS.map(p => p.join(' / ')).join(', ')})`);
+    // only: what an undo may touch — exactly the columns and clips the op it reverses changed.
+    const only = op.only === undefined ? null : op.only;
+    if (only && !(Array.isArray(only.columns) && Array.isArray(only.clips))) throw new EditOpError(index, 'pod.line.respell only is {columns: [...], clips: [...]}');
+    const expect = op.expect && typeof op.expect === 'object' ? op.expect : {};
+    if (Object.keys(expect).some(c => c !== 'target_text' && !LINE_CLIP_COLS.includes(c))) throw new EditOpError(index, 'pod.line.respell expect may hold target_text and the clip columns only');
+    return { index, name: op.op, kind: 'pod', podOp: 'respell', lineId, from: op.from, to: op.to, only, expect };
   }
   if (op.op === 'pod.cast.set') {
     const slug = String(op.pod_slug || '');
@@ -352,6 +395,72 @@ async function runLineText(client, plan, courseCode, { fail }) {
   };
 }
 
+async function runLineRespell(client, plan, courseCode, { fail }) {
+  const { from, to, only } = plan;
+  const line = (await client.query(
+    `SELECT s.id, s.pod_id, s.explainer_text, ${[...RESPELL_COLS, ...LINE_CLIP_COLS].map(c => 's.' + c).join(', ')}, p.canonical_lang_text
+       FROM listening_pod_sentences s JOIN listening_pods p ON p.id = s.pod_id
+      WHERE s.id = $1 AND p.course_code = $2 FOR UPDATE OF s`, [plan.lineId, courseCode])).rows[0];
+  if (!line) fail(plan.index, `no pod line ${plan.lineId} in ${courseCode}`, 'NOT_FOUND');
+  for (const [c, v] of Object.entries(plan.expect)) {
+    if (stableJson(line[c]) !== stableJson(v)) fail(plan.index, `before-state drift on ${c} (expected ${JSON.stringify(v)}, found ${JSON.stringify(line[c])})`, 'DRIFT');
+  }
+  // A trigger copies a canon-bound pod's words to every course of the language: wider than this op's one course.
+  if (line.canonical_lang_text) fail(plan.index, `${line.pod_id} is bound to its language's pod canon; this op edits one course's pod only`, 'CANON_BOUND');
+
+  const patch = {};
+  for (const c of RESPELL_COLS) {
+    if (line[c] == null || (only && !only.columns.includes(c))) continue;
+    const next = respellJson(line[c], from, to);
+    if (stableJson(next) === stableJson(line[c])) continue;
+    // Both spellings in one value: the undo could not tell which one was changed.
+    if (hasWord(JSON.stringify(line[c]), to)) fail(plan.index, `${c} holds both "${from}" and "${to}"`, 'MIXED_SPELLING');
+    patch[c] = next;
+  }
+  if (!('target_text' in patch)) return { result: { line_id: plan.lineId, note: `the line does not say "${from}"; nothing done` }, undo_ops: [], changed: false };
+
+  const slotOf = new Map();
+  for (const c of ['target_audio_id', 'sentence_audio_ids', 'takeg_audio_ids']) {
+    for (const id of [].concat(line[c] || []).filter(Boolean)) if (!slotOf.has(id)) slotOf.set(id, c);
+  }
+  const clips = (await client.query(
+    `SELECT id, course_code, text, voice_id, role, language FROM course_audio
+      WHERE id = ANY($1::uuid[]) OR (course_code = $2 AND text_normalized = normalize_text($3) AND voice_id LIKE 'human\\_%')
+      ORDER BY id FOR UPDATE`, [[...slotOf.keys()], courseCode, line.target_text])).rows;
+  const relabelled = [];
+  for (const c of clips) {
+    if (!hasWord(c.text, from) || (only && !only.clips.includes(c.id))) continue;
+    if (c.course_code !== courseCode) fail(plan.index, `clip ${c.id} (${slotOf.get(c.id)}) belongs to ${c.course_code}: it is not renamed from here, relink the line first`, 'CLIP_ELSEWHERE');
+    if (hasWord(c.text, to)) fail(plan.index, `clip ${c.id} holds both "${from}" and "${to}"`, 'MIXED_SPELLING');
+    const next = respell(c.text, from, to);
+    const twin = (await client.query(
+      `SELECT id FROM course_audio WHERE course_code = $1 AND text_normalized = normalize_text($2) AND language = $3 AND role = $4 AND voice_id = $5 AND id <> $6`,
+      [courseCode, next, c.language, c.role, c.voice_id, c.id])).rows[0];
+    if (twin) fail(plan.index, `clip ${c.id}: ${c.voice_id} already has clip ${twin.id} labelled "${next}"`, 'CLIP_TWIN');
+    await client.query(`UPDATE course_audio SET text = $2 WHERE id = $1`, [c.id, next]);
+    relabelled.push({ audio_id: c.id, slot: slotOf.get(c.id) || 'unlinked take', voice_id: c.voice_id, before: c.text, after: next });
+  }
+  // Another line playing one of these clips now disagrees with it unless this batch respells it too: reported.
+  const alsoOn = (await client.query(
+    `SELECT s.id, s.target_text FROM listening_pod_sentences s JOIN listening_pods p ON p.id = s.pod_id
+      WHERE p.course_code = $1 AND s.id <> $2
+        AND (s.target_audio_id = ANY($3::uuid[]) OR s.sentence_audio_ids && $3::uuid[] OR s.takeg_audio_ids && $3::uuid[])`,
+    [courseCode, plan.lineId, relabelled.map(r => r.audio_id)])).rows;
+
+  const cols = Object.keys(patch);
+  await client.query(`UPDATE listening_pod_sentences SET ${cols.map((c, i) => `${c} = $${i + 2}`).join(', ')} WHERE id = $1`,
+    [plan.lineId, ...cols.map(c => (c === 'target_text' ? patch[c] : JSON.stringify(patch[c])))]);
+  const after = (await client.query(`SELECT id, target_text, ${LINE_CLIP_COLS.join(', ')} FROM listening_pod_sentences WHERE id = $1`, [plan.lineId])).rows;
+  const kept = assertClipsUnchanged([line], after, plan, fail);
+  return {
+    result: { line_id: plan.lineId, before: line.target_text, after: after[0].target_text, columns: cols, clips: relabelled, also_on: alsoOn,
+      ...(hasWord(line.explainer_text, from) ? { left_alone: 'explainer_text says the old spelling (its own clip speaks it)' } : {}),
+      clip_links: `clip links unchanged: ${kept.unchanged} of ${kept.checked}`, clip_ids: Object.fromEntries(LINE_CLIP_COLS.map(c => [c, after[0][c]])) },
+    undo_ops: [{ op: 'pod.line.respell', line_id: plan.lineId, from: to, to: from, only: { columns: cols, clips: relabelled.map(r => r.audio_id) } }],
+    changed: true,
+  };
+}
+
 async function runCastSet(client, plan, courseCode, { evId, fail }) {
   // Lazy: the cast gate (pure; reads the one exchange definition, pod-exchange-graph.cjs), loaded only when this op runs.
   const { checkPodCast } = require('../../tools/pods/pod-cast-gate.cjs');
@@ -571,6 +680,7 @@ async function runPodOp(client, plan, courseCode, ctx) {
   if (plan.podOp === 'rename') return runRename(client, plan, courseCode, ctx);
   if (plan.podOp === 'voice') return runSpeakerVoice(client, plan, courseCode, ctx);
   if (plan.podOp === 'words') return runLineWords(client, plan, courseCode, ctx);
+  if (plan.podOp === 'respell') return runLineRespell(client, plan, courseCode, ctx);
   return runLineText(client, plan, courseCode, ctx);
 }
 
@@ -587,10 +697,13 @@ const POD_OP_HELP = {
     approval: 'carried when only labels moved (same voices on the same characters); otherwise left to go stale and reported (goes_stale)',
     planner: 'tools/pods/pod-cast-planner.cjs emits this op for a pod (k voices, Kai\'s pod voice rule)' },
   'pod.line.text': { key: 'line_id', set: 'target_text and/or known_text', note: 'diacritics/case/punctuation only (WORDS_CHANGED otherwise); relabels the linked clip\'s text first when it is this course\'s clip, then the row; clip links never move (CLIP_LINKS_MOVED)' },
+  'pod.line.respell': { key: 'line_id', from: 'spelling now', to: 'spelling wanted', pairs: RESPELLINGS.map(p => p.join(' / ')), expect: '{target_text?, target_audio_id?, …clip columns}: DRIFT if the row differs',
+    note: "a ruled respelling of one target word said the same: relabels the line's target clips and this course's unlinked human takes of the line first, then the row and its stored pieces; clip links never move",
+    refusals: 'DRIFT, MIXED_SPELLING, CLIP_ELSEWHERE, CLIP_TWIN, CANON_BOUND, CLIP_LINKS_MOVED, NOT_FOUND' },
   'pod.speaker.voice': { key: 'pod_slug', speaker: 'a key of the pod cast', side: 'target | known', voice_id: 'provider-prefixed voice id',
     note: "held pods only (SERVING_POD); an English side takes only English pod voices for the speaker's sex; no line or clip moves (CLIP_LINKS_MOVED)" },
   'pod.line.words': { key: 'line_id', set: 'target_text and/or known_text (new words)', clips: '{target_audio_id?, known_audio_id?}: the EXISTING clip saying the new words, per side changed',
     note: "held pods only (SERVING_POD); the clip must say the new words (CLIP_TEXT_MISMATCH) in the side's current or cast voice (CLIP_VOICE_MISMATCH); the side's split arrays are nulled" },
 };
 
-module.exports = { planPodOp, runPodOp, POD_OP_HELP, renamedLabel, sameWords, LINE_CLIP_COLS, castStateFingerprint, stableJson };
+module.exports = { planPodOp, runPodOp, POD_OP_HELP, renamedLabel, sameWords, respell, respellJson,LINE_CLIP_COLS, castStateFingerprint, stableJson };
