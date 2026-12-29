@@ -5533,6 +5533,34 @@ app.patch('/api/admin/pod-sentences/:id', async (req, res) => {
   }
 })
 
+// POST /api/admin/pod-sentences/:id/clear-word-maps {apply} — empty the three word maps of a line whose words were changed
+// before the edit route above did it (cs #149). HELD pods only: never a pod learners are served. Dry run unless apply is
+// true; both answers carry the maps as they stood, so the caller saves the dry run's to a file before applying.
+app.post('/api/admin/pod-sentences/:id/clear-word-maps', async (req, res) => {
+  const who = await requireAdminOrAgent(req, res, agentAdminIdentity.SCOPES.POD_WRITE)
+  if (!who) return
+  const id = String(req.params.id || '')
+  const apply = req.body?.apply === true
+  try {
+    const sb = supabaseClient.getClient()
+    const { data: line, error } = await sb.from('listening_pod_sentences').select('id, pod_id, target_text, atom_map, atom_map_fine, window_known_map').eq('id', id).maybeSingle()
+    if (error) throw error
+    if (!line) return res.status(404).json({ error: `sentence not found: ${id}` })
+    const { data: pod, error: podErr } = await sb.from('listening_pods').select('id, visibility').eq('id', line.pod_id).maybeSingle()
+    if (podErr) throw podErr
+    if (!pod || pod.visibility !== 'held') return res.status(409).json({ error: `${line.pod_id} is not a held pod; word maps are cleared on held copies only` })
+    if (apply) {
+      const { error: upErr } = await sb.from('listening_pod_sentences').update({ atom_map: null, atom_map_fine: null, window_known_map: null }).eq('id', id)
+      if (upErr) throw upErr
+      logger.info(`[PodSentence] ${id} word maps cleared by ${(req.agentAdmin && req.agentAdmin.agent) || who.email || who.id || '?'}`)
+    }
+    res.json({ ok: true, dryRun: !apply, before: line })
+  } catch (e) {
+    logger.error('[PodSentence] clear-word-maps error:', e?.message || e)
+    res.status(500).json({ error: e?.message || 'unknown error' })
+  }
+})
+
 // GET|POST /api/admin/pod-text-swaps — make-before-break pod word changes (job #551,
 // voice-engine/pod-text-swaps.cjs). GET: where each swap stands and whether its take
 // exists. POST {"apply":true}: apply every pending swap whose take already exists
