@@ -94,6 +94,12 @@ function smallPieces(ledger) {
   }
   return out;
 }
+// A small-pieces file's "whole" list ({turn id: why}, cs #963): no cut matches in both languages, so the turn plays its whole
+// sentence, never its older pieces ("A turn that fails stays whole", 2026-12-29). Another file's recorded pieces still win.
+function wholeOf(course) {
+  const f = path.join(SMALL, `${course}.json`);
+  return new Set(Object.keys(fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')).whole || {} : {}));
+}
 // --course=<c> wires that one course alone (job #865): its two files are written, every other course's files are left as
 // they are and wired.json keeps their last counts. A human-take course needs nothing from Popty's API this way.
 const ONLY = (process.argv.find((a) => a.startsWith('--course=')) || '').slice('--course='.length) || null;
@@ -172,6 +178,7 @@ function checkSize(course, turns, why = {}) {
     if (d.slug !== 'pod-1') throw new Error(`${course}: slug ${d.slug}`);
     const lines = new Map();
     for (const s of d.scenes) for (const l of s.lines) lines.set(l.id.split(':').pop(), l);
+    const keepWhole = wholeOf(course);
     const turns = {}, why = {}, s = { turns: plan.turns.length, whole: 0, split: 0, pieces: 0, unresolved: [] };
     for (const [sid, t] of Object.entries(small[course] || {})) {
       const l = lines.get(sid);
@@ -187,6 +194,7 @@ function checkSize(course, turns, why = {}) {
     }
     for (const t of plan.turns) {
       if (lines.get(t.id) && turns[lines.get(t.id).id]) continue; // small pieces win
+      if (keepWhole.has(t.id)) { s.whole++; s.keptWhole = (s.keptWhole || 0) + 1; continue; }
       // The one cut master (job #577): a plan whose English is not the master's pieces or listed joins is refused.
       const ml = lines.get(t.id);
       if (ml) for (const r of master.checkTurn(course, plan, t, master.englishSide(course) === 0 ? ml.target_text : ml.known_text).red) masterRed.push(`${course} ${r}`);
@@ -209,7 +217,7 @@ function checkSize(course, turns, why = {}) {
     const cutWhy = knownCutReasons(course);
     for (const [id, ps] of Object.entries(knownCutsOf(course))) {
       const sid = id.split(':').pop(), l = lines.get(sid);
-      if (turns[id]) continue; // recorded pieces win
+      if (turns[id] || keepWhole.has(sid)) continue; // recorded pieces win
       const bad = !l ? 'no such turn in the pod'
         : letters(ps.map((p) => p[0]).join('')) !== letters(l.target_text) ? 'target pieces do not join back to the turn'
         : letters(ps.map((p) => p[1]).join('')) !== letters(l.known_text) ? 'known pieces do not join back to the turn'

@@ -1,3 +1,11 @@
+## 2026-12-29 — Pod 1 small matched pieces: the roll-out, scenes 1-10 (cs #963)
+Tom heard the 12 pilot turns: "Are these pieces the right size and properly matched? Y". To staging only, course by course.
+- `small-pieces/<course>.json` holds each course's cuts. Every cut was read by a second reader that did not write it.
+- A turn whose two sides do not say the same thing cannot be cured by a cut. It is listed under `whole` with the reason, and `wire-staging.cjs` plays the full sentence, never its older pieces.
+- `record.cjs --plan` records afresh where the ledger only has an old trial clip that was never filed as a pod row; the old entry stays under `replaced`.
+- `POST /api/audio/render-batch` is off (JOB_HOLDS_OFF) and does not take pod pieces, so recording is one clip at a time.
+- Way back: remove the course's file, wire again with `--allow-shrink`.
+
 ## 2026-12-29 — English for Spanish loses the 76 splits written for its old pod (cs #963)
 - The plan named turns SC01-S02 and so on; the pod now has SC01-S001 onwards, so none of the 76 could play. Plan, served file and app file are gone; the course plays every turn whole, as it already did.
 - The recordings and their `recorded.json` entries stay, so a new plan can reuse them. Way back: git.

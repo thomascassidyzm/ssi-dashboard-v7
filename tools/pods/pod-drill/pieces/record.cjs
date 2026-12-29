@@ -88,6 +88,7 @@ async function wants(course) {
 }
 // One render request: trial + podSide files the clip as a pod row. speed:1 on Cartesia keeps old cut pieces out of the library.
 const bodyOf = (w, dryRun) => ({ courseCode: w.course, role: w.role, text: w.text, voiceId: w.voice, purpose: PURPOSE, trial: true, podSide: w.side, job: JOB, ...(w.voice.startsWith('cartesia_') ? { speed: 1 } : {}), ...(dryRun ? { dryRun: true } : {}) });
+const rowMap = JSON.parse(fs.readFileSync(require('./paths.cjs').ROW_MAP, 'utf8'));
 (async () => {
   const args = process.argv.slice(2), dry = args.includes('--dry'), route = args.includes('--route'), courses = planned ? [...new Set(planned.map((t) => t.course))] : args.filter((a) => !a.startsWith('--'));
   const rerecord = new Set(args.filter((a) => a.startsWith('--rerecord=')).map((a) => a.slice('--rerecord='.length)));
@@ -101,7 +102,10 @@ const bodyOf = (w, dryRun) => ({ courseCode: w.course, role: w.role, text: w.tex
     for (const w of ws) {
       const key = `${w.voice}|${w.text}`;
       const prior = store.clips[key] && !store.clips[key].dry ? store.clips[key] : null;
-      if (store.clips[key] && !rerecord.has(key)) { shared++; continue; }
+      // An old trial_ clip never filed as a pod row cannot be wired (wire-staging.cjs refuses it), so a small-pieces plan
+      // records a fresh, filed take of it; the old entry is kept under `replaced` (cs #963).
+      const unfiled = planned && prior && String(prior.audioId).startsWith('trial_') && !(rowMap[prior.audioId] || {}).audioId;
+      if (store.clips[key] && !unfiled && !rerecord.has(key)) { shared++; continue; }
       if (rerecord.has(key)) rerecord.delete(key); // once per run: the same key in a second course is then shared
       if (dry && route) { // the route's own dry answer: voice resolution and spend guard, nothing rendered or filed
         const r = await fetch('http://localhost:3470/api/audio/render', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-agent-id': `job-${JOB.replace('#', '')}` }, body: JSON.stringify(bodyOf(w, true)), signal: AbortSignal.timeout(60000) });
