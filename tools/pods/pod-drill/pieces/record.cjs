@@ -88,10 +88,13 @@ async function checkCast(course, ws) {
     const t0 = Date.now(), r = await fetch('http://localhost:3470/api/audio/render', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-agent-id': `job-${JOB.replace('#', '')}` }, body: JSON.stringify({ courseCode: course, role, text, voiceId, purpose: PURPOSE, dryRun: true }), signal: AbortSignal.timeout(60000) });
     const j = await r.json().catch(() => ({ ok: false, error: `status ${r.status}` })), ms = Date.now() - t0;
     console.log(`cast asked ${course} ${role} ${voiceId}: ${j.ok ? 'accepted' : j.code || j.error} in ${ms} ms`);
-    if (ms > 15000) throw new Error(`CAST CHECK, nothing rendered: Popty took ${ms} ms to answer, stopping`);
+    // Popty remembers a look-up for a minute: 20 s is allowed after a gap that long, 5 s otherwise; two slower answers running stop it (#528).
+    const F = path.join(require('os').tmpdir(), 'pod-cast-check-last.json'), last = fs.existsSync(F) ? JSON.parse(fs.readFileSync(F, 'utf8')) : { at: 0 };
+    const slow = ms > (t0 - last.at >= 60000 ? 20000 : 5000); fs.writeFileSync(F, JSON.stringify({ at: Date.now(), slow }));
+    if (slow && last.slow) throw new Error(`CAST CHECK, nothing rendered: two slow answers running (${ms} ms), stopping`);
     return j;
   };
-  for (const role of ['target1', 'target2']) {
+  for (const role of (process.env.CAST_ROLES || 'target1,target2').split(',')) { // CAST_ROLES=target2 asks for one voice only
     const w = ws.find((x) => x.side === 'target' && x.role === role); if (!w) continue;
     const yes = await ask(role, w.voice, w.text);
     if (!yes.ok) throw new Error(`CAST CHECK, nothing rendered: ${course} ${role} ${w.voice} not accepted: ${JSON.stringify(yes).slice(0, 300)}`);
