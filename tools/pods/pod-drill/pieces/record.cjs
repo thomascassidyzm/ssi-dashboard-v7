@@ -14,7 +14,9 @@
 // (role pod_atom / pod_fine_known, services/shared/pod-audio.cjs), which the audio_autolink trigger never reaches and the
 // app plays. The ledger's audioId is that ROW; trialAudioId is the trial object behind it. Never a bare trial id, so
 // wire-staging.cjs never has to map a new piece. Older entries name trial_ ids and are mapped by ops/pod-audio-rows/trial-to-row.json.
-// speed:1 skips the library so old cut pieces are not taken, on Cartesia voices only (the route refuses it otherwise).
+// A --plan run is LIBRARY FIRST (cs #963, 2026-12-29): it names no speed, so the route answers with the same words in the same voice
+// when a lesson has them (nothing spent) and renders only what is missing. The route's own default is 1.0, so no pace is lost.
+// Other runs still send speed:1 on Cartesia, which skips the library, to keep old cut pieces out (#628).
 // One clip per voice and text across all courses: an English piece identical in two courses is recorded once.
 // Italian's scenes 1-5 are already recorded, in ita/clips.json from #63 and #82, so a turn whose plan pieces are exactly
 // those pieces is skipped: never recorded twice. A turn replanned to the master (job #577) is recorded like any other.
@@ -145,8 +147,8 @@ async function wants(course) {
   }
   return out;
 }
-// One render request: trial + podSide files the clip as a pod row. A plan's small pieces also send podPiece, so both sides are filed pod_atom. speed:1 on Cartesia keeps old cut pieces out of the library.
-const bodyOf = (w, dryRun) => ({ courseCode: w.course, role: w.role, text: w.text, voiceId: w.voice, purpose: PURPOSE, trial: true, podSide: w.side, ...(PLAN ? { podPiece: true } : {}), job: JOB, ...(w.voice.startsWith('cartesia_') ? { speed: 1 } : {}), ...(dryRun ? { dryRun: true } : {}) });
+// One render request: trial + podSide files the clip as a pod row. A plan's small pieces also send podPiece, so both sides are filed pod_atom. speed:1 (never on a plan) skips the library.
+const bodyOf = (w, dryRun) => ({ courseCode: w.course, role: w.role, text: w.text, voiceId: w.voice, purpose: PURPOSE, trial: true, podSide: w.side, ...(PLAN ? { podPiece: true } : {}), job: JOB, ...(!PLAN && w.voice.startsWith('cartesia_') ? { speed: 1 } : {}), ...(dryRun ? { dryRun: true } : {}) });
 const rowMap = JSON.parse(fs.readFileSync(require('./paths.cjs').ROW_MAP, 'utf8'));
 (async () => {
   const args = process.argv.slice(2), dry = args.includes('--dry'), route = args.includes('--route'), courses = planned ? [...new Set(planned.map((t) => t.course))] : args.filter((a) => !a.startsWith('--'));
