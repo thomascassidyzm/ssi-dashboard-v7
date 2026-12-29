@@ -3,7 +3,8 @@
 //   node tools/pods/pod-drill/pieces/record.cjs --dry course [course ...]    count only, spends nothing, writes nothing
 //   node tools/pods/pod-drill/pieces/record.cjs --dry --route course [...]   the same, asking the route itself (dryRun:true) per new clip
 //   node tools/pods/pod-drill/pieces/record.cjs course [course ...]          record; resumes from ops/pod-drill/recorded.json
-//   node tools/pods/pod-drill/pieces/record.cjs --plan=<file> [--dry [--route]]   chosen turns only, in their own voices (below)
+//   node tools/pods/pod-drill/pieces/record.cjs --plan=<file> [--dry [--route]]   chosen turns only, in the course's chosen voices (below)
+//   node tools/pods/pod-drill/pieces/record.cjs --plan=<file> --dry --cast   count, and ask the route that each voice is the course's chosen one
 //   node tools/pods/pod-drill/pieces/record.cjs '--rerecord=<voice>|<text>' course   record that key again (repeatable)
 // Re-recording is SAVE-THEN-REPLACE: never hand-delete a ledger entry to force a fresh take (job #671 did, for
 // "I also need to get some sunscreen"). With --rerecord the old entry stays in the ledger, and the new take replaces
@@ -23,10 +24,12 @@ const { sizeFaults } = require('./size.cjs');
 const { DATA: dir, planDir } = require('./paths.cjs'), STORE = path.join(dir, 'recorded.json'), MAX_CHARS = Number(process.env.MAX_CHARS || 69000), JOB = process.env.JOB || '#577';
 // RUN_MAX_CHARS: this run's own ceiling (job #577: about 27,000 approved by Tom). The run stops at that line and says what is left.
 const RUN_MAX = Number(process.env.RUN_MAX_CHARS || 27000), PURPOSE = process.env.PURPOSE || 'pod-1 drill pieces to the one cut master, Tom 2026-11-07 (job #577)';
+// MAX_CLIPS=1 records one clip and stops, ONLY_SIDE=known makes it an English one: the first clip of a night is checked alone.
+const MAX_CLIPS = Number(process.env.MAX_CLIPS || Infinity), ONLY_SIDE = process.env.ONLY_SIDE || null;
 const FEMALE_EN = 'cartesia_71a7ad14-091c-4e8e-a314-022ece01c121', MALE_EN = 'cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9';
 const cast = {};
 for (const l of fs.readFileSync(path.join(dir, 'cast.tsv'), 'utf8').split('\n')) {
-  const [c, r, v] = l.split('\t'); if (v && v.trim().startsWith('cartesia')) (cast[c] = cast[c] || {})[r] = v.trim().split(/\s/)[0];
+  const [c, r, v] = l.split('\t'); if (v && /^(cartesia|azure|elevenlabs)_/.test(v.trim())) (cast[c] = cast[c] || {})[r] = v.trim().split(/\s/)[0];
 }
 function voices(course, line) {
   const male = (line.voice || {}).gender === 'm', a = line.audio, eng = course.startsWith('eng_for_');
@@ -42,7 +45,7 @@ const already = (course, plan) => {
   return new Set(plan.turns.filter((t) => sameItaPieces(ct.get(t.id), t)).map((t) => t.id));
 };
 // --plan=<file> (cs #963): a plan of chosen turns across courses, {turns:[{course,id,pieces:[[target,known,why?]]}]}, each piece
-// in the turn's OWN two voices, whichever provider they are (two exceptions, both in wantsOfPlan). Its sides are kept in the ledger under planUses[<file name>], so a
+// in the course's CHOSEN voice of the speaker's gender (cast.tsv, checked against the live cast by checkCast), English in Charlotte or Tom-006. Its sides are kept in the ledger under planUses[<file name>], so a
 // course's own plan and uses are untouched. Refused before anything is rendered if a piece is too big (size.cjs) or does not join back.
 const PLAN = (process.argv.find((a) => a.startsWith('--plan=')) || '').slice('--plan='.length) || null;
 const planned = PLAN ? JSON.parse(fs.readFileSync(PLAN, 'utf8')).turns : null;
@@ -52,23 +55,66 @@ const podOf = (course) => {
   if (!pods.size) for (const c of new Set(planned.map((t) => t.course))) pods.set(c, fetch(`http://localhost:3470/api/pod-scripts/${c}`).then((r) => r.json()));
   return pods.get(course);
 };
+// The voice a turn is spoken in is the chosen one of its speaker's gender, never the one an old take happens to be in
+// (Kai's Watson 2026-12-29, r-2026-10-29-new-work-a-new-course-a, r-2026-11-22-azure-voices-are-catastrophically-bad-now).
+const ARAN_CLONE = '5b7a17f4'; // the player cannot yet tell a small piece is his, so it would play too slowly
+const bare = (v) => String(v || '').replace(/^(cartesia|azure|elevenlabs|xai)_/, '');
+// Two speakers of one scene, same gender, who were in two voices would share one chosen voice. Whichever old voice holds the most
+// turns keeps its pieces; the other speakers' turns are left whole and listed.
+function voiceClashes(lines) {
+  const groups = new Map(), out = new Map();
+  for (const l of lines) {
+    const g = `${l.scene_number}|${(l.voice || {}).gender}`, sp = groups.get(g) || groups.set(g, new Map()).get(g);
+    (sp.get(l.speaker) || sp.set(l.speaker, []).get(l.speaker)).push(l);
+  }
+  for (const sp of groups.values()) {
+    const by = new Map();
+    for (const [name, ls] of sp) {
+      const n = {}; for (const l of ls) { const v = bare(l.audio?.target?.voice_id); if (v) n[v] = (n[v] || 0) + 1; }
+      const top = Object.keys(n).sort((a, b) => n[b] - n[a])[0]; if (!top) continue;
+      const e = by.get(top) || by.set(top, { names: [], ls: [] }).get(top); e.names.push(name); e.ls.push(...ls);
+    }
+    const [keep, ...rest] = [...by.values()].sort((a, b) => b.ls.length - a.ls.length);
+    for (const e of rest) for (const l of e.ls) out.set(l.id.split(':').pop(), `${l.speaker} would share a voice with ${keep.names.join(', ')}`);
+  }
+  return out;
+}
+// The live cast, asked through the audio route itself: a dry request that is NOT a trial is refused unless the named voice is the
+// slot's chosen one. The other gender's voice must be refused too, or the answer proves nothing. Renders nothing; stops the run on any doubt.
+async function checkCast(course, ws) {
+  const ask = async (role, voiceId, text) => {
+    const r = await fetch('http://localhost:3470/api/audio/render', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-agent-id': `job-${JOB.replace('#', '')}` }, body: JSON.stringify({ courseCode: course, role, text, voiceId, purpose: PURPOSE, dryRun: true }), signal: AbortSignal.timeout(60000) });
+    return r.json().catch(() => ({ ok: false, error: `status ${r.status}` }));
+  };
+  for (const role of ['target1', 'target2']) {
+    const w = ws.find((x) => x.side === 'target' && x.role === role); if (!w) continue;
+    const yes = await ask(role, w.voice, w.text);
+    if (!yes.ok) throw new Error(`CAST CHECK, nothing rendered: ${course} ${role} ${w.voice} not accepted: ${JSON.stringify(yes).slice(0, 300)}`);
+    const other = (cast[course] || {})[role === 'target1' ? 'target2' : 'target1'];
+    const no = other ? await ask(role, other, w.text) : { ok: true };
+    if (no.ok || no.code !== 'VOICE_POLICY') throw new Error(`CAST CHECK, nothing rendered: ${course} ${role}: the route did not refuse the wrong voice ${other}, so it is not checking: ${JSON.stringify(no).slice(0, 300)}`);
+    console.log(`cast ok ${course} ${role} ${w.voice}`);
+  }
+}
 async function wantsOfPlan(course) {
   const d = await podOf(course);
-  const lines = new Map(d.scenes.flatMap((s) => s.lines).map((l) => [l.id.split(':').pop(), l])), out = [], red = [];
+  const lines = new Map(d.scenes.flatMap((s) => s.lines).map((l) => [l.id.split(':').pop(), l])), out = [], red = [], left = [], clash = voiceClashes([...lines.values()]);
   for (const t of planned.filter((x) => x.course === course)) {
     const l = lines.get(t.id);
     if (!l) { red.push(`${course} ${t.id}: no such turn`); continue; }
     for (const [side, i, text] of [['target', 0, l.target_text], ['known', 1, l.known_text]]) if (squash(t.pieces.map((p) => p[i]).join('')) !== squash(text)) red.push(`${course} ${t.id}: ${side} does not join back to "${text}"`);
     red.push(...sizeFaults(course, t.pieces, t.pieces.map((p) => p[2]), l.scene_number).map((f) => `${course} ${t.id}: ${f}`));
     // An English known side in a pod is Charlotte or Tom-006, whatever the turn was first recorded in (r-2026-11-08-the-female-english-pod-voice-is).
-    // xAI is retired: a line last recorded there takes the course's cast voice, and with no cast voice the route's refusal stands.
-    const slot = (l.voice || {}).gender === 'm' ? 'target2' : 'target1', was = l.audio?.target?.voice_id;
-    const xai = was && (was.startsWith('xai_') || (l.voice || {}).provider === 'xai');
-    const tv = xai ? (cast[course] || {})[slot] || `xai_${was.replace(/^xai_/, '')}` : was, own = l.audio?.known?.voice_id;
-    const kv = own && course.endsWith('_for_eng') && ![FEMALE_EN, MALE_EN].includes(own) ? ((l.voice || {}).gender === 'm' ? MALE_EN : FEMALE_EN) : own;
-    if (!tv || !kv) { red.push(`${course} ${t.id}: the turn has no recording to take a voice from`); continue; }
+    const gender = (l.voice || {}).gender, slot = gender === 'm' ? 'target2' : 'target1';
+    if (clash.has(t.id)) { left.push(`${t.id} (${clash.get(t.id)})`); continue; }
+    if (gender !== 'm' && gender !== 'f') { left.push(`${t.id} (no gender for ${l.speaker})`); continue; }
+    if (!course.endsWith('_for_eng')) { red.push(`${course} ${t.id}: the known side has no chosen voice rule here yet`); continue; }
+    const tv = (cast[course] || {})[slot], kv = gender === 'm' ? MALE_EN : FEMALE_EN;
+    if (!tv) { red.push(`${course} ${t.id}: no chosen ${slot} voice in cast.tsv`); continue; }
+    if (tv.includes(ARAN_CLONE)) { red.push(`${course} ${t.id}: Aran's cloned voice is held`); continue; }
     for (const [tg, kn] of t.pieces) out.push({ course, turn: t.id, side: 'target', role: slot, voice: tv, text: tg }, { course, turn: t.id, side: 'known', role: 'known', voice: kv, text: kn });
   }
+  if (left.length) console.log(`${course}: ${left.length} turns left whole: ${left.join('; ')}`);
   if (red.length) throw new Error(`REFUSED, nothing rendered:\n${red.join('\n')}`);
   return out;
 }
@@ -96,10 +142,13 @@ const rowMap = JSON.parse(fs.readFileSync(require('./paths.cjs').ROW_MAP, 'utf8'
   let spent = Object.values(store.clips).reduce((n, c) => n + (c.charsSpent || 0), 0), would = 0, made = 0, hangs = 0, runSpent = 0, adopted = 0;
   for (const course of courses) {
     const ws = await wants(course);
+    if (planned && (!dry || args.includes('--cast'))) await checkCast(course, ws);
     const uses = planned ? ((store.planUses = store.planUses || {})[path.basename(PLAN)] = store.planUses[path.basename(PLAN)] || {}) : store.uses;
     uses[course] = ws.map((w) => ({ turn: w.turn, side: w.side, key: `${w.voice}|${w.text}` }));
     let fresh = 0, shared = 0, chars = 0, other = 0;
     for (const w of ws) {
+      if (ONLY_SIDE && w.side !== ONLY_SIDE) continue;
+      if (made + adopted >= MAX_CLIPS) break;
       const key = `${w.voice}|${w.text}`;
       const prior = store.clips[key] && !store.clips[key].dry ? store.clips[key] : null;
       // An old trial_ clip never filed as a pod row cannot be wired (wire-staging.cjs refuses it), so a small-pieces plan

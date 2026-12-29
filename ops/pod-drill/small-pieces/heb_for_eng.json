@@ -878,20 +878,6 @@
   },
   {
    "course": "heb_for_eng",
-   "id": "SC08-S005",
-   "pieces": [
-    [
-     "אני יכול לקבל",
-     "Can I have"
-    ],
-    [
-     "חצי של סיידר?",
-     "a half of cider?"
-    ]
-   ]
-  },
-  {
-   "course": "heb_for_eng",
    "id": "SC08-S006",
    "pieces": [
     [
@@ -1007,28 +993,6 @@
     [
      "הערב?",
      "tonight?"
-    ]
-   ]
-  },
-  {
-   "course": "heb_for_eng",
-   "id": "SC08-S012",
-   "pieces": [
-    [
-     "אני לא בטוח",
-     "I'm not sure"
-    ],
-    [
-     "אם אני רעב.",
-     "if I'm hungry."
-    ],
-    [
-     "יש לכם",
-     "Do you have"
-    ],
-    [
-     "תפריט?",
-     "a menu?"
     ]
    ]
   },
@@ -1556,21 +1520,6 @@
   },
   {
    "course": "heb_for_eng",
-   "id": "SC10-S005",
-   "pieces": [
-    [
-     "אני גם צריך קרם הגנה",
-     "I also need to get some sunscreen",
-     "Hebrew has no words for \"to get\"."
-    ],
-    [
-     "ומשחת שיניים.",
-     "and some toothpaste."
-    ]
-   ]
-  },
-  {
-   "course": "heb_for_eng",
    "id": "SC10-S006",
    "pieces": [
     [
@@ -1636,53 +1585,6 @@
      "אתה מדבר עברית מאוד טוב.",
      "You speak very good Hebrew.",
      "Hebrew says \"Hebrew\" before \"very good\"; English says it last."
-    ]
-   ]
-  },
-  {
-   "course": "heb_for_eng",
-   "id": "SC10-S009",
-   "pieces": [
-    [
-     "זה מאוד נחמד מצדך!",
-     "That's very kind of you!",
-     "One set phrase."
-    ],
-    [
-     "כן,",
-     "Yes,"
-    ],
-    [
-     "אני בחופשה,",
-     "I'm on holiday,"
-    ],
-    [
-     "ואני צריך",
-     "and I need"
-    ],
-    [
-     "לתרגל יותר",
-     "to practise more"
-    ],
-    [
-     "כדי לדבר",
-     "to speak"
-    ],
-    [
-     "עברית",
-     "Hebrew"
-    ],
-    [
-     "טוב יותר.",
-     "better."
-    ],
-    [
-     "תודה רבה,",
-     "Thank you very much,"
-    ],
-    [
-     "ולהתראות.",
-     "and goodbye."
     ]
    ]
   },
@@ -1820,5 +1722,11 @@
  ],
  "whole": {
   "SC10-S002": "the two sides do not say the same thing, and no cut cures it: plays whole"
+ },
+ "leftWhole": {
+  "SC08-S005": "a woman speaks, but the Hebrew is worded as a man speaking",
+  "SC08-S012": "a woman speaks, but the Hebrew is worded as a man speaking",
+  "SC10-S005": "a woman speaks, but the Hebrew is worded as a man speaking",
+  "SC10-S009": "a woman speaks, but the Hebrew is worded as a man speaking"
  }
 }
