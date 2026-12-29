@@ -87,7 +87,7 @@
  *
  * --held-only (how Popty's route runs it, cs #149): a held copy only, one line at a time, the pod and the line checked
  * in the same transaction as the write, stopping at the first difference or error, and leaving an undo file the switch
- * tool runs: held-run.cjs.
+ * tool runs: held-run.cjs. A line whose own recording is not in the cast voice is refused (wrongVoice).
  *
  * Read-only without --apply — and a dry run still downloads, splices and runs
  * every gate, so the refusal list it prints is the real one, not an estimate.
@@ -239,13 +239,23 @@ const sameWords = (a, b) => {
   return w(a) === w(b)
 }
 
+/**
+ * PURE. Why a line's own recording may not be cut for this cast voice, or null. The pieces are filed under the cast
+ * voice's name, so a line still on its old recording would put the old voice under the new name (cs #149).
+ */
+function wrongVoice (clip, castVoiceId) {
+  if (!clip) return { reason: 'no_whole_turn_clip' }
+  if (clip.voice_id && canonicalVoiceId(clip.voice_id) === canonicalVoiceId(castVoiceId)) return null
+  return { reason: 'whole_turn_clip_other_voice', clip_voice: clip.voice_id || null, cast_voice: castVoiceId }
+}
+
 // Exported so the tests can drive the split and the measurement directly.
 // Both are pure enough to test and both are places where a wrong answer is
 // SILENT — the seam gate shipped fail-open twice during this tool's build.
 module.exports = {
   SENTENCE_SPLIT, KNOWN_SPLIT, SENTENCE_SPLIT_NO_ELLIPSIS, CUE_SPLIT,
   ELLIPSIS_IS_HESITATION, cueMap,
-  splitOn, peakDb, ffprobeDur, spliceAndGate, filterByOrders, sameWords, publishPiece,
+  splitOn, peakDb, ffprobeDur, spliceAndGate, filterByOrders, sameWords, publishPiece, wrongVoice,
 }
 
 // Only run the fleet job when invoked as a command, never on require().
@@ -356,6 +366,19 @@ if (!COURSE) {
       const voiceId = p8.canonicalClipVoiceId
         ? p8.canonicalClipVoiceId(voice.voice_id, voice.provider || 'azure')
         : voice.voice_id
+      if (HELD_ONLY) {
+        let clip = null
+        if (row.target_audio_id) {
+          const { data, error: cerr } = await supabase.from('course_audio').select('id, voice_id').eq('id', row.target_audio_id).maybeSingle()
+          if (cerr) throw new Error(cerr.message)
+          clip = data
+        }
+        const wrong = wrongVoice(clip, voiceId)
+        if (wrong) {
+          refusals.push({ id: row.id, order: row.global_order, n, ...wrong, text: row.target_text, target_audio_id: row.target_audio_id })
+          stats.refused++; return
+        }
+      }
 
       // Free first: anything already rendered under the dedup key is reused.
       //

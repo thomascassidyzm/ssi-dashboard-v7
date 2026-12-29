@@ -59,9 +59,19 @@ describe('the handler', () => {
     expect(order.length).toBe(2)
   })
   it('refuses a pod that is not held', async () => {
-    const { res, ran } = await call('splice', { pod: 'pod-1', orders: '1' }, { podVisibility: async () => 'live' })
+    const { res, ran } = await call('splice', { pod: POD, orders: '1' }, { podVisibility: async () => 'live' })
     expect(res.code).toBe(409)
     expect(ran).toEqual([])
+  })
+  it('refuses the pods learners are given by name, even when they are marked held', async () => {
+    const bodies = { splice: { orders: '1' }, 'switch-clips': {}, rerecord: { stage: 'snapshot', job: '#1' }, 'undo-clips': { file: 'splice.rollback-2027-01-04T10-00-00-000Z.json' } }
+    for (const pod of ['pod-1', 'method-pod']) {
+      for (const [tool, body] of Object.entries(bodies)) {
+        const { res, ran } = await call(tool, { pod, ...body })
+        expect([tool, res.code, ran.length]).toEqual([tool, 409, 0])
+        expect(res.body.error).toMatch(/by name/)
+      }
+    }
   })
   it('applies only the plan that was dry run, and only for this pod', async () => {
     const file = switchPlanPath(C, POD)

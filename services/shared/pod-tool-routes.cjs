@@ -30,7 +30,8 @@
 // run by a worker the snapshot is stale, a "clean" switch dry run says nothing
 // about live, and publish/splice upload a file and then fail to file it. Here
 // they run on Popty's live login. Three extra rules, for these tools only:
-//   1. the pod must be HELD: a pod learners have is never edited in place;
+//   1. the pod must be HELD, and not one the learning app serves by name
+//      (pod-1, method-pod): a pod learners have is never edited in place;
 //   2. switch-clips takes no path. It reads the one plan pod-rerecord's plan
 //      stage wrote for that pod, and an apply must quote the sha256 the dry run
 //      returned, so what is applied is exactly what was read back;
@@ -46,6 +47,7 @@ const fs = require('fs')
 const crypto = require('crypto')
 const { execFile } = require('child_process')
 const { evidencePath } = require('../../tools/lib/evidence-path.cjs')
+const { SERVING_POD_SLUGS, LISTENING_EXTRA_POD_SLUGS } = require('../../tools/pods/serving-slug.cjs')
 
 const REPO_ROOT = path.join(__dirname, '..', '..')
 const SLUG = /^[a-z0-9][a-z0-9_.-]{0,63}$/
@@ -220,6 +222,7 @@ function runPodTool ({ script, argv, databaseUrl, agentId, timeoutMs = 15 * 60 *
   })
 }
 
+const LEARNER_SLUGS = [...SERVING_POD_SLUGS, ...LISTENING_EXTRA_POD_SLUGS] // pod-1, method-pod
 const running = new Map() // course code -> what is running on it
 
 /**
@@ -251,6 +254,8 @@ function podToolRoute (toolName, { gate, databaseUrl, podVisibility, logger = co
     try {
       if (tool.heldOnly) {
         const podId = `${course}:${req.body.pod}`
+        // By name as well as by "held": the learning app serves these slugs without reading visibility.
+        if (LEARNER_SLUGS.includes(req.body.pod)) return refuse(409, `${podId} is a pod learners are given by name, whatever its visibility says: these steps run only on a held copy`)
         const visibility = await podVisibility(podId)
         if (visibility !== 'held') return refuse(409, `${podId} is ${visibility || 'not in the database'}, not held: these steps run only on a held copy`)
         if (tool.values.planSha256) {
