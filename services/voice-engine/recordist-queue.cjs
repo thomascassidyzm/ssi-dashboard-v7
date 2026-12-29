@@ -129,6 +129,7 @@ const { recordContentEdit } = require('../shared/content-edit-log.cjs')
 const { seedTextGrant, seedTextGrantApplies } = require('./seed-text-grant.cjs')
 const { serviceIdentity } = require('../shared/editor-identity.cjs')
 const podTextSwaps = require('./pod-text-swaps.cjs')
+const phraseTextSwaps = require('./phrase-text-swaps.cjs')
 const wantedPhrases = require('./booth-wanted-phrases.cjs')
 const introSentences = require('./intro-sentence-lines.cjs')
 const encouragementLines = require('./encouragement-lines.cjs')
@@ -2823,7 +2824,8 @@ async function buildPhrasePlan(db, memo = new Map()) {
       for (const s of seedRows) if (RECORDABLE_SEED_STATUSES.has(s.status)) positions.set(s.seed_number, s.seed_number)
     }
     const maxSeed = [...positions.keys()].reduce((m, n) => Math.max(m, n), 0)
-    const phrases = maxSeed ? await stage(`phrases:${code}`, () => readCoursePhrases(db, code, maxSeed)) : []
+    // A phrase waiting on new words (cs #42) is planned as those words with empty target slots; the live row is untouched.
+    const phrases = (maxSeed ? await stage(`phrases:${code}`, () => readCoursePhrases(db, code, maxSeed)) : []).map(phraseTextSwaps.overlay)
     const slotIds = new Set()
     for (const p of phrases) for (const col of ['known_audio_id', 'target1_audio_id', 'target2_audio_id']) if (p[col]) slotIds.add(p[col])
     const voiceOf = await stage(`clips:${code}`, () => clipVoicesById(db, [...slotIds]))
@@ -2991,7 +2993,7 @@ function phraseWireLine(line, recordist, primary = null) {
     role: line.role,
     rerecordReason: null,
     // RECORDED BY WORDS, SILENT IN THE COURSE (cs #661): see unlinkedSlot.
-    unlinked: !!line.recorded && SEED_TARGET_ROLES.includes(line.role) && line.copies.some((c) => !c.holder && !c.standIn),
+    unlinked: !!line.recorded && SEED_TARGET_ROLES.includes(line.role) && line.copies.some((c) => !c.holder && !c.standIn && !c.pendingSwap),
     seedNumber: line.seedNumber || null,
     seedExisting: null,
     readStyle: 'natural',
@@ -3113,7 +3115,9 @@ async function linkPhraseTake({ db, recordist, phraseId, role, audioId, logger =
   const plan = await getPhrasePlan(db)
   const mine = recordist.spellings.flatMap((sp) => plan.byVoice.get(sp) || [])
   const line = mine.find((l) => l.role === role && l.copies.some((c) => c.phraseId === phraseId))
-  const copies = line ? line.copies : [{ phraseId }]
+  // A copy waiting on a two-voice word swap (cs #42) still says its OLD words to learners: this take never goes in its
+  // slot alone. applyPhraseTextSwaps switches words and both clips together once the other voice has read it too.
+  const copies = (line ? line.copies : [{ phraseId, pendingSwap: role !== 'known' && phraseTextSwaps.isSwapPhrase(phraseId) }]).filter((c) => !c.pendingSwap)
   const col = `${role}_audio_id`
   // A SLOT WHOSE CLIP CARRIES A RE-QUEUE GRANT FOR THIS READER asked for this take (cs #703·AQ, Auke 7 Dec):
   // replace exactly that clip, as linkSeedTake / the LEGO linker already do (cs #896·AK). Fill-empty only left
@@ -3156,7 +3160,7 @@ async function linkPhraseSlotsByWords({ db, recordist, role, text, audioId, logg
   for (const line of lines) {
     const col = `${line.role}_audio_id`
     for (const c of line.copies) {
-      if (c.holder) continue
+      if (c.holder || c.pendingSwap) continue
       const { data, error } = await fillOrReplaceStandIn(db.from('course_practice_phrases').update({ [col]: audioId }).eq('id', c.phraseId), col, c)
         .select('id, course_code')
       if (error) { logger.error(`[Recordist] phrase link failed for ${c.phraseId}: ${error.message}`); continue }
@@ -3269,7 +3273,7 @@ async function sameWordsGaps({ db, recordist }) {
     const plan = await getPhrasePlan(db)
     for (const line of recordist.spellings.flatMap((sp) => plan.byVoice.get(sp) || [])) {
       for (const c of line.copies) {
-        if (c.holder) continue
+        if (c.holder || c.pendingSwap) continue
         // The copy's OWN words: copies merged across courses may differ in punctuation (job #198).
         op(c.courseCode, 'phrase', line.role, c.text || line.text, { target: 'phrase', phrase_id: c.phraseId }, c.standIn || null)
       }
@@ -3311,6 +3315,12 @@ async function fillSameWordsSlots({ db, recordist, role, text, audioId, logger =
   // MAKE-BEFORE-BREAK POD SWAPS (job #551, pod-text-swaps.cjs): a pod row waiting for new words takes them and this
   // take in one statement. Before the English fill below, so a swapped row is never also "filled".
   await step('swaps', () => applyPodTextSwaps({ db, recordist, role, text, audioId, logger }))
+  // PRACTICE PHRASES WAITING ON NEW WORDS (cs #42, phrase-text-swaps.cjs): once both voices have a take, the words and
+  // both clips change in one transaction. Not awaited: the take's reply never waits on it, and it never rejects.
+  if (role !== 'known') {
+    phraseTextSwaps.applyPhraseTextSwaps({ db, text, by: recordist.voiceId, logger })
+      .then((done) => { if (done.some((d) => d.applied)) phraseTakeLanded(db) })
+  }
   // The Pod 1 English card's known slots (job #537): the pod's own English, filled by any card's take of its words.
   if (role === 'known') await step('pods', () => linkPodEnglishSlotsByWords({ db, recordist, text, audioId, logger }))
   // ...and North's SYNTHETIC Pod 1 English moves to his takes (Aran 2026-10-29, job #555): every line he has a take for.

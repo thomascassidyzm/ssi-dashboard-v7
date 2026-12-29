@@ -5552,6 +5552,26 @@ async function podTextSwapsRoute(req, res) {
 app.get('/api/admin/pod-text-swaps', podTextSwapsRoute)
 app.post('/api/admin/pod-text-swaps', podTextSwapsRoute)
 
+// GET|POST /api/admin/phrase-text-swaps — practice phrases waiting on new words in both voices (cs #42,
+// voice-engine/phrase-text-swaps.cjs). GET: where each stands. POST {"apply":true}: switch every waiting phrase whose
+// two takes already exist (the same transaction a booth take triggers). The booth switches by itself; this is the fallback.
+async function phraseTextSwapsRoute(req, res) {
+  const who = await requireAdmin(req, res)
+  if (!who) return
+  const apply = req.method === 'POST' && !!req.body && req.body.apply === true
+  try {
+    const by = who.email || who.agentId || who.id || 'admin'
+    const swaps = await require('./voice-engine/phrase-text-swaps.cjs').phraseTextSwapReport(supabaseClient.getClient(), { apply, by })
+    if (swaps.some((s) => s.applied)) require('./voice-engine/recordist-queue.cjs').afterCourseContentEdit()
+    res.json({ ok: true, apply, swaps })
+  } catch (e) {
+    logger.error('[PhraseSwap] route error:', e?.message || e)
+    res.status(500).json({ error: e?.message || 'unknown error' })
+  }
+}
+app.get('/api/admin/phrase-text-swaps', phraseTextSwapsRoute)
+app.post('/api/admin/phrase-text-swaps', phraseTextSwapsRoute)
+
 // GET /api/admin/pods/:courseCode/audio-plan — what pod audio is missing.
 // Thin passthrough to Phase 8's /plan-pods (port 3465). Optional ?slug=<slug>
 // scopes to one pod (Phase 8's route takes a comma-separated ?pods=<id> list,
@@ -8711,13 +8731,7 @@ app.get('/api/production/:courseCode/progress', async (req, res) => {
 // /api/production/:courseCode, behind the course-scope gate too.
 const courseEditOps = require('./shared/course-edit-ops.cjs')
 
-function courseEditUndoDir(courseCode) {
-  const root = process.env.COURSE_EDIT_UNDO_DIR
-    || path.dirname(require('../tools/lib/evidence-path.cjs').evidencePath('ops/course-edit-undo/.keep'))
-  const dir = path.join(root, courseCode)
-  fs.mkdirpSync(dir)
-  return dir
-}
+const { courseEditUndoDir, writeUndoFile } = require('./shared/course-edit-undo.cjs')
 
 async function courseEditConnect() {
   const { Client } = require('pg')
@@ -8789,16 +8803,8 @@ async function runCourseEdit(req, res, ops, { apply, courseCode = req.params.cou
       if (onApplied) await Promise.resolve(onApplied(out)).catch(e => logger.warn(`[course-edit] after-apply hook failed for ${courseCode}: ${e.message}`))
       if (out.undo_ops.length) {
         try {
-          const name = `${new Date().toISOString().replace(/[:.]/g, '-')}-${req.contentEdit?.eventId || 'noevent'}.json`
-          undoFile = path.join(courseEditUndoDir(courseCode), name)
-          fs.writeFileSync(undoFile, JSON.stringify({
-            course_code: courseCode, event_id: req.contentEdit?.eventId || null,
-            actor: req.editorIdentity?.id || null, created_at: new Date().toISOString(),
-            ...(eventDetail.kai_go ? { kai_go: eventDetail.kai_go } : {}),
-            how_to_undo: `POST /api/production/${courseCode}/edit-batch {"undo_file":"${name}","apply":true}`,
-            undo_ops: out.undo_ops,
-          }, null, 2))
-          fs.chmodSync(undoFile, 0o664)
+          undoFile = writeUndoFile({ courseCode, eventId: req.contentEdit?.eventId || null, actor: req.editorIdentity?.id || null,
+            undoOps: out.undo_ops, extra: eventDetail.kai_go ? { kai_go: eventDetail.kai_go } : {} })
         } catch (e) { undoFileError = e.message; undoFile = null }
       }
       logger.info(`[course-edit] ${courseCode}: ${ops.length} op(s) applied by ${req.editorIdentity?.id} (event ${req.contentEdit?.eventId}) ${courseEditTag(req, ops, true)}`)
@@ -8812,7 +8818,7 @@ async function runCourseEdit(req, res, ops, { apply, courseCode = req.params.cou
       event_id: out.applied ? (req.contentEdit?.eventId || null) : null,
       results: out.results,
       undo_ops: out.undo_ops,
-      undo_file: undoFile ? path.basename(undoFile) : null,
+      undo_file: undoFile,
       ...(undoFileError ? { undo_file_error: undoFileError } : {}),
       ...extra,
       ...(out.applied ? {} : { note: 'Dry run: the transaction ran and was rolled back. Send "apply": true to commit.' }),

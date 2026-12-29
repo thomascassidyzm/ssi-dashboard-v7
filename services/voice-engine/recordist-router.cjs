@@ -78,6 +78,7 @@ const { backgroundLane } = require('../shared/db-load-gate.cjs')
 const { invalidateArtistSummaries } = require('./booth-artists-summary-cache.cjs')
 const { createBoothQueueCache } = require('./booth-queue-cache.cjs')
 const phraseQueue = require('./phrase-queue.cjs')
+const phraseTextSwaps = require('./phrase-text-swaps.cjs')
 const wantedPhrases = require('./booth-wanted-phrases.cjs')
 const introPieces = require('./intro-piece-lines.cjs')
 const englishLegos = require('./english-lego-lines.cjs')
@@ -2345,9 +2346,11 @@ module.exports = function createRecordistRouter({
    * phrase take here; a live course's phrases are refused outright.
    */
   async function resolvePhraseLine(res, recordist, parsed) {
-    const phrase = await readRowById('course_practice_phrases',
+    const live = await readRowById('course_practice_phrases',
       'id, course_code, seed_number, phrase_role, known_text, target_text, known_audio_id, target1_audio_id, target2_audio_id',
       parsed.phraseId, 'phrase lookup')
+    // Waiting on new words (cs #42): the booth reads, and plays back, the NEW words; the live row keeps its old ones.
+    const phrase = live && phraseTextSwaps.overlay(live)
     if (!phrase) { res.status(404).json({ error: `No phrase ${parsed.phraseId}` }); return null }
     // ONE NAMED LIVE SLOT asked of this reader by hand (cs #907, booth-wanted-phrases.cjs): it passes the sandbox-only
     // and cast checks below for exactly that row, side and words. The link stays fill-only (linkPhraseTake).

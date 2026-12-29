@@ -522,7 +522,8 @@ const SV2_235_PINS = [['target1', 'human_dan_cym_s'], ['target2', 'human_eleri_c
 const PINS_585 = require('./booth-pins-585.json')
 const PHRASE_585_PINS = PINS_585.phrases.map(([phraseId, role, voiceId, text]) => Object.freeze({
   phraseId, role, voiceId, text, pinReason: 'unrhyw le: not recorded yet, so learners never meet it', pinnedAt: '2026-12-28' }))
-PINNED_PHRASE_LINES.push(...PHRASE_585_PINS, ...NV2_364_PINS, ...NV2_384_PINS, ...NV2_658_PINS, ...NV2_834_PINS, ...SV2_624_PINS, ...SV2_634_PINS, ...NV2_679_PINS, ...SV2_638_PINS, ...SV2_743_PINS, ...SV2_759_PINS, ...SV2_922_PINS, ...SV2_1274_PINS, ...SV2_941_PINS, ...SV2_949_PINS, ...SV2_175_PINS, ...SV2_235_PINS, ...SV2_FULLBUILD_PINS, ...NV2_FULLBUILD_PINS)
+// cs #42 (Aran 2026-12-29): the 41 South phrases changing sgrifennu -> sgwennu, both voices (phrase-text-swaps.cjs).
+PINNED_PHRASE_LINES.push(...require('./phrase-text-swaps.cjs').SWAP_PINS, ...PHRASE_585_PINS, ...NV2_364_PINS, ...NV2_384_PINS, ...NV2_658_PINS, ...NV2_834_PINS, ...SV2_624_PINS, ...SV2_634_PINS, ...NV2_679_PINS, ...SV2_638_PINS, ...SV2_743_PINS, ...SV2_759_PINS, ...SV2_922_PINS, ...SV2_1274_PINS, ...SV2_941_PINS, ...SV2_949_PINS, ...SV2_175_PINS, ...SV2_235_PINS, ...SV2_FULLBUILD_PINS, ...NV2_FULLBUILD_PINS)
 Object.freeze(PINNED_PHRASE_LINES)
 
 /**
