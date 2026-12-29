@@ -1,0 +1,1164 @@
+{
+ "note": "cs #963 roll-out, Tom 2026-12-29: small matched pieces, same sense and same order in both languages. A piece is [target, known] or [target, known, why it cannot be shorter].",
+ "turns": [
+  {
+   "course": "zho_for_eng",
+   "id": "SC01-S004",
+   "pieces": [
+    [
+     "是的，",
+     "Yes,"
+    ],
+    [
+     "我今天很忙。",
+     "I've got a busy day today.",
+     "Chinese says \"today\" before \"busy\"; English says it last."
+    ],
+    [
+     "希望你今天也过得好。",
+     "I hope you have a good day.",
+     "Chinese says \"today\" and \"well\" where English says \"a good day\"; only the whole phrase matches."
+    ],
+    [
+     "回见。",
+     "See you later."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC02-S001",
+   "pieces": [
+    [
+     "麻烦一下，",
+     "Excuse me,"
+    ],
+    [
+     "这个位子有人坐吗？",
+     "is this seat taken?",
+     "Chinese asks \"does this seat have someone sitting\"; only the whole question matches."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC02-S003",
+   "pieces": [
+    [
+     "到城里有多远？",
+     "How far is it into town?",
+     "Chinese says \"into town\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC02-S004",
+   "pieces": [
+    [
+     "你能告诉我",
+     "Can you tell me"
+    ],
+    [
+     "到城里有多远吗？",
+     "how far it is into town?",
+     "Chinese says \"into town\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC02-S005",
+   "pieces": [
+    [
+     "不太远。",
+     "It's not very far."
+    ],
+    [
+     "大概",
+     "Maybe"
+    ],
+    [
+     "三四英里吧。",
+     "three or four miles."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC03-S002",
+   "pieces": [
+    [
+     "下午好。",
+     "Good afternoon."
+    ],
+    [
+     "我想要",
+     "I'd like"
+    ],
+    [
+     "一杯咖啡，谢谢。",
+     "a coffee, please."
+    ],
+    [
+     "加牛奶",
+     "With milk"
+    ],
+    [
+     "但不加糖。",
+     "but with no sugar."
+    ],
+    [
+     "外带。",
+     "To take away."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC03-S006",
+   "pieces": [
+    [
+     "没有，",
+     "No,"
+    ],
+    [
+     "我们只有",
+     "we've only got"
+    ],
+    [
+     "饮料。",
+     "drinks."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC03-S007",
+   "pieces": [
+    [
+     "有的，",
+     "Yes,"
+    ],
+    [
+     "你需要看菜单吗？",
+     "would you like the menu?",
+     "\"你需要\" alone means \"do you need\", not \"would you like\"."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC04-S002",
+   "pieces": [
+    [
+     "你好！",
+     "Hello!"
+    ],
+    [
+     "不好意思，我现在没办法聊天。",
+     "I'm sorry but I can't talk at the moment.",
+     "\"But\" is inside the Chinese apology, so the parts would not match alone."
+    ],
+    [
+     "我需要",
+     "I need to"
+    ],
+    [
+     "回家了。",
+     "go home now."
+    ],
+    [
+     "我们明天去喝咖啡好吗？",
+     "Shall we go for a coffee tomorrow?",
+     "Chinese says \"tomorrow\" first and \"shall we\" last; English says them the other way round."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC05-S001",
+   "pieces": [
+    [
+     "晚上好，",
+     "Good evening,"
+    ],
+    [
+     "莎拉。",
+     "Sarah."
+    ],
+    [
+     "你今天忙了一整天吗？",
+     "Did you have a long day?",
+     "Chinese asks \"were you busy all day\"; only the whole question matches."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC06-S004",
+   "pieces": [
+    [
+     "我也很高兴认识你。",
+     "Pleased to meet you too.",
+     "Chinese says \"too\" near the start; English says it last."
+    ],
+    [
+     "你是哪里人？",
+     "Where are you from?"
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC06-S005",
+   "pieces": [
+    [
+     "我是曼彻斯特人，",
+     "I'm from Manchester,",
+     "Chinese says \"I am a Manchester person\"; the parts do not match alone."
+    ],
+    [
+     "但我现在住在伦敦。",
+     "but I live in London now.",
+     "Chinese says \"now\" before \"live\"; English says it last."
+    ],
+    [
+     "你呢？",
+     "And you?"
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC06-S006",
+   "pieces": [
+    [
+     "我是法国人。",
+     "I'm from France."
+    ],
+    [
+     "我来这里两年了。",
+     "I've been here for two years.",
+     "Chinese says \"I came here\"; only with \"two years\" does it mean \"I've been here\"."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC06-S007",
+   "pieces": [
+    [
+     "这是",
+     "This is"
+    ],
+    [
+     "一座很美的城市。",
+     "a lovely city.",
+     "One phrase; the only cut would leave \"a lovely\" without its noun."
+    ],
+    [
+     "你是做什么工作的？",
+     "What do you do?",
+     "One set question; Chinese adds \"work\", which English leaves out."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC06-S008",
+   "pieces": [
+    [
+     "我是护士，在附近的医院工作。",
+     "I'm a nurse, at the hospital just round the corner.",
+     "Chinese says \"work\" with the hospital; it matches only beside \"I'm a nurse\"."
+    ],
+    [
+     "你呢？",
+     "And you?"
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC06-S009",
+   "pieces": [
+    [
+     "不好意思，",
+     "I'm sorry,"
+    ],
+    [
+     "我没听懂。",
+     "I didn't understand you.",
+     "Chinese leaves \"you\" out, so \"understand you\" would not match alone."
+    ],
+    [
+     "我在学",
+     "I'm learning"
+    ],
+    [
+     "中文。",
+     "Chinese."
+    ],
+    [
+     "你能",
+     "Could you"
+    ],
+    [
+     "再说一遍吗，说慢一点？",
+     "say that again more slowly?",
+     "Chinese says \"say\" twice, English once."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC06-S011",
+   "pieces": [
+    [
+     "我教英语，但不是在学校教。",
+     "I teach English, but not in a school.",
+     "Chinese says \"teach\" twice, English once."
+    ],
+    [
+     "我跟成年人一起工作。",
+     "I work with adults.",
+     "Chinese says \"with adults\" before \"work\"; English says it last."
+    ],
+    [
+     "我现在和我的妻子和孩子们在这里度假。",
+     "I'm on holiday here with my wife and children.",
+     "Chinese says \"with my wife and children\" first and \"on holiday here\" last; English says them the other way round."
+    ],
+    [
+     "我们过得很愉快。",
+     "We're having a lovely time.",
+     "\"我们过得\" alone has no meaning of its own; only the whole phrase matches."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC06-S012",
+   "pieces": [
+    [
+     "真有意思。",
+     "How interesting."
+    ],
+    [
+     "好，",
+     "Well,"
+    ],
+    [
+     "很高兴认识你。",
+     "lovely to meet you."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC07-S002",
+   "pieces": [
+    [
+     "我想要",
+     "I'd like"
+    ],
+    [
+     "一杯黑咖啡，谢谢。",
+     "a black coffee, please.",
+     "The Chinese word used for \"please\" means \"thank you\" on its own."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC07-S003",
+   "pieces": [
+    [
+     "你要",
+     "Do you want"
+    ],
+    [
+     "中杯",
+     "regular"
+    ],
+    [
+     "还是大杯？",
+     "or large?"
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC07-S004",
+   "pieces": [
+    [
+     "我要大杯的，",
+     "I'd like large, please."
+    ],
+    [
+     "如果有燕麦奶的话，加燕麦奶。",
+     "With oat milk if you have it.",
+     "Chinese says \"if you have it\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC07-S005",
+   "pieces": [
+    [
+     "没问题。",
+     "Of course."
+    ],
+    [
+     "在这儿喝还是外带？",
+     "Would you like to sit-in or takeaway?",
+     "Chinese has no words for \"would you like\", so only the whole question matches."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC07-S007",
+   "pieces": [
+    [
+     "我可以要",
+     "Could I have"
+    ],
+    [
+     "两杯牛奶咖啡、",
+     "two white coffees"
+    ],
+    [
+     "两杯黑咖啡，",
+     "and two black coffees"
+    ],
+    [
+     "还有一个那个吗？",
+     "and one of those, please?",
+     "The only cut would leave \"and one of\" without what it points to."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC07-S008",
+   "pieces": [
+    [
+     "好的，马上来。",
+     "Right away."
+    ],
+    [
+     "还需要别的吗？",
+     "Would you like anything else?",
+     "\"还需要\" alone means \"still need\", not \"would you like\"."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC07-S009",
+   "pieces": [
+    [
+     "好的，",
+     "Yes,"
+    ],
+    [
+     "我还可以要一杯水吗？",
+     "can I have a glass of water as well, please.",
+     "Chinese says \"as well\" near the start; English says it after the water."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC07-S010",
+   "pieces": [
+    [
+     "一共是八英镑四十便士。",
+     "That's eight pound forty altogether.",
+     "Chinese says \"altogether\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC07-S013",
+   "pieces": [
+    [
+     "早上好，",
+     "Good morning."
+    ],
+    [
+     "两杯美式，",
+     "Two Americanos"
+    ],
+    [
+     "再来一杯茶。",
+     "and a cup of tea, please."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC07-S014",
+   "pieces": [
+    [
+     "你们要",
+     "Would you like"
+    ],
+    [
+     "坐下来喝吗？",
+     "to sit-in?"
+    ],
+    [
+     "窗边那张桌子",
+     "The table by the window",
+     "Chinese says \"by the window\" before \"table\"; English says it after."
+    ],
+    [
+     "空着。",
+     "is free."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC08-S002",
+   "pieces": [
+    [
+     "我想要",
+     "I'd like"
+    ],
+    [
+     "一品脱，谢谢。",
+     "a pint, please."
+    ],
+    [
+     "你们有什么啤酒？",
+     "What ales do you have on?",
+     "Chinese says \"you have\" before \"what ales\"; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC08-S003",
+   "pieces": [
+    [
+     "我们有",
+     "We've got"
+    ],
+    [
+     "苦啤",
+     "a bitter"
+    ],
+    [
+     "和黑啤，",
+     "and a stout,"
+    ],
+    [
+     "都是本地产的。",
+     "and they're both local."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC08-S005",
+   "pieces": [
+    [
+     "我能要",
+     "Can I have"
+    ],
+    [
+     "半品脱苹果酒吗？",
+     "a half of cider?",
+     "One order; the only cut would leave \"a half of\" without its noun."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC08-S006",
+   "pieces": [
+    [
+     "我能",
+     "Could I"
+    ],
+    [
+     "看一下酒水单吗？",
+     "see the wine list?",
+     "\"See\" and \"the wine list\" are one request; Chinese softens the verb with \"a look\"."
+    ],
+    [
+     "我想要",
+     "I want"
+    ],
+    [
+     "一杯葡萄酒。",
+     "a glass of wine."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC08-S007",
+   "pieces": [
+    [
+     "我们有",
+     "We have"
+    ],
+    [
+     "本店红酒、",
+     "a house red,"
+    ],
+    [
+     "本店白葡萄酒，",
+     "a house white,"
+    ],
+    [
+     "或者你也可以",
+     "or you could"
+    ],
+    [
+     "点我们的整瓶装。",
+     "have one of our bottles.",
+     "\"点我们的\" alone means \"order our\"; only the whole phrase matches."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC08-S008",
+   "pieces": [
+    [
+     "我想要",
+     "I'd like"
+    ],
+    [
+     "一大杯",
+     "a large glass"
+    ],
+    [
+     "白葡萄酒，",
+     "of white wine,"
+    ],
+    [
+     "麻烦了。",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC08-S011",
+   "pieces": [
+    [
+     "你们今晚吃饭吗？",
+     "Are you eating tonight?",
+     "Chinese says \"tonight\" before \"eating\"; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC08-S012",
+   "pieces": [
+    [
+     "我不确定",
+     "I'm not sure"
+    ],
+    [
+     "我饿不饿。",
+     "if I'm hungry."
+    ],
+    [
+     "你们有",
+     "Do you have"
+    ],
+    [
+     "菜单吗？",
+     "a menu?"
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC08-S013",
+   "pieces": [
+    [
+     "有，当然可以。",
+     "Yes, of course."
+    ],
+    [
+     "给你。",
+     "Here it is."
+    ],
+    [
+     "我们的炸鱼薯条",
+     "The fish and chips",
+     "The name of one dish."
+    ],
+    [
+     "非常好。",
+     "are very good."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC08-S014",
+   "pieces": [
+    [
+     "我们能要",
+     "Can we have"
+    ],
+    [
+     "一些面包吗？",
+     "some bread?"
+    ],
+    [
+     "还有一份薯条，",
+     "And a bowl of chips"
+    ],
+    [
+     "大家一起吃。",
+     "for the table."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC08-S015",
+   "pieces": [
+    [
+     "你们有",
+     "Do you have"
+    ],
+    [
+     "三明治吗？",
+     "any sandwiches?"
+    ],
+    [
+     "我想要",
+     "I'd like"
+    ],
+    [
+     "一个奶酪三明治，",
+     "a cheese sandwich,",
+     "The name of one thing."
+    ],
+    [
+     "麻烦了。",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC09-S001",
+   "pieces": [
+    [
+     "晚上好。",
+     "Good evening."
+    ],
+    [
+     "我们预订了",
+     "We have a booking"
+    ],
+    [
+     "两位，",
+     "for two,"
+    ],
+    [
+     "名字是戴维斯。",
+     "under the name Davies."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC09-S003",
+   "pieces": [
+    [
+     "请问您要普通水还是气泡水？",
+     "Would you like still or sparkling water to start?",
+     "Chinese says \"water\" twice and leaves out \"to start\"; only the whole question matches."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC09-S004",
+   "pieces": [
+    [
+     "我们要",
+     "We'd like"
+    ],
+    [
+     "一瓶气泡水，",
+     "one bottle of sparkling water",
+     "The only cut would leave \"one bottle of\" without its noun."
+    ],
+    [
+     "一瓶普通水，谢谢。",
+     "and one bottle of still water, please.",
+     "The Chinese word used for \"please\" means \"thank you\" on its own."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC09-S005",
+   "pieces": [
+    [
+     "麻烦一下——",
+     "Excuse me -"
+    ],
+    [
+     "你们有无麸质的菜吗？",
+     "do you have anything gluten-free?",
+     "Chinese says \"gluten-free\" before the food; English says it last."
+    ],
+    [
+     "或者适合素食者的？",
+     "Or for vegetarians?",
+     "The only cut would leave \"or\" alone as a clip."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC09-S006",
+   "pieces": [
+    [
+     "有的，",
+     "Yes,"
+    ],
+    [
+     "三文鱼",
+     "the salmon"
+    ],
+    [
+     "和意式烩饭",
+     "and the risotto"
+    ],
+    [
+     "都是无麸质的。",
+     "are both gluten-free."
+    ],
+    [
+     "我们也有",
+     "We also have"
+    ],
+    [
+     "一些沙拉。",
+     "some salads."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC09-S007",
+   "pieces": [
+    [
+     "那你们今晚有什么推荐的？",
+     "And what would you recommend tonight?",
+     "Chinese says \"tonight\" before \"recommend\"; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC09-S008",
+   "pieces": [
+    [
+     "羊肉",
+     "The lamb"
+    ],
+    [
+     "非常好。",
+     "is excellent."
+    ],
+    [
+     "是用慢火烹制的，",
+     "It's been slow-cooked,",
+     "One phrase; the parts mean nothing alone."
+    ],
+    [
+     "加了迷迭香。",
+     "with rosemary."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC09-S010",
+   "pieces": [
+    [
+     "我要意式烩饭。",
+     "And the risotto for me.",
+     "Chinese says \"for me\" first; English says it last."
+    ],
+    [
+     "然后先上一份小份绿色沙拉。",
+     "With a small green salad to start.",
+     "Chinese says \"to start\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC09-S011",
+   "pieces": [
+    [
+     "好的。",
+     "Of course."
+    ],
+    [
+     "那你们想喝什么？",
+     "And what would you like to drink?",
+     "Chinese says \"drink\" before \"what\"; English says \"what\" first."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC09-S012",
+   "pieces": [
+    [
+     "可以给我们看一下酒单吗？",
+     "Could we see the wine list?",
+     "The first Chinese words alone mean \"could you give us\", not \"could we\"."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC09-S013",
+   "pieces": [
+    [
+     "来一瓶本店招牌红葡萄酒吧。",
+     "A bottle of the house red would be lovely.",
+     "Chinese has no words for \"would be lovely\"; only the whole order matches."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC09-S015",
+   "pieces": [
+    [
+     "一切都还好吗？",
+     "Is everything alright?",
+     "One short set question."
+    ],
+    [
+     "请问还需要甜点吗？",
+     "Do you have any room for dessert?",
+     "Chinese asks \"do you still need dessert\"; only the whole question matches."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC09-S016",
+   "pieces": [
+    [
+     "就来两杯咖啡吧，谢谢。",
+     "Just two coffees, please.",
+     "The Chinese word used for \"please\" means \"thank you\" on its own."
+    ],
+    [
+     "我要无咖啡因的。",
+     "Decaf for me.",
+     "Chinese says \"for me\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC09-S017",
+   "pieces": [
+    [
+     "还有账单，方便的时候给我们。",
+     "And the bill, when you're ready.",
+     "Chinese says \"give it to us\"; it matches only beside \"the bill\"."
+    ],
+    [
+     "可以分开付吗？",
+     "Could we split it?"
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC10-S001",
+   "pieces": [
+    [
+     "麻烦一下，",
+     "Excuse me."
+    ],
+    [
+     "请问你们有",
+     "Do you have"
+    ],
+    [
+     "止痛药吗？",
+     "any painkillers?"
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC10-S002",
+   "pieces": [
+    [
+     "有的，",
+     "Yes,"
+    ],
+    [
+     "就在那边那条走道，",
+     "they're down that aisle,",
+     "One phrase of place; the parts do not match alone."
+    ],
+    [
+     "左手边。",
+     "on the left."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC10-S003",
+   "pieces": [
+    [
+     "谢谢。",
+     "Thank you."
+    ],
+    [
+     "那你们有没有儿童用的止痛药？",
+     "And do you have any painkillers for children?",
+     "Chinese says \"for children\" before \"painkillers\"; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC10-S004",
+   "pieces": [
+    [
+     "我觉得有，",
+     "I think so,"
+    ],
+    [
+     "但你得自己去看一下",
+     "but you'll have to look",
+     "Chinese says \"go and look yourself\"; it matches only with \"you'll have to\"."
+    ],
+    [
+     "确认。",
+     "to make sure."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC10-S006",
+   "pieces": [
+    [
+     "防晒霜",
+     "Sunscreen"
+    ],
+    [
+     "在那边右手边，",
+     "is down there on your right,"
+    ],
+    [
+     "牙膏拐个弯就能看到。",
+     "and you'll find toothpaste just round the corner.",
+     "Chinese says \"round the corner\" before \"you'll see it\"; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC10-S007",
+   "pieces": [
+    [
+     "谢谢你，",
+     "Thank you,"
+    ],
+    [
+     "你帮了我很多，",
+     "you've been very helpful."
+    ],
+    [
+     "我非常感激。",
+     "I'm very grateful."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC10-S008",
+   "pieces": [
+    [
+     "不客气。",
+     "You're welcome."
+    ],
+    [
+     "你是来这里度假的吗？",
+     "Are you here on holiday?",
+     "The two halves of one Chinese question frame; neither means anything alone."
+    ],
+    [
+     "你中文说得很好。",
+     "You speak very good Chinese.",
+     "Chinese says \"Chinese\" before \"speak\"; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC10-S009",
+   "pieces": [
+    [
+     "你太好了！",
+     "That's very kind of you!"
+    ],
+    [
+     "是的，",
+     "Yes,"
+    ],
+    [
+     "我在度假，",
+     "I'm on holiday,"
+    ],
+    [
+     "我需要",
+     "and I need to"
+    ],
+    [
+     "多练习",
+     "practice more"
+    ],
+    [
+     "才能把中文说得更好。",
+     "to speak Chinese better.",
+     "Chinese says \"Chinese\" before \"speak\"; English says it after."
+    ],
+    [
+     "谢谢你，",
+     "Thank you very much,"
+    ],
+    [
+     "再见。",
+     "and goodbye."
+    ]
+   ]
+  }
+ ]
+}

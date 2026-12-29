@@ -1,0 +1,1395 @@
+{
+ "note": "cs #963 roll-out, Tom 2026-12-29: small matched pieces, same sense and same order in both languages. A piece is [target, known] or [target, known, why it cannot be shorter].",
+ "turns": [
+  {
+   "course": "jpn_for_eng",
+   "id": "SC01-S001",
+   "pieces": [
+    [
+     "おはようございます、",
+     "Good morning,",
+     "One set greeting."
+    ],
+    [
+     "サラさん！",
+     "Sarah!"
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC01-S002",
+   "pieces": [
+    [
+     "おはようございます。",
+     "Good morning.",
+     "One set greeting."
+    ],
+    [
+     "お元気ですか？",
+     "How are you?"
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC01-S003",
+   "pieces": [
+    [
+     "とても元気です、",
+     "I'm very well,",
+     "One phrase; \"I'm\" has no Japanese word to match."
+    ],
+    [
+     "ありがとうございます。",
+     "thank you.",
+     "One set phrase."
+    ],
+    [
+     "お仕事に行くんですか。",
+     "Are you going to work?",
+     "Japanese says \"to work\" before \"going\"; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC01-S004",
+   "pieces": [
+    [
+     "ええ、",
+     "Yes,"
+    ],
+    [
+     "今日は忙しい一日になりそうです。",
+     "I've got a busy day today.",
+     "Japanese says \"today\" first; English says it last."
+    ],
+    [
+     "良い一日をお過ごしください。",
+     "I hope you have a good day.",
+     "Japanese says \"a good day\" first; English says it last."
+    ],
+    [
+     "またあとで。",
+     "See you later."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC02-S002",
+   "pieces": [
+    [
+     "いいえ、",
+     "No,"
+    ],
+    [
+     "空いていますよ。",
+     "it's free.",
+     "One phrase; the only cut would leave a verb ending alone."
+    ],
+    [
+     "どうぞ、お先に。",
+     "Please, go ahead."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC02-S003",
+   "pieces": [
+    [
+     "町までどのくらいの距離ですか。",
+     "How far is it into town?",
+     "Japanese says \"to town\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC02-S004",
+   "pieces": [
+    [
+     "町までどのくらいの距離か教えてもらえますか。",
+     "Can you tell me how far it is into town?",
+     "Japanese says \"can you tell me\" last; English says it first."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC02-S005",
+   "pieces": [
+    [
+     "あまり遠くないですよ。",
+     "It's not very far.",
+     "One phrase; the \"not\" is inside the Japanese word for \"far\"."
+    ],
+    [
+     "三、四マイルくらいです。",
+     "Maybe three or four miles.",
+     "Japanese says \"about\" after the miles; English says \"maybe\" first."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC03-S002",
+   "pieces": [
+    [
+     "こんにちは。",
+     "Good afternoon."
+    ],
+    [
+     "コーヒーをください。",
+     "I'd like a coffee, please.",
+     "Japanese says \"coffee\" before \"please give me\"; English says \"I'd like\" first."
+    ],
+    [
+     "ミルクありで、砂糖なしで。",
+     "With milk but with no sugar.",
+     "\"But\" has no Japanese word, so the two parts match only together."
+    ],
+    [
+     "お持ち帰りで。",
+     "To take away."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC03-S003",
+   "pieces": [
+    [
+     "何か食べ物はありますか。",
+     "Do you have any food?",
+     "Japanese says \"do you have\" last; English says it first."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC03-S004",
+   "pieces": [
+    [
+     "何かおやつはありますか。",
+     "Do you have any snacks?",
+     "Japanese says \"do you have\" last; English says it first."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC03-S005",
+   "pieces": [
+    [
+     "ポテトチップスとかナッツとか、何かありますか。",
+     "Do you have crisps, or nuts, or anything?",
+     "Japanese says \"do you have\" last; English says it first."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC03-S006",
+   "pieces": [
+    [
+     "いいえ、",
+     "No,"
+    ],
+    [
+     "飲み物しかありません。",
+     "we've only got drinks.",
+     "Japanese says \"drinks\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC03-S007",
+   "pieces": [
+    [
+     "はい、",
+     "Yes,"
+    ],
+    [
+     "メニューをご覧になりますか。",
+     "would you like the menu?",
+     "Japanese says \"the menu\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC03-S008",
+   "pieces": [
+    [
+     "はい、",
+     "Yes,"
+    ],
+    [
+     "お願いします。",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC03-S009",
+   "pieces": [
+    [
+     "コーヒーをどうぞ。",
+     "Here's your coffee.",
+     "Japanese says \"coffee\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC03-S010",
+   "pieces": [
+    [
+     "ありがとうございました。",
+     "Thank you very much.",
+     "One set phrase."
+    ],
+    [
+     "さようなら。",
+     "Goodbye."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC04-S001",
+   "pieces": [
+    [
+     "こんにちは、",
+     "Hello,"
+    ],
+    [
+     "こんばんは！",
+     "good evening!"
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC04-S002",
+   "pieces": [
+    [
+     "こんにちは！",
+     "Hello!"
+    ],
+    [
+     "すみませんが、",
+     "I'm sorry but"
+    ],
+    [
+     "今は話せないんです。",
+     "I can't talk at the moment.",
+     "Japanese says \"now\" first; English says \"at the moment\" last."
+    ],
+    [
+     "もう家に帰らないといけなくて。",
+     "I need to go home now.",
+     "Japanese says \"go home\" before \"need to\"; English says \"need to\" first."
+    ],
+    [
+     "明日コーヒーでも飲みに行きませんか？",
+     "Shall we go for a coffee tomorrow?",
+     "Japanese says \"tomorrow\" first and \"shall we go\" last; English says them the other way round."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC04-S003",
+   "pieces": [
+    [
+     "いいえ、",
+     "No,"
+    ],
+    [
+     "すみません、",
+     "I'm sorry,"
+    ],
+    [
+     "明日は忙しいんです。",
+     "I'm busy tomorrow.",
+     "Japanese says \"tomorrow\" first; English says it last."
+    ],
+    [
+     "でも",
+     "But"
+    ],
+    [
+     "土曜日に行きましょう。",
+     "let's go on Saturday.",
+     "Japanese says \"on Saturday\" first; English says it last."
+    ],
+    [
+     "それではまた。",
+     "See you then."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC05-S001",
+   "pieces": [
+    [
+     "こんばんは、",
+     "Good evening,"
+    ],
+    [
+     "サラさん。",
+     "Sarah."
+    ],
+    [
+     "今日は長い一日でしたか。",
+     "Did you have a long day?",
+     "Japanese says \"a long day\" before \"was it\"; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC05-S002",
+   "pieces": [
+    [
+     "はい、とても。",
+     "Yes, very."
+    ],
+    [
+     "今はとても疲れています。",
+     "I'm very tired now.",
+     "Japanese says \"now\" first; English says it last."
+    ],
+    [
+     "おやすみなさい。",
+     "Good night.",
+     "One set phrase."
+    ],
+    [
+     "また明日。",
+     "See you tomorrow."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC06-S001",
+   "pieces": [
+    [
+     "すみません。",
+     "Excuse me."
+    ],
+    [
+     "こんにちは。",
+     "Hello."
+    ],
+    [
+     "お名前は何ですか？",
+     "What's your name?",
+     "Japanese says \"your name\" before \"what\"; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC06-S002",
+   "pieces": [
+    [
+     "私の名前はアンナです。",
+     "My name is Anna.",
+     "\"Is\" comes last in Japanese and joins on to \"Anna\"."
+    ],
+    [
+     "あなたは？",
+     "And you?"
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC06-S004",
+   "pieces": [
+    [
+     "こちらこそ、はじめまして。",
+     "Pleased to meet you too.",
+     "Japanese says \"likewise\" first; English says \"too\" last."
+    ],
+    [
+     "どちらのご出身ですか？",
+     "Where are you from?",
+     "One set question."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC06-S005",
+   "pieces": [
+    [
+     "マンチェスター出身ですが、",
+     "I'm from Manchester, but",
+     "Japanese says \"Manchester\" first; English says it last."
+    ],
+    [
+     "今はロンドンに住んでいます。",
+     "I live in London now.",
+     "Japanese says \"now\" first and \"live\" last; English says them the other way round."
+    ],
+    [
+     "あなたは？",
+     "And you?"
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC06-S006",
+   "pieces": [
+    [
+     "フランス出身です。",
+     "I'm from France.",
+     "Japanese says \"France\" first; English says it last."
+    ],
+    [
+     "ここに来て二年になります。",
+     "I've been here for two years.",
+     "\"ここに来て\" alone means \"coming here\"; only the whole phrase matches."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC06-S007",
+   "pieces": [
+    [
+     "素敵な街ですね。",
+     "This is a lovely city.",
+     "Japanese says \"a lovely city\" first and \"is\" last; English says \"this is\" first."
+    ],
+    [
+     "お仕事は何をされていますか？",
+     "What do you do?",
+     "One set question; Japanese adds \"for work\", which English leaves out."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC06-S008",
+   "pieces": [
+    [
+     "私は看護師です。すぐそこの角を曲がったところにある病院で働いています。",
+     "I'm a nurse, at the hospital just round the corner.",
+     "Japanese says \"I work\"; it matches only beside \"I'm a nurse\"."
+    ],
+    [
+     "あなたは？",
+     "And you?"
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC06-S010",
+   "pieces": [
+    [
+     "はい、",
+     "Yes,"
+    ],
+    [
+     "もちろんです。",
+     "of course."
+    ],
+    [
+     "私は看護師です。",
+     "I'm a nurse.",
+     "Japanese puts \"a nurse\" before \"am\"; English says it last."
+    ],
+    [
+     "病院で働いています。",
+     "I work at the hospital.",
+     "Japanese says \"at the hospital\" first; English says it last."
+    ],
+    [
+     "ここの近くです。",
+     "It's near here.",
+     "Japanese says \"here\" before \"near\"; English says it last."
+    ],
+    [
+     "あなたは何をされていますか？",
+     "And what do you do?",
+     "Japanese says \"you\" first; English says it inside the question."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC06-S011",
+   "pieces": [
+    [
+     "英語を教えています。",
+     "I teach English,",
+     "Japanese says \"English\" before \"teach\"; English says it last."
+    ],
+    [
+     "でも学校ではなく、",
+     "but not in a school.",
+     "Japanese says \"school\" before \"not\"; English says it last."
+    ],
+    [
+     "大人の方を対象にしています。",
+     "I work with adults.",
+     "Japanese says \"adults\" first; English says it last."
+    ],
+    [
+     "今は妻と子どもたちと一緒にここで休暇を過ごしています。",
+     "I'm on holiday here with my wife and children.",
+     "Japanese says \"with my wife and children\" before \"on holiday\"; English says it last."
+    ],
+    [
+     "とても楽しい時間を過ごしています。",
+     "We're having a lovely time.",
+     "Japanese says \"a lovely time\" before \"having\"; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC06-S012",
+   "pieces": [
+    [
+     "それは面白いですね。",
+     "How interesting.",
+     "One set reply."
+    ],
+    [
+     "では、",
+     "Well,"
+    ],
+    [
+     "お会いできてよかったです。",
+     "lovely to meet you.",
+     "Japanese says \"meeting you\" before \"lovely\"; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC07-S001",
+   "pieces": [
+    [
+     "おはようございます。",
+     "Good morning.",
+     "One set greeting."
+    ],
+    [
+     "ご注文は？",
+     "What can I get you?"
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC07-S002",
+   "pieces": [
+    [
+     "ブラックコーヒーをひとつください。",
+     "I'd like a black coffee, please.",
+     "Japanese says \"a black coffee\" first; English says \"I'd like\" first."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC07-S003",
+   "pieces": [
+    [
+     "レギュラーサイズとラージサイズ、どちらになさいますか？",
+     "Do you want regular or large?",
+     "Japanese says \"which would you like\" last; English says \"do you want\" first."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC07-S004",
+   "pieces": [
+    [
+     "ラージサイズをお願いします。",
+     "I'd like large, please.",
+     "Japanese says \"large\" first; English says \"I'd like\" first."
+    ],
+    [
+     "オーツミルクがあれば、それで。",
+     "With oat milk if you have it.",
+     "Japanese says \"with that\" last; English says \"with\" first."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC07-S005",
+   "pieces": [
+    [
+     "もちろんです。",
+     "Of course."
+    ],
+    [
+     "こちらでお召し上がりですか、",
+     "Would you like to sit-in",
+     "One set question; Japanese says \"here\" before \"eat\"."
+    ],
+    [
+     "それともお持ち帰りですか？",
+     "or takeaway?",
+     "The only cut would leave \"or\" alone as a clip."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC07-S006",
+   "pieces": [
+    [
+     "お持ち帰りでお願いします。",
+     "I'd like takeaway, please.",
+     "Japanese says \"takeaway\" first; English says \"I'd like\" first."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC07-S007",
+   "pieces": [
+    [
+     "ホワイトコーヒーを二つとブラックコーヒーを二つ、それからあれを一つお願いできますか。",
+     "Could I have two white coffees and two black coffees and one of those, please?",
+     "Japanese says \"could I have\" last; English says it first."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC07-S008",
+   "pieces": [
+    [
+     "かしこまりました。",
+     "Right away.",
+     "One set reply."
+    ],
+    [
+     "他にご注文はございますか？",
+     "Would you like anything else?",
+     "Japanese says \"anything else\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC07-S009",
+   "pieces": [
+    [
+     "はい、",
+     "Yes,"
+    ],
+    [
+     "お水もいただけますか。",
+     "can I have a glass of water as well, please.",
+     "Japanese says \"water\" before \"can I have\"; English says it after."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC07-S010",
+   "pieces": [
+    [
+     "全部で八ポンド四十です。",
+     "That's eight pound forty altogether.",
+     "Japanese says \"altogether\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC07-S011",
+   "pieces": [
+    [
+     "カードで払えますか？",
+     "Could I pay by card?",
+     "Japanese says \"by card\" first; English says it last."
+    ],
+    [
+     "タッチ決済はできますか？",
+     "Do you have contactless?",
+     "Japanese says \"contactless\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC07-S012",
+   "pieces": [
+    [
+     "もちろんです。",
+     "Of course."
+    ],
+    [
+     "こちらの機械をどうぞ。",
+     "There's the machine.",
+     "Japanese says \"the machine\" before \"please use\"; only the whole phrase matches."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC07-S013",
+   "pieces": [
+    [
+     "おはようございます。",
+     "Good morning.",
+     "One set greeting."
+    ],
+    [
+     "アメリカーノをふたつと",
+     "Two Americanos and",
+     "Japanese says \"Americanos\" before \"two\"; English says \"two\" first."
+    ],
+    [
+     "紅茶をひとつください。",
+     "a cup of tea, please.",
+     "Japanese says \"tea\" before \"one\"; English says \"a cup\" first."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC07-S014",
+   "pieces": [
+    [
+     "こちらでお召し上がりですか？",
+     "Would you like to sit-in?",
+     "One set question; Japanese says \"here\" before \"eat\"."
+    ],
+    [
+     "窓際のテーブルが",
+     "The table by the window",
+     "Japanese says \"by the window\" before \"table\"; English says it after."
+    ],
+    [
+     "空いております。",
+     "is free.",
+     "One word in Japanese."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC08-S002",
+   "pieces": [
+    [
+     "パイントをお願いします。",
+     "I'd like a pint, please.",
+     "Japanese says \"a pint\" first; English says \"I'd like\" first."
+    ],
+    [
+     "エールは何がありますか。",
+     "What ales do you have on?",
+     "Japanese says \"ales\" before \"what\"; English says \"what\" first."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC08-S003",
+   "pieces": [
+    [
+     "ビターとスタウトがあって、",
+     "We've got a bitter and a stout,",
+     "Japanese says \"have\" last; English says it first."
+    ],
+    [
+     "どちらも地元のものです。",
+     "and they're both local.",
+     "\"They're\" comes last in Japanese and joins on to \"local\"."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC08-S004",
+   "pieces": [
+    [
+     "ビターのパイントをお願いします。",
+     "I'd like a pint of the bitter, please.",
+     "Japanese says \"bitter\" first; English says \"I'd like a pint\" first."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC08-S005",
+   "pieces": [
+    [
+     "サイダーのハーフをひとつもらえますか？",
+     "Can I have a half of cider?",
+     "Japanese says \"can I have\" last; English says it first."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC08-S006",
+   "pieces": [
+    [
+     "ワインリストを見せていただけますか？",
+     "Could I see the wine list?",
+     "Japanese says \"the wine list\" first; English says it last."
+    ],
+    [
+     "ワインをグラスで飲みたいんです。",
+     "I want a glass of wine.",
+     "Japanese says \"wine\" first and \"want\" last; English says them the other way round."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC08-S007",
+   "pieces": [
+    [
+     "ハウスレッド、ハウスホワイト、またはボトルでもご用意できます。",
+     "We have a house red, a house white, or you could have one of our bottles.",
+     "Japanese says \"we have\" last; English says it first."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC08-S008",
+   "pieces": [
+    [
+     "白ワインを大きいグラスでください。",
+     "I'd like a large glass of white wine, please.",
+     "Japanese says \"white wine\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC08-S009",
+   "pieces": [
+    [
+     "赤ワインを小さいグラスでもらえますか？",
+     "Can I have a small glass of red wine?",
+     "Japanese says \"red wine\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC08-S010",
+   "pieces": [
+    [
+     "ビールをグラスでもう二杯ください。",
+     "I'd like two more glasses of beer.",
+     "Japanese says \"beer\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC08-S011",
+   "pieces": [
+    [
+     "今夜は食事はされますか？",
+     "Are you eating tonight?",
+     "Japanese says \"tonight\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC08-S012",
+   "pieces": [
+    [
+     "お腹が空いているかわからないんです。",
+     "I'm not sure if I'm hungry.",
+     "Japanese says \"hungry\" before \"not sure\"; English says it last."
+    ],
+    [
+     "メニューはありますか？",
+     "Do you have a menu?",
+     "Japanese says \"menu\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC08-S013",
+   "pieces": [
+    [
+     "はい、",
+     "Yes,"
+    ],
+    [
+     "もちろんです。",
+     "of course."
+    ],
+    [
+     "こちらどうぞ。",
+     "Here it is."
+    ],
+    [
+     "フィッシュアンドチップスが",
+     "The fish and chips",
+     "The name of one dish."
+    ],
+    [
+     "とてもおいしいですよ。",
+     "are very good.",
+     "One phrase; the only cut would leave \"very\" alone as a clip."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC08-S015",
+   "pieces": [
+    [
+     "サンドイッチはありますか？",
+     "Do you have any sandwiches?",
+     "Japanese says \"sandwiches\" first; English says it last."
+    ],
+    [
+     "チーズサンドイッチをひとつください。",
+     "I'd like a cheese sandwich, please.",
+     "Japanese says \"a cheese sandwich\" first; English says \"I'd like\" first."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC09-S001",
+   "pieces": [
+    [
+     "こんばんは。",
+     "Good evening."
+    ],
+    [
+     "デイヴィス名義で、二名の予約をしております。",
+     "We have a booking for two, under the name Davies.",
+     "Japanese says \"under the name Davies\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC09-S002",
+   "pieces": [
+    [
+     "いらっしゃいませ。",
+     "Welcome.",
+     "One set greeting."
+    ],
+    [
+     "こちらへどうぞ。",
+     "Please follow me.",
+     "One set phrase."
+    ],
+    [
+     "メニューでございます。",
+     "Here are the menus.",
+     "Japanese says \"the menus\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC09-S004",
+   "pieces": [
+    [
+     "スパークリングウォーターを一本と、ミネラルウォーターを一本お願いします。",
+     "We'd like one bottle of sparkling water and one bottle of still water, please.",
+     "Japanese says \"we'd like\" last; English says it first."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC09-S005",
+   "pieces": [
+    [
+     "すみません、",
+     "Excuse me -"
+    ],
+    [
+     "グルテンフリーのものや、ベジタリアン向けのものはありますか？",
+     "do you have anything gluten-free? Or for vegetarians?",
+     "Japanese says \"do you have\" last; English says it first."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC09-S006",
+   "pieces": [
+    [
+     "はい、",
+     "Yes,"
+    ],
+    [
+     "サーモンとリゾットは",
+     "the salmon and the risotto",
+     "\"And\" joins on to \"the salmon\" in Japanese, so the two foods cannot part evenly."
+    ],
+    [
+     "どちらもグルテンフリーでございます。",
+     "are both gluten-free.",
+     "\"どちらも\" alone means \"both of them\", and \"are\" comes last in Japanese."
+    ],
+    [
+     "サラダもいくつかご用意しております。",
+     "We also have some salads.",
+     "Japanese says \"salads\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC09-S007",
+   "pieces": [
+    [
+     "今夜のおすすめは何ですか？",
+     "And what would you recommend tonight?",
+     "Japanese says \"tonight\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC09-S008",
+   "pieces": [
+    [
+     "ラムが",
+     "The lamb"
+    ],
+    [
+     "大変おすすめでございます。",
+     "is excellent.",
+     "One phrase; the only cut would leave \"very\" alone as a clip."
+    ],
+    [
+     "ローズマリーと一緒に、じっくりと煮込んでおります。",
+     "It's been slow-cooked, with rosemary.",
+     "Japanese says \"with rosemary\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC09-S009",
+   "pieces": [
+    [
+     "では、ラムをお願いします。",
+     "I'll have the lamb, please.",
+     "Japanese says \"the lamb\" before the request; English says \"I'll have\" first."
+    ],
+    [
+     "付け合わせに青野菜もつけてください。",
+     "With a side of greens.",
+     "One request; \"please add\" comes last in Japanese and English has no words for it."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC09-S010",
+   "pieces": [
+    [
+     "私はリゾットをお願いします。",
+     "And the risotto for me.",
+     "Japanese says \"for me\" first; English says it last."
+    ],
+    [
+     "最初に、小さめのグリーンサラダもお願いします。",
+     "With a small green salad to start.",
+     "Japanese says \"to start\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC09-S011",
+   "pieces": [
+    [
+     "かしこまりました。",
+     "Of course.",
+     "One set reply."
+    ],
+    [
+     "お飲み物はいかがなさいますか？",
+     "And what would you like to drink?",
+     "Japanese says \"drinks\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC09-S012",
+   "pieces": [
+    [
+     "ワインリストを見せていただけますか？",
+     "Could we see the wine list?",
+     "Japanese says \"the wine list\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC09-S013",
+   "pieces": [
+    [
+     "ハウスワインの赤を一本",
+     "A bottle of the house red",
+     "Japanese says \"one bottle\" last; English says it first."
+    ],
+    [
+     "いただけたら嬉しいです。",
+     "would be lovely.",
+     "One set phrase."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC09-S016",
+   "pieces": [
+    [
+     "コーヒーを二つだけお願いします。",
+     "Just two coffees, please.",
+     "Japanese says \"coffee\" first and \"just\" after \"two\"; English says \"just two\" first."
+    ],
+    [
+     "私のはデカフェで。",
+     "Decaf for me.",
+     "Japanese says \"mine\" first; English says \"for me\" last."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC09-S017",
+   "pieces": [
+    [
+     "準備ができましたら、お会計もお願いします。",
+     "And the bill, when you're ready.",
+     "Japanese says \"when you're ready\" first; English says it last."
+    ],
+    [
+     "割り勘にできますか？",
+     "Could we split it?",
+     "Japanese says \"split\" before \"could we\"; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC10-S001",
+   "pieces": [
+    [
+     "すみません。",
+     "Excuse me."
+    ],
+    [
+     "痛み止めはありますか？",
+     "Do you have any painkillers?",
+     "Japanese says \"painkillers\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC10-S002",
+   "pieces": [
+    [
+     "はい、",
+     "Yes,"
+    ],
+    [
+     "あの通路を進んで、左側にございます。",
+     "they're down that aisle, on the left.",
+     "\"They're\" comes last in Japanese, after \"on the left\"."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC10-S003",
+   "pieces": [
+    [
+     "ありがとうございます。",
+     "Thank you.",
+     "One set phrase."
+    ],
+    [
+     "子ども用の痛み止めはありますか？",
+     "And do you have any painkillers for children?",
+     "Japanese says \"for children\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC10-S004",
+   "pieces": [
+    [
+     "あると思いますが、",
+     "I think so, but",
+     "Japanese says \"they are here\" before \"I think\"; English says \"I think\" first."
+    ],
+    [
+     "確認のためにご覧いただく必要があります。",
+     "you'll have to look to make sure.",
+     "Japanese says \"to make sure\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC10-S005",
+   "pieces": [
+    [
+     "日焼け止めと歯磨き粉も必要なんですが。",
+     "I also need to get some sunscreen and some toothpaste.",
+     "Japanese says \"need\" last; English says it first."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC10-S006",
+   "pieces": [
+    [
+     "日焼け止めは",
+     "Sunscreen"
+    ],
+    [
+     "あちらの右側にあります。",
+     "is down there on your right,",
+     "One phrase of place; Japanese says \"is\" last."
+    ],
+    [
+     "歯磨き粉は角を曲がったところにございます。",
+     "and you'll find toothpaste just round the corner.",
+     "Japanese says \"you'll find it\" last; English says it first."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC10-S007",
+   "pieces": [
+    [
+     "ありがとうございます。親切にしていただいて、ありがとうございます。",
+     "Thank you, you've been very helpful.",
+     "Japanese says \"thank you\" twice, English once, so the parts would not match alone."
+    ],
+    [
+     "本当に助かりました。",
+     "I'm very grateful.",
+     "One set phrase."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC10-S008",
+   "pieces": [
+    [
+     "いいえ、どういたしまして。",
+     "You're welcome.",
+     "One set reply."
+    ],
+    [
+     "観光でいらっしゃっているんですか？",
+     "Are you here on holiday?",
+     "Japanese says \"on holiday\" first; English says it last."
+    ],
+    [
+     "日本語がとてもお上手ですね。",
+     "You speak very good Japanese.",
+     "Japanese says \"Japanese\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC10-S009",
+   "pieces": [
+    [
+     "ご親切にどうもありがとうございます!",
+     "That's very kind of you!",
+     "One set phrase."
+    ],
+    [
+     "はい、",
+     "Yes,"
+    ],
+    [
+     "休暇で来ていて、",
+     "I'm on holiday,",
+     "Japanese says \"on holiday\" before \"I'm here\"; English says \"I'm\" first."
+    ],
+    [
+     "日本語をもっと上手に話せるように練習が必要なんです。",
+     "and I need to practice more to speak Japanese better.",
+     "Japanese says \"to speak Japanese better\" first and \"need\" last; English says them the other way round."
+    ],
+    [
+     "どうもありがとうございました、",
+     "Thank you very much,",
+     "One set phrase."
+    ],
+    [
+     "それでは失礼します。",
+     "and goodbye.",
+     "One set phrase."
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC10-S010",
+   "pieces": [
+    [
+     "じゅうに。",
+     "12."
+    ],
+    [
+     "じゅうさん。",
+     "13."
+    ],
+    [
+     "じゅうよん。",
+     "14."
+    ],
+    [
+     "ピンク。",
+     "Pink."
+    ],
+    [
+     "グレー。",
+     "Grey."
+    ]
+   ]
+  }
+ ]
+}
