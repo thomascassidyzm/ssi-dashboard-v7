@@ -1,0 +1,499 @@
+{
+  "status": "PREPARED, NOTHING WRITTEN LIVE",
+  "readFrom": {
+    "podVoicesBuiltAt": "2026-12-29T15:22:45.782Z",
+    "languagesBuiltAt": "2026-12-29T15:22:52.147Z"
+  },
+  "notes": [
+    "No language here has a pod pick today, so every restore is a DELETE: it removes that gender, and the language key once both are gone.",
+    "DELETE has no guard: check the live pick is still the one applied here before restoring, or it removes a later choice.",
+    "expect:null makes the PUT refuse (409 PICK_MOVED) if anyone has saved a pick since this was read.",
+    "Each write rewrites the whole pod_voice_picks setting: one at a time, with nobody else saving a pod pick.",
+    "The PUT answers with the pick re-read from the database: that is the read-back.",
+    "voice_id is bare (no cartesia_ prefix), like every pick already live: pod-rerecord.cjs adds the prefix itself."
+  ],
+  "rows": [
+    {
+      "key": "pod_voice_picks.nld.m",
+      "when": "on the go, with a slot from #528",
+      "previous": null,
+      "phraseCastNote": "Kai 2026-11-19 (cs #87): target male — single option (Kai, 19 Nov 14:01Z)",
+      "podCastNow": [
+        "xai:a13662ba951c Thijs"
+      ],
+      "apply": {
+        "method": "PUT",
+        "path": "/api/voicelab/pod-voices/nld/pick",
+        "body": {
+          "gender": "m",
+          "voice": {
+            "provider": "cartesia",
+            "voice_id": "da743a82-ddf2-4d9b-8eb8-ff67ca0b138e",
+            "name": "Stijn"
+          },
+          "expect": null
+        }
+      },
+      "restore": {
+        "method": "DELETE",
+        "path": "/api/voicelab/pod-voices/nld/pick?gender=m",
+        "body": null
+      }
+    },
+    {
+      "key": "pod_voice_picks.nld.f",
+      "when": "on the go, with a slot from #528",
+      "previous": null,
+      "phraseCastNote": "Kai 2026-11-19 (cs #87): target female — Kai favourite (round 2)",
+      "podCastNow": [
+        "xai:58d27475085e Femke"
+      ],
+      "apply": {
+        "method": "PUT",
+        "path": "/api/voicelab/pod-voices/nld/pick",
+        "body": {
+          "gender": "f",
+          "voice": {
+            "provider": "cartesia",
+            "voice_id": "96355f3d-0179-4c9a-a8d8-11ef0779a9b8",
+            "name": "Noa"
+          },
+          "expect": null
+        }
+      },
+      "restore": {
+        "method": "DELETE",
+        "path": "/api/voicelab/pod-voices/nld/pick?gender=f",
+        "body": null
+      }
+    },
+    {
+      "key": "pod_voice_picks.tur.m",
+      "when": "30 December at the earliest, on its own go",
+      "previous": null,
+      "phraseCastNote": "Kai 2026-11-19 (cs #998·AI): target male — single option (Kai, 19 Nov 14:01Z)",
+      "podCastNow": [
+        "xai:670a0c3ac005 Emre"
+      ],
+      "apply": {
+        "method": "PUT",
+        "path": "/api/voicelab/pod-voices/tur/pick",
+        "body": {
+          "gender": "m",
+          "voice": {
+            "provider": "cartesia",
+            "voice_id": "c1cfee3d-532d-47f8-8dd2-8e5b2b66bf1d",
+            "name": "Taylan"
+          },
+          "expect": null
+        }
+      },
+      "restore": {
+        "method": "DELETE",
+        "path": "/api/voicelab/pod-voices/tur/pick?gender=m",
+        "body": null
+      }
+    },
+    {
+      "key": "pod_voice_picks.tur.f",
+      "when": "30 December at the earliest, on its own go",
+      "previous": null,
+      "phraseCastNote": "Kai 2026-11-19 (cs #87): target female — single option (Kai, 19 Nov 14:01Z)",
+      "podCastNow": [
+        "xai:ara Ara"
+      ],
+      "apply": {
+        "method": "PUT",
+        "path": "/api/voicelab/pod-voices/tur/pick",
+        "body": {
+          "gender": "f",
+          "voice": {
+            "provider": "cartesia",
+            "voice_id": "fa7bfcdc-603c-4bf1-a600-a371400d2f8c",
+            "name": "Leyla"
+          },
+          "expect": null
+        }
+      },
+      "restore": {
+        "method": "DELETE",
+        "path": "/api/voicelab/pod-voices/tur/pick?gender=f",
+        "body": null
+      }
+    },
+    {
+      "key": "pod_voice_picks.pol.m",
+      "when": "30 December at the earliest, on its own go",
+      "previous": null,
+      "phraseCastNote": "Kai 2026-11-19 (cs #87): target male — single option (Kai, 19 Nov 14:01Z)",
+      "podCastNow": [
+        "xai:37329fd8895a Mateusz"
+      ],
+      "apply": {
+        "method": "PUT",
+        "path": "/api/voicelab/pod-voices/pol/pick",
+        "body": {
+          "gender": "m",
+          "voice": {
+            "provider": "cartesia",
+            "voice_id": "d358377a-cd1d-45c5-abd0-701314e36cbe",
+            "name": "Marcin"
+          },
+          "expect": null
+        }
+      },
+      "restore": {
+        "method": "DELETE",
+        "path": "/api/voicelab/pod-voices/pol/pick?gender=m",
+        "body": null
+      }
+    },
+    {
+      "key": "pod_voice_picks.pol.f",
+      "when": "30 December at the earliest, on its own go",
+      "previous": null,
+      "phraseCastNote": "Kai 2026-11-19 (cs #998·AI): target female — Kai favourite (round 2)",
+      "podCastNow": [
+        "xai:1b12d5daee6b Aleksandra"
+      ],
+      "apply": {
+        "method": "PUT",
+        "path": "/api/voicelab/pod-voices/pol/pick",
+        "body": {
+          "gender": "f",
+          "voice": {
+            "provider": "cartesia",
+            "voice_id": "f8aacd6e-1ac2-42d3-bcbf-125336ecd0f2",
+            "name": "Ewa"
+          },
+          "expect": null
+        }
+      },
+      "restore": {
+        "method": "DELETE",
+        "path": "/api/voicelab/pod-voices/pol/pick?gender=f",
+        "body": null
+      }
+    },
+    {
+      "key": "pod_voice_picks.swe.m",
+      "when": "30 December at the earliest, on its own go",
+      "previous": null,
+      "phraseCastNote": "Kai 2026-11-19 (cs #998·AI): target male — Kai favourite (round 2)",
+      "podCastNow": [
+        "xai:4c7f16ff Oscar"
+      ],
+      "apply": {
+        "method": "PUT",
+        "path": "/api/voicelab/pod-voices/swe/pick",
+        "body": {
+          "gender": "m",
+          "voice": {
+            "provider": "cartesia",
+            "voice_id": "8c889eba-5b31-4179-8fb2-37bbee22db64",
+            "name": "Nils"
+          },
+          "expect": null
+        }
+      },
+      "restore": {
+        "method": "DELETE",
+        "path": "/api/voicelab/pod-voices/swe/pick?gender=m",
+        "body": null
+      }
+    },
+    {
+      "key": "pod_voice_picks.swe.f",
+      "when": "30 December at the earliest, on its own go",
+      "previous": null,
+      "phraseCastNote": "Kai 2026-11-19 (cs #87): target female — Kai favourite (round 2)",
+      "podCastNow": [
+        "xai:3b312632 Alice"
+      ],
+      "apply": {
+        "method": "PUT",
+        "path": "/api/voicelab/pod-voices/swe/pick",
+        "body": {
+          "gender": "f",
+          "voice": {
+            "provider": "cartesia",
+            "voice_id": "bcdcad6d-4eb6-4a71-89fd-1ae2ce9f95d8",
+            "name": "Freja - Informative Host"
+          },
+          "expect": null
+        }
+      },
+      "restore": {
+        "method": "DELETE",
+        "path": "/api/voicelab/pod-voices/swe/pick?gender=f",
+        "body": null
+      }
+    },
+    {
+      "key": "pod_voice_picks.tha.m",
+      "when": "30 December at the earliest, on its own go",
+      "previous": null,
+      "phraseCastNote": "Kai 2026-11-19 (cs #998·AI): target male — Kai favourite (round 2)",
+      "podCastNow": [
+        "xai:908c4626660f Krit"
+      ],
+      "apply": {
+        "method": "PUT",
+        "path": "/api/voicelab/pod-voices/tha/pick",
+        "body": {
+          "gender": "m",
+          "voice": {
+            "provider": "cartesia",
+            "voice_id": "aaa0bf6d-bc07-40f2-bc6b-66afc5fd42f6",
+            "name": "Chakrit"
+          },
+          "expect": null
+        }
+      },
+      "restore": {
+        "method": "DELETE",
+        "path": "/api/voicelab/pod-voices/tha/pick?gender=m",
+        "body": null
+      }
+    },
+    {
+      "key": "pod_voice_picks.tha.f",
+      "when": "30 December at the earliest, on its own go",
+      "previous": null,
+      "phraseCastNote": "Kai 2026-11-19 (cs #998·AI): target female — Kai favourite (round 2)",
+      "podCastNow": [
+        "xai:ara Ara"
+      ],
+      "apply": {
+        "method": "PUT",
+        "path": "/api/voicelab/pod-voices/tha/pick",
+        "body": {
+          "gender": "f",
+          "voice": {
+            "provider": "cartesia",
+            "voice_id": "273193f7-dbff-438e-b8af-fcc499200b1c",
+            "name": "Narin"
+          },
+          "expect": null
+        }
+      },
+      "restore": {
+        "method": "DELETE",
+        "path": "/api/voicelab/pod-voices/tha/pick?gender=f",
+        "body": null
+      }
+    },
+    {
+      "key": "pod_voice_picks.dan.m",
+      "when": "30 December at the earliest, on its own go",
+      "previous": null,
+      "phraseCastNote": "Kai 2026-11-19 (cs #87): target male — single option (Kai, 19 Nov 14:01Z)",
+      "podCastNow": [
+        "xai:0ih5oi34 Kasper"
+      ],
+      "apply": {
+        "method": "PUT",
+        "path": "/api/voicelab/pod-voices/dan/pick",
+        "body": {
+          "gender": "m",
+          "voice": {
+            "provider": "cartesia",
+            "voice_id": "a466f9e2-28eb-4bb7-925c-8e8984950700",
+            "name": "Søren"
+          },
+          "expect": null
+        }
+      },
+      "restore": {
+        "method": "DELETE",
+        "path": "/api/voicelab/pod-voices/dan/pick?gender=m",
+        "body": null
+      }
+    },
+    {
+      "key": "pod_voice_picks.dan.f",
+      "when": "30 December at the earliest, on its own go",
+      "previous": null,
+      "phraseCastNote": "Kai 2026-11-19 (cs #87): target female — single option (Kai, 19 Nov 14:01Z)",
+      "podCastNow": [
+        "xai:ara Ara"
+      ],
+      "apply": {
+        "method": "PUT",
+        "path": "/api/voicelab/pod-voices/dan/pick",
+        "body": {
+          "gender": "f",
+          "voice": {
+            "provider": "cartesia",
+            "voice_id": "eb929394-68e7-4e08-bd2f-e7055728a5e1",
+            "name": "Mette"
+          },
+          "expect": null
+        }
+      },
+      "restore": {
+        "method": "DELETE",
+        "path": "/api/voicelab/pod-voices/dan/pick?gender=f",
+        "body": null
+      }
+    },
+    {
+      "key": "pod_voice_picks.heb.m",
+      "when": "30 December at the earliest, on its own go",
+      "previous": null,
+      "phraseCastNote": "Kai 2026-11-19 (cs #998·AI): target male — Kai favourite (round 2)",
+      "podCastNow": [
+        "azure:he-IL-AvriNeural אברי"
+      ],
+      "apply": {
+        "method": "PUT",
+        "path": "/api/voicelab/pod-voices/heb/pick",
+        "body": {
+          "gender": "m",
+          "voice": {
+            "provider": "cartesia",
+            "voice_id": "95d91579-a3f1-4bb3-b5e1-9a97ef401628",
+            "name": "Yonatan"
+          },
+          "expect": null
+        }
+      },
+      "restore": {
+        "method": "DELETE",
+        "path": "/api/voicelab/pod-voices/heb/pick?gender=m",
+        "body": null
+      }
+    },
+    {
+      "key": "pod_voice_picks.heb.f",
+      "when": "30 December at the earliest, on its own go",
+      "previous": null,
+      "phraseCastNote": "Kai 2026-11-19 (cs #87): target female — Kai favourite (round 2)",
+      "podCastNow": [
+        "azure:he-IL-HilaNeural הילה"
+      ],
+      "apply": {
+        "method": "PUT",
+        "path": "/api/voicelab/pod-voices/heb/pick",
+        "body": {
+          "gender": "f",
+          "voice": {
+            "provider": "cartesia",
+            "voice_id": "ebc02c0d-61fd-48f2-a6c9-0d6683b7d466",
+            "name": "Ayala"
+          },
+          "expect": null
+        }
+      },
+      "restore": {
+        "method": "DELETE",
+        "path": "/api/voicelab/pod-voices/heb/pick?gender=f",
+        "body": null
+      }
+    },
+    {
+      "key": "pod_voice_picks.ron.m",
+      "when": "30 December at the earliest, on its own go",
+      "previous": null,
+      "phraseCastNote": "Kai 2026-11-19 (cs #998·AI): target male — Kai favourite (round 2)",
+      "podCastNow": [
+        "azure:ro-RO-EmilNeural Emil"
+      ],
+      "apply": {
+        "method": "PUT",
+        "path": "/api/voicelab/pod-voices/ron/pick",
+        "body": {
+          "gender": "m",
+          "voice": {
+            "provider": "cartesia",
+            "voice_id": "a98af725-3118-44e3-a7f6-6bd4fca20b32",
+            "name": "Bogdan"
+          },
+          "expect": null
+        }
+      },
+      "restore": {
+        "method": "DELETE",
+        "path": "/api/voicelab/pod-voices/ron/pick?gender=m",
+        "body": null
+      }
+    },
+    {
+      "key": "pod_voice_picks.ron.f",
+      "when": "30 December at the earliest, on its own go",
+      "previous": null,
+      "phraseCastNote": "Kai 2026-11-19 (cs #998·AI): target female — single option (Kai, 19 Nov 14:01Z)",
+      "podCastNow": [
+        "azure:ro-RO-AlinaNeural Alina"
+      ],
+      "apply": {
+        "method": "PUT",
+        "path": "/api/voicelab/pod-voices/ron/pick",
+        "body": {
+          "gender": "f",
+          "voice": {
+            "provider": "cartesia",
+            "voice_id": "26aa0590-65e4-436e-8dd9-b02e6caa5a37",
+            "name": "Miruna"
+          },
+          "expect": null
+        }
+      },
+      "restore": {
+        "method": "DELETE",
+        "path": "/api/voicelab/pod-voices/ron/pick?gender=f",
+        "body": null
+      }
+    },
+    {
+      "key": "pod_voice_picks.fin.m",
+      "when": "30 December at the earliest, on its own go",
+      "previous": null,
+      "phraseCastNote": "Kai 2026-10-28 job 202: Jari",
+      "podCastNow": [],
+      "apply": {
+        "method": "PUT",
+        "path": "/api/voicelab/pod-voices/fin/pick",
+        "body": {
+          "gender": "m",
+          "voice": {
+            "provider": "cartesia",
+            "voice_id": "8ccd7fcd-846a-4594-bde2-5feec2cba73a",
+            "name": "Jari"
+          },
+          "expect": null
+        }
+      },
+      "restore": {
+        "method": "DELETE",
+        "path": "/api/voicelab/pod-voices/fin/pick?gender=m",
+        "body": null
+      }
+    },
+    {
+      "key": "pod_voice_picks.fin.f",
+      "when": "30 December at the earliest, on its own go",
+      "previous": null,
+      "phraseCastNote": "Kai 2026-10-28 job 202: Milla",
+      "podCastNow": [],
+      "apply": {
+        "method": "PUT",
+        "path": "/api/voicelab/pod-voices/fin/pick",
+        "body": {
+          "gender": "f",
+          "voice": {
+            "provider": "cartesia",
+            "voice_id": "2835e382-643b-4ac6-8f6c-74df549a7ad0",
+            "name": "Milla"
+          },
+          "expect": null
+        }
+      },
+      "restore": {
+        "method": "DELETE",
+        "path": "/api/voicelab/pod-voices/fin/pick?gender=f",
+        "body": null
+      }
+    }
+  ]
+}
