@@ -9,3 +9,4 @@ once `s_pod1` is applied, as they share its clips). No batch is applied without 
 
 Applied: `s_pod1` (4 rows), 2026-12-29 20:26:42Z, event 404d98b1-60c4-450f-9a17-89c201e2619d; undo dry run passes. The 8
 `sv2_pod1` rows then dry-ran clean (8 of 8) and their undo ops are saved; not applied.
+Applied: `sv2_pod1` (8 rows), 2026-12-29 21:04:54Z, event 1f25cce2-a684-4ee0-90f4-8dc17710b79d; undo dry run passes 8 of 8.
