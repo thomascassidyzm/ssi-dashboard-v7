@@ -1,5 +1,5 @@
 {
- "status": "ALL SEVEN APPLIED 2026-12-29: Noa 13:21:00Z, other six 13:23:31Z to 13:23:40Z, each read back (readback.json). Undo: send each row's \"restore\" PUT.",
+ "status": "ALL SEVEN APPLIED 2026-12-29: Noa 13:21:00Z, other six 13:23:31Z to 13:23:40Z, each read back (readback.json). Undo: send each row's \"restore\" PUT. TEN MORE ROWS (heb f onward) added from a live read at 13:26:55Z, NOT YET APPLIED.",
  "readFrom": "GET /api/voicelab/languages",
  "registryBuiltAt": "2026-12-29T12:16:31.401Z",
  "limits": "restore puts back the voice and the exact old note, so the row reads as draft again. It cannot put back assigned_by (the route stamps the signer) or updated_at. created_at and updated_at are not exposed by the registry and were not read.",
@@ -217,6 +217,316 @@
      "gender": "m",
      "rank": 0,
      "voiceId": "cartesia_d358377a-cd1d-45c5-abd0-701314e36cbe",
+     "notes": "draft casting 2026-09-04 — mechanical fill from the Cartesia catalogue in vendor order, no taste applied"
+    }
+   }
+  },
+  {
+   "key": "heb:phrase:f:0",
+   "previous": {
+    "voice_id": "cartesia_ebc02c0d-61fd-48f2-a6c9-0d6683b7d466",
+    "voice_name": "Ayala",
+    "notes": "draft casting 2026-09-04 — mechanical fill from the Cartesia catalogue in vendor order, no taste applied",
+    "assigned_by": "e2e-pod-recording-test@ssi-test.invalid"
+   },
+   "apply": {
+    "method": "PUT",
+    "path": "/api/voicelab/languages/heb/slot",
+    "body": {
+     "slot": "phrase",
+     "gender": "f",
+     "rank": 0,
+     "voiceId": "cartesia_ebc02c0d-61fd-48f2-a6c9-0d6683b7d466",
+     "notes": "Kai 2026-11-19 (cs #87): target female — Kai favourite (round 2)"
+    }
+   },
+   "restore": {
+    "method": "PUT",
+    "path": "/api/voicelab/languages/heb/slot",
+    "body": {
+     "slot": "phrase",
+     "gender": "f",
+     "rank": 0,
+     "voiceId": "cartesia_ebc02c0d-61fd-48f2-a6c9-0d6683b7d466",
+     "notes": "draft casting 2026-09-04 — mechanical fill from the Cartesia catalogue in vendor order, no taste applied"
+    }
+   }
+  },
+  {
+   "key": "ces:phrase:m:0",
+   "previous": {
+    "voice_id": "cartesia_82db1f84-5b96-4364-b04a-4c7ff80e2f8a",
+    "voice_name": "Jan",
+    "notes": "draft casting 2026-09-04 — mechanical fill from the Cartesia catalogue in vendor order, no taste applied",
+    "assigned_by": "e2e-pod-recording-test@ssi-test.invalid"
+   },
+   "apply": {
+    "method": "PUT",
+    "path": "/api/voicelab/languages/ces/slot",
+    "body": {
+     "slot": "phrase",
+     "gender": "m",
+     "rank": 0,
+     "voiceId": "cartesia_82db1f84-5b96-4364-b04a-4c7ff80e2f8a",
+     "notes": "Kai 2026-11-19 (cs #87): target male — the only voice Kai liked in round 1 (Kai, 19 Nov 14:01Z: single option may be picked)"
+    }
+   },
+   "restore": {
+    "method": "PUT",
+    "path": "/api/voicelab/languages/ces/slot",
+    "body": {
+     "slot": "phrase",
+     "gender": "m",
+     "rank": 0,
+     "voiceId": "cartesia_82db1f84-5b96-4364-b04a-4c7ff80e2f8a",
+     "notes": "draft casting 2026-09-04 — mechanical fill from the Cartesia catalogue in vendor order, no taste applied"
+    }
+   }
+  },
+  {
+   "key": "ces:phrase:f:0",
+   "previous": {
+    "voice_id": "cartesia_b66b3a19-31b3-401f-8b08-40d46a61e4f1",
+    "voice_name": "Milena\t- Composed Clarifier",
+    "notes": "draft casting 2026-09-04 — mechanical fill from the Cartesia catalogue in vendor order, no taste applied",
+    "assigned_by": "e2e-pod-recording-test@ssi-test.invalid"
+   },
+   "apply": {
+    "method": "PUT",
+    "path": "/api/voicelab/languages/ces/slot",
+    "body": {
+     "slot": "phrase",
+     "gender": "f",
+     "rank": 0,
+     "voiceId": "cartesia_b66b3a19-31b3-401f-8b08-40d46a61e4f1",
+     "notes": "Kai 2026-11-19 (cs #87): target female — the only voice Kai liked in round 1 (Kai, 19 Nov 14:01Z: single option may be picked)"
+    }
+   },
+   "restore": {
+    "method": "PUT",
+    "path": "/api/voicelab/languages/ces/slot",
+    "body": {
+     "slot": "phrase",
+     "gender": "f",
+     "rank": 0,
+     "voiceId": "cartesia_b66b3a19-31b3-401f-8b08-40d46a61e4f1",
+     "notes": "draft casting 2026-09-04 — mechanical fill from the Cartesia catalogue in vendor order, no taste applied"
+    }
+   }
+  },
+  {
+   "key": "nor:phrase:f:0",
+   "previous": {
+    "voice_id": "cartesia_4f7b1820-6263-4615-87a7-b105768d8f64",
+    "voice_name": "Kari",
+    "notes": "draft casting 2026-09-04 — mechanical fill from the Cartesia catalogue in vendor order, no taste applied",
+    "assigned_by": "e2e-pod-recording-test@ssi-test.invalid"
+   },
+   "apply": {
+    "method": "PUT",
+    "path": "/api/voicelab/languages/nor/slot",
+    "body": {
+     "slot": "phrase",
+     "gender": "f",
+     "rank": 0,
+     "voiceId": "cartesia_4f7b1820-6263-4615-87a7-b105768d8f64",
+     "notes": "Kai 2026-11-19 (cs #87): target female — the only voice Kai liked in round 1 (Kai, 19 Nov 14:01Z: single option may be picked)"
+    }
+   },
+   "restore": {
+    "method": "PUT",
+    "path": "/api/voicelab/languages/nor/slot",
+    "body": {
+     "slot": "phrase",
+     "gender": "f",
+     "rank": 0,
+     "voiceId": "cartesia_4f7b1820-6263-4615-87a7-b105768d8f64",
+     "notes": "draft casting 2026-09-04 — mechanical fill from the Cartesia catalogue in vendor order, no taste applied"
+    }
+   }
+  },
+  {
+   "key": "rus:phrase:m:0",
+   "previous": {
+    "voice_id": "cartesia_1e4176b1-3db9-44d6-a601-4fe68b041942",
+    "voice_name": "Sergei",
+    "notes": "draft casting 2026-09-04 — mechanical fill from the Cartesia catalogue in vendor order, no taste applied",
+    "assigned_by": "e2e-pod-recording-test@ssi-test.invalid"
+   },
+   "apply": {
+    "method": "PUT",
+    "path": "/api/voicelab/languages/rus/slot",
+    "body": {
+     "slot": "phrase",
+     "gender": "m",
+     "rank": 0,
+     "voiceId": "cartesia_1e4176b1-3db9-44d6-a601-4fe68b041942",
+     "notes": "Kai 2026-11-19 (cs #87): target male — the only voice Kai liked in round 1 (Kai, 19 Nov 14:01Z: single option may be picked)"
+    }
+   },
+   "restore": {
+    "method": "PUT",
+    "path": "/api/voicelab/languages/rus/slot",
+    "body": {
+     "slot": "phrase",
+     "gender": "m",
+     "rank": 0,
+     "voiceId": "cartesia_1e4176b1-3db9-44d6-a601-4fe68b041942",
+     "notes": "draft casting 2026-09-04 — mechanical fill from the Cartesia catalogue in vendor order, no taste applied"
+    }
+   }
+  },
+  {
+   "key": "rus:phrase:f:0",
+   "previous": {
+    "voice_id": "cartesia_064b17af-d36b-4bfb-b003-be07dba1b649",
+    "voice_name": "Tatiana",
+    "notes": "draft casting 2026-09-04 — mechanical fill from the Cartesia catalogue in vendor order, no taste applied",
+    "assigned_by": "e2e-pod-recording-test@ssi-test.invalid"
+   },
+   "apply": {
+    "method": "PUT",
+    "path": "/api/voicelab/languages/rus/slot",
+    "body": {
+     "slot": "phrase",
+     "gender": "f",
+     "rank": 0,
+     "voiceId": "cartesia_064b17af-d36b-4bfb-b003-be07dba1b649",
+     "notes": "Kai 2026-11-19 (cs #87): target female — the only voice Kai liked in round 1 (Kai, 19 Nov 14:01Z: single option may be picked)"
+    }
+   },
+   "restore": {
+    "method": "PUT",
+    "path": "/api/voicelab/languages/rus/slot",
+    "body": {
+     "slot": "phrase",
+     "gender": "f",
+     "rank": 0,
+     "voiceId": "cartesia_064b17af-d36b-4bfb-b003-be07dba1b649",
+     "notes": "draft casting 2026-09-04 — mechanical fill from the Cartesia catalogue in vendor order, no taste applied"
+    }
+   }
+  },
+  {
+   "key": "guj:phrase:m:0",
+   "previous": {
+    "voice_id": "cartesia_91925fe5-42ee-4ebe-96c1-c84b12a85a32",
+    "voice_name": "Amit",
+    "notes": "draft casting 2026-09-04 — mechanical fill from the Cartesia catalogue in vendor order, no taste applied",
+    "assigned_by": "e2e-pod-recording-test@ssi-test.invalid"
+   },
+   "apply": {
+    "method": "PUT",
+    "path": "/api/voicelab/languages/guj/slot",
+    "body": {
+     "slot": "phrase",
+     "gender": "m",
+     "rank": 0,
+     "voiceId": "cartesia_91925fe5-42ee-4ebe-96c1-c84b12a85a32",
+     "notes": "Kai 2026-11-19 (cs #87): target male — the only voice Kai liked in round 1 (Kai, 19 Nov 14:01Z: single option may be picked)"
+    }
+   },
+   "restore": {
+    "method": "PUT",
+    "path": "/api/voicelab/languages/guj/slot",
+    "body": {
+     "slot": "phrase",
+     "gender": "m",
+     "rank": 0,
+     "voiceId": "cartesia_91925fe5-42ee-4ebe-96c1-c84b12a85a32",
+     "notes": "draft casting 2026-09-04 — mechanical fill from the Cartesia catalogue in vendor order, no taste applied"
+    }
+   }
+  },
+  {
+   "key": "guj:phrase:f:0",
+   "previous": {
+    "voice_id": "cartesia_4590a461-bc68-4a50-8d14-ac04f5923d22",
+    "voice_name": "Isha",
+    "notes": "draft casting 2026-09-04 — mechanical fill from the Cartesia catalogue in vendor order, no taste applied",
+    "assigned_by": "e2e-pod-recording-test@ssi-test.invalid"
+   },
+   "apply": {
+    "method": "PUT",
+    "path": "/api/voicelab/languages/guj/slot",
+    "body": {
+     "slot": "phrase",
+     "gender": "f",
+     "rank": 0,
+     "voiceId": "cartesia_4590a461-bc68-4a50-8d14-ac04f5923d22",
+     "notes": "Kai 2026-11-19 (cs #87): target female — the only voice Kai liked in round 1 (Kai, 19 Nov 14:01Z: single option may be picked)"
+    }
+   },
+   "restore": {
+    "method": "PUT",
+    "path": "/api/voicelab/languages/guj/slot",
+    "body": {
+     "slot": "phrase",
+     "gender": "f",
+     "rank": 0,
+     "voiceId": "cartesia_4590a461-bc68-4a50-8d14-ac04f5923d22",
+     "notes": "draft casting 2026-09-04 — mechanical fill from the Cartesia catalogue in vendor order, no taste applied"
+    }
+   }
+  },
+  {
+   "key": "pan:phrase:m:0",
+   "previous": {
+    "voice_id": "cartesia_8bacd442-a107-4ec1-b6f1-2fcb3f6f4d56",
+    "voice_name": "Gurpreet",
+    "notes": "draft casting 2026-09-04 — mechanical fill from the Cartesia catalogue in vendor order, no taste applied",
+    "assigned_by": "e2e-pod-recording-test@ssi-test.invalid"
+   },
+   "apply": {
+    "method": "PUT",
+    "path": "/api/voicelab/languages/pan/slot",
+    "body": {
+     "slot": "phrase",
+     "gender": "m",
+     "rank": 0,
+     "voiceId": "cartesia_8bacd442-a107-4ec1-b6f1-2fcb3f6f4d56",
+     "notes": "Kai 2026-11-19 (cs #87): target male — Kai favourite (round 2)"
+    }
+   },
+   "restore": {
+    "method": "PUT",
+    "path": "/api/voicelab/languages/pan/slot",
+    "body": {
+     "slot": "phrase",
+     "gender": "m",
+     "rank": 0,
+     "voiceId": "cartesia_8bacd442-a107-4ec1-b6f1-2fcb3f6f4d56",
+     "notes": "draft casting 2026-09-04 — mechanical fill from the Cartesia catalogue in vendor order, no taste applied"
+    }
+   }
+  },
+  {
+   "key": "tam:phrase:m:0",
+   "previous": {
+    "voice_id": "cartesia_19f28c21-ae34-499f-b64a-f7b09cd9b516",
+    "voice_name": "Karthik",
+    "notes": "draft casting 2026-09-04 — mechanical fill from the Cartesia catalogue in vendor order, no taste applied",
+    "assigned_by": "e2e-pod-recording-test@ssi-test.invalid"
+   },
+   "apply": {
+    "method": "PUT",
+    "path": "/api/voicelab/languages/tam/slot",
+    "body": {
+     "slot": "phrase",
+     "gender": "m",
+     "rank": 0,
+     "voiceId": "cartesia_19f28c21-ae34-499f-b64a-f7b09cd9b516",
+     "notes": "Kai 2026-11-19 (cs #87): target male — the only voice Kai liked in round 1 (Kai, 19 Nov 14:01Z: single option may be picked)"
+    }
+   },
+   "restore": {
+    "method": "PUT",
+    "path": "/api/voicelab/languages/tam/slot",
+    "body": {
+     "slot": "phrase",
+     "gender": "m",
+     "rank": 0,
+     "voiceId": "cartesia_19f28c21-ae34-499f-b64a-f7b09cd9b516",
      "notes": "draft casting 2026-09-04 — mechanical fill from the Cartesia catalogue in vendor order, no taste applied"
     }
    }
