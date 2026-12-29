@@ -19,6 +19,7 @@
 const fs = require('fs');
 const { execFileSync } = require('child_process');
 const { classifyBuildExit, describeStop } = require('./build-stop-reason.cjs');
+const { emptyRetiredSlots } = require('./canonical-source.cjs');
 const { sessionUsage, logSpend } = require('../../shared/claude-usage.cjs');
 
 function isProcessAlive(pid) {
@@ -192,7 +193,10 @@ async function finalizeJob(ctx, job, { exitCode = null, now = new Date(), reason
   try {
     const p = await require('./build-manager.cjs').getBuildProgress(ctx, job.course_code);
     completed = p.completed || 0;
-    total = job.total_seeds || p.total || 0;
+    // p.total already allows for a retired slot this course was laid without; a job's own target does not.
+    total = job.total_seeds
+      ? job.total_seeds - (await emptyRetiredSlots(ctx.supabase, job.course_code, job.total_seeds)).length
+      : p.total || 0;
   } catch { /* progress unknown → classify as not finished */ }
 
   let outcome = classifyBuildExit({ logText, exitCode, completed, total, pass: job.pass, now });
