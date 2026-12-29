@@ -85,6 +85,9 @@
 //     takes of exactly the old line (the booth decides "recorded" by words, so a take left on the old spelling would be
 //     asked for again). Then target_text and the row's stored pieces of it (RESPELL_JSON_COLS), then CLIP_LINKS_MOVED.
 //     A clip of another course is never renamed (CLIP_ELSEWHERE: relink it first). The known side is never touched.
+//     A pod bound to its language's canon is refused (CANON_BOUND) unless the op says canon:true (Aran, 2026-12-29, South
+//     Pod 1). The trigger then moves the master text with the row, so it is allowed only while this is the ONE pod bound
+//     to that master text (CANON_SHARED) and the master line reads exactly as the row does, before and after (CANON_DRIFT).
 
 const crypto = require('crypto');
 const { servesLearners } = require('../../tools/pods/serving-slug.cjs');
@@ -172,7 +175,8 @@ function planPodOp(op, index, courseCode, EditOpError) {
     if (only && !(Array.isArray(only.columns) && Array.isArray(only.clips))) throw new EditOpError(index, 'pod.line.respell only is {columns: [...], clips: [...]}');
     const expect = op.expect && typeof op.expect === 'object' ? op.expect : {};
     if (Object.keys(expect).some(c => c !== 'target_text' && !LINE_CLIP_COLS.includes(c))) throw new EditOpError(index, 'pod.line.respell expect may hold target_text and the clip columns only');
-    return { index, name: op.op, kind: 'pod', podOp: 'respell', lineId, from: op.from, to: op.to, only, expect };
+    if (op.canon !== undefined && typeof op.canon !== 'boolean') throw new EditOpError(index, 'pod.line.respell canon is true or false');
+    return { index, name: op.op, kind: 'pod', podOp: 'respell', lineId, from: op.from, to: op.to, only, expect, canon: op.canon === true };
   }
   if (op.op === 'pod.cast.set') {
     const slug = String(op.pod_slug || '');
@@ -397,10 +401,19 @@ async function runLineText(client, plan, courseCode, { fail }) {
   };
 }
 
+/** The master-text line behind a canon-bound pod line, by the key the trigger uses (20260920_pod_one_text_per_target_language). */
+async function masterText(client, courseCode, globalOrder) {
+  const row = (await client.query(
+    `SELECT target_text FROM canonical_pod_target_text
+      WHERE pod_slug = 'pod-1' AND target_lang = split_part($1, '_for_', 1) AND global_order = $2 FOR UPDATE`,
+    [courseCode, globalOrder])).rows[0];
+  return row ? row.target_text : null;
+}
+
 async function runLineRespell(client, plan, courseCode, { fail }) {
   const { from, to, only } = plan;
   const line = (await client.query(
-    `SELECT s.id, s.pod_id, s.explainer_text, ${[...RESPELL_COLS, ...LINE_CLIP_COLS].map(c => 's.' + c).join(', ')}, p.canonical_lang_text
+    `SELECT s.id, s.pod_id, s.global_order, s.explainer_text, ${[...RESPELL_COLS, ...LINE_CLIP_COLS].map(c => 's.' + c).join(', ')}, p.canonical_lang_text
        FROM listening_pod_sentences s JOIN listening_pods p ON p.id = s.pod_id
       WHERE s.id = $1 AND p.course_code = $2 FOR UPDATE OF s`, [plan.lineId, courseCode])).rows[0];
   if (!line) fail(plan.index, `no pod line ${plan.lineId} in ${courseCode}`, 'NOT_FOUND');
@@ -408,7 +421,15 @@ async function runLineRespell(client, plan, courseCode, { fail }) {
     if (stableJson(line[c]) !== stableJson(v)) fail(plan.index, `before-state drift on ${c} (expected ${JSON.stringify(v)}, found ${JSON.stringify(line[c])})`, 'DRIFT');
   }
   // A trigger copies a canon-bound pod's words to every course of the language: wider than this op's one course.
-  if (line.canonical_lang_text) fail(plan.index, `${line.pod_id} is bound to its language's pod canon; this op edits one course's pod only`, 'CANON_BOUND');
+  if (line.canonical_lang_text) {
+    if (!plan.canon) fail(plan.index, `${line.pod_id} is bound to its language's pod canon; canon:true moves the master text too, while no other pod uses it`, 'CANON_BOUND');
+    const others = (await client.query(
+      `SELECT id FROM listening_pods WHERE canonical_lang_text AND id <> $1
+          AND split_part(course_code, '_for_', 1) = split_part($2, '_for_', 1) ORDER BY id`, [line.pod_id, courseCode])).rows;
+    if (others.length) fail(plan.index, `the master text of ${line.pod_id} is also used by ${others.map(o => o.id).join(', ')}`, 'CANON_SHARED');
+    const master = await masterText(client, courseCode, line.global_order);
+    if (master !== line.target_text) fail(plan.index, `the master text of ${plan.lineId} reads ${JSON.stringify(master)}, not the line's words`, 'CANON_DRIFT');
+  }
 
   const patch = {};
   for (const c of RESPELL_COLS) {
@@ -454,11 +475,16 @@ async function runLineRespell(client, plan, courseCode, { fail }) {
     [plan.lineId, ...cols.map(c => (c === 'target_text' ? patch[c] : JSON.stringify(patch[c])))]);
   const after = (await client.query(`SELECT id, target_text, ${LINE_CLIP_COLS.join(', ')} FROM listening_pod_sentences WHERE id = $1`, [plan.lineId])).rows;
   const kept = assertClipsUnchanged([line], after, plan, fail);
+  if (line.canonical_lang_text) {
+    const master = await masterText(client, courseCode, line.global_order);
+    if (master !== patch.target_text) fail(plan.index, `the master text of ${plan.lineId} did not move with the line`, 'CANON_DRIFT');
+  }
   return {
     result: { line_id: plan.lineId, before: line.target_text, after: after[0].target_text, columns: cols, clips: relabelled, also_on: alsoOn,
+      ...(line.canonical_lang_text ? { master_text: { before: line.target_text, after: patch.target_text, other_pods_using_it: 0 } } : {}),
       ...(hasWord(line.explainer_text, from) ? { left_alone: 'explainer_text says the old spelling (its own clip speaks it)' } : {}),
       clip_links: `clip links unchanged: ${kept.unchanged} of ${kept.checked}`, clip_ids: Object.fromEntries(LINE_CLIP_COLS.map(c => [c, after[0][c]])) },
-    undo_ops: [{ op: 'pod.line.respell', line_id: plan.lineId, from: to, to: from, only: { columns: cols, clips: relabelled.map(r => r.audio_id) } }],
+    undo_ops: [{ op: 'pod.line.respell', line_id: plan.lineId, from: to, to: from, ...(line.canonical_lang_text ? { canon: true } : {}), only: { columns: cols, clips: relabelled.map(r => r.audio_id) } }],
     changed: true,
   };
 }
@@ -701,7 +727,8 @@ const POD_OP_HELP = {
   'pod.line.text': { key: 'line_id', set: 'target_text and/or known_text', note: 'diacritics/case/punctuation only (WORDS_CHANGED otherwise); relabels the linked clip\'s text first when it is this course\'s clip, then the row; clip links never move (CLIP_LINKS_MOVED)' },
   'pod.line.respell': { key: 'line_id', from: 'spelling now', to: 'spelling wanted', pairs: RESPELLINGS.map(p => p.join(' / ')), expect: '{target_text?, target_audio_id?, …clip columns}: DRIFT if the row differs',
     note: "a ruled respelling of one target word said the same: relabels the line's target clips and this course's unlinked human takes of the line first, then the row and its stored pieces; clip links never move",
-    refusals: 'DRIFT, MIXED_SPELLING, CLIP_ELSEWHERE, CLIP_TWIN, CANON_BOUND, CLIP_LINKS_MOVED, NOT_FOUND' },
+    canon: 'true for a line of a canon-bound pod: the master text moves with it, only while no other pod uses that master text',
+    refusals: 'DRIFT, MIXED_SPELLING, CLIP_ELSEWHERE, CLIP_TWIN, CANON_BOUND, CANON_SHARED, CANON_DRIFT, CLIP_LINKS_MOVED, NOT_FOUND' },
   'pod.speaker.voice': { key: 'pod_slug', speaker: 'a key of the pod cast', side: 'target | known', voice_id: 'provider-prefixed voice id',
     note: "held pods only (SERVING_POD); an English side takes only English pod voices for the speaker's sex; no line or clip moves (CLIP_LINKS_MOVED)" },
   'pod.line.words': { key: 'line_id', set: 'target_text and/or known_text (new words)', clips: '{target_audio_id?, known_audio_id?}: the EXISTING clip saying the new words, per side changed',
