@@ -1,3 +1,11 @@
+## 2026-12-29 — Pod 1 known lines are cut to match in 28 courses (cs #963)
+Tom: the splits must match in both languages; his 3 November ruling is to cut the known side from its full sentence where the order agrees.
+- 130 turns have plans in `ops/pod-drill/spans/known-cuts/`, measured by `known-cuts.cjs`. Every cut falls in silence. Nobody has listened to them yet.
+- `known-cuts.cjs` takes `tClips` where each target piece already has its own recording, and `wire-staging.cjs` accepts those ids. Recorded pieces still win over known cuts.
+- `wire-staging.cjs` writes nothing for a course with a mismatched piece and names it.
+- eng_for_spa: its 76 recorded splits name turns of the pod retired on 2 December, so they are no longer served. The plan and recordings are kept.
+- Way back: remove a course's plan and its json, wire again with `--allow-shrink`.
+
 ## 2026-12-28 — An agreed setting can be made live without a login, if live is what was expected (cs #614)
 Tom said yes to the 5-play opening; the only publish route needs a signed-in browser and does not check what it is replacing.
 - `tools/algorithm-config-publish.mjs` makes a recorded version live. It is told which live value to expect and writes nothing if live is anything else, or if the live value was never recorded. Without `--go` it only checks.

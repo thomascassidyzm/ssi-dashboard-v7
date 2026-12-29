@@ -158,7 +158,7 @@ function clipsFor(course, turn) {
       const bad = !l ? 'no such turn in the pod'
         : letters(ps.map((p) => p[0]).join('')) !== letters(l.target_text) ? 'target pieces do not join back to the turn'
         : letters(ps.map((p) => p[1]).join('')) !== letters(l.known_text) ? 'known pieces do not join back to the turn'
-        : ps.some((p) => p[2] !== (l.audio?.target?.id ?? null) || p[3] !== (l.audio?.known?.id ?? null)) ? 'cut from a recording the turn no longer plays' : null;
+        : ps.some((p) => !(p[4] ? [l.audio?.target?.id] : (l.audio?.target_splits || []).map((x) => x.id)).includes(p[2]) || p[3] !== (l.audio?.known?.id ?? null)) ? 'cut from a recording the turn no longer plays' : null;
       if (bad) { s.unresolved.push({ turn: sid, why: `known cut: ${bad}` }); unresolved.push(`${course} ${sid}: known cut: ${bad}`); continue; }
       turns[id] = ps;
       s.knownCuts = (s.knownCuts || 0) + 1; s.pieces += ps.length;

@@ -4,6 +4,7 @@
 //   node tools/pods/pod-drill/known-cuts.cjs <course> [--host=https://staging.saysomethingin.app]
 // Reads  ops/pod-drill/spans/known-cuts/<course>.plan.json
 //   { "<SCnn-Snnn>": { target: [..], known: [..], tClip, kClip, tAt: [seconds], kAt: [seconds] } }
+//   or, where each target piece already has a recording of its own (the turn's target_splits), tClips: [ids] in place of tAt;
 //   the pieces in order on both sides, and roughly where the pause between each pair sits in each recording.
 // Writes ops/pod-drill/spans/known-cuts/<course>.json  { "<row id>": [[target, known, tClip, kClip, tSpan, kSpan, {kFor}], ..] }
 //   which pieces/wire-staging.cjs wires for any turn that has no recorded pieces.
@@ -53,10 +54,10 @@ const plan = JSON.parse(fs.readFileSync(path.join(DIR, `${course}.plan.json`), '
 const turns = {}, red = [];
 for (const [sid, p] of Object.entries(plan).sort(([a], [b]) => (a < b ? -1 : 1))) {
   const n = p.target.length;
-  if (n < 2 || p.known.length !== n || p.tAt.length !== n - 1 || p.kAt.length !== n - 1) { red.push(`${sid}: ${n} target pieces, ${p.known.length} known, ${p.tAt.length} and ${p.kAt.length} pauses`); continue; }
-  const t = spans(p.tClip, p.tAt), k = spans(p.kClip, p.kAt);
+  if (n < 2 || p.known.length !== n || (p.tClips ? p.tClips.length !== n : p.tAt.length !== n - 1) || p.kAt.length !== n - 1) { red.push(`${sid}: ${n} target pieces, ${p.known.length} known, ${(p.tClips || p.tAt).length} target clips or pauses ${p.kAt.length} known pauses`); continue; }
+  const t = p.tClips ? { spans: p.tClips.map(() => null) } : spans(p.tClip, p.tAt), k = spans(p.kClip, p.kAt);
   if (t.why || k.why) { red.push(`${sid}: ${t.why || k.why}`); continue; }
-  const pieces = p.target.map((x, i) => [x, p.known[i], p.tClip, p.kClip, t.spans[i], k.spans[i], { kFor: p.kClip }]);
+  const pieces = p.target.map((x, i) => [x, p.known[i], p.tClips ? p.tClips[i] : p.tClip, p.kClip, t.spans[i], k.spans[i], { kFor: p.kClip }]);
   red.push(...turnFaults(pieces).map((f) => `${sid} ${f}`));
   turns[`${course}:pod-1:${sid}`] = pieces;
 }

@@ -6,8 +6,9 @@
    "turns": 96,
    "whole": 17,
    "split": 79,
-   "pieces": 187,
-   "unresolved": []
+   "pieces": 189,
+   "unresolved": [],
+   "knownCuts": 1
   },
   "cym_n_for_eng": {
    "turns": 411,
@@ -53,15 +54,17 @@
    "turns": 96,
    "whole": 18,
    "split": 78,
-   "pieces": 184,
-   "unresolved": []
+   "pieces": 194,
+   "unresolved": [],
+   "knownCuts": 5
   },
   "eng_for_fra": {
    "turns": 96,
    "whole": 17,
    "split": 79,
-   "pieces": 187,
-   "unresolved": []
+   "pieces": 195,
+   "unresolved": [],
+   "knownCuts": 4
   },
   "eng_for_guj": {
    "turns": 86,
@@ -88,8 +91,9 @@
    "turns": 96,
    "whole": 26,
    "split": 70,
-   "pieces": 162,
-   "unresolved": []
+   "pieces": 172,
+   "unresolved": [],
+   "knownCuts": 4
   },
   "eng_for_kor": {
    "turns": 86,
@@ -121,10 +125,316 @@
   },
   "eng_for_spa": {
    "turns": 86,
-   "whole": 10,
-   "split": 76,
-   "pieces": 179,
-   "unresolved": []
+   "whole": 86,
+   "split": 0,
+   "pieces": 32,
+   "unresolved": [
+    {
+     "turn": "SC01-S02",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC01-S03",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC01-S04",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC02-S02",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC03-S01",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC03-S02",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC03-S03",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC04-S02",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC04-S03",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC05-S01",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC05-S02",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC06-S01",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC06-S02",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC06-S03",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC06-S04",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC06-S05",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC06-S06",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC06-S07",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC06-S08",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC06-S09",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC06-S10",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC06-S11",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC06-S12",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC06-S13",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC07-S01",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC07-S04",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC07-S05",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC07-S07",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC07-S08",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC07-S09",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC07-S11",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC07-S12",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC07-S13",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC07-S14",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC07-S15",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC08-S01",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC08-S02",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC08-S03",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC08-S04",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC08-S05",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC08-S06",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC08-S07",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC08-S08",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC08-S09",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC08-S10",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC08-S12",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC08-S13",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC08-S14",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC08-S15",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC08-S16",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC09-S01",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC09-S02",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC09-S03",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC09-S04",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC09-S05",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC09-S06",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC09-S08",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC09-S09",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC09-S10",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC09-S11",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC09-S13",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC09-S14",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC09-S15",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC09-S16",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC09-S17",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC09-S18",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC10-S01",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC10-S02",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC10-S03",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC10-S04",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC10-S05",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC10-S06",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC10-S07",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC10-S08",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC10-S09",
+     "why": "no such turn in the pod"
+    },
+    {
+     "turn": "SC10-S10",
+     "why": "no such turn in the pod"
+    }
+   ],
+   "knownCuts": 15
   },
   "eng_for_tam": {
    "turns": 86,
@@ -151,8 +461,9 @@
    "turns": 96,
    "whole": 17,
    "split": 79,
-   "pieces": 187,
-   "unresolved": []
+   "pieces": 195,
+   "unresolved": [],
+   "knownCuts": 4
   },
   "ita_for_eng": {
    "turns": 96,
@@ -165,29 +476,33 @@
    "turns": 96,
    "whole": 26,
    "split": 70,
-   "pieces": 162,
-   "unresolved": []
+   "pieces": 168,
+   "unresolved": [],
+   "knownCuts": 3
   },
   "kor_for_eng": {
    "turns": 96,
    "whole": 26,
    "split": 70,
-   "pieces": 161,
-   "unresolved": []
+   "pieces": 165,
+   "unresolved": [],
+   "knownCuts": 2
   },
   "por_br_for_eng": {
    "turns": 96,
    "whole": 17,
    "split": 79,
-   "pieces": 187,
-   "unresolved": []
+   "pieces": 191,
+   "unresolved": [],
+   "knownCuts": 2
   },
   "spa_for_eng": {
    "turns": 96,
    "whole": 17,
    "split": 79,
-   "pieces": 187,
-   "unresolved": []
+   "pieces": 192,
+   "unresolved": [],
+   "knownCuts": 2
   },
   "zho_for_eng": {
    "turns": 96,
@@ -195,6 +510,142 @@
    "split": 77,
    "pieces": 182,
    "unresolved": []
+  },
+  "ara_eg_for_eng": {
+   "turns": 0,
+   "whole": 0,
+   "split": 0,
+   "pieces": 5,
+   "unresolved": [],
+   "knownCuts": 2
+  },
+  "cat_for_spa": {
+   "turns": 0,
+   "whole": 0,
+   "split": 0,
+   "pieces": 12,
+   "unresolved": [],
+   "knownCuts": 3
+  },
+  "deu_for_jpn": {
+   "turns": 0,
+   "whole": 0,
+   "split": 0,
+   "pieces": 43,
+   "unresolved": [],
+   "knownCuts": 20
+  },
+  "ell_for_eng": {
+   "turns": 0,
+   "whole": 0,
+   "split": 0,
+   "pieces": 4,
+   "unresolved": [],
+   "knownCuts": 2
+  },
+  "fas_for_eng": {
+   "turns": 0,
+   "whole": 0,
+   "split": 0,
+   "pieces": 8,
+   "unresolved": [],
+   "knownCuts": 4
+  },
+  "fra_for_jpn": {
+   "turns": 0,
+   "whole": 0,
+   "split": 0,
+   "pieces": 62,
+   "unresolved": [],
+   "knownCuts": 29
+  },
+  "hin_for_eng": {
+   "turns": 0,
+   "whole": 0,
+   "split": 0,
+   "pieces": 2,
+   "unresolved": [],
+   "knownCuts": 1
+  },
+  "hrv_for_eng": {
+   "turns": 0,
+   "whole": 0,
+   "split": 0,
+   "pieces": 14,
+   "unresolved": [],
+   "knownCuts": 5
+  },
+  "hye_for_eng": {
+   "turns": 0,
+   "whole": 0,
+   "split": 0,
+   "pieces": 2,
+   "unresolved": [],
+   "knownCuts": 1
+  },
+  "ita_for_jpn": {
+   "turns": 0,
+   "whole": 0,
+   "split": 0,
+   "pieces": 4,
+   "unresolved": [],
+   "knownCuts": 2
+  },
+  "lit_for_eng": {
+   "turns": 0,
+   "whole": 0,
+   "split": 0,
+   "pieces": 5,
+   "unresolved": [],
+   "knownCuts": 1
+  },
+  "nep_for_eng": {
+   "turns": 0,
+   "whole": 0,
+   "split": 0,
+   "pieces": 6,
+   "unresolved": [],
+   "knownCuts": 3
+  },
+  "por_for_eng": {
+   "turns": 0,
+   "whole": 0,
+   "split": 0,
+   "pieces": 2,
+   "unresolved": [],
+   "knownCuts": 1
+  },
+  "spa_for_jpn": {
+   "turns": 0,
+   "whole": 0,
+   "split": 0,
+   "pieces": 9,
+   "unresolved": [],
+   "knownCuts": 3
+  },
+  "spa_mx_for_eng": {
+   "turns": 0,
+   "whole": 0,
+   "split": 0,
+   "pieces": 4,
+   "unresolved": [],
+   "knownCuts": 2
+  },
+  "swe_for_eng": {
+   "turns": 0,
+   "whole": 0,
+   "split": 0,
+   "pieces": 3,
+   "unresolved": [],
+   "knownCuts": 1
+  },
+  "tha_for_eng": {
+   "turns": 0,
+   "whole": 0,
+   "split": 0,
+   "pieces": 2,
+   "unresolved": [],
+   "knownCuts": 1
   }
  }
 }
