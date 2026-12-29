@@ -11,6 +11,8 @@
  * Decompose runs through the jury-gated stage runner: node tools/course-pipeline/pipeline.cjs build <course>.
  */
 
+const { emptyRetiredSlots } = require('./canonical-source.cjs');
+
 const PIPELINE_STAGES = [
   'translate',
   'decompose',
@@ -136,7 +138,11 @@ async function detectCurrentStage(supabase, courseCode) {
     .eq('course_code', courseCode)
     .single();
 
-  const totalSeeds = courseInfo?.seed_count || 668;
+  // Targets are seed numbers; a course laid without a retired slot finishes that many rows short.
+  const seedCount = courseInfo?.seed_count || 668;
+  const empty = await emptyRetiredSlots(supabase, courseCode, seedCount);
+  const rowsUpTo = (n) => n - empty.filter((slot) => slot <= n).length;
+  const totalSeeds = rowsUpTo(seedCount);
 
   if (!translatedSeeds || translatedSeeds < totalSeeds) return 'translate';
 
@@ -146,7 +152,7 @@ async function detectCurrentStage(supabase, courseCode) {
     .eq('course_code', courseCode)
     .not('decomposed_at', 'is', null);
 
-  const mvpTarget = Math.min(totalSeeds, 300);
+  const mvpTarget = rowsUpTo(Math.min(seedCount, 300));
   if (!decomposed || decomposed < mvpTarget) return 'decompose';
 
   return 'complete';
