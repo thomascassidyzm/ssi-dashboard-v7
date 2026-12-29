@@ -52,8 +52,9 @@ function clipIdsOf(fields) {
   return ids;
 }
 
-/** Pure: what is wrong with a plan (empty = fine). `existing` = Set of course_audio ids that exist. */
-function planProblems(plan, existing) {
+/** Pure: what is wrong with a plan (empty = fine). `existing` = Set of course_audio ids that exist. `held` = the pod is
+ *  held: no learner progress is filed under its slots, so a row's unit count may change there (cs #149). */
+function planProblems(plan, existing, { held = false } = {}) {
   const out = [];
   if (!plan || !plan.podId || !Array.isArray(plan.rows) || !plan.rows.length) return ['plan needs podId and rows'];
   const seen = new Set();
@@ -70,7 +71,7 @@ function planProblems(plan, existing) {
     if ('sentence_audio_ids' in r.after) {
       const b = clipCount(r.before.sentence_audio_ids), a = clipCount(r.after.sentence_audio_ids);
       const unitsBefore = b >= 2 ? b : 1, unitsAfter = a >= 2 ? a : 1;
-      if (unitsBefore !== unitsAfter) out.push(`${tag}: per-sentence units ${unitsBefore} → ${unitsAfter} moves learner slots — use pod-switchover.cjs`);
+      if (unitsBefore !== unitsAfter && !held) out.push(`${tag}: per-sentence units ${unitsBefore} → ${unitsAfter} moves learner slots — use pod-switchover.cjs`);
     }
     if ('known_audio_id' in r.after && r.before.known_audio_id && r.after.known_audio_id &&
         r.before.known_audio_id !== r.after.known_audio_id) {
@@ -108,7 +109,8 @@ async function main() {
   await pg.connect();
   const allIds = [...new Set(plan.rows.flatMap((r) => clipIdsOf(r.after || {})))];
   const { rows: found } = await pg.query('select id::text from course_audio where id = any($1::uuid[])', [allIds]);
-  const problems = planProblems(plan, new Set(found.map((f) => f.id)));
+  const { rows: [pod] } = await pg.query('select visibility from listening_pods where id = $1', [plan.podId]);
+  const problems = planProblems(plan, new Set(found.map((f) => f.id)), { held: pod?.visibility === 'held' });
   const { rows: cur } = await pg.query(`select id, pod_id, ${SWITCHABLE.join(', ')} from listening_pod_sentences where id = any($1::text[])`, [plan.rows.map((r) => r.id)]);
   const byId = new Map(cur.map((c) => [c.id, c]));
   for (const r of plan.rows) {

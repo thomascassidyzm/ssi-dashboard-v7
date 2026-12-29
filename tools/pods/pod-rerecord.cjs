@@ -127,6 +127,44 @@ function newTakeg (row, sentenceCount, takeId, sentenceClip) {
   })
 }
 
+/**
+ * Pure: one row's switch, or {left: why}. NO OLD-VOICE CLIP SURVIVES A SWITCHED ROW (cs #149, 2026-12-29): the whole
+ * line moves to the new take, so an array this step cannot refill from that take is emptied, never left pointing at
+ * the retired voice; the player then drills from the sentence clips or plays the whole line.
+ * `attachSplits` (a HELD copy only) also gives a several-sentence row its sentence clips when it has none or another
+ * number, e.g. after a wording edit emptied them. That changes the unit count learner progress is filed under, so it
+ * is opt-in, and switch-pod-clip-pointers.cjs refuses it on any pod that is not held.
+ */
+function rowSwitch (r, sentences, takeId, sentenceClip, { attachSplits = false } = {}) {
+  for (const k of ['target_audio_id', 'sentence_audio_ids', 'takeg_audio_ids', 'atom_map_fine']) {
+    if (!(k in r)) throw new Error(`rows-before.json has no ${k}: run the snapshot stage first`)
+  }
+  const n = sentences.length
+  const before = { target_audio_id: r.target_audio_id }; const after = { target_audio_id: takeId }
+  const old = (r.sentence_audio_ids || []).filter(Boolean).length
+  if (old >= 2 || (attachSplits && n >= 2)) {
+    // Thai has no . ! ? so its lines read as ONE sentence here: flattening their clips is a decision, never a default.
+    if (n < 2) return { left: `has ${old} sentence clips but the text reads as one sentence` }
+    const ids = sentences.map((_, i) => sentenceClip(i))
+    if (ids.some((x) => !x)) return { left: 'sentence clips incomplete' }
+    if (n !== old && !attachSplits) return { left: `has ${old} sentence clips but the text has ${n} sentences` }
+    before.sentence_audio_ids = r.sentence_audio_ids; after.sentence_audio_ids = ids
+  } else if (old) {
+    before.sentence_audio_ids = r.sentence_audio_ids; after.sentence_audio_ids = null
+  }
+  let tg = newTakeg(r, n, takeId, sentenceClip)
+  if (tg === undefined && (r.takeg_audio_ids || []).some(Boolean)) tg = null
+  if (tg !== undefined) {
+    before.takeg_audio_ids = r.takeg_audio_ids; after.takeg_audio_ids = tg
+    // ms spans in atom_map_fine described the OLD Take G's timebase; nothing measures them on the new take.
+    if (Array.isArray(r.atom_map_fine) && r.atom_map_fine.some((u) => u && (u.target_start_ms != null || u.target_end_ms != null))) {
+      before.atom_map_fine = r.atom_map_fine
+      after.atom_map_fine = r.atom_map_fine.map((u) => (u && (u.target_start_ms != null || u.target_end_ms != null) ? { ...u, target_start_ms: null, target_end_ms: null } : u))
+    }
+  }
+  return { before, after }
+}
+
 // ── IO ──────────────────────────────────────────────────────────────────────────────────────────────────────
 async function pgClient () { const { Client } = require('pg'); const c = new Client({ connectionString: process.env.DATABASE_URL }); await c.connect(); return c }
 
@@ -342,25 +380,12 @@ function plan () {
     if (!t || !t.result.ok || !e || e.refused) { left.push({ g: r.global_order, why: !t ? 'no take' : !t.result.ok ? 'take refused' : 'cut refused' }); continue }
     const n = e.sentences.length
     const sentenceClip = (i) => (n === 1 ? e.takeId : (pub[`${r.id}:${i}`] || {}).id || null)
-    const before = { target_audio_id: r.target_audio_id }; const after = { target_audio_id: e.takeId }
-    const split = (r.sentence_audio_ids || []).filter(Boolean).length >= 2
-    if (split) {
-      const ids = e.sentences.map((_, i) => sentenceClip(i))
-      if (ids.length !== r.sentence_audio_ids.filter(Boolean).length || ids.some((x) => !x)) { left.push({ g: r.global_order, why: 'sentence clips incomplete' }); continue }
-      before.sentence_audio_ids = r.sentence_audio_ids; after.sentence_audio_ids = ids
-    }
-    const tg = newTakeg(r, n, e.takeId, sentenceClip)
-    if (tg !== undefined) {
-      before.takeg_audio_ids = r.takeg_audio_ids; after.takeg_audio_ids = tg
-      // ms spans in atom_map_fine described the OLD Take G's timebase; nothing measures them on the new take.
-      if (Array.isArray(r.atom_map_fine) && r.atom_map_fine.some((u) => u && (u.target_start_ms != null || u.target_end_ms != null))) {
-        before.atom_map_fine = r.atom_map_fine
-        after.atom_map_fine = r.atom_map_fine.map((u) => (u && (u.target_start_ms != null || u.target_end_ms != null) ? { ...u, target_start_ms: null, target_end_ms: null } : u))
-      }
-    }
-    switchPlan.rows.push({ id: r.id, before, after })
+    const sw = rowSwitch(r, e.sentences, e.takeId, sentenceClip, { attachSplits: process.argv.includes('--attach-splits') })
+    if (sw.left) { left.push({ g: r.global_order, why: sw.left }); continue }
+    switchPlan.rows.push({ id: r.id, ...sw })
   }
-  writeJ('switch-plan.json', switchPlan)
+  writeJ('switch-plan.json', switchPlan); writeJ('switch-left.json', left)
+  if (left.length) console.log(`WARNING: ${left.length} rows stay WHOLLY in the old voice; settle them (switch-left.json) before learners get this pod`)
   console.log(`switch plan: ${switchPlan.rows.length}/${rows.length} rows; not switchable: ${left.length}${left.length ? ' ' + JSON.stringify(left) : ''}`)
   console.log(`dry run:  node tools/pods/switch-pod-clip-pointers.cjs ${st('switch-plan.json')}`)
 }
@@ -399,10 +424,10 @@ function page () {
   console.log(`page: ${path.join(outDir, 'index.html')} (${nT} takes, ${nP} cuts, ${flags.length} flagged)`)
 }
 
-module.exports = { findExistingClip, speakerGenders, recastSpeakers, newTakeg, partitionUnits, glueLeadingInterjection }
+module.exports = { findExistingClip, speakerGenders, recastSpeakers, newTakeg, rowSwitch, partitionUnits, glueLeadingInterjection }
 
 if (require.main === module) {
   const stages = { snapshot, render, cut, publish, plan, page }
-  if (!COURSE || !stages[STAGE]) { console.error(`usage: pod-rerecord.cjs <course> <${Object.keys(stages).join('|')}> [--pod=pod-1] [--job=#N] [--go] [--out=dir]`); process.exit(1) }
+  if (!COURSE || !stages[STAGE]) { console.error(`usage: pod-rerecord.cjs <course> <${Object.keys(stages).join('|')}> [--pod=pod-1] [--job=#N] [--go] [--attach-splits] [--out=dir]`); process.exit(1) }
   Promise.resolve(stages[STAGE]()).catch((e) => { console.error('FATAL', e.message || e); process.exit(1) })
 }
