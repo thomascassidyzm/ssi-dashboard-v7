@@ -1,0 +1,1626 @@
+{
+ "note": "cs #963 roll-out, Tom 2026-12-29: small matched pieces, same sense and same order in both languages. A piece is [target, known] or [target, known, why it cannot be shorter].",
+ "turns": [
+  {
+   "course": "hin_for_eng",
+   "id": "SC01-S001",
+   "pieces": [
+    [
+     "सुप्रभात,",
+     "Good morning,"
+    ],
+    [
+     "सारा!",
+     "Sarah!"
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC01-S002",
+   "pieces": [
+    [
+     "सुप्रभात।",
+     "Good morning."
+    ],
+    [
+     "आप कैसी हैं?",
+     "How are you?"
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC01-S003",
+   "pieces": [
+    [
+     "मैं बिल्कुल ठीक हूँ,",
+     "I'm very well,"
+    ],
+    [
+     "शुक्रिया।",
+     "thank you."
+    ],
+    [
+     "क्या आप काम पर जा रही हैं?",
+     "Are you going to work?",
+     "Hindi says \"to work\" before \"going\"; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC01-S004",
+   "pieces": [
+    [
+     "हाँ,",
+     "Yes,"
+    ],
+    [
+     "आज मेरा दिन व्यस्त है।",
+     "I've got a busy day today.",
+     "Hindi says \"today\" first; English says it last."
+    ],
+    [
+     "मुझे उम्मीद है",
+     "I hope"
+    ],
+    [
+     "आपका दिन अच्छा रहेगा।",
+     "you have a good day.",
+     "Hindi says \"your day will be good\"; only the whole phrase matches \"you have a good day\"."
+    ],
+    [
+     "फिर मिलते हैं।",
+     "See you later."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC02-S001",
+   "pieces": [
+    [
+     "माफ़ कीजिए,",
+     "Excuse me,"
+    ],
+    [
+     "क्या यह सीट ली हुई है?",
+     "is this seat taken?",
+     "Hindi says \"is\" last; English says it first."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC02-S002",
+   "pieces": [
+    [
+     "नहीं,",
+     "No,"
+    ],
+    [
+     "यह खाली है।",
+     "it's free."
+    ],
+    [
+     "कृपया, बैठिए।",
+     "Please, go ahead."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC02-S003",
+   "pieces": [
+    [
+     "शहर तक कितनी दूर है?",
+     "How far is it into town?",
+     "Hindi says \"to town\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC02-S004",
+   "pieces": [
+    [
+     "क्या आप मुझे बता सकते हैं",
+     "Can you tell me",
+     "Hindi says \"can\" last; English says it first."
+    ],
+    [
+     "कि शहर तक कितनी दूर है?",
+     "how far it is into town?",
+     "Hindi says \"to town\" before \"how far\"; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC02-S005",
+   "pieces": [
+    [
+     "यह ज़्यादा दूर नहीं है।",
+     "It's not very far.",
+     "Hindi says \"not\" after \"very far\"; English says it before."
+    ],
+    [
+     "शायद",
+     "Maybe"
+    ],
+    [
+     "तीन या चार मील।",
+     "three or four miles."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC03-S001",
+   "pieces": [
+    [
+     "नमस्ते।",
+     "Good afternoon."
+    ],
+    [
+     "मैं आपको क्या दे सकता हूँ?",
+     "What can I get you?",
+     "Hindi says \"you\" before \"what\" and \"can\" last; English says \"what can\" first."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC03-S002",
+   "pieces": [
+    [
+     "नमस्कार।",
+     "Good afternoon."
+    ],
+    [
+     "मुझे एक कॉफ़ी चाहिए,",
+     "I'd like a coffee,",
+     "Hindi says \"a coffee\" before the word for \"like\"; English says it last."
+    ],
+    [
+     "कृपया।",
+     "please."
+    ],
+    [
+     "दूध के साथ",
+     "With milk"
+    ],
+    [
+     "लेकिन चीनी के बिना।",
+     "but with no sugar.",
+     "Hindi says \"without\" after \"sugar\"; English says \"with no\" before it."
+    ],
+    [
+     "पैक करके।",
+     "To take away."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC03-S003",
+   "pieces": [
+    [
+     "क्या आपके पास कुछ खाने के लिए है?",
+     "Do you have any food?",
+     "Hindi needs its last word, \"है\", to say \"have\"; English says \"have\" before \"any food\"."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC03-S004",
+   "pieces": [
+    [
+     "क्या आपके पास कोई स्नैक्स हैं?",
+     "Do you have any snacks?",
+     "Hindi needs its last word, \"हैं\", to say \"have\"; English says \"have\" before \"any snacks\"."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC03-S005",
+   "pieces": [
+    [
+     "क्या आपके पास चिप्स, या मेवे, या कुछ और है?",
+     "Do you have crisps, or nuts, or anything?",
+     "Hindi needs its last word, \"है\", to say \"have\"; English says \"have\" before the whole list."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC03-S006",
+   "pieces": [
+    [
+     "नहीं,",
+     "No,"
+    ],
+    [
+     "हमारे पास सिर्फ पीने की चीज़ें हैं।",
+     "we've only got drinks.",
+     "Hindi needs its last word, \"हैं\", to say \"got\"; English says \"got\" before \"drinks\"."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC03-S007",
+   "pieces": [
+    [
+     "हाँ,",
+     "Yes,"
+    ],
+    [
+     "क्या आपको मेन्यू चाहिए?",
+     "would you like the menu?",
+     "Hindi says \"the menu\" before the word for \"like\"; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC03-S008",
+   "pieces": [
+    [
+     "हाँ,",
+     "Yes,"
+    ],
+    [
+     "कृपया।",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC03-S009",
+   "pieces": [
+    [
+     "यह लीजिए",
+     "Here's"
+    ],
+    [
+     "आपकी कॉफ़ी।",
+     "your coffee."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC03-S010",
+   "pieces": [
+    [
+     "बहुत-बहुत धन्यवाद।",
+     "Thank you very much.",
+     "Hindi says \"very much\" before \"thank you\"; English says it after."
+    ],
+    [
+     "अलविदा।",
+     "Goodbye."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC04-S001",
+   "pieces": [
+    [
+     "हेलो, नमस्ते!",
+     "Hello,"
+    ],
+    [
+     "शुभ संध्या!",
+     "good evening!"
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC04-S002",
+   "pieces": [
+    [
+     "हेलो!",
+     "Hello!"
+    ],
+    [
+     "माफ़ कीजिए,",
+     "I'm sorry"
+    ],
+    [
+     "लेकिन मैं अभी बात नहीं कर सकती।",
+     "but I can't talk at the moment.",
+     "Hindi says \"at the moment\" first and \"can't\" last; English says them the other way round."
+    ],
+    [
+     "मुझे अभी घर जाना है।",
+     "I need to go home now.",
+     "Hindi says \"now\" first and \"need to\" last; English says them the other way round."
+    ],
+    [
+     "क्या हम कल कॉफ़ी पीने चलें?",
+     "Shall we go for a coffee tomorrow?",
+     "Hindi says \"tomorrow\" first and \"go\" last; English says them the other way round."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC04-S003",
+   "pieces": [
+    [
+     "नहीं,",
+     "No,"
+    ],
+    [
+     "माफ़ करना,",
+     "I'm sorry,"
+    ],
+    [
+     "मैं कल व्यस्त हूँ।",
+     "I'm busy tomorrow."
+    ],
+    [
+     "लेकिन शनिवार को चलते हैं।",
+     "But let's go on Saturday.",
+     "Hindi says \"on Saturday\" before \"let's go\"; English says it last."
+    ],
+    [
+     "तब मिलते हैं।",
+     "See you then."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC05-S001",
+   "pieces": [
+    [
+     "नमस्कार, सारा।",
+     "Good evening, Sarah."
+    ],
+    [
+     "क्या आपका दिन लंबा रहा?",
+     "Did you have a long day?",
+     "Hindi asks \"was your day long\", with \"day\" before \"long\"; only the whole question matches."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC05-S002",
+   "pieces": [
+    [
+     "हाँ, बहुत।",
+     "Yes, very."
+    ],
+    [
+     "मैं अभी बहुत थकी हुई हूँ।",
+     "I'm very tired now.",
+     "Hindi says \"now\" before \"very tired\"; English says it last."
+    ],
+    [
+     "शुभ रात्रि।",
+     "Good night."
+    ],
+    [
+     "कल मिलते हैं।",
+     "See you tomorrow."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC06-S001",
+   "pieces": [
+    [
+     "माफ़ कीजिए।",
+     "Excuse me."
+    ],
+    [
+     "नमस्ते।",
+     "Hello."
+    ],
+    [
+     "आपका नाम क्या है?",
+     "What's your name?"
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC06-S002",
+   "pieces": [
+    [
+     "मेरा नाम अन्ना है।",
+     "My name is Anna."
+    ],
+    [
+     "और आप?",
+     "And you?"
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC06-S003",
+   "pieces": [
+    [
+     "मैं जेम्स हूँ।",
+     "I'm James."
+    ],
+    [
+     "आपसे मिलकर खुशी हुई।",
+     "Pleased to meet you.",
+     "Hindi says \"meeting you\" before \"pleased\"; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC06-S004",
+   "pieces": [
+    [
+     "मुझे भी आपसे मिलकर खुशी हुई।",
+     "Pleased to meet you too.",
+     "Hindi says \"me too\" first and \"pleased\" last; English says them the other way round."
+    ],
+    [
+     "आप कहाँ से हैं?",
+     "Where are you from?"
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC06-S005",
+   "pieces": [
+    [
+     "मैं मैनचेस्टर से हूँ,",
+     "I'm from Manchester,",
+     "Hindi says \"am\" last; English says it first."
+    ],
+    [
+     "लेकिन अब लंदन में रहता हूँ।",
+     "but I live in London now.",
+     "Hindi says \"now\" first and \"I live\" last; English says them the other way round."
+    ],
+    [
+     "और आप?",
+     "And you?"
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC06-S006",
+   "pieces": [
+    [
+     "मैं फ्रांस से हूँ।",
+     "I'm from France."
+    ],
+    [
+     "मैं यहाँ दो साल से हूँ।",
+     "I've been here for two years.",
+     "Hindi says \"have been\" last; English says it first."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC06-S007",
+   "pieces": [
+    [
+     "यह बहुत सुंदर शहर है।",
+     "This is a lovely city.",
+     "Hindi says \"is\" last; English says it before \"a lovely city\"."
+    ],
+    [
+     "आप क्या करती हैं?",
+     "What do you do?"
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC06-S008",
+   "pieces": [
+    [
+     "मैं नर्स हूँ,",
+     "I'm a nurse,"
+    ],
+    [
+     "बिल्कुल पास वाले अस्पताल में।",
+     "at the hospital just round the corner.",
+     "Hindi says \"just nearby\" before \"at the hospital\"; English says it after."
+    ],
+    [
+     "और आप?",
+     "And you?"
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC06-S010",
+   "pieces": [
+    [
+     "हाँ, बिल्कुल।",
+     "Yes, of course."
+    ],
+    [
+     "मैं नर्स हूँ।",
+     "I'm a nurse."
+    ],
+    [
+     "मैं अस्पताल में काम करती हूँ।",
+     "I work at the hospital.",
+     "Hindi says \"at the hospital\" before \"work\"; English says it last."
+    ],
+    [
+     "यह यहाँ के पास है।",
+     "It's near here."
+    ],
+    [
+     "और आप क्या करते हैं?",
+     "And what do you do?",
+     "Hindi says \"you\" before \"what\"; English says \"what\" first."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC06-S011",
+   "pieces": [
+    [
+     "मैं अंग्रेज़ी पढ़ाता हूँ,",
+     "I teach English,",
+     "Hindi says \"English\" before \"teach\"; English says it last."
+    ],
+    [
+     "लेकिन स्कूल में नहीं।",
+     "but not in a school."
+    ],
+    [
+     "मैं वयस्कों के साथ काम करता हूँ।",
+     "I work with adults.",
+     "Hindi says \"with adults\" before \"work\"; English says it last."
+    ],
+    [
+     "मैं यहाँ अपनी पत्नी और बच्चों के साथ छुट्टी पर हूँ।",
+     "I'm on holiday here with my wife and children.",
+     "Hindi says \"on holiday\" after \"with my wife and children\"; English says it before."
+    ],
+    [
+     "हम बहुत अच्छा समय बिता रहे हैं।",
+     "We're having a lovely time.",
+     "Hindi says \"a lovely time\" before \"having\"; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC06-S012",
+   "pieces": [
+    [
+     "कितनी दिलचस्प बात है।",
+     "How interesting.",
+     "Hindi says \"what an interesting thing it is\"; only the whole remark matches."
+    ],
+    [
+     "अच्छा,",
+     "Well,"
+    ],
+    [
+     "आपसे मिलकर बहुत खुशी हुई।",
+     "lovely to meet you.",
+     "Hindi says \"meeting you\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC06-S013",
+   "pieces": [
+    [
+     "एक।",
+     "1."
+    ],
+    [
+     "दो।",
+     "2."
+    ],
+    [
+     "तीन।",
+     "3."
+    ],
+    [
+     "सफ़ेद।",
+     "White."
+    ],
+    [
+     "काला।",
+     "Black."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC07-S001",
+   "pieces": [
+    [
+     "नमस्ते।",
+     "Good morning."
+    ],
+    [
+     "मैं आपको क्या दे सकता हूँ?",
+     "What can I get you?",
+     "Hindi says \"you\" before \"what\" and \"can\" last; English says \"what can\" first."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC07-S002",
+   "pieces": [
+    [
+     "मुझे एक ब्लैक कॉफ़ी चाहिए,",
+     "I'd like a black coffee,",
+     "Hindi says \"a black coffee\" before the word for \"like\"; English says it last."
+    ],
+    [
+     "कृपया।",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC07-S003",
+   "pieces": [
+    [
+     "रेगुलर चाहिए",
+     "Do you want regular"
+    ],
+    [
+     "या लार्ज?",
+     "or large?"
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC07-S004",
+   "pieces": [
+    [
+     "मुझे बड़ी वाली चाहिए,",
+     "I'd like large,",
+     "Hindi says \"large\" before the word for \"like\"; English says it last."
+    ],
+    [
+     "कृपया।",
+     "please."
+    ],
+    [
+     "अगर आपके पास ओट मिल्क हो तो उसी के साथ।",
+     "With oat milk if you have it.",
+     "Hindi says \"if you have oat milk\" first and \"with it\" last; English says them the other way round."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC07-S005",
+   "pieces": [
+    [
+     "बिल्कुल।",
+     "Of course."
+    ],
+    [
+     "क्या यहीं बैठेंगे",
+     "Would you like to sit-in"
+    ],
+    [
+     "या ले जाएँगे?",
+     "or takeaway?"
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC07-S006",
+   "pieces": [
+    [
+     "मुझे पैक करके चाहिए,",
+     "I'd like takeaway,",
+     "Hindi says \"takeaway\" before the word for \"like\"; English says it last."
+    ],
+    [
+     "कृपया।",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC07-S007",
+   "pieces": [
+    [
+     "क्या मुझे दो व्हाइट कॉफ़ी और दो ब्लैक कॉफ़ी और उनमें से एक मिल सकती है,",
+     "Could I have two white coffees and two black coffees and one of those,",
+     "Hindi says \"could have\" last; English says it first."
+    ],
+    [
+     "कृपया?",
+     "please?"
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC07-S008",
+   "pieces": [
+    [
+     "अभी लाता हूँ।",
+     "Right away."
+    ],
+    [
+     "और कुछ चाहिए?",
+     "Would you like anything else?",
+     "Hindi says \"anything else\" before the word for \"like\"; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC07-S009",
+   "pieces": [
+    [
+     "हाँ,",
+     "Yes,"
+    ],
+    [
+     "क्या मुझे एक गिलास पानी भी मिल सकता है,",
+     "can I have a glass of water as well,",
+     "Hindi says \"can have\" last; English says it first."
+    ],
+    [
+     "कृपया।",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC07-S010",
+   "pieces": [
+    [
+     "कुल मिलाकर आठ पाउंड चालीस हुए।",
+     "That's eight pound forty altogether.",
+     "Hindi says \"altogether\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC07-S011",
+   "pieces": [
+    [
+     "क्या मैं कार्ड से भुगतान कर सकती हूँ?",
+     "Could I pay by card?",
+     "Hindi says \"by card\" before \"pay\"; English says it last."
+    ],
+    [
+     "क्या आपके पास कॉन्टैक्टलेस है?",
+     "Do you have contactless?",
+     "Hindi needs its last word, \"है\", to say \"have\"; English says \"have\" before \"contactless\"."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC07-S012",
+   "pieces": [
+    [
+     "बिल्कुल।",
+     "Of course."
+    ],
+    [
+     "यह रही मशीन।",
+     "There's the machine."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC07-S013",
+   "pieces": [
+    [
+     "सुप्रभात।",
+     "Good morning."
+    ],
+    [
+     "दो अमेरिकानो",
+     "Two Americanos"
+    ],
+    [
+     "और एक कप चाय,",
+     "and a cup of tea,"
+    ],
+    [
+     "कृपया।",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC07-S014",
+   "pieces": [
+    [
+     "क्या यहीं बैठेंगे?",
+     "Would you like to sit-in?"
+    ],
+    [
+     "खिड़की के पास वाली टेबल",
+     "The table by the window",
+     "Hindi says \"by the window\" before \"the table\"; English says it after."
+    ],
+    [
+     "खाली है।",
+     "is free."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC07-S015",
+   "pieces": [
+    [
+     "पाँच।",
+     "5."
+    ],
+    [
+     "दस।",
+     "10."
+    ],
+    [
+     "पंद्रह।",
+     "15."
+    ],
+    [
+     "लाल।",
+     "Red."
+    ],
+    [
+     "हरा।",
+     "Green."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC08-S001",
+   "pieces": [
+    [
+     "नमस्ते।",
+     "Good evening."
+    ],
+    [
+     "मैं आपको क्या दे सकता हूँ?",
+     "What can I get you?",
+     "Hindi says \"you\" before \"what\" and \"can\" last; English says \"what can\" first."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC08-S002",
+   "pieces": [
+    [
+     "मुझे एक पाइंट चाहिए,",
+     "I'd like a pint,",
+     "Hindi says \"a pint\" before the word for \"like\"; English says it last."
+    ],
+    [
+     "कृपया।",
+     "please."
+    ],
+    [
+     "आपके पास कौन-कौन सी एल्स हैं?",
+     "What ales do you have on?",
+     "Hindi says \"you\" first; English says \"what ales\" first."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC08-S003",
+   "pieces": [
+    [
+     "हमारे पास एक बिटर है",
+     "We've got a bitter",
+     "Hindi needs the last word, \"है\", to say \"got\"; English says \"got\" before \"a bitter\"."
+    ],
+    [
+     "और एक स्टाउट,",
+     "and a stout,"
+    ],
+    [
+     "और दोनों लोकल हैं।",
+     "and they're both local."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC08-S004",
+   "pieces": [
+    [
+     "मुझे बिटर का एक पाइंट चाहिए,",
+     "I'd like a pint of the bitter,",
+     "Hindi says \"of the bitter\" before \"a pint\"; English says it last."
+    ],
+    [
+     "कृपया।",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC08-S005",
+   "pieces": [
+    [
+     "क्या मुझे साइडर का एक हाफ़ मिल सकता है?",
+     "Can I have a half of cider?",
+     "Hindi says \"of cider\" first and \"can have\" last; English says them the other way round."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC08-S006",
+   "pieces": [
+    [
+     "क्या मैं वाइन लिस्ट देख सकता हूँ?",
+     "Could I see the wine list?",
+     "Hindi says \"the wine list\" before \"see\"; English says it last."
+    ],
+    [
+     "मुझे एक गिलास वाइन चाहिए।",
+     "I want a glass of wine.",
+     "Hindi says \"a glass of wine\" before \"want\"; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC08-S007",
+   "pieces": [
+    [
+     "हमारे पास हाउस रेड है, हाउस व्हाइट है,",
+     "We have a house red, a house white,",
+     "Hindi says \"have\" after each wine; English says it once, before both."
+    ],
+    [
+     "या आप हमारी बोतलों में से कोई एक ले सकते हैं।",
+     "or you could have one of our bottles.",
+     "Hindi says \"could have\" last; English says it before \"one of our bottles\"."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC08-S009",
+   "pieces": [
+    [
+     "क्या मुझे एक छोटा गिलास रेड वाइन मिल सकता है?",
+     "Can I have a small glass of red wine?",
+     "Hindi says \"can have\" last; English says it first."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC08-S010",
+   "pieces": [
+    [
+     "मुझे दो और गिलास बीयर चाहिए।",
+     "I'd like two more glasses of beer.",
+     "Hindi says the word for \"like\" last; English says it first."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC08-S011",
+   "pieces": [
+    [
+     "क्या आप लोग आज रात खाना खाएँगे?",
+     "Are you eating tonight?",
+     "Hindi says \"tonight\" before \"eating\"; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC08-S012",
+   "pieces": [
+    [
+     "मुझे नहीं पता",
+     "I'm not sure"
+    ],
+    [
+     "कि मुझे भूख है या नहीं।",
+     "if I'm hungry.",
+     "Hindi says \"whether I'm hungry or not\"; its last words, \"or not\", have no English of their own."
+    ],
+    [
+     "क्या आपके पास मेन्यू है?",
+     "Do you have a menu?",
+     "Hindi needs its last word, \"है\", to say \"have\"; English says \"have\" before \"a menu\"."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC08-S013",
+   "pieces": [
+    [
+     "जी हाँ, बिल्कुल।",
+     "Yes, of course."
+    ],
+    [
+     "लीजिए।",
+     "Here it is."
+    ],
+    [
+     "फ़िश एंड चिप्स",
+     "The fish and chips"
+    ],
+    [
+     "बहुत अच्छे हैं।",
+     "are very good."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC08-S014",
+   "pieces": [
+    [
+     "क्या हमें थोड़ी ब्रेड मिल सकती है?",
+     "Can we have some bread?",
+     "Hindi says \"can have\" last; English says it first."
+    ],
+    [
+     "और टेबल के लिए एक बाउल चिप्स भी।",
+     "And a bowl of chips for the table.",
+     "Hindi says \"for the table\" before \"a bowl of chips\"; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC08-S016",
+   "pieces": [
+    [
+     "चार।",
+     "4."
+    ],
+    [
+     "छह।",
+     "6."
+    ],
+    [
+     "आठ।",
+     "8."
+    ],
+    [
+     "नीला।",
+     "Blue."
+    ],
+    [
+     "पीला।",
+     "Yellow."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC09-S001",
+   "pieces": [
+    [
+     "शुभ संध्या।",
+     "Good evening."
+    ],
+    [
+     "हमने दो लोगों के लिए बुकिंग की है,",
+     "We have a booking for two,",
+     "Hindi says \"for two\" before \"a booking\"; English says it after."
+    ],
+    [
+     "डेविस के नाम पर।",
+     "under the name Davies."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC09-S003",
+   "pieces": [
+    [
+     "क्या आप शुरुआत में सादा पानी लेंगे या स्पार्कलिंग?",
+     "Would you like still or sparkling water to start?",
+     "Hindi says \"to start\" before the water; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC09-S004",
+   "pieces": [
+    [
+     "हमें एक बोतल स्पार्कलिंग पानी और एक बोतल सादा पानी चाहिए,",
+     "We'd like one bottle of sparkling water and one bottle of still water,",
+     "Hindi says the word for \"like\" last; English says it first."
+    ],
+    [
+     "कृपया।",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC09-S005",
+   "pieces": [
+    [
+     "माफ़ कीजिए —",
+     "Excuse me -"
+    ],
+    [
+     "क्या आपके पास ग्लूटेन-फ्री कुछ है?",
+     "do you have anything gluten-free?",
+     "Hindi says \"gluten-free\" before \"anything\", and needs its last word to say \"have\"."
+    ],
+    [
+     "या शाकाहारियों के लिए?",
+     "Or for vegetarians?",
+     "Hindi says \"for\" after \"vegetarians\"; the only cut would leave \"or\" alone as a clip."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC09-S006",
+   "pieces": [
+    [
+     "जी हाँ,",
+     "Yes,"
+    ],
+    [
+     "सैल्मन",
+     "the salmon"
+    ],
+    [
+     "और रिसोट्टो —",
+     "and the risotto"
+    ],
+    [
+     "दोनों ग्लूटेन-फ्री हैं।",
+     "are both gluten-free."
+    ],
+    [
+     "हमारे पास कुछ सलाद भी हैं।",
+     "We also have some salads.",
+     "Hindi says \"also\" after \"some salads\"; English says it before."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC09-S007",
+   "pieces": [
+    [
+     "और आज रात आप क्या सुझाएँगे?",
+     "And what would you recommend tonight?",
+     "Hindi says \"tonight\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC09-S008",
+   "pieces": [
+    [
+     "लैम्ब",
+     "The lamb"
+    ],
+    [
+     "बहुत अच्छा है।",
+     "is excellent."
+    ],
+    [
+     "इसे धीमी आँच पर पकाया गया है,",
+     "It's been slow-cooked,",
+     "Hindi says \"on a low heat\" for \"slow\" and puts \"been\" last; English says \"been\" first."
+    ],
+    [
+     "रोज़मेरी के साथ।",
+     "with rosemary."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC09-S009",
+   "pieces": [
+    [
+     "मैं लैम्ब लूँगी,",
+     "I'll have the lamb,"
+    ],
+    [
+     "कृपया।",
+     "please."
+    ],
+    [
+     "साथ में हरी सब्ज़ियाँ।",
+     "With a side of greens.",
+     "साथ में alone means \"along with it\", not \"With a side\"; the sense of \"a side of greens\" only comes from both pieces together, and \"of greens\" is left hanging for plain हरी सब्ज़ियाँ"
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC09-S010",
+   "pieces": [
+    [
+     "और मेरे लिए रिसोट्टो।",
+     "And the risotto for me.",
+     "Hindi says \"for me\" before \"the risotto\"; English says it last."
+    ],
+    [
+     "शुरुआत में एक छोटा हरा सलाद भी।",
+     "With a small green salad to start.",
+     "Hindi says \"to start\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC09-S011",
+   "pieces": [
+    [
+     "बिल्कुल।",
+     "Of course."
+    ],
+    [
+     "और आप क्या पीना चाहेंगे?",
+     "And what would you like to drink?",
+     "Hindi says \"to drink\" before \"would like\"; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC09-S012",
+   "pieces": [
+    [
+     "क्या हम वाइन लिस्ट देख सकते हैं?",
+     "Could we see the wine list?",
+     "Hindi says \"the wine list\" before \"see\"; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC09-S013",
+   "pieces": [
+    [
+     "हाउस रेड की एक बोतल",
+     "A bottle of the house red",
+     "Hindi says \"of the house red\" before \"a bottle\"; English says it last."
+    ],
+    [
+     "बहुत अच्छी रहेगी।",
+     "would be lovely.",
+     "Hindi says \"lovely\" before \"would be\"; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC09-S014",
+   "pieces": [
+    [
+     "बहुत अच्छा चुनाव।",
+     "Excellent choice."
+    ],
+    [
+     "मैं अभी लाता हूँ।",
+     "I'll bring it right over."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC09-S016",
+   "pieces": [
+    [
+     "बस दो कॉफ़ी,",
+     "Just two coffees,"
+    ],
+    [
+     "कृपया।",
+     "please."
+    ],
+    [
+     "मेरे लिए डिकैफ़।",
+     "Decaf for me."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC09-S017",
+   "pieces": [
+    [
+     "और जब तैयार हों तो बिल भी।",
+     "And the bill, when you're ready.",
+     "Hindi says \"when you're ready\" before \"the bill\"; English says it last."
+    ],
+    [
+     "क्या हम अलग-अलग पेमेंट कर सकते हैं?",
+     "Could we split it?",
+     "Hindi needs the whole phrase \"pay separately\" for \"split it\", and says \"could\" last."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC09-S018",
+   "pieces": [
+    [
+     "सात।",
+     "7."
+    ],
+    [
+     "नौ।",
+     "9."
+    ],
+    [
+     "ग्यारह।",
+     "11."
+    ],
+    [
+     "नारंगी।",
+     "Orange."
+    ],
+    [
+     "बैंगनी।",
+     "Purple."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC10-S001",
+   "pieces": [
+    [
+     "माफ़ कीजिए।",
+     "Excuse me."
+    ],
+    [
+     "क्या आपके पास कोई दर्द की दवाई है?",
+     "Do you have any painkillers?",
+     "Hindi needs its last word, \"है\", to say \"have\"; English says \"have\" before \"any painkillers\"."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC10-S002",
+   "pieces": [
+    [
+     "जी हाँ,",
+     "Yes,"
+    ],
+    [
+     "वो उस गलियारे में हैं,",
+     "they're down that aisle,",
+     "Hindi says \"are\" last; English says it first."
+    ],
+    [
+     "बाईं तरफ़।",
+     "on the left."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC10-S003",
+   "pieces": [
+    [
+     "शुक्रिया।",
+     "Thank you."
+    ],
+    [
+     "और क्या आपके पास बच्चों के लिए भी कोई दर्द की दवाई है?",
+     "And do you have any painkillers for children?",
+     "Hindi says \"for children\" before \"painkillers\"; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC10-S004",
+   "pieces": [
+    [
+     "मुझे लगता है हाँ,",
+     "I think so,",
+     "One short set answer; Hindi says \"yes\" where English says \"so\"."
+    ],
+    [
+     "लेकिन आपको ख़ुद देखना होगा",
+     "but you'll have to look",
+     "Hindi says \"look\" before \"have to\"; English says it last."
+    ],
+    [
+     "पक्का करने के लिए।",
+     "to make sure.",
+     "One set phrase; Hindi says \"to\" last and English says it first."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC10-S005",
+   "pieces": [
+    [
+     "मुझे सनस्क्रीन और टूथपेस्ट भी चाहिए।",
+     "I also need to get some sunscreen and some toothpaste.",
+     "Hindi says \"also need\" last; English says it first."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC10-S006",
+   "pieces": [
+    [
+     "सनस्क्रीन",
+     "Sunscreen"
+    ],
+    [
+     "वहाँ आपकी दाईं तरफ़ है,",
+     "is down there on your right,",
+     "Hindi says \"is\" last; English says it first."
+    ],
+    [
+     "और टूथपेस्ट बस कोने के पास मिलेगा।",
+     "and you'll find toothpaste just round the corner.",
+     "Hindi says \"find\" last; English says it before \"toothpaste\"."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC10-S007",
+   "pieces": [
+    [
+     "शुक्रिया,",
+     "Thank you,"
+    ],
+    [
+     "आपने बहुत मदद की।",
+     "you've been very helpful.",
+     "Hindi says \"you helped a lot\"; only the whole phrase matches."
+    ],
+    [
+     "मैं बहुत आभारी हूँ।",
+     "I'm very grateful.",
+     "Hindi says \"am\" last; English says it first."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC10-S008",
+   "pieces": [
+    [
+     "कोई बात नहीं।",
+     "You're welcome."
+    ],
+    [
+     "क्या आप यहाँ छुट्टियों पर हैं?",
+     "Are you here on holiday?",
+     "Hindi says \"are\" last; English says it first."
+    ],
+    [
+     "आप बहुत अच्छी हिंदी बोलते हैं।",
+     "You speak very good Hindi.",
+     "Hindi says \"speak\" last; English says it before \"very good Hindi\"."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC10-S009",
+   "pieces": [
+    [
+     "आप बहुत अच्छे हैं!",
+     "That's very kind of you!"
+    ],
+    [
+     "जी हाँ,",
+     "Yes,"
+    ],
+    [
+     "मैं छुट्टियों पर हूँ,",
+     "I'm on holiday,"
+    ],
+    [
+     "और मुझे और अभ्यास करना है",
+     "and I need to practice more",
+     "Hindi says \"need to\" last; English says it before \"practice more\"."
+    ],
+    [
+     "ताकि मैं हिंदी बेहतर बोल सकूँ।",
+     "to speak Hindi better.",
+     "Hindi says \"speak\" last; English says it first."
+    ],
+    [
+     "बहुत-बहुत शुक्रिया,",
+     "Thank you very much,",
+     "Hindi says \"very much\" before \"thank you\"; English says it after."
+    ],
+    [
+     "और अलविदा।",
+     "and goodbye."
+    ]
+   ]
+  },
+  {
+   "course": "hin_for_eng",
+   "id": "SC10-S010",
+   "pieces": [
+    [
+     "बारह।",
+     "12."
+    ],
+    [
+     "तेरह।",
+     "13."
+    ],
+    [
+     "चौदह।",
+     "14."
+    ],
+    [
+     "गुलाबी।",
+     "Pink."
+    ],
+    [
+     "स्लेटी।",
+     "Grey."
+    ]
+   ]
+  }
+ ],
+ "whole": {
+  "SC09-S015": "the two sides do not say the same thing, and no cut cures it: plays whole",
+  "SC08-S015": "the two sides do not say the same thing, and no cut cures it: plays whole",
+  "SC06-S009": "the course text has a mistake to correct first: plays whole until then",
+  "SC08-S008": "the course text has a mistake to correct first: plays whole until then",
+  "SC09-S002": "the course text has a mistake to correct first: plays whole until then"
+ }
+}

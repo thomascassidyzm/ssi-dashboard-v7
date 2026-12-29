@@ -1,0 +1,1961 @@
+{
+ "note": "cs #963 roll-out, Tom 2026-12-29: small matched pieces, same sense and same order in both languages. A piece is [target, known] or [target, known, why it cannot be shorter].",
+ "turns": [
+  {
+   "course": "fin_for_eng",
+   "id": "SC01-S002",
+   "pieces": [
+    [
+     "Huomenta.",
+     "Good morning."
+    ],
+    [
+     "Mitä sulle kuuluu?",
+     "How are you?"
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC01-S003",
+   "pieces": [
+    [
+     "Hyvää,",
+     "I'm well,"
+    ],
+    [
+     "kiitos.",
+     "thank you."
+    ],
+    [
+     "Ootko menossa",
+     "Are you going"
+    ],
+    [
+     "töihin?",
+     "to work?"
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC01-S004",
+   "pieces": [
+    [
+     "Joo,",
+     "Yes,"
+    ],
+    [
+     "mulla on",
+     "I've got"
+    ],
+    [
+     "tänään kiireinen päivä.",
+     "a busy day today.",
+     "Finnish says \"today\" first; English says it last."
+    ],
+    [
+     "Hyvää päivänjatkoa sulle.",
+     "I hope you have a good day.",
+     "One set wish: Finnish has no words for \"I hope you have\"."
+    ],
+    [
+     "Moi moi.",
+     "See you later."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC02-S001",
+   "pieces": [
+    [
+     "Anteeksi,",
+     "Excuse me,"
+    ],
+    [
+     "onks tää paikka varattu?",
+     "is this seat taken?",
+     "One short set question."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC02-S002",
+   "pieces": [
+    [
+     "Ei,",
+     "No,"
+    ],
+    [
+     "se on vapaa.",
+     "it's free."
+    ],
+    [
+     "Istu vaan.",
+     "Please, go ahead."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC02-S003",
+   "pieces": [
+    [
+     "Kuinka pitkä matka on",
+     "How far is it",
+     "\"Kuinka pitkä\" alone means \"how long\"; it needs the rest to ask \"how far is it\"."
+    ],
+    [
+     "kaupunkiin?",
+     "into town?"
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC02-S004",
+   "pieces": [
+    [
+     "Voitko kertoa,",
+     "Can you tell me"
+    ],
+    [
+     "kuinka pitkä matka on",
+     "how far it is",
+     "\"Kuinka pitkä\" alone means \"how long\"; it needs the rest to say \"how far it is\"."
+    ],
+    [
+     "kaupunkiin?",
+     "into town?"
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC02-S005",
+   "pieces": [
+    [
+     "Se ei ole",
+     "It's not"
+    ],
+    [
+     "kovin kaukana.",
+     "very far."
+    ],
+    [
+     "Ehkä",
+     "Maybe"
+    ],
+    [
+     "viisi tai kuusi",
+     "five or six"
+    ],
+    [
+     "kilometriä.",
+     "kilometres."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC03-S001",
+   "pieces": [
+    [
+     "Päivää.",
+     "Good afternoon."
+    ],
+    [
+     "Mitäs saisi olla?",
+     "What can I get you?"
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC03-S002",
+   "pieces": [
+    [
+     "Moi.",
+     "Hi."
+    ],
+    [
+     "Saisinko",
+     "I'd like"
+    ],
+    [
+     "kahvin,",
+     "a coffee,"
+    ],
+    [
+     "kiitos.",
+     "please."
+    ],
+    [
+     "Maidolla",
+     "With milk"
+    ],
+    [
+     "mutta ilman",
+     "but with no"
+    ],
+    [
+     "sokeria.",
+     "sugar."
+    ],
+    [
+     "Mukaan.",
+     "To take away."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC03-S003",
+   "pieces": [
+    [
+     "Onko teillä",
+     "Do you have"
+    ],
+    [
+     "ruokaa?",
+     "any food?"
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC03-S004",
+   "pieces": [
+    [
+     "Onko teillä",
+     "Do you have"
+    ],
+    [
+     "naposteltavaa?",
+     "any snacks?"
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC03-S005",
+   "pieces": [
+    [
+     "Onko teillä",
+     "Do you have"
+    ],
+    [
+     "perunalastuja, pähkinöitä",
+     "crisps, or nuts,",
+     "Finnish has no \"or\" between the two, so \"or nuts\" would not match alone."
+    ],
+    [
+     "tai jotain sellaista?",
+     "or anything?"
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC03-S006",
+   "pieces": [
+    [
+     "Ei,",
+     "No,"
+    ],
+    [
+     "meillä on vain",
+     "we've only got"
+    ],
+    [
+     "juomia.",
+     "drinks."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC03-S007",
+   "pieces": [
+    [
+     "Joo,",
+     "Yes,"
+    ],
+    [
+     "haluutsä",
+     "would you like"
+    ],
+    [
+     "ruokalistan?",
+     "the menu?"
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC03-S009",
+   "pieces": [
+    [
+     "Tässä",
+     "Here's"
+    ],
+    [
+     "sun kahvi.",
+     "your coffee."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC03-S010",
+   "pieces": [
+    [
+     "Kiitos paljon.",
+     "Thank you very much."
+    ],
+    [
+     "Hei hei.",
+     "Goodbye."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC04-S001",
+   "pieces": [
+    [
+     "Hei,",
+     "Hello,"
+    ],
+    [
+     "hyvää iltaa!",
+     "good evening!"
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC04-S003",
+   "pieces": [
+    [
+     "Ei,",
+     "No,"
+    ],
+    [
+     "valitettavasti",
+     "I'm sorry,"
+    ],
+    [
+     "mulla on huomenna menoa.",
+     "I'm busy tomorrow.",
+     "Finnish says \"tomorrow\" in the middle; English says it last."
+    ],
+    [
+     "Mutta puhutaan",
+     "But let's talk"
+    ],
+    [
+     "lauantaina.",
+     "on Saturday."
+    ],
+    [
+     "Nähdään silloin.",
+     "See you then."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC05-S001",
+   "pieces": [
+    [
+     "Hyvää iltaa, Sarah.",
+     "Good evening, Sarah."
+    ],
+    [
+     "Oliko sulla",
+     "Did you have"
+    ],
+    [
+     "pitkä päivä?",
+     "a long day?"
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC05-S002",
+   "pieces": [
+    [
+     "Joo, tosi pitkä.",
+     "Yes, very."
+    ],
+    [
+     "Oon",
+     "I'm"
+    ],
+    [
+     "nyt tosi väsynyt.",
+     "very tired now."
+    ],
+    [
+     "Hyvää yötä.",
+     "Good night."
+    ],
+    [
+     "Nähdään huomenna.",
+     "See you tomorrow."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC06-S001",
+   "pieces": [
+    [
+     "Anteeksi.",
+     "Excuse me."
+    ],
+    [
+     "Hei.",
+     "Hello."
+    ],
+    [
+     "Mikä sun nimi on?",
+     "What's your name?"
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC06-S002",
+   "pieces": [
+    [
+     "Mun nimi on Anna.",
+     "My name is Anna."
+    ],
+    [
+     "Entä sun?",
+     "And you?"
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC06-S003",
+   "pieces": [
+    [
+     "Mä oon James.",
+     "I'm James."
+    ],
+    [
+     "Kiva tutustua.",
+     "Pleased to meet you."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC06-S005",
+   "pieces": [
+    [
+     "Mä oon kotoisin Manchesterista,",
+     "I'm from Manchester,",
+     "The Finnish \"from\" is the ending of \"Manchesterista\", so \"I'm from\" would not match alone."
+    ],
+    [
+     "mutta asun",
+     "but I live"
+    ],
+    [
+     "nyt Lontoossa.",
+     "in London now."
+    ],
+    [
+     "Entä sä?",
+     "And you?"
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC06-S006",
+   "pieces": [
+    [
+     "Mä oon kotoisin Ranskasta.",
+     "I'm from France.",
+     "The Finnish \"from\" is the ending of \"Ranskasta\", so \"I'm from\" would not match alone."
+    ],
+    [
+     "Oon ollu täällä",
+     "I've been here"
+    ],
+    [
+     "kaks vuotta.",
+     "for two years."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC06-S007",
+   "pieces": [
+    [
+     "Tää on",
+     "This is"
+    ],
+    [
+     "kaunis kaupunki.",
+     "a lovely city."
+    ],
+    [
+     "Mitä sä teet työksesi?",
+     "What do you do?",
+     "One set question: Finnish needs \"as your job\" to ask it, and English has no words for that part."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC06-S008",
+   "pieces": [
+    [
+     "Oon sairaanhoitaja,",
+     "I'm a nurse,"
+    ],
+    [
+     "sairaalassa",
+     "at the hospital"
+    ],
+    [
+     "tuossa kulman takana.",
+     "just round the corner.",
+     "One phrase of place; \"tuossa\" alone means \"there\", not \"just\"."
+    ],
+    [
+     "Entä sä?",
+     "And you?"
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC06-S009",
+   "pieces": [
+    [
+     "Anteeksi,",
+     "I'm sorry,"
+    ],
+    [
+     "mä en ymmärtäny sua.",
+     "I didn't understand you.",
+     "\"Mä en\" alone means \"I don't\", and the other cut would leave \"you\" alone as a clip."
+    ],
+    [
+     "Mä opettelen",
+     "I'm learning"
+    ],
+    [
+     "suomea.",
+     "Finnish."
+    ],
+    [
+     "Voisitsä",
+     "Could you"
+    ],
+    [
+     "sanoo sen uudestaan",
+     "say that again"
+    ],
+    [
+     "hitaammin?",
+     "more slowly?"
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC06-S010",
+   "pieces": [
+    [
+     "Joo, tottakai.",
+     "Yes, of course."
+    ],
+    [
+     "Oon sairaanhoitaja.",
+     "I'm a nurse."
+    ],
+    [
+     "Mä oon töissä",
+     "I work"
+    ],
+    [
+     "sairaalassa.",
+     "at the hospital."
+    ],
+    [
+     "Se on",
+     "It's"
+    ],
+    [
+     "tässä lähellä.",
+     "near here."
+    ],
+    [
+     "Entä sä, mitä sä teet?",
+     "And what do you do?",
+     "Finnish says \"and you\" first; English has \"you\" in the middle of the question."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC06-S011",
+   "pieces": [
+    [
+     "Mä opetan",
+     "I teach"
+    ],
+    [
+     "englantia…",
+     "English,"
+    ],
+    [
+     "mutta en",
+     "but not"
+    ],
+    [
+     "koulussa.",
+     "in a school."
+    ],
+    [
+     "Mä teen töitä",
+     "I work"
+    ],
+    [
+     "aikuisten kanssa.",
+     "with adults."
+    ],
+    [
+     "Mä oon",
+     "I'm"
+    ],
+    [
+     "täällä lomalla…",
+     "on holiday here"
+    ],
+    [
+     "mun vaimon ja lasten kanssa.",
+     "with my wife and children.",
+     "Finnish says \"with\" last; English says it first."
+    ],
+    [
+     "Meillä on",
+     "We're having"
+    ],
+    [
+     "tosi kiva reissu.",
+     "a lovely time."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC06-S012",
+   "pieces": [
+    [
+     "Kiinnostavaa.",
+     "How interesting."
+    ],
+    [
+     "No,",
+     "Well,"
+    ],
+    [
+     "kiva tavata sut.",
+     "lovely to meet you."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC06-S013",
+   "pieces": [
+    [
+     "Yksi.",
+     "1."
+    ],
+    [
+     "Kaksi.",
+     "2."
+    ],
+    [
+     "Kolme.",
+     "3."
+    ],
+    [
+     "Valkoinen.",
+     "White."
+    ],
+    [
+     "Musta.",
+     "Black."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC07-S001",
+   "pieces": [
+    [
+     "Huomenta.",
+     "Good morning."
+    ],
+    [
+     "Mitäs saisi olla?",
+     "What can I get you?"
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC07-S002",
+   "pieces": [
+    [
+     "Saisinko",
+     "I'd like"
+    ],
+    [
+     "mustan kahvin,",
+     "a black coffee,"
+    ],
+    [
+     "kiitos.",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC07-S003",
+   "pieces": [
+    [
+     "Haluutsä",
+     "Do you want"
+    ],
+    [
+     "tavallisen",
+     "regular"
+    ],
+    [
+     "vai ison?",
+     "or large?"
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC07-S004",
+   "pieces": [
+    [
+     "Saisinko",
+     "I'd like"
+    ],
+    [
+     "ison,",
+     "large,"
+    ],
+    [
+     "kiitos.",
+     "please."
+    ],
+    [
+     "Kauramaidolla,",
+     "With oat milk"
+    ],
+    [
+     "jos teillä on sitä.",
+     "if you have it."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC07-S005",
+   "pieces": [
+    [
+     "Joo, totta kai.",
+     "Of course."
+    ],
+    [
+     "Syötkö täällä",
+     "Would you like to sit-in"
+    ],
+    [
+     "vai otatko mukaan?",
+     "or takeaway?"
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC07-S006",
+   "pieces": [
+    [
+     "Ottaisin mukaan,",
+     "I'd like takeaway,"
+    ],
+    [
+     "kiitos.",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC07-S007",
+   "pieces": [
+    [
+     "Saisinko",
+     "Could I have"
+    ],
+    [
+     "kaksi vaaleaa kahvia",
+     "two white coffees",
+     "Finnish uses the singular after \"two\": \"vaaleaa kahvia\" alone means \"some white coffee\"."
+    ],
+    [
+     "ja kaksi mustaa kahvia",
+     "and two black coffees",
+     "Finnish uses the singular after \"two\": \"mustaa kahvia\" alone means \"some black coffee\"."
+    ],
+    [
+     "ja yhden noista,",
+     "and one of those,"
+    ],
+    [
+     "kiitos?",
+     "please?"
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC07-S008",
+   "pieces": [
+    [
+     "Heti tulee.",
+     "Right away."
+    ],
+    [
+     "Haluutsä",
+     "Would you like"
+    ],
+    [
+     "jotain muuta?",
+     "anything else?"
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC07-S009",
+   "pieces": [
+    [
+     "Kyllä,",
+     "Yes,"
+    ],
+    [
+     "saisinko",
+     "can I have"
+    ],
+    [
+     "myös lasin vettä,",
+     "a glass of water as well,",
+     "Finnish says \"as well\" first; English says it last."
+    ],
+    [
+     "kiitos.",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC07-S010",
+   "pieces": [
+    [
+     "Se tekee",
+     "That's"
+    ],
+    [
+     "yhteensä kahdeksan euroa neljäkymmentä.",
+     "eight euros forty altogether.",
+     "Finnish says \"altogether\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC07-S011",
+   "pieces": [
+    [
+     "Saisinko maksaa",
+     "Could I pay"
+    ],
+    [
+     "kortilla?",
+     "by card?"
+    ],
+    [
+     "Onks täällä lähimaksu?",
+     "Do you have contactless?",
+     "\"Onks täällä\" alone means \"is there here\", not \"do you have\"."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC07-S012",
+   "pieces": [
+    [
+     "Totta kai.",
+     "Of course."
+    ],
+    [
+     "Tuolla on",
+     "There's"
+    ],
+    [
+     "laite.",
+     "the machine."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC07-S013",
+   "pieces": [
+    [
+     "Huomenta.",
+     "Morning."
+    ],
+    [
+     "Kaksi americanoa",
+     "Two Americanos",
+     "Finnish uses the singular after \"two\", so \"americanoa\" alone would not match \"Americanos\"."
+    ],
+    [
+     "ja kupillinen",
+     "and a cup"
+    ],
+    [
+     "teetä,",
+     "of tea,"
+    ],
+    [
+     "kiitos.",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC07-S014",
+   "pieces": [
+    [
+     "Haluutsä",
+     "Would you like"
+    ],
+    [
+     "syödä täällä?",
+     "to sit-in?"
+    ],
+    [
+     "Pöytä",
+     "The table"
+    ],
+    [
+     "ikkunan vieressä",
+     "by the window"
+    ],
+    [
+     "on vapaa.",
+     "is free."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC07-S015",
+   "pieces": [
+    [
+     "Viis.",
+     "5."
+    ],
+    [
+     "Kymmenen.",
+     "10."
+    ],
+    [
+     "Viistoista.",
+     "15."
+    ],
+    [
+     "Punainen.",
+     "Red."
+    ],
+    [
+     "Vihreä.",
+     "Green."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC08-S001",
+   "pieces": [
+    [
+     "Hyvää iltaa.",
+     "Good evening."
+    ],
+    [
+     "Mitäs saisi olla?",
+     "What can I get you?"
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC08-S002",
+   "pieces": [
+    [
+     "Saisinko",
+     "I'd like"
+    ],
+    [
+     "tuopin,",
+     "a pint,"
+    ],
+    [
+     "kiitos.",
+     "please."
+    ],
+    [
+     "Mitä oluita",
+     "What beers"
+    ],
+    [
+     "teillä on hanassa?",
+     "do you have on tap?"
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC08-S003",
+   "pieces": [
+    [
+     "Meillä on",
+     "We've got"
+    ],
+    [
+     "vaalea",
+     "a light one"
+    ],
+    [
+     "ja tumma,",
+     "and a dark one,"
+    ],
+    [
+     "ja molemmat on",
+     "and they're both"
+    ],
+    [
+     "paikallisia.",
+     "local."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC08-S004",
+   "pieces": [
+    [
+     "Saisinko",
+     "Could I have"
+    ],
+    [
+     "tuopin",
+     "a pint"
+    ],
+    [
+     "sitä vaaleaa,",
+     "of the light one,"
+    ],
+    [
+     "kiitos.",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC08-S005",
+   "pieces": [
+    [
+     "Voinko saada",
+     "Can I have"
+    ],
+    [
+     "pienen siiderin?",
+     "a small cider?"
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC08-S006",
+   "pieces": [
+    [
+     "Saisinko nähdä",
+     "Could I see"
+    ],
+    [
+     "viinilistan?",
+     "the wine list?"
+    ],
+    [
+     "Haluaisin",
+     "I want"
+    ],
+    [
+     "lasin viiniä.",
+     "a glass of wine."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC08-S007",
+   "pieces": [
+    [
+     "Meillä on",
+     "We have"
+    ],
+    [
+     "talon punaviini,",
+     "a house red,"
+    ],
+    [
+     "talon valkoviini,",
+     "a house white,"
+    ],
+    [
+     "tai voitte valita",
+     "or you could have"
+    ],
+    [
+     "jonkin pulloviineistämme.",
+     "one of our bottles.",
+     "\"Jonkin\" alone means \"some\", not the number one."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC08-S008",
+   "pieces": [
+    [
+     "Saisinko",
+     "I'd like"
+    ],
+    [
+     "ison lasin",
+     "a large glass"
+    ],
+    [
+     "valkoviiniä,",
+     "of white wine,"
+    ],
+    [
+     "kiitos.",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC08-S009",
+   "pieces": [
+    [
+     "Voinko saada",
+     "Can I have"
+    ],
+    [
+     "pienen lasin",
+     "a small glass"
+    ],
+    [
+     "punaviiniä?",
+     "of red wine?"
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC08-S010",
+   "pieces": [
+    [
+     "Saisinko",
+     "I'd like"
+    ],
+    [
+     "vielä kaksi lasillista",
+     "two more glasses",
+     "Finnish says \"more\" before \"two\"; English says it after."
+    ],
+    [
+     "olutta.",
+     "of beer."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC08-S011",
+   "pieces": [
+    [
+     "Syöttekö te",
+     "Are you eating"
+    ],
+    [
+     "tänä iltana?",
+     "tonight?"
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC08-S012",
+   "pieces": [
+    [
+     "En oo varma,",
+     "I'm not sure"
+    ],
+    [
+     "onks mulla nälkä.",
+     "if I'm hungry."
+    ],
+    [
+     "Onks teillä",
+     "Do you have"
+    ],
+    [
+     "ruokalistaa?",
+     "a menu?"
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC08-S013",
+   "pieces": [
+    [
+     "Joo, tottakai.",
+     "Yes, of course."
+    ],
+    [
+     "Tässä se on.",
+     "Here it is."
+    ],
+    [
+     "Lohikeitto",
+     "The salmon soup"
+    ],
+    [
+     "on tosi hyvää.",
+     "is very good."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC08-S014",
+   "pieces": [
+    [
+     "Voitaisiinko me",
+     "Can we"
+    ],
+    [
+     "saada leipää?",
+     "have some bread?"
+    ],
+    [
+     "Ja kulhollinen",
+     "And a bowl"
+    ],
+    [
+     "ranskalaisia",
+     "of fries"
+    ],
+    [
+     "pöytään.",
+     "for the table."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC08-S015",
+   "pieces": [
+    [
+     "Onko teillä",
+     "Do you have"
+    ],
+    [
+     "voileipiä?",
+     "any sandwiches?"
+    ],
+    [
+     "Saisinko",
+     "I'd like"
+    ],
+    [
+     "juustovoileivän,",
+     "a cheese sandwich,"
+    ],
+    [
+     "kiitos.",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC08-S016",
+   "pieces": [
+    [
+     "Neljä.",
+     "4."
+    ],
+    [
+     "Kuusi.",
+     "6."
+    ],
+    [
+     "Kahdeksan.",
+     "8."
+    ],
+    [
+     "Sininen.",
+     "Blue."
+    ],
+    [
+     "Keltainen.",
+     "Yellow."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC09-S001",
+   "pieces": [
+    [
+     "Hyvää iltaa.",
+     "Good evening."
+    ],
+    [
+     "Meillä on",
+     "We have"
+    ],
+    [
+     "varaus",
+     "a booking"
+    ],
+    [
+     "kahdelle,",
+     "for two,"
+    ],
+    [
+     "nimellä Davies.",
+     "under the name Davies."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC09-S002",
+   "pieces": [
+    [
+     "Tervetuloa.",
+     "Welcome."
+    ],
+    [
+     "Tulkaa perässä.",
+     "Please follow me."
+    ],
+    [
+     "Tässä on",
+     "Here are"
+    ],
+    [
+     "ruokalistat.",
+     "the menus."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC09-S003",
+   "pieces": [
+    [
+     "Saisiko olla",
+     "Would you like"
+    ],
+    [
+     "hiilihapotonta vai hiilihapollista vettä",
+     "still or sparkling water",
+     "\"still\" heard alone is not understood as \"still water\" (it reads as \"yet\"), and the noun sits in the next piece; the cutter's own reason for piece 3 (an adjective must not lose its noun) applies here too"
+    ],
+    [
+     "alkuun?",
+     "to start?"
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC09-S004",
+   "pieces": [
+    [
+     "Saisimmeko",
+     "We'd like"
+    ],
+    [
+     "yhden pullon",
+     "one bottle"
+    ],
+    [
+     "hiilihapollista vettä",
+     "of sparkling water",
+     "The only cut would leave \"sparkling\" without its noun."
+    ],
+    [
+     "ja yhden pullon",
+     "and one bottle"
+    ],
+    [
+     "hiilihapotonta vettä,",
+     "of still water,",
+     "The only cut would leave \"still\" without its noun."
+    ],
+    [
+     "kiitos.",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC09-S005",
+   "pieces": [
+    [
+     "Anteeksi…",
+     "Excuse me -"
+    ],
+    [
+     "onko teillä",
+     "do you have"
+    ],
+    [
+     "jotain",
+     "anything"
+    ],
+    [
+     "gluteenitonta?",
+     "gluten-free?"
+    ],
+    [
+     "Tai kasvissyöjille?",
+     "Or for vegetarians?"
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC09-S006",
+   "pieces": [
+    [
+     "Joo,",
+     "Yes,"
+    ],
+    [
+     "sekä lohi että risotto on",
+     "the salmon and the risotto are both",
+     "Finnish says \"both\" before the salmon; English says it after the risotto."
+    ],
+    [
+     "gluteenitonta.",
+     "gluten-free."
+    ],
+    [
+     "Meillä on myös",
+     "We also have"
+    ],
+    [
+     "salaatteja.",
+     "some salads."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC09-S007",
+   "pieces": [
+    [
+     "Ja mitä",
+     "And what"
+    ],
+    [
+     "sä suosittelisit",
+     "would you recommend"
+    ],
+    [
+     "tänä iltana?",
+     "tonight?"
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC09-S008",
+   "pieces": [
+    [
+     "Karitsa",
+     "The lamb"
+    ],
+    [
+     "on tosi hyvää.",
+     "is excellent."
+    ],
+    [
+     "Se on haudutettu hitaasti",
+     "It's been slow-cooked,",
+     "\"Se on\" alone means \"it is\", and Finnish says \"cooked\" before \"slow\"."
+    ],
+    [
+     "rosmariinilla.",
+     "with rosemary."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC09-S010",
+   "pieces": [
+    [
+     "Ja mulle risotto.",
+     "And the risotto for me.",
+     "Finnish says \"for me\" before the risotto; English says it after."
+    ],
+    [
+     "Pienen vihreän salaatin kanssa",
+     "With a small green salad",
+     "Finnish says \"with\" last; English says it first."
+    ],
+    [
+     "alkuun.",
+     "to start."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC09-S011",
+   "pieces": [
+    [
+     "Selvä.",
+     "Of course."
+    ],
+    [
+     "Entä mitä",
+     "And what"
+    ],
+    [
+     "haluatte juoda?",
+     "would you like to drink?"
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC09-S012",
+   "pieces": [
+    [
+     "Saisimmeko nähdä",
+     "Could we see"
+    ],
+    [
+     "viinilistan?",
+     "the wine list?"
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC09-S013",
+   "pieces": [
+    [
+     "Pullo",
+     "A bottle"
+    ],
+    [
+     "talon punaviiniä",
+     "of the house red",
+     "\"Red\" alone would be the colour; here it means red wine."
+    ],
+    [
+     "olisi ihanaa.",
+     "would be lovely."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC09-S014",
+   "pieces": [
+    [
+     "Hyvä valinta.",
+     "Excellent choice."
+    ],
+    [
+     "Tuon heti.",
+     "I'll bring it right over."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC09-S015",
+   "pieces": [
+    [
+     "Onko kaikki hyvin?",
+     "Is everything alright?",
+     "One short set question."
+    ],
+    [
+     "Onko teillä",
+     "Do you have"
+    ],
+    [
+     "tilaa",
+     "any room"
+    ],
+    [
+     "jälkiruoalle?",
+     "for dessert?"
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC09-S016",
+   "pieces": [
+    [
+     "Vain kaksi kahvia,",
+     "Just two coffees,"
+    ],
+    [
+     "kiitos.",
+     "please."
+    ],
+    [
+     "Mulle kofeiiniton.",
+     "Decaf for me.",
+     "Finnish says \"for me\" before \"decaf\"; English says \"decaf\" first."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC09-S017",
+   "pieces": [
+    [
+     "Ja lasku,",
+     "And the bill,"
+    ],
+    [
+     "kun olette valmiit.",
+     "when you're ready."
+    ],
+    [
+     "Voisimmeko",
+     "Could we"
+    ],
+    [
+     "jakaa sen?",
+     "split it?"
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC09-S018",
+   "pieces": [
+    [
+     "Seitsemän.",
+     "7."
+    ],
+    [
+     "Yhdeksän.",
+     "9."
+    ],
+    [
+     "Yksitoista.",
+     "11."
+    ],
+    [
+     "Oranssi.",
+     "Orange."
+    ],
+    [
+     "Violetti.",
+     "Purple."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC10-S001",
+   "pieces": [
+    [
+     "Anteeksi.",
+     "Excuse me."
+    ],
+    [
+     "Onks teillä",
+     "Do you have"
+    ],
+    [
+     "särkylääkkeitä?",
+     "any painkillers?"
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC10-S002",
+   "pieces": [
+    [
+     "Joo, ne on",
+     "Yes, they're"
+    ],
+    [
+     "tuolla käytävällä,",
+     "down that aisle,"
+    ],
+    [
+     "vasemmalla.",
+     "on the left."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC10-S003",
+   "pieces": [
+    [
+     "Kiitos.",
+     "Thank you."
+    ],
+    [
+     "Ja onks teillä",
+     "And do you have"
+    ],
+    [
+     "särkylääkkeitä",
+     "any painkillers"
+    ],
+    [
+     "lapsille?",
+     "for children?"
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC10-S004",
+   "pieces": [
+    [
+     "Luulisin niin,",
+     "I think so,"
+    ],
+    [
+     "mutta kannattaa tarkistaa",
+     "but you'll have to look",
+     "\"Kannattaa\" alone means \"it's worth it\"; only the whole phrase matches."
+    ],
+    [
+     "varmuuden vuoksi.",
+     "to make sure."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC10-S005",
+   "pieces": [
+    [
+     "Mun täytyy myös",
+     "I also need"
+    ],
+    [
+     "saada",
+     "to get"
+    ],
+    [
+     "aurinkovoidetta",
+     "some sunscreen"
+    ],
+    [
+     "ja hammastahnaa.",
+     "and some toothpaste."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC10-S006",
+   "pieces": [
+    [
+     "Aurinkovoide",
+     "Sunscreen"
+    ],
+    [
+     "on tuolla",
+     "is down there"
+    ],
+    [
+     "oikealla,",
+     "on your right,"
+    ],
+    [
+     "ja hammastahnan löydät",
+     "and you'll find toothpaste",
+     "Finnish says \"toothpaste\" before \"you'll find\"; English says it after."
+    ],
+    [
+     "ihan kulman takaa.",
+     "just round the corner."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC10-S007",
+   "pieces": [
+    [
+     "Kiitos,",
+     "Thank you,"
+    ],
+    [
+     "sä oot ollu",
+     "you've been"
+    ],
+    [
+     "tosi avulias.",
+     "very helpful."
+    ],
+    [
+     "Oon",
+     "I'm"
+    ],
+    [
+     "tosi kiitollinen.",
+     "very grateful."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC10-S008",
+   "pieces": [
+    [
+     "Ei kestä.",
+     "You're welcome."
+    ],
+    [
+     "Oletko täällä",
+     "Are you here"
+    ],
+    [
+     "lomalla?",
+     "on holiday?"
+    ],
+    [
+     "Puhut hyvin suomea.",
+     "You speak very good Finnish.",
+     "Finnish says \"you speak Finnish well\": \"hyvin\" goes with \"speak\", so \"very good Finnish\" would not match alone."
+    ]
+   ]
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "SC10-S009",
+   "pieces": [
+    [
+     "Se on",
+     "That's"
+    ],
+    [
+     "tosi ystävällistä",
+     "very kind",
+     "The only cut would leave \"very\" alone as a clip."
+    ],
+    [
+     "sulta!",
+     "of you!"
+    ],
+    [
+     "Joo,",
+     "Yes,"
+    ],
+    [
+     "oon",
+     "I'm"
+    ],
+    [
+     "lomalla,",
+     "on holiday,"
+    ],
+    [
+     "ja mun pitää",
+     "and I need to"
+    ],
+    [
+     "harjoitella lisää,",
+     "practice more"
+    ],
+    [
+     "että puhun suomea paremmin.",
+     "to speak Finnish better.",
+     "\"että puhun suomea\" alone means \"that I speak Finnish\", not \"to speak Finnish\"; the LONG reason is false, because adding \"suomea\" does not cure it. Only with \"paremmin\" does it read as a purpose (\"so that I speak Finnish better\")"
+    ],
+    [
+     "Kiitos paljon, moi moi.",
+     "Thank you very much, and goodbye.",
+     "Finnish has no \"and\" here, so \"and goodbye\" would not match alone."
+    ]
+   ]
+  }
+ ],
+ "whole": {
+  "SC04-S002": "the course text has a mistake to correct first: plays whole until then",
+  "SC06-S004": "the course text has a mistake to correct first: plays whole until then",
+  "SC09-S009": "the course text has a mistake to correct first: plays whole until then",
+  "SC10-S010": "the course text has a mistake to correct first: plays whole until then"
+ }
+}
