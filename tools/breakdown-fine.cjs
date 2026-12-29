@@ -37,6 +37,7 @@
 require('dotenv').config({ path: require('path').join(__dirname, '..', '.env') })
 const { createClient } = require('@supabase/supabase-js')
 const { execFile } = require('child_process')
+const { readAllPages } = require('../services/shared/paged-read.cjs')
 
 const COURSE = process.argv[2]
 const ORDERS = (process.argv[3] || '').split(',').map(Number).filter(Boolean)
@@ -113,11 +114,14 @@ function tileAndSnap(units, targetText) {
 }
 
 ;(async () => {
-  const { data: legos } = await supabase.from('course_legos').select('target_text, known_text').eq('course_code', COURSE).limit(5000)
-  const inv = (legos || []).filter(l => l.target_text && l.known_text).map(l => ({ t: l.target_text, k: l.known_text, b: bare(l.target_text) }))
-  let q = supabase.from('listening_pod_sentences').select('id, global_order, target_text, known_text').eq('pod_id', `${COURSE}:${POD}`).order('global_order')
-  if (ORDERS.length) q = q.in('global_order', ORDERS)
-  const { data: sents } = await q
+  // Pages of 1,000: the live-database guard refuses a larger read. readAllPages orders by the unique id
+  // and throws on a failed page, so a partial list never reaches the prompts.
+  const legos = await readAllPages(() => supabase.from('course_legos').select('id, target_text, known_text').eq('course_code', COURSE), { pageSize: 1000 })
+  const inv = legos.filter(l => l.target_text && l.known_text).map(l => ({ t: l.target_text, k: l.known_text, b: bare(l.target_text) }))
+  const sents = await readAllPages(() => {
+    const q = supabase.from('listening_pod_sentences').select('id, global_order, target_text, known_text').eq('pod_id', `${COURSE}:${POD}`).order('global_order')
+    return ORDERS.length ? q.in('global_order', ORDERS) : q
+  }, { pageSize: 1000 })
 
   // "flag over-long phrases" (Aran, 2026-07-14): short phrases self-combine
   // naturally by the final double-repeat, so a phrase this script authors
@@ -159,7 +163,10 @@ function tileAndSnap(units, targetText) {
         target_end_ms: null,
       }
     })
-    if (!dry) await supabase.from('listening_pod_sentences').update({ atom_map_fine: map }).eq('id', s.id)
+    if (!dry) {
+      const { error } = await supabase.from('listening_pod_sentences').update({ atom_map_fine: map }).eq('id', s.id)
+      if (error) throw new Error(`S${s.global_order}: write failed (${ok} line(s) already written): ${error.message}`)
+    }
     const longFlags = units.filter(a => isOverlong(a.target))
     if (longFlags.length) overlong++
     console.log(`S${s.global_order}: ✓ ${map.length} units — ${units.map(a => a.gloss ? a.target : a.target + '(name)').join(' | ')}${longFlags.length ? `  ⚠ OVERLONG: ${longFlags.map(a => `"${a.target}"`).join(', ')}` : ''}`)
