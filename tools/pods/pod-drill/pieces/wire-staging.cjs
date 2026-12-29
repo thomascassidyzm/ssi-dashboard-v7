@@ -3,7 +3,7 @@
 // out, all regenerable, none hand-edited:
 //   <app>/packages/player-vue/src/data/podDrillPieces/<course>.json   one lazy chunk per course, {turns:{rowId:[DrillPiece,...]}}
 //     recorded pieces where a scene 1-10 turn's plan splits it, and nothing else: a turn with no pieces plays its whole
-//     sentence (Tom r-2026-11-08: scenes 1-10 recorded pieces, scene 11 on full sentences). It is the only thing Drill reads.
+//     sentence. From scene 11 the pieces are whole sentences, a long one cut at its phrase ends (Tom 2026-12-29). It is the only thing Drill reads.
 //     No span of a TTS take is ever wired (job #671 retired those cuts: "they sound bad"). The one exception is Welsh,
 //     whose takes are frozen human recordings: its span pieces (ops/pod-drill/spans/<course>.json, folded in job #577)
 //     are wired unchanged, as they played before (Tom 2026-11-08 03:00Z: the human-take cuts "MIGHT have been ok").
@@ -26,6 +26,7 @@
 // Refuses, writing nothing, any turn whose pieces do not match in both languages (splits-match.cjs, cs #963).
 // Refuses, writing nothing, any NEW turn with a piece too big and no reason for it (size.cjs, cs #963). A turn the app
 // already plays with these same words is let through and COUNTED in the last line as waiting for a smaller cut.
+// Refuses, in ANY scene, a new clip holding more than one sentence; from scene 11 a long sentence with a phrase end inside.
 // Welsh is not in the plans and is never recorded (HUMAN_VOICE_COURSE): its file is its span pieces, unchanged.
 // NO TRIAL CLIP REACHES A LEARNER (job #628): every trial_ id (recorded.json from before podSide, ita/clips.json) is mapped
 // to its pod-only course_audio row through Popty's ops/pod-audio-rows/trial-to-row.json; a new render with podSide is
@@ -38,7 +39,7 @@ const OUT = path.join(root, APP_DATA_REL);
 const { piecesJson } = require('./pieces-format.cjs');
 const master = require('./master.cjs');
 const { splitFaults } = require('./splits-match.cjs');
-const { sizeFaults, MAX_SYLLABLES } = require('./size.cjs');
+const { sizeFaults, twoSentences, longPhrases, LAST_SMALL_SCENE, MAX_SYLLABLES } = require('./size.cjs');
 const WIRED = path.join(dir, 'wired.json');
 const rowMap = JSON.parse(fs.readFileSync(ROW_MAP, 'utf8'));
 // The note the served files carry, unchanged from the app-side generator and apply-row-ids.cjs, so the move is byte-identical.
@@ -148,12 +149,13 @@ function clipsFor(course, turn) {
 }
 
 // Size faults of one course's turns. why: turn id -> reasons by piece. Turns whose words the app already plays are only counted.
-const tooBig = [], waiting = new Set();
+const tooBig = [], waiting = new Set(), runOn = new Set(), longOnes = new Set();
+const appTurns = (course) => { const f = path.join(OUT, `${course}.json`); return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')).turns : {}; };
 function checkSize(course, turns, why = {}) {
-  const f = path.join(OUT, `${course}.json`), had = fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')).turns : {};
+  const had = appTurns(course);
   const say = (ps) => JSON.stringify((ps || []).map((p) => [p[0], p[1]]));
   for (const [id, ps] of Object.entries(turns)) {
-    const faults = sizeFaults(course, ps, why[id]);
+    const faults = sizeFaults(course, ps, why[id], Number((id.match(/:SC(\d+)/) || [])[1] || 1));
     if (!faults.length) continue;
     if (say(had[id]) === say(ps)) waiting.add(id); else tooBig.push(...faults.map((x) => `${id} ${x}`));
   }
@@ -183,10 +185,8 @@ function checkSize(course, turns, why = {}) {
     for (const [sid, t] of Object.entries(small[course] || {})) {
       const l = lines.get(sid);
       if (!t.clips) { s.smallWaiting = (s.smallWaiting || 0) + 1; continue; }
-      const bad = !l ? 'no such turn in the pod' : l.scene_number > 10 ? null
-        : [[0, l.target_text], [1, l.known_text]].some(([i, x]) => letters(t.pieces.map((p) => p[i]).join('')) !== letters(x)) ? 'small pieces do not join back to the turn' : null;
+      const bad = !l ? 'no such turn in the pod' : [[0, l.target_text], [1, l.known_text]].some(([i, x]) => letters(t.pieces.map((p) => p[i]).join('')) !== letters(x)) ? 'small pieces do not join back to the turn' : null;
       if (bad) { s.unresolved.push({ turn: sid, why: bad }); unresolved.push(`${course} ${sid}: ${bad}`); continue; }
-      if (l.scene_number > 10) continue;
       turns[l.id] = t.pieces.map(([tg, kn], i) => [tg, kn, t.clips[i][0], t.clips[i][1]]);
       why[l.id] = t.pieces.map((p) => p[2]);
       for (const pair of t.clips) for (const c of pair) ids.add(c);
@@ -225,6 +225,15 @@ function checkSize(course, turns, why = {}) {
       if (bad) { s.unresolved.push({ turn: sid, why: `known cut: ${bad}` }); unresolved.push(`${course} ${sid}: known cut: ${bad}`); continue; }
       turns[id] = ps; why[id] = ps.map((_, i) => (cutWhy[sid] || {})[i]);
       s.knownCuts = (s.knownCuts || 0) + 1; s.pieces += ps.length;
+    }
+    // No clip holds two sentences, whole turns too (Tom 2026-12-29). A turn newly listed as whole is refused; one that plays
+    // whole today is counted as waiting, in every scene, and so is a long sentence from scene 11 with a phrase end inside.
+    const had = appTurns(course);
+    for (const l of lines.values()) {
+      if (turns[l.id] || !l.target_text || !l.known_text) continue;
+      const pair = [l.target_text, l.known_text], two = twoSentences(course, pair);
+      if (two && had[l.id] && keepWhole.has(l.id.split(':').pop())) tooBig.push(`${l.id} would play whole and holds more than one sentence: cut it at its sentence ends`);
+      else if (two) runOn.add(l.id); else if (l.scene_number > LAST_SMALL_SCENE && longPhrases(course, pair)) longOnes.add(l.id);
     }
     summary[course] = s;
     mismatched.push(...splitFaults(course, turns));
@@ -266,6 +275,6 @@ function checkSize(course, turns, why = {}) {
     for (const [f, body] of outputs) fs.writeFileSync(f, body);
   }
   const n = Object.values(summary);
-  console.log(`${COURSES.length} courses, ${n.reduce((a, s) => a + s.split, 0)} split turns, ${n.reduce((a, s) => a + s.pieces, 0)} pieces, ${ids.size} clip ids, ${unresolved.length} unresolved, ${waiting.size} turns already in the app still over ${MAX_SYLLABLES} syllables and waiting for a smaller cut`);
+  console.log(`${COURSES.length} courses, ${n.reduce((a, s) => a + s.split, 0)} split turns, ${n.reduce((a, s) => a + s.pieces, 0)} pieces, ${ids.size} clip ids, ${unresolved.length} unresolved, ${waiting.size} turns already in the app still over size and waiting for a smaller cut, ${runOn.size} whole turns with more than one sentence and ${longOnes.size} long sentences waiting to be cut`);
   if (unresolved.length) { console.error(`UNRESOLVED, left whole:\n${unresolved.join('\n')}`); process.exit(1); }
 })().catch((e) => { console.error(String(e)); process.exit(3); });

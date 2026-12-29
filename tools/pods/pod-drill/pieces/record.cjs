@@ -59,7 +59,7 @@ async function wantsOfPlan(course) {
     const l = lines.get(t.id);
     if (!l) { red.push(`${course} ${t.id}: no such turn`); continue; }
     for (const [side, i, text] of [['target', 0, l.target_text], ['known', 1, l.known_text]]) if (squash(t.pieces.map((p) => p[i]).join('')) !== squash(text)) red.push(`${course} ${t.id}: ${side} does not join back to "${text}"`);
-    red.push(...sizeFaults(course, t.pieces, t.pieces.map((p) => p[2])).map((f) => `${course} ${t.id}: ${f}`));
+    red.push(...sizeFaults(course, t.pieces, t.pieces.map((p) => p[2]), l.scene_number).map((f) => `${course} ${t.id}: ${f}`));
     // An English known side in a pod is Charlotte or Tom-006, whatever the turn was first recorded in (r-2026-11-08-the-female-english-pod-voice-is).
     // xAI is retired: a line last recorded there takes the course's cast voice, and with no cast voice the route's refusal stands.
     const slot = (l.voice || {}).gender === 'm' ? 'target2' : 'target1', was = l.audio?.target?.voice_id;
