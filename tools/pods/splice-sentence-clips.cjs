@@ -104,7 +104,8 @@ const { randomUUID } = require('crypto')
 const { createClient } = require('@supabase/supabase-js')
 const { PutObjectCommand } = require('@aws-sdk/client-s3')
 const heldRun = require('./held-run.cjs')
-const { voiceClips, dbKey } = require('./pod-rerecord.cjs')
+const { voiceClips, dbKey, refuseFiledId } = require('./pod-rerecord.cjs')
+const { canonicalLanguage, canonicalVoiceId } = require('../../services/shared/clip-identity.cjs')
 const p8 = require('../../services/phases/phase8-audio-v13.cjs')
 const { evidencePath } = require('../lib/evidence-path.cjs')
 // The SAME normaliser phase8 keys course_audio on. Never re-derive this: a
@@ -182,6 +183,7 @@ const clips = new Map() // `${language}|${role}|${voiceId}` -> promise of voiceC
 async function publishPiece (file, { text, language, role, voiceId, origin = 'tts' }) {
   // Looked up again on the database's own key, which ignores the punctuation findExistingAudio insists on: "Yes." and
   // "Yes!" are one clip to the database. Without this the second would be uploaded over the first one's file.
+  language = canonicalLanguage(language); voiceId = canonicalVoiceId(voiceId) // as the database files them
   const vk = `${language}|${role}|${voiceId}`
   if (!clips.has(vk)) clips.set(vk, voiceClips(supabase, COURSE, language, voiceId, role))
   const known = await clips.get(vk)
@@ -194,6 +196,7 @@ async function publishPiece (file, { text, language, role, voiceId, origin = 'tt
   const body = fs.readFileSync(file)
   const durationMs = Math.round((await ffprobeDur(file)) * 1000)
   const id = idFor(`${vk}|${dk}`)
+  await refuseFiledId(supabase, id)
   const s3Key = `mastered/${id.toUpperCase()}.mp3`
   for (let attempt = 1; ; attempt++) {
     try {

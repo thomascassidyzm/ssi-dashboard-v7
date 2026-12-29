@@ -44,6 +44,7 @@ const { evidencePath } = require('../lib/evidence-path.cjs')
 const cuts = require('./drill-cuts.cjs')
 const { startGuard, recordRun, report } = require('./held-run.cjs')
 const { normalizeForAudio, normalizeForDb } = require('../../services/shared/text-normalize.cjs')
+const { canonicalLanguage, canonicalVoiceId } = require('../../services/shared/clip-identity.cjs')
 
 const execFileP = promisify(execFile)
 const SPLICER = path.join(__dirname, 'splice.py')
@@ -344,6 +345,9 @@ async function findExistingClip (sb, course, lang, tn, voiceId, role = 'target1'
 }
 /** Every clip of one voice in one role, by dbKey (first by id wins). publish reads this once per voice and role, never per clip. */
 async function voiceClips (sb, course, lang, voiceId, role = 'target1') {
+  // The database rewrites both when it files a clip ('fr' to 'fra', 'en-GB-SoniaNeural' to 'azure_en-GB-SoniaNeural'),
+  // so a search on the caller's spelling misses clips that are there. One it could not file throws here, before any upload.
+  lang = canonicalLanguage(lang); voiceId = canonicalVoiceId(voiceId)
   const out = new Map()
   for (let from = 0; ; from += 1000) {
     const { data, error } = await sb.from('course_audio').select('id,text_normalized,s3_key').eq('course_code', course).eq('language', lang)
@@ -352,6 +356,12 @@ async function voiceClips (sb, course, lang, voiceId, role = 'target1') {
     for (const c of data || []) { const k = dbKey(c.text_normalized); if (!out.has(k)) out.set(k, c) }
     if (!data || data.length < 1000) return out
   }
+}
+/** Last check before an upload: a saved id that is already a filed clip must never have its sound replaced. */
+async function refuseFiledId (sb, id) {
+  const { data, error } = await sb.from('course_audio').select('id').eq('id', id).maybeSingle()
+  if (error) throw error
+  if (data) throw new Error(`clip ${id} is already filed, so its sound may not be replaced`)
 }
 async function publish () {
   const out = readJ('cuts.json'); if (!out) throw new Error('run cut first')
@@ -404,6 +414,7 @@ async function publish () {
       const pk = `${vk}|${dbKey(tn)}`
       const id = pending[pk] || randomUUID()
       if (!pending[pk]) { pending[pk] = id; writeJ('publish-pending.json', pending) }
+      await refuseFiledId(sb, id)
       const s3Key = `mastered/${id.toUpperCase()}.mp3`
       await s3.send(new PutObjectCommand({ Bucket, Key: s3Key, Body: body, ContentType: 'audio/mpeg', CacheControl: 'public, max-age=31536000, immutable' }))
       await s3.send(new HeadObjectCommand({ Bucket, Key: s3Key }))
@@ -495,7 +506,7 @@ function page () {
   console.log(`page: ${path.join(outDir, 'index.html')} (${nT} takes, ${nP} cuts, ${flags.length} flagged)`)
 }
 
-module.exports = { dbKey, findExistingClip, voiceClips, speakerGenders, recastSpeakers, newTakeg, rowSwitch, takeProblem, partitionUnits, glueLeadingInterjection }
+module.exports = { dbKey, findExistingClip, voiceClips, refuseFiledId, speakerGenders, recastSpeakers, newTakeg, rowSwitch, takeProblem, partitionUnits, glueLeadingInterjection }
 
 if (require.main === module) {
   const stages = { snapshot, render, cut, publish, plan, page }
