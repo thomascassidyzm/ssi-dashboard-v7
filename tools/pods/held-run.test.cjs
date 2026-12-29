@@ -79,3 +79,9 @@ describe('held-run on made-up rows', () => {
     expect(db.writes).toBe(0)
   })
 })
+
+it('changed words are refused on the route, forwards and as an undo', () => {
+  const { planProblems } = require('./switch-pod-clip-pointers.cjs')
+  const plan = { podId: 'made:up', rows: [{ id: 'r1', before: { target_text: 'a.' }, after: { target_text: 'b.' } }] }
+  for (const p of [plan, invert(plan)]) expect(planProblems(p, null, { held: true, heldOnly: true }).join()).toMatch(/target_text/)
+})

@@ -161,6 +161,10 @@ function checkSwitchPlan (file, podId, { apply, planSha256 }) {
     return { error: `no readable plan at ${file} (${e.code || e.message}): run pod-rerecord's plan stage first` }
   }
   if (!plan || plan.podId !== podId) return { error: `the plan at ${file} is for ${plan && plan.podId}, not ${podId}` }
+  if (!Array.isArray(plan.rows)) return { error: `the plan at ${file} has no rows` }
+  if (plan.rows.some((r) => !r || [r.before, r.after].some((f) => f && typeof f === 'object' && 'target_text' in f))) {
+    return { error: 'the plan changes target_text: this route moves clips only, because changed words would reach live pods that share them' }
+  }
   const sha = crypto.createHash('sha256').update(raw).digest('hex')
   if (planSha256 && planSha256 !== sha) return { error: `the plan has changed since that dry run (now ${sha}): dry run again and read it back` }
   if (apply && !planSha256) return { error: 'apply needs planSha256, the value the dry run returned' }
@@ -225,6 +229,12 @@ const running = new Map() // course code -> what is running on it
 function podToolRoute (toolName, { gate, databaseUrl, podVisibility, logger = console, run = runPodTool }) {
   const tool = POD_TOOLS[toolName]
   return async function handler (req, res) {
+    // work-stamp.cjs: a restart waits for this even if the caller hangs up, from the first line to the last.
+    let ended
+    req.workDone = new Promise((resolve) => { ended = resolve })
+    try { return await handle(req, res) } finally { ended() }
+  }
+  async function handle (req, res) {
     const who = await gate(req, res)
     if (!who) return
     const built = buildPodToolArgv(toolName, req.params.courseCode, req.body)
@@ -255,9 +265,7 @@ function podToolRoute (toolName, { gate, databaseUrl, podVisibility, logger = co
         }
       }
       logger.info?.(`[PodTool] ${agentId} ${toolName} ${built.apply ? 'APPLY' : 'dry-run'} ${tool.script} ${built.argv.join(' ')}`)
-      const work = run({ script: tool.script, argv: built.argv, databaseUrl: url, agentId, ...(tool.timeoutMs ? { timeoutMs: tool.timeoutMs } : {}) })
-      req.workDone = work // work-stamp.cjs: a restart waits for this even if the caller hangs up
-      out = await work
+      out = await run({ script: tool.script, argv: built.argv, databaseUrl: url, agentId, ...(tool.timeoutMs ? { timeoutMs: tool.timeoutMs } : {}) })
     } catch (e) {
       return refuse(500, `could not run ${tool.script}: ${e.message}`)
     } finally {

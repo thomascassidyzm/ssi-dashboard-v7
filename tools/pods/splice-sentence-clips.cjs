@@ -104,6 +104,7 @@ const { randomUUID } = require('crypto')
 const { createClient } = require('@supabase/supabase-js')
 const { PutObjectCommand } = require('@aws-sdk/client-s3')
 const heldRun = require('./held-run.cjs')
+const { voiceClips, dbKey } = require('./pod-rerecord.cjs')
 const p8 = require('../../services/phases/phase8-audio-v13.cjs')
 const { evidencePath } = require('../lib/evidence-path.cjs')
 // The SAME normaliser phase8 keys course_audio on. Never re-derive this: a
@@ -175,11 +176,24 @@ function idFor (key) {
   return pendingIds[key]
 }
 
+const clips = new Map() // `${language}|${role}|${voiceId}` -> promise of voiceClips, read once and added to as clips are filed
+
 /** Put one spliced piece in S3 and give it a course_audio row. Returns its id. */
 async function publishPiece (file, { text, language, role, voiceId, origin = 'tts' }) {
+  // Looked up again on the database's own key, which ignores the punctuation findExistingAudio insists on: "Yes." and
+  // "Yes!" are one clip to the database. Without this the second would be uploaded over the first one's file.
+  const vk = `${language}|${role}|${voiceId}`
+  if (!clips.has(vk)) clips.set(vk, voiceClips(supabase, COURSE, language, voiceId, role))
+  const known = await clips.get(vk)
+  const dk = dbKey(normalizeForAudio(text))
+  const hit = known.get(dk)
+  if (hit) {
+    if (!hit.s3_key || String(hit.s3_key).startsWith('pending/')) throw new Error(`clip ${hit.id} for "${text}" is filed but has no audio yet`)
+    return hit.id
+  }
   const body = fs.readFileSync(file)
   const durationMs = Math.round((await ffprobeDur(file)) * 1000)
-  const id = idFor(`${language}|${role}|${voiceId}|${normalizeForAudio(text)}`)
+  const id = idFor(`${vk}|${dk}`)
   const s3Key = `mastered/${id.toUpperCase()}.mp3`
   for (let attempt = 1; ; attempt++) {
     try {
@@ -212,6 +226,7 @@ async function publishPiece (file, { text, language, role, voiceId, origin = 'tt
     word_boundaries: null,
   }).select('id').single()
   if (error) throw new Error(`[db] ${error.message}`)
+  known.set(dk, { id: data.id, s3_key: s3Key })
   return data.id
 }
 
@@ -227,7 +242,7 @@ const sameWords = (a, b) => {
 module.exports = {
   SENTENCE_SPLIT, KNOWN_SPLIT, SENTENCE_SPLIT_NO_ELLIPSIS, CUE_SPLIT,
   ELLIPSIS_IS_HESITATION, cueMap,
-  splitOn, peakDb, ffprobeDur, spliceAndGate, filterByOrders, sameWords,
+  splitOn, peakDb, ffprobeDur, spliceAndGate, filterByOrders, sameWords, publishPiece,
 }
 
 // Only run the fleet job when invoked as a command, never on require().
@@ -525,7 +540,7 @@ if (!COURSE) {
   }
   // In the evidence store, not the checkout: run by Popty (pod-tool-routes.cjs) the checkout's docs/pods is not
   // writable, and this runs AFTER the clips are linked, so a failure here would report a finished run as failed.
-  const logPath = evidencePath(`docs/pods/${COURSE}-sentence-splice-${at.slice(0, 10)}-${APPLY ? 'applied' : 'dryrun'}-log.json`)
+  const logPath = evidencePath(`docs/pods/${COURSE}-sentence-splice-${HELD_ONLY ? stamp : at.slice(0, 10)}-${APPLY ? 'applied' : 'dryrun'}-log.json`)
   fs.writeFileSync(logPath, JSON.stringify(log, null, 2))
 
   console.log(`\n${APPLY ? '[APPLIED] ' : '[DRY] '}${COURSE}: ${stats.linked}/${todo.length} turns linked ` +

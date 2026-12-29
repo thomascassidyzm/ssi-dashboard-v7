@@ -59,7 +59,7 @@ function clipIdsOf(fields) {
 
 /** Pure: what is wrong with a plan (empty = fine). `existing` = Set of course_audio ids that exist. `held` = the pod is
  *  held: no learner progress is filed under its slots, so a row's unit count may change there (cs #149). */
-function planProblems(plan, existing, { held = false } = {}) {
+function planProblems(plan, existing, { held = false, heldOnly = false } = {}) {
   const out = [];
   if (!plan || !plan.podId || !Array.isArray(plan.rows) || !plan.rows.length) return ['plan needs podId and rows'];
   const seen = new Set();
@@ -68,6 +68,8 @@ function planProblems(plan, existing, { held = false } = {}) {
     if (seen.has(r.id)) out.push(`${tag}: listed twice`);
     seen.add(r.id);
     const keys = Object.keys(r.after || {});
+    // A held copy can share its words with live pods: the database copies a text change to every pod bound to them.
+    if (heldOnly && ('target_text' in (r.after || {}) || 'target_text' in (r.before || {}))) out.push(`${tag}: target_text may not change here — it would reach live pods that share the words`);
     for (const k of keys) {
       if (!SWITCHABLE.includes(k)) out.push(`${tag}: field ${k} is not switchable here`);
       if (!(k in (r.before || {}))) out.push(`${tag}: after.${k} has no before.${k} to check against`);
@@ -121,7 +123,7 @@ async function main() {
   const allIds = [...new Set(plan.rows.flatMap((r) => clipIdsOf(r.after || {})))];
   const { rows: found } = await pg.query('select id::text from course_audio where id = any($1::uuid[])', [allIds]);
   const { rows: [pod] } = await pg.query('select visibility from listening_pods where id = $1', [plan.podId]);
-  const problems = planProblems(plan, new Set(found.map((f) => f.id)), { held: pod?.visibility === 'held' });
+  const problems = planProblems(plan, new Set(found.map((f) => f.id)), { held: pod?.visibility === 'held', heldOnly });
   const { rows: cur } = await pg.query(`select id, pod_id, ${SWITCHABLE.join(', ')} from listening_pod_sentences where id = any($1::text[])`, [plan.rows.map((r) => r.id)]);
   if (heldOnly && pod?.visibility !== 'held') problems.push(`${plan.podId} is ${pod?.visibility || 'not in the database'}, not held`);
   let already = 0; // rows an earlier, stopped run got to

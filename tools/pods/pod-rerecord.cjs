@@ -346,7 +346,7 @@ async function findExistingClip (sb, course, lang, tn, voiceId, role = 'target1'
 async function voiceClips (sb, course, lang, voiceId, role = 'target1') {
   const out = new Map()
   for (let from = 0; ; from += 1000) {
-    const { data, error } = await sb.from('course_audio').select('id,text_normalized').eq('course_code', course).eq('language', lang)
+    const { data, error } = await sb.from('course_audio').select('id,text_normalized,s3_key').eq('course_code', course).eq('language', lang)
       .eq('role', role).eq('voice_id', voiceId).order('id').range(from, from + 999)
     if (error) throw error
     for (const c of data || []) { const k = dbKey(c.text_normalized); if (!out.has(k)) out.set(k, c) }
@@ -364,7 +364,8 @@ async function publish () {
   const sb = createClient(process.env.SUPABASE_URL, process.env.SUPABASE_SERVICE_KEY, { auth: { persistSession: false } })
   const clipIndex = require('../../services/shared/clip-index.cjs')
   const { S3Client, PutObjectCommand, HeadObjectCommand } = require('@aws-sdk/client-s3')
-  const s3 = require('../../services/shared/audio-store.cjs').wrapAudioClient(new S3Client({ region: process.env.AWS_REGION })) // R2 as well
+  const Bucket = process.env.S3_BUCKET || 'ssi-audio-stage'
+  const s3 = require('../../services/shared/audio-store.cjs').wrapAudioClient(new S3Client({ region: process.env.AWS_REGION || 'eu-west-1' })) // R2 as well
   const mustBeHeld = async () => {
     if (!HELD_ONLY) return
     const { data, error } = await sb.from('listening_pods').select('visibility').eq('id', POD_ID).maybeSingle()
@@ -391,8 +392,10 @@ async function publish () {
       if (!clips.has(vk)) clips.set(vk, await voiceClips(sb, COURSE, LANG, e.voiceId, role))
       const known = clips.get(vk)
       const hit = known.get(dbKey(tn))
+      if (hit && String(hit.s3_key || '').startsWith('pending/')) throw new Error(`${key}: clip ${hit.id} is filed but has no audio yet`)
       if (hit) { pub[key] = { id: hit.id, reused: true }; tally.reused++; if (GO) { writeJ('published.json', pub); settled(key) } continue }
       if (!GO) { tally.wouldInsert++; known.set(dbKey(tn), { id: 'would be filed by this run' }); continue }
+      if (p.file !== path.basename(p.file)) throw new Error(`${key}: ${p.file} is not a bare file name`)
       const body = fs.readFileSync(st(`pieces/${p.file}`))
       await between(1)
       await mustBeHeld()
@@ -402,8 +405,8 @@ async function publish () {
       const id = pending[pk] || randomUUID()
       if (!pending[pk]) { pending[pk] = id; writeJ('publish-pending.json', pending) }
       const s3Key = `mastered/${id.toUpperCase()}.mp3`
-      await s3.send(new PutObjectCommand({ Bucket: process.env.S3_BUCKET, Key: s3Key, Body: body, ContentType: 'audio/mpeg', CacheControl: 'public, max-age=31536000, immutable' }))
-      await s3.send(new HeadObjectCommand({ Bucket: process.env.S3_BUCKET, Key: s3Key }))
+      await s3.send(new PutObjectCommand({ Bucket, Key: s3Key, Body: body, ContentType: 'audio/mpeg', CacheControl: 'public, max-age=31536000, immutable' }))
+      await s3.send(new HeadObjectCommand({ Bucket, Key: s3Key }))
       const { error: insErr } = await sb.from('course_audio').insert({ id, course_code: COURSE, text: p.text, text_normalized: tn, language: LANG, role,
         voice_id: e.voiceId, origin: 'tts', s3_key: s3Key, duration_ms: Math.round(p.dur * 1000), file_size_bytes: body.length, word_timings: p.timings })
       if (insErr) throw new Error(`${key}: ${insErr.message}`)
@@ -492,7 +495,7 @@ function page () {
   console.log(`page: ${path.join(outDir, 'index.html')} (${nT} takes, ${nP} cuts, ${flags.length} flagged)`)
 }
 
-module.exports = { findExistingClip, voiceClips, speakerGenders, recastSpeakers, newTakeg, rowSwitch, takeProblem, partitionUnits, glueLeadingInterjection }
+module.exports = { dbKey, findExistingClip, voiceClips, speakerGenders, recastSpeakers, newTakeg, rowSwitch, takeProblem, partitionUnits, glueLeadingInterjection }
 
 if (require.main === module) {
   const stages = { snapshot, render, cut, publish, plan, page }
