@@ -1,0 +1,572 @@
+{
+ "note": "WRITTEN by read-record.cjs: independent readers' verdicts, each against the sha of the exact pieces read (cs #963)",
+ "turns": {
+  "SC01-S002": [
+   {
+    "sha": "eb9e4be9ea73039d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC01-S003": [
+   {
+    "sha": "9f7c8b35e4496bb4",
+    "verdict": "fault",
+    "note": "piece 3: the Thai alone says \"And Sarah, are you going to work?\"; the name \"Sarah\" (used for \"you\") and the \"and\" are heard with nothing for them in the English, and no cut cures it | FIX: WHOLE",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC01-S004": [
+   {
+    "sha": "c25a6a746eab2733",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S001": [
+   {
+    "sha": "7da7688b58fd96dd",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S002": [
+   {
+    "sha": "797e6176429672d0",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S001": [
+   {
+    "sha": "542c92026955a3dd",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S002": [
+   {
+    "sha": "e5b18d48102f4a14",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S003": [
+   {
+    "sha": "f7028f7129658053",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC04-S001": [
+   {
+    "sha": "b926a2f4de42aad2",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC04-S002": [
+   {
+    "sha": "bfdc36e1c3ce09e8",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC05-S001": [
+   {
+    "sha": "fdec3be60b56b4de",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S001": [
+   {
+    "sha": "adb99fd1b29e7003",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S002": [
+   {
+    "sha": "83e9c966d62300e5",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S003": [
+   {
+    "sha": "58b8228385d9c5ef",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S004": [
+   {
+    "sha": "2753ca6a90e7eb11",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S005": [
+   {
+    "sha": "e03e113734e1c4fd",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S006": [
+   {
+    "sha": "39e681212724a898",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S007": [
+   {
+    "sha": "5deae8320a578bfe",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S008": [
+   {
+    "sha": "9925a59d64bc3c55",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S009": [
+   {
+    "sha": "d4f410b8b9dad0b2",
+    "verdict": "wording",
+    "note": ": unsure - \"พูดช้าๆ ใหม่ได้ไหมครับ\" has an odd word order; \"พูดใหม่ช้าๆ ได้ไหมครับ\" is more natural.",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S010": [
+   {
+    "sha": "165059e082c66af9",
+    "verdict": "fault",
+    "note": "piece 6: the Thai alone says \"The hospital is near here\", so \"โรงพยาบาล\" is heard against \"it\"; \"it\" is only clear next to the piece before | FIX: \"ได้เลยค่ะ / แน่นอนค่ะ / ฉันเป็นพยาบาลค่ะ / ฉันทำงานอยู่ / ที่โรงพยาบาลค่ะ โรงพยาบาลอยู่ใกล้ๆ นี้เองค่ะ / แล้วคุณทำงานอะไรคะ\" = \"Yes, / of course. / I'm a nurse. / I work / at the hospital. It's near here. / And what do you do?\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S011": [
+   {
+    "sha": "dfa4fa1203adede3",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S012": [
+   {
+    "sha": "c14d18d23150bfea",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S013": [
+   {
+    "sha": "bf37bd9619ca837a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S001": [
+   {
+    "sha": "6861f40e1ab90341",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S002": [
+   {
+    "sha": "f325946884a6d48a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S003": [
+   {
+    "sha": "dc2b36681ad174a4",
+    "verdict": "fault",
+    "note": "piece 1: \"เอาแก้วธรรมดา\" alone is a statement, \"I'll take a regular cup\"; the question is only made by \"หรือ ... คะ\" in piece 2 | FIX: \"เอาแก้วธรรมดาหรือแก้วใหญ่คะ\" = \"Do you want regular or large?\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "29a079352b3ca551",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC07-S004": [
+   {
+    "sha": "ab9039d501251d97",
+    "verdict": "wording",
+    "note": ": \"ถ้ามีนมข้าวโอ๊ตด้วยได้เลยค่ะ\" does not say \"with oat milk if you have it\"; it reads \"if there is oat milk too, go ahead\". Correct: \"ใส่นมข้าวโอ๊ตด้วยนะคะ ถ้ามี\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S005": [
+   {
+    "sha": "9cb37adc3f30a06b",
+    "verdict": "fault",
+    "note": "piece 2: \"นั่งทานที่ร้าน\" alone is just \"eat in at the shop\", not a question; \"would you like\" is only made by \"หรือ ... คะ\" in piece 3 | FIX: \"ได้เลยค่ะ / นั่งทานที่ร้านหรือเอากลับบ้านคะ\" = \"Of course. / Would you like to sit in or takeaway?\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "deaae624a966d18d",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC07-S007": [
+   {
+    "sha": "e7d77570d5aafb5e",
+    "verdict": "fault",
+    "note": "piece 2: \"กาแฟดำสองแก้ว\" alone means \"two black coffees\"; there is no \"and\" in the Thai | FIX: \"ขอกาแฟนมสองแก้ว กาแฟดำสองแก้ว / แล้วก็อันนั้นอีกหนึ่งอันได้ไหมคะ\" = \"Could I have two white coffees and two black coffees / and one of those, please?\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "b7efbf034e483242",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC07-S008": [
+   {
+    "sha": "b11c98a2f0914579",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S010": [
+   {
+    "sha": "2c9a58e52b95becb",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S011": [
+   {
+    "sha": "c0a171906225f03b",
+    "verdict": "wording",
+    "note": ": \"มีการแตะบัตรไหมคะ\" is not how one asks for contactless; correct: \"แตะบัตรจ่ายได้ไหมคะ\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S012": [
+   {
+    "sha": "280c772db5c11f92",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S013": [
+   {
+    "sha": "2c80bac8becfda26",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S014": [
+   {
+    "sha": "1ebf1b38abcd0f10",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S015": [
+   {
+    "sha": "269576b53c6ed754",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S001": [
+   {
+    "sha": "ff74f49b4b8239ce",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S002": [
+   {
+    "sha": "1ec89308df717bf4",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S003": [
+   {
+    "sha": "dea506bcd72cace1",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S004": [
+   {
+    "sha": "c2ad349abc21cd69",
+    "verdict": "wording",
+    "note": ": \"ได้เลยค่ะ\" means \"go ahead / certainly\" and is said by the person agreeing, not the one ordering; correct: \"ขอเบียร์ขมหนึ่งแก้วค่ะ\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S005": [
+   {
+    "sha": "35c47300d2cddf74",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S006": [
+   {
+    "sha": "325e5576a343cd97",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S007": [
+   {
+    "sha": "e52a118157307cae",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S008": [
+   {
+    "sha": "981c8879a74f4ad5",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S009": [
+   {
+    "sha": "3d9702fffdad02e0",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S010": [
+   {
+    "sha": "563297bd79883228",
+    "verdict": "wording",
+    "note": ": same mistake with \"ได้เลยค่ะ\" in an order; correct: \"ขอเบียร์เพิ่มอีกสองแก้วค่ะ\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S011": [
+   {
+    "sha": "e8c7a5274a2e82b2",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S012": [
+   {
+    "sha": "c588c9fd5298b337",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S013": [
+   {
+    "sha": "e2e2072517adaae0",
+    "verdict": "fault",
+    "note": "piece 3: the Thai alone says \"The fish and chips here\"; \"ที่นี่\" (\"here\") has nothing for it in the English, and no cut cures it | FIX: WHOLE",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S014": [
+   {
+    "sha": "7baa505605420f43",
+    "verdict": "wording",
+    "note": ": unsure - \"สำหรับโต๊ะ\" is a word-for-word copy of \"for the table\" and can sound as if the table itself is meant; \"ไว้ทานด้วยกัน\" (\"to share\") is clearer.",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S015": [
+   {
+    "sha": "c262059061057240",
+    "verdict": "wording",
+    "note": ": same mistake with \"ได้เลยค่ะ\" in an order; correct: \"ขอแซนด์วิชชีสหนึ่งอันค่ะ\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S016": [
+   {
+    "sha": "1b331a45fa397049",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S001": [
+   {
+    "sha": "d84aee0509d9f44d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S002": [
+   {
+    "sha": "cdc3a1409b10eb0a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S005": [
+   {
+    "sha": "de149bf3ff4066a2",
+    "verdict": "wording",
+    "note": ": unsure - \"มังสวิรัติ\" is the diet, not the people, and the question has no question word; \"หรือสำหรับคนทานมังสวิรัติล่ะครับ\" is clearer.",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S006": [
+   {
+    "sha": "6b36c1344d610f4e",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S007": [
+   {
+    "sha": "724f80d0e57d4527",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S008": [
+   {
+    "sha": "a58436008633ca52",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S009": [
+   {
+    "sha": "23ca06ea1d608c58",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S011": [
+   {
+    "sha": "743f87496646a9a8",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S012": [
+   {
+    "sha": "d9fb0e32a7cf8f27",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S013": [
+   {
+    "sha": "59de5eb49c4c30a5",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S014": [
+   {
+    "sha": "90572c6d0cc2f7d4",
+    "verdict": "fault",
+    "note": "piece 3: \"เดี๋ยวนี้เลยค่ะ\" alone means \"right now\"; \"right over\" alone does not say that, and its \"over\" belongs with \"bring\" | FIX: \"เลือกได้ดีมากเลยค่ะ / จะนำมาให้เดี๋ยวนี้เลยค่ะ\" = \"Excellent choice. / I'll bring it right over.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "607ff30c49e03ebf",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC09-S016": [
+   {
+    "sha": "40dc3cc88d299fc8",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S017": [
+   {
+    "sha": "d87abfca6810d0e9",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S018": [
+   {
+    "sha": "f12b18e7bcc00f2f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S001": [
+   {
+    "sha": "81c9fb6a6f96a294",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S002": [
+   {
+    "sha": "37878610f05f0f51",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S003": [
+   {
+    "sha": "4c1febfbc84b94c5",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S004": [
+   {
+    "sha": "bdf5afbe1817c390",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S005": [
+   {
+    "sha": "32e97d61a29e3845",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S006": [
+   {
+    "sha": "bc5ae776c6bbd1d5",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S007": [
+   {
+    "sha": "8c06c6e47e1623e8",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S008": [
+   {
+    "sha": "ff70f9f2d2e20e6b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S010": [
+   {
+    "sha": "09373bc19b4aa1e4",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ]
+ }
+}

@@ -1,0 +1,1113 @@
+{
+ "note": "WRITTEN by read-record.cjs: independent readers' verdicts, each against the sha of the exact pieces read (cs #963)",
+ "turns": {
+  "SC01-S001": [
+   {
+    "sha": "fceac4ffb1fe652f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC01-S002": [
+   {
+    "sha": "4c716f624753bcff",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC01-S003": [
+   {
+    "sha": "c2c12f8d190c87ad",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC01-S004": [
+   {
+    "sha": "eb738b09300572e2",
+    "verdict": "fault",
+    "note": "piece 2: the LONG reason only covers the inside of the noun phrase; \"am\" / \"I've got\" comes off cleanly in front of it | FIX: \"am / o zi foarte încărcată\" = \"I've got / a busy day\"",
+    "reader": "independent reader, reads2, 2026-12-29"
+   },
+   {
+    "sha": "9fedd6ad4ada4ae7",
+    "verdict": "wording",
+    "note": "piece 3: Romanian says \"a very busy day\" (\"foarte\"); English has no \"very\"",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC02-S001": [
+   {
+    "sha": "a6b140754793a27b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S002": [
+   {
+    "sha": "6cefe05034d5dbef",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S003": [
+   {
+    "sha": "b3a7ef95022c1d59",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S004": [
+   {
+    "sha": "8398b3c441d5e8c2",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S005": [
+   {
+    "sha": "9c7f28a477679085",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S001": [
+   {
+    "sha": "36060acec127f478",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S002": [
+   {
+    "sha": "b65f88f54e5bdc55",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S005": [
+   {
+    "sha": "6c96b34d3be0a69a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S006": [
+   {
+    "sha": "c642e619e2da83dc",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S007": [
+   {
+    "sha": "dac6cfe5497d7c15",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S009": [
+   {
+    "sha": "bc70ab7f5593eeff",
+    "verdict": "fault",
+    "note": "piece 1: the LONG reason is false: \"coffee\" before \"your\" does not stop a cut after \"Poftiți\"; the true reason is that \"Poftiți\" alone means \"go ahead / here you are\" (taught as \"go ahead\" in SC02-S002) and \"Here's\" alone is a stranded opener. Keep the piece whole, correct the reason | FIX: \"Poftiți cafeaua dumneavoastră.\" = \"Here's your coffee.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "bc70ab7f5593eeff",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC03-S010": [
+   {
+    "sha": "f3ef696ad00a4dba",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC04-S002": [
+   {
+    "sha": "012a002a6ae4a091",
+    "verdict": "wording",
+    "note": "piece 6: English \"now\" is not in the Romanian, which says only \"I need to go home\"",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC04-S003": [
+   {
+    "sha": "2e68b34608d657bf",
+    "verdict": "fault",
+    "note": "piece 7: \"Până atunci\" alone means \"until then\", not \"See you then\"; no re-cut fixes it, the Romanian wording has to change | FIX: \"Nu, / îmi pare rău, / sunt ocupat / mâine. / Dar hai să vorbim / sâmbătă. / Ne vedem atunci.\" = \"No, / I'm sorry, / I'm busy / tomorrow. / But let's talk / on Saturday. / See you then.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "2e68b34608d657bf",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC05-S001": [
+   {
+    "sha": "9bddb259ce863d36",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC05-S002": [
+   {
+    "sha": "cc1c77c5bfb20430",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S001": [
+   {
+    "sha": "35318d224d109a15",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S002": [
+   {
+    "sha": "439df407b395832c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S003": [
+   {
+    "sha": "c8bb0e3da9caf04d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S004": [
+   {
+    "sha": "955ace10b6058b2b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S005": [
+   {
+    "sha": "e6c65c045912ad32",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S006": [
+   {
+    "sha": "ecfa0759cef20c76",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S007": [
+   {
+    "sha": "b40343f07d82d9b5",
+    "verdict": "wording",
+    "note": "piece 1: \"Este\" alone is \"It is\"; \"This is\" would be \"Acesta este\"",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC06-S008": [
+   {
+    "sha": "0a40e9a6cac862fb",
+    "verdict": "fault",
+    "note": "piece 2: \"la spitalul\" cannot stand alone in Romanian; the \"-ul\" is only there because \"de după colț\" follows (alone it is \"la spital\", as in SC06-S010) | FIX: \"Sunt asistentă medicală, / la spitalul de după colț. / Dar tu?\" = \"I'm a nurse, / at the hospital just round the corner. / And you?\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "e55b5404e9d867cb",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC06-S009": [
+   {
+    "sha": "1ac656cdbe9afdac",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S010": [
+   {
+    "sha": "71e97f0a076cf67e",
+    "verdict": "fault",
+    "note": "piece 6: \"de aici\" alone means \"from here\", not \"here\"; its \"de\" belongs to \"aproape\" (near) in piece 5 | FIX: \"Da, bineînțeles. / Sunt asistentă medicală. / Lucrez / la spital. / Este aproape de aici. / Și tu ce faci?\" = \"Yes, of course. / I'm a nurse. / I work / at the hospital. / It's near here. / And what do you do?\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "ca6ce14982b58e27",
+    "verdict": "wording",
+    "note": "piece 6: \"Și tu ce faci?\" is normally heard as \"And how are you?\" or \"And what are you doing?\"; English asks about the person's job",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC06-S011": [
+   {
+    "sha": "aec889f6e8d8204c",
+    "verdict": "wording",
+    "note": "piece 10: \"Ne bucurăm foarte mult\" means \"We're very glad\", not \"We're having a lovely time\" (\"Ne simțim minunat\")",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC06-S012": [
+   {
+    "sha": "80ff7e56e3aa6c52",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S013": [
+   {
+    "sha": "7f55c80fe0fd92eb",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S001": [
+   {
+    "sha": "87a6a104dd0fb320",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S002": [
+   {
+    "sha": "5d9e943690452efc",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S003": [
+   {
+    "sha": "01fef08aefbf2ca8",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S004": [
+   {
+    "sha": "c487e1316c5fe1e5",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S005": [
+   {
+    "sha": "0672beb6d7f81bf4",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S006": [
+   {
+    "sha": "cf92e40de91c58d5",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S007": [
+   {
+    "sha": "c95463e6877b4fe9",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S008": [
+   {
+    "sha": "185db29b45696a40",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S009": [
+   {
+    "sha": "3eb0da484b1e1fa4",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S010": [
+   {
+    "sha": "e1cb6fb589b1858d",
+    "verdict": "fault",
+    "note": "piece 1: \"Sunt\" alone means \"I am\" or \"they are\", never \"That's\"; it matches only with the price | FIX: \"Sunt opt lire și patruzeci / în total.\" = \"That's eight pound forty / altogether.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "9ce03e2eaf0d265d",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC07-S011": [
+   {
+    "sha": "91a9750a9dd5c4a3",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S012": [
+   {
+    "sha": "3327dfeeffa05086",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S013": [
+   {
+    "sha": "c1be8fdd68fffdec",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S014": [
+   {
+    "sha": "c72cdd15ec1a2772",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S015": [
+   {
+    "sha": "7da57726b0c28136",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S001": [
+   {
+    "sha": "3b0ee3727325f1e8",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S002": [
+   {
+    "sha": "91161f1adccb7cb2",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S003": [
+   {
+    "sha": "3d5341b467d6318b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S004": [
+   {
+    "sha": "d14b66846d2cf7b9",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S005": [
+   {
+    "sha": "dc9b6ab2c566a726",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S006": [
+   {
+    "sha": "089d3493de9999d6",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S007": [
+   {
+    "sha": "7d90a2ea2e864eb5",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S008": [
+   {
+    "sha": "34b7217c7ba4dbe3",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S009": [
+   {
+    "sha": "bad6e3965bca6151",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S010": [
+   {
+    "sha": "5fefeb3693724c19",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S011": [
+   {
+    "sha": "e5f16d7077a734b6",
+    "verdict": "fault",
+    "note": "piece 1: \"Mâncați ceva\" alone means \"are you eating something\"; \"ceva\" (something) has no match in the English; no re-cut fixes it, the Romanian wording has to change | FIX: \"Mâncați / în seara asta?\" = \"Are you eating / tonight?\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S012": [
+   {
+    "sha": "1c86aad333851013",
+    "verdict": "fault",
+    "note": "piece 1: \"Nu știu\" alone means \"I don't know\", not \"I'm not sure\"; the match holds only with \"dacă\" (if) | FIX: \"Nu știu dacă mi-e foame. / Aveți / un meniu?\" = \"I'm not sure if I'm hungry. / Do you have / a menu?\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "6fe017956e643be7",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC08-S013": [
+   {
+    "sha": "02a961b28d834f3e",
+    "verdict": "fault",
+    "note": "piece 4: \"este foarte bun\" alone means \"is very good\" (singular), not \"are very good\"; the plural is only the English treatment of \"fish and chips\" | FIX: \"Da, bineînțeles. / Poftim. / Fish and chips-ul este foarte bun.\" = \"Yes, of course. / Here it is. / The fish and chips are very good.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "44490a407ab48557",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC08-S014": [
+   {
+    "sha": "acb526f5ed7d51f0",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S015": [
+   {
+    "sha": "edb0cd52148ffc87",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S016": [
+   {
+    "sha": "3ff0c95d90acf1d1",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S001": [
+   {
+    "sha": "d7fd37b532aa70eb",
+    "verdict": "fault",
+    "note": "piece 2: the LONG reason is false: \"Avem\" = \"We have\" is a good piece and is already used in SC08-S007, so a smaller cut exists | FIX: \"Bună seara. / Avem / o rezervare / pentru două persoane, / pe numele Davies.\" = \"Good evening. / We have / a booking / for two, / under the name Davies.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "690c8b79f6733ede",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC09-S002": [
+   {
+    "sha": "973f41f91ace9c41",
+    "verdict": "fault",
+    "note": "piece 4: \"Poftim\" alone means \"here you are\" (SC08-S013 has it as \"Here it is\"), while \"Here are\" alone is an unfinished fragment | FIX: \"Bine ați venit. / Vă rog / urmați-mă. / Poftim, meniurile.\" = \"Welcome. / Please / follow me. / Here are the menus.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "c3ae0733155a3a6f",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC09-S003": [
+   {
+    "sha": "e19a9392d8ccc15b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S004": [
+   {
+    "sha": "2338855178acfa76",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S005": [
+   {
+    "sha": "7fca04395f4a1d83",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S006": [
+   {
+    "sha": "fc967023fd3736aa",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S007": [
+   {
+    "sha": "2a533cd4590aad85",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S008": [
+   {
+    "sha": "26df5a82956859b6",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S009": [
+   {
+    "sha": "d546e3b174c52087",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S010": [
+   {
+    "sha": "5bca3d8ab2d0e16a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S011": [
+   {
+    "sha": "7b8eaba48442ea9f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S012": [
+   {
+    "sha": "c354e164950b4bad",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S013": [
+   {
+    "sha": "84abaad5543fc2a4",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S014": [
+   {
+    "sha": "07a6614be77e1600",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S015": [
+   {
+    "sha": "2655454cfc895567",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S016": [
+   {
+    "sha": "f52883758cd3f844",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S017": [
+   {
+    "sha": "7402fce774324143",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S018": [
+   {
+    "sha": "908093ab938f9989",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S001": [
+   {
+    "sha": "b5fdb9f99940ad16",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S002": [
+   {
+    "sha": "dfcc243b9c9779de",
+    "verdict": "fault",
+    "note": "piece 2: \"sunt\" / \"they're\" is a stranded \"to be\", and \"sunt\" alone is heard first as \"I'm\", as the course teaches it elsewhere | FIX: \"Da, / sunt pe culoarul acela, / în stânga.\" = \"Yes, / they're down that aisle, / on the left.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "33ae660ca62231b6",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC10-S003": [
+   {
+    "sha": "d19ab1db0b3bc72b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S004": [
+   {
+    "sha": "735eda2e84d34f15",
+    "verdict": "fault",
+    "note": "piece 2: \"dar trebuie\" has no \"you\" in it (alone: \"but it's necessary\"); the \"you\" sits in \"să te uiți\" in piece 3 | FIX: \"Cred că da, / dar trebuie să te uiți / să fii sigur.\" = \"I think so, / but you'll have to look / to make sure.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "fd5549974329697f",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC10-S005": [
+   {
+    "sha": "f9c13e19d58ea6d1",
+    "verdict": "fault",
+    "note": "piece 2: \"de cremă de soare\" alone means \"of sunscreen\", not \"some sunscreen\"; its first \"de\" belongs to \"Am nevoie\" (I need) in piece 1, which is left unfinished | FIX: \"Am nevoie și de cremă de soare / și pastă de dinți.\" = \"I also need to get some sunscreen / and some toothpaste.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "36b7e61006c46237",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC10-S006": [
+   {
+    "sha": "5ed9c2bb57340676",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S007": [
+   {
+    "sha": "e9e43974a133d7a7",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S008": [
+   {
+    "sha": "87758599d4b34ee9",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S009": [
+   {
+    "sha": "ac81fc57135fcbcf",
+    "verdict": "fault",
+    "note": "piece 4: \"și trebuie\" has no \"I\" in it (alone: \"and it's necessary\"); the \"I\" sits in \"să exersez\" in piece 5 | FIX: \"Ești foarte amabil! / Da, / sunt în vacanță / și trebuie să exersez mai mult / ca să vorbesc mai bine română. / Mulțumesc mult / și pa.\" = \"That's very kind of you! / Yes, / I'm on holiday, / and I need to practice more / to speak Romanian better. / Thank you very much, / and goodbye.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "a73d27669efee3bc",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC10-S010": [
+   {
+    "sha": "ee2ca5613d3f46df",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC11-S001": [
+   {
+    "sha": "91ed262413f59c23",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S002": [
+   {
+    "sha": "8f59a4ce065a6d97",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S003": [
+   {
+    "sha": "8b55edfc30294bf3",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S004": [
+   {
+    "sha": "aed984640e0cc140",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S008": [
+   {
+    "sha": "d0edbebe042b16e1",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S009": [
+   {
+    "sha": "62ed4dff4bc7a706",
+    "verdict": "fault",
+    "note": "piece 2: English is 13 syllables, left whole with no reason, and has a clear phrase end | FIX: \"Este posibil / să avem un check-out mai târziu?\" = \"Is it possible / for us to have a late check-out?\"",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S012": [
+   {
+    "sha": "f5752c05ab10ebaa",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S013": [
+   {
+    "sha": "cab160c9d7e0d325",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S001": [
+   {
+    "sha": "259149fc74a83e65",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S002": [
+   {
+    "sha": "cca75274ca0dfc6a",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S003": [
+   {
+    "sha": "75c0fe2044eff1e3",
+    "verdict": "fault",
+    "note": "piece 1: \"Am durere de cap\" alone is \"I have a headache\"; the \"I've had\" sense comes only from \"de ieri\" in piece 2 | FIX: keep whole, \"Am durere de cap și durere în gât de ieri.\" = \"I've had a headache and a sore throat since yesterday.\"",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S004": [
+   {
+    "sha": "c3e089c1b7f3edbd",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S006": [
+   {
+    "sha": "49bfb1f835842015",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S009": [
+   {
+    "sha": "9a3bebaf4abc75de",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S010": [
+   {
+    "sha": "32e9f54fc94f4469",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S001": [
+   {
+    "sha": "c73abe7f130a10bf",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S002": [
+   {
+    "sha": "d24f69c2ee891081",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S007": [
+   {
+    "sha": "359f228730d03d86",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S008": [
+   {
+    "sha": "f17baf4033cffc18",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S009": [
+   {
+    "sha": "27551fa01d74771f",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S010": [
+   {
+    "sha": "22d6b7ada60c9ec4",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S011": [
+   {
+    "sha": "3842571abbba6503",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S001": [
+   {
+    "sha": "5cabb8817966a421",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S002": [
+   {
+    "sha": "3df3957dbb63ec4b",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S004": [
+   {
+    "sha": "413f8d50f85cea06",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S007": [
+   {
+    "sha": "d24c4dd5b05ac7d9",
+    "verdict": "wording",
+    "note": "piece 1: \"Poftim\" is \"Here you are\" (handing something over); \"Here we are\" on arrival is \"Am ajuns\"",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S009": [
+   {
+    "sha": "16570137be17ae7d",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S010": [
+   {
+    "sha": "2fa27ec2ee2885dd",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC15-S009": [
+   {
+    "sha": "0cb89138cd26272c",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC15-S011": [
+   {
+    "sha": "1d67f639edf46009",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC16-S002": [
+   {
+    "sha": "3839d24af05c8792",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC16-S011": [
+   {
+    "sha": "c0cdc54ecd71712d",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC17-S002": [
+   {
+    "sha": "abc02e33f157efc5",
+    "verdict": "wording",
+    "note": "piece 2: \"să treacă\" is third person with no object (\"or for it/them to pass onto the room\"), not \"or put it on the room\" (\"sau să o trecem pe cameră\")",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC17-S004": [
+   {
+    "sha": "7aa311f6b8f6ba18",
+    "verdict": "fault",
+    "note": "piece 1: English has \"cash or card\" but the Romanian piece has no \"or\" (\"by cash, by card,\"); its only \"sau\" sits in piece 2 | FIX: keep whole, \"Ați vrea să plătiți cu numerar, cu cardul, sau pe cameră?\" = \"Would you like to pay by cash or card or on the room?\"",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC17-S011": [
+   {
+    "sha": "b63a48bef7de89da",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC18-S007": [
+   {
+    "sha": "0b122af0b06fcdde",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC18-S011": [
+   {
+    "sha": "2ca8a96100b826a1",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC19-S011": [
+   {
+    "sha": "09e169d09a6a26fe",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC20-S001": [
+   {
+    "sha": "1b7d2fbfb03651dc",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC20-S002": [
+   {
+    "sha": "f223169d62947d55",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC20-S011": [
+   {
+    "sha": "5f0be038e6afc9d4",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC21-S014": [
+   {
+    "sha": "e6ff1d21151d14de",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S001": [
+   {
+    "sha": "e2e5578e600ec5f3",
+    "verdict": "fault",
+    "note": "piece 3: English is 18 syllables and runs past a clear phrase end, with no reason | FIX: \"și încă mă simt puțin emoționată / când vorbesc cu alți oameni.\" = \"and I still feel a little nervous / about speaking with other people.\"",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S002": [
+   {
+    "sha": "d8e5b3350aec05d5",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S003": [
+   {
+    "sha": "24df60454251f959",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S005": [
+   {
+    "sha": "17d3742678e0a7cf",
+    "verdict": "fault",
+    "note": "piece 3: English is 14 syllables, left whole with no reason, and has a clear phrase end | FIX: \"E un pic dificil / să mă gândesc la ce să spun, totuși.\" = \"It's a bit difficult / thinking of something to say, though.\"",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S006": [
+   {
+    "sha": "30984e36a5e00b75",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S007": [
+   {
+    "sha": "9c48c2db3ddacb5e",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S008": [
+   {
+    "sha": "779a967099a090e8",
+    "verdict": "fault",
+    "note": "piece 2: English is 13 syllables (borderline), left whole with no reason, and has a clear phrase end | FIX: \"Cred că te descurci mult mai bine / decât îți dai seama.\" = \"I think you're doing much better / than you realise.\"",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S009": [
+   {
+    "sha": "c74cce06c37cb18f",
+    "verdict": "fault",
+    "note": "piece 7: English is 14 syllables and runs past a clear phrase end, with no reason | FIX: \"când vorbesc într-o limbă / pe care nu o vorbesc foarte bine.\" = \"when I'm talking in a language / I don't speak very well.\"",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S010": [
+   {
+    "sha": "8739d54af0ff67f5",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S011": [
+   {
+    "sha": "49645017b7434e25",
+    "verdict": "fault",
+    "note": "piece 4: English is 18 syllables and runs past clear phrase ends, with no reason | FIX: \"Și sper / că vom putea să avem mai multe conversații / pe viitor,\" = \"And I hope / we'll be able to have more conversations / in the future\"",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ]
+ }
+}

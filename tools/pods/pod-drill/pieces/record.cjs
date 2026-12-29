@@ -18,9 +18,12 @@
 // One clip per voice and text across all courses: an English piece identical in two courses is recorded once.
 // Italian's scenes 1-5 are already recorded, in ita/clips.json from #63 and #82, so a turn whose plan pieces are exactly
 // those pieces is skipped: never recorded twice. A turn replanned to the master (job #577) is recorded like any other.
+// REFUSES the whole run, before a clip is rendered or the ledger is written, if any turn's two sides do not have the same pieces
+// in the same order, or a piece has no clear partner (planFaults in splits-match.cjs, cs #963).
 // Stops at the first refusal, which is the answer, after 10 hangs of the route, and at MAX_CHARS, which keeps the run inside the plan.
 const fs = require('fs'), path = require('path');
 const { sizeFaults } = require('./size.cjs');
+const { planFaults, readOf } = require('./splits-match.cjs');
 const { DATA: dir, planDir } = require('./paths.cjs'), STORE = path.join(dir, 'recorded.json'), MAX_CHARS = Number(process.env.MAX_CHARS || 69000), JOB = process.env.JOB || '#577';
 // RUN_MAX_CHARS: this run's own ceiling (job #577: about 27,000 approved by Tom). The run stops at that line and says what is left.
 const RUN_MAX = Number(process.env.RUN_MAX_CHARS || 27000), PURPOSE = process.env.PURPOSE || 'pod-1 drill pieces to the one cut master, Tom 2026-11-07 (job #577)';
@@ -104,10 +107,11 @@ async function checkCast(course, ws) {
 }
 async function wantsOfPlan(course) {
   const d = await podOf(course);
-  const lines = new Map(d.scenes.flatMap((s) => s.lines).map((l) => [l.id.split(':').pop(), l])), out = [], red = [], left = [], clash = voiceClashes([...lines.values()]);
+  const lines = new Map(d.scenes.flatMap((s) => s.lines).map((l) => [l.id.split(':').pop(), l])), out = [], red = [], left = [], clash = voiceClashes([...lines.values()]), read = readOf(course);
   for (const t of planned.filter((x) => x.course === course)) {
     const l = lines.get(t.id);
     if (!l) { red.push(`${course} ${t.id}: no such turn`); continue; }
+    red.push(...planFaults(t.id, t.pieces, read).map((f) => `${course} ${f}`));
     for (const [side, i, text] of [['target', 0, l.target_text], ['known', 1, l.known_text]]) if (squash(t.pieces.map((p) => p[i]).join('')) !== squash(text)) red.push(`${course} ${t.id}: ${side} does not join back to "${text}"`);
     red.push(...sizeFaults(course, t.pieces, t.pieces.map((p) => p[2]), l.scene_number).map((f) => `${course} ${t.id}: ${f}`));
     // An English known side in a pod is Charlotte or Tom-006, whatever the turn was first recorded in (r-2026-11-08-the-female-english-pod-voice-is).
@@ -130,7 +134,10 @@ async function wants(course) {
   const d = await (await fetch(`http://localhost:3470/api/pod-scripts/${course}`)).json();
   if (d.slug !== 'pod-1') throw new Error(`${course}: slug ${d.slug}`);
   const lines = new Map(); for (const s of d.scenes) for (const l of s.lines) lines.set(l.id.split(':').pop(), l);
-  const out = [];
+  const out = [], red = [], read = readOf(course), have = (JSON.parse(fs.readFileSync(STORE, 'utf8')).uses || {})[course] || [];
+  // A turn already recorded with these words may be re-recorded; a new cut needs its match passed like any other.
+  for (const t of plan.turns) if (t.pieces && !done.has(t.id) && !t.pieces.every((p) => [['target', p[0]], ['known', p[1]]].every(([side, x]) => have.some((u) => u.turn === t.id && u.side === side && u.key.endsWith(`|${x}`))))) red.push(...planFaults(t.id, t.pieces, read));
+  if (red.length) throw new Error(`REFUSED, nothing rendered:\n${red.map((f) => `${course} ${f}`).join('\n')}`);
   for (const t of plan.turns) if (t.pieces && !done.has(t.id)) for (const [tg, kn] of t.pieces) {
     const v = voices(course, lines.get(t.id));
     if (!v.target || !v.known) throw new Error(`${course} ${t.id}: no voice`);

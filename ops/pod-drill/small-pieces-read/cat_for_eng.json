@@ -1,0 +1,614 @@
+{
+ "note": "WRITTEN by read-record.cjs: independent readers' verdicts, each against the sha of the exact pieces read (cs #963)",
+ "turns": {
+  "SC01-S002": [
+   {
+    "sha": "9a42b17368381522",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC01-S003": [
+   {
+    "sha": "30d436fa3a9f9e0f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC01-S004": [
+   {
+    "sha": "d4f04f9b448ec5d2",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S001": [
+   {
+    "sha": "0094e9f28f98adaa",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S002": [
+   {
+    "sha": "47917cdaf0467bad",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S001": [
+   {
+    "sha": "8319b32ddd244dca",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S002": [
+   {
+    "sha": "79babd55e6ceb3f8",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S003": [
+   {
+    "sha": "0cf71992181b1162",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC04-S002": [
+   {
+    "sha": "6cf49c6921e869f2",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC04-S003": [
+   {
+    "sha": "7385525efc44b19b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC05-S001": [
+   {
+    "sha": "2fea1a360347f94b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC05-S002": [
+   {
+    "sha": "3f8a162012adfa08",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S001": [
+   {
+    "sha": "1b2f5ca7acb22a33",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S002": [
+   {
+    "sha": "24fe46d7f3cfdb16",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S003": [
+   {
+    "sha": "4182c6a52ef83076",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S004": [
+   {
+    "sha": "b64c23fdf7add590",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S005": [
+   {
+    "sha": "43f58023062066dd",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S006": [
+   {
+    "sha": "8d586e9e4067a896",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S007": [
+   {
+    "sha": "14a9b3f3b8c7b883",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S008": [
+   {
+    "sha": "42bb0eeec05b72e6",
+    "verdict": "fault",
+    "note": "piece 3: \"que hi ha aquí a la cantonada\" is a clause hanging off \"l'hospital\" (\"that there is here on the corner\"); alone it does not say \"just round the corner\" | FIX: Soc infermera, / a l'hospital que hi ha aquí a la cantonada. / I tu? = I'm a nurse, / at the hospital just round the corner. / And you?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "245c844507d0451a",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC06-S009": [
+   {
+    "sha": "3b4e9c4af7a002b8",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S010": [
+   {
+    "sha": "ce9168dfc4dc79c2",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S011": [
+   {
+    "sha": "a19df523767aacf8",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S012": [
+   {
+    "sha": "b7f39354494267fe",
+    "verdict": "fault",
+    "note": "piece 3: \"encantat\" alone means \"pleased\" (as in SC06-S003), not \"lovely\" | FIX: Quina cosa més interessant. / Doncs, / encantat d'haver-te conegut. = How interesting. / Well, / lovely to meet you.",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S013": [
+   {
+    "sha": "08494e4eb05226b8",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S001": [
+   {
+    "sha": "0ff8d948dbc89c5b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S002": [
+   {
+    "sha": "7d49b6f779cc27d1",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S003": [
+   {
+    "sha": "93b6172520bf5f27",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S004": [
+   {
+    "sha": "70fe3b515b5bc071",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S005": [
+   {
+    "sha": "e11f12a46e347946",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S006": [
+   {
+    "sha": "cb698f335dced5ae",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S007": [
+   {
+    "sha": "3a1257f7c6a2f0cb",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S008": [
+   {
+    "sha": "1c71e3f85a880c9c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S009": [
+   {
+    "sha": "fbdbf3b40007d3ee",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S010": [
+   {
+    "sha": "7a45db99d9411c72",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S011": [
+   {
+    "sha": "5ee089d1ea3f4fb8",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S012": [
+   {
+    "sha": "e9f0088fada5bf93",
+    "verdict": "fault",
+    "note": "piece 2: \"Aquí teniu\" means \"here's\", not \"there's\" (SC09-S002 has \"Aquí tenen\" = \"Here are\"); no cut cures it | FIX: WHOLE",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S013": [
+   {
+    "sha": "c8fc8b5fc6d58df0",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S014": [
+   {
+    "sha": "a79cd99379cad455",
+    "verdict": "fault",
+    "note": "piece 4: \"de la finestra\" alone means \"of the window\", not \"by the window\" | FIX: Voleu / quedar-vos aquí? / La taula de la finestra / és lliure. = Would you like / to sit in? / The table by the window / is free.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "85ffd0333424e89e",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC07-S015": [
+   {
+    "sha": "66b330cd5a94d8d3",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S001": [
+   {
+    "sha": "db2caefbfa8e38fb",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S002": [
+   {
+    "sha": "abf38d88098eb627",
+    "verdict": "fault",
+    "note": "piece 5: \"de barril\" (on draught) belongs to \"cerveses\"; \"de barril teniu?\" is not something a person would say alone | FIX: Voldria / una pinta, / si us plau. / Quines cerveses de barril teniu? = I'd like / a pint, / please. / What ales do you have on?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "2989bdfa7f556c56",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC08-S003": [
+   {
+    "sha": "61ce504262fe4328",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S004": [
+   {
+    "sha": "a7b718f68a97a7e6",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S005": [
+   {
+    "sha": "6683f8ad57aaf70a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S006": [
+   {
+    "sha": "6e026fd33bd6f5a0",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S007": [
+   {
+    "sha": "180602614b61cc71",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S008": [
+   {
+    "sha": "a47ca92e58ce5f99",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S009": [
+   {
+    "sha": "41bb8bb289e1fbd4",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S010": [
+   {
+    "sha": "fd43f727121ffe59",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S011": [
+   {
+    "sha": "e9e45a8395ad1381",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S012": [
+   {
+    "sha": "9f79da2791609c82",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S013": [
+   {
+    "sha": "633e789e6a66e0ed",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S014": [
+   {
+    "sha": "c37d7eafd85b01bf",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S015": [
+   {
+    "sha": "0151c90264885328",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S016": [
+   {
+    "sha": "2b1c5f32e8fc039e",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S001": [
+   {
+    "sha": "d1e908bbabd4f5bc",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S002": [
+   {
+    "sha": "302047c26688b6fb",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S003": [
+   {
+    "sha": "135abb3ed6551b8c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S004": [
+   {
+    "sha": "a30d66b9cbb8f857",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S005": [
+   {
+    "sha": "38491ecccd574e70",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S006": [
+   {
+    "sha": "55764cfd4df87715",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S007": [
+   {
+    "sha": "c0bfa5dd1db52124",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S008": [
+   {
+    "sha": "e4bbf1f0250c6a02",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S009": [
+   {
+    "sha": "3eac9de68aa709d2",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S010": [
+   {
+    "sha": "08a28ecec280e812",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S011": [
+   {
+    "sha": "4867f80503f8169b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S012": [
+   {
+    "sha": "0902a7bd39e20818",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S013": [
+   {
+    "sha": "28f7ef04a07d0258",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S014": [
+   {
+    "sha": "c45f619743090293",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S015": [
+   {
+    "sha": "c477957cca5d743f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S016": [
+   {
+    "sha": "e4c0c220d255407c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S017": [
+   {
+    "sha": "ff520d227083a7e4",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S018": [
+   {
+    "sha": "12a2a240bee04cc3",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S001": [
+   {
+    "sha": "23cc44d394fa18e3",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S002": [
+   {
+    "sha": "386bdc2365a8db49",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S003": [
+   {
+    "sha": "1da3d5b777e71243",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S004": [
+   {
+    "sha": "de0c60d35699763c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S005": [
+   {
+    "sha": "ed20e5bdaa36e47a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S006": [
+   {
+    "sha": "a40153f553af79be",
+    "verdict": "wording",
+    "note": ": unsure: \"al cantó\" can be heard as \"at the side\"; the standard word for a corner is \"cantonada\", which SC06-S008 already uses",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S007": [
+   {
+    "sha": "c0e5cea357a5ff04",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S008": [
+   {
+    "sha": "ec6a9bfe1d2f248c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S009": [
+   {
+    "sha": "68f66bddabe0ae48",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S010": [
+   {
+    "sha": "4417d295f017a50b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ]
+ }
+}

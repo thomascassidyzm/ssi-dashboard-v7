@@ -1,0 +1,680 @@
+{
+ "note": "WRITTEN by read-record.cjs: independent readers' verdicts, each against the sha of the exact pieces read (cs #963)",
+ "turns": {
+  "SC01-S002": [
+   {
+    "sha": "49eb89b00783bf2a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC01-S003": [
+   {
+    "sha": "5b003d1ed8ff6c5e",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC01-S004": [
+   {
+    "sha": "0905ac3dc13a81f9",
+    "verdict": "wording",
+    "note": ": \"Moi moi\" means \"bye\" (SC10-S009 uses it for \"goodbye\"); \"See you later\" is \"Nähdään myöhemmin\" or \"Nähdään\". Unsure whether the looser farewell was intended.",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S001": [
+   {
+    "sha": "f186a3039addad02",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S002": [
+   {
+    "sha": "5f9b51cde2a90319",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S003": [
+   {
+    "sha": "d8cf0b4bd5b04184",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S004": [
+   {
+    "sha": "fc987e26abe80b3d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S005": [
+   {
+    "sha": "b81a6eecc8861dea",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S001": [
+   {
+    "sha": "38bbfeaf2015423c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S002": [
+   {
+    "sha": "fdc0b005f5cb5ec5",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S003": [
+   {
+    "sha": "5c1dbb021c57208b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S004": [
+   {
+    "sha": "c09e9e2db20e8e7d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S005": [
+   {
+    "sha": "11813ed89b1b7c7d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S006": [
+   {
+    "sha": "1ee2dfbbd15ecae4",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S007": [
+   {
+    "sha": "fbad983764211a26",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S009": [
+   {
+    "sha": "238a9a6b45aa1de3",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S010": [
+   {
+    "sha": "2790fc2aa89ee106",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC04-S001": [
+   {
+    "sha": "5f1ade1c4d3b7096",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC04-S002": [
+   {
+    "sha": "e48d4096c717b4da",
+    "verdict": "wording",
+    "note": ": the Finnish leaves out \"now\", so \"Mun pitää mennä kotiin\" says only \"I need to go home\"; to match: \"Mun pitää mennä nyt kotiin.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC04-S003": [
+   {
+    "sha": "407c81993de7fde2",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC05-S001": [
+   {
+    "sha": "6c2a523edc6a2f61",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC05-S002": [
+   {
+    "sha": "8971db6dddff3d2a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S001": [
+   {
+    "sha": "f3c83f0d89c29ff5",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S002": [
+   {
+    "sha": "44dd56a0e4f7af9c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S003": [
+   {
+    "sha": "3b23fe99e7193086",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S004": [
+   {
+    "sha": "6a3135b2797b8ad1",
+    "verdict": "wording",
+    "note": ": \"Kiva tutustua myös\" is not a natural way to say \"Pleased to meet you too\"; \"Kiva tutustua suhunkin.\" (or \"Samoin.\")",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S005": [
+   {
+    "sha": "8c76defa953d29df",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S006": [
+   {
+    "sha": "6a6fdcf566487dcc",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S007": [
+   {
+    "sha": "295d89c866c072f9",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S008": [
+   {
+    "sha": "86bb4104d5dd2d0f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S009": [
+   {
+    "sha": "b4f77cd806f2dd98",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S010": [
+   {
+    "sha": "3693661fd0e7421f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S011": [
+   {
+    "sha": "10d24ab41e07e7dc",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S012": [
+   {
+    "sha": "d7fb4d991aa62a81",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S013": [
+   {
+    "sha": "7187a3069045a9c8",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S001": [
+   {
+    "sha": "acf0c79ed025d680",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S002": [
+   {
+    "sha": "7849b3cbaf703225",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S003": [
+   {
+    "sha": "d4ffdd9d57e1baeb",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S004": [
+   {
+    "sha": "75780e138a7ff74b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S005": [
+   {
+    "sha": "cc00a7570be70a8f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S006": [
+   {
+    "sha": "6a6e921f0da0a24b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S007": [
+   {
+    "sha": "c267f8a856422e0c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S008": [
+   {
+    "sha": "e47f3e751915ef40",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S009": [
+   {
+    "sha": "cf169759081df93e",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S010": [
+   {
+    "sha": "fc48e1d7b7a72904",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S011": [
+   {
+    "sha": "6033daebc20202e5",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S012": [
+   {
+    "sha": "023e4a45c74f791a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S013": [
+   {
+    "sha": "36166c7d25592153",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S014": [
+   {
+    "sha": "b88487d25a991097",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S015": [
+   {
+    "sha": "47e82fdf51ce9f2c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S001": [
+   {
+    "sha": "9a2beca4d8364bde",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S002": [
+   {
+    "sha": "c58b061f0e4afb40",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S003": [
+   {
+    "sha": "563295b3d177f7dc",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S004": [
+   {
+    "sha": "3c36814d44351b2e",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S005": [
+   {
+    "sha": "f841904f19adf2da",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S006": [
+   {
+    "sha": "32df9b1ae7b47e10",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S007": [
+   {
+    "sha": "fb7b12502d547c26",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S008": [
+   {
+    "sha": "edd55f4dbaa6ba58",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S009": [
+   {
+    "sha": "63e688a1647334fa",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S010": [
+   {
+    "sha": "e39d0fe2f0bee9f6",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S011": [
+   {
+    "sha": "03a371e1eedb0374",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S012": [
+   {
+    "sha": "df9d8102cab399a1",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S013": [
+   {
+    "sha": "e77c17301add4458",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S014": [
+   {
+    "sha": "39623751ce3d778e",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S015": [
+   {
+    "sha": "df7286aece17e2c4",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S016": [
+   {
+    "sha": "c1feee5496c528e8",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S001": [
+   {
+    "sha": "b981f0a15cc45f9e",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S002": [
+   {
+    "sha": "691db53f8aa52906",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S003": [
+   {
+    "sha": "09e97f7d93e1ddcc",
+    "verdict": "fault",
+    "note": "piece 2: \"still\" heard alone is not understood as \"still water\" (it reads as \"yet\"), and the noun sits in the next piece; the cutter's own reason for piece 3 (an adjective must not lose its noun) applies here too | FIX: \"Saisiko olla / hiilihapotonta vai hiilihapollista vettä / alkuun?\" = \"Would you like / still or sparkling water / to start?\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "5eb6b00316c19c3b",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC09-S004": [
+   {
+    "sha": "a217c77c8c464094",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S005": [
+   {
+    "sha": "75cddea496105c75",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S006": [
+   {
+    "sha": "626d3440c13b7c3c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S007": [
+   {
+    "sha": "5245e8c36e77988d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S008": [
+   {
+    "sha": "1f1614369c1ec54c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S009": [
+   {
+    "sha": "04749245dccdfedc",
+    "verdict": "wording",
+    "note": ": the lamb dish is \"karitsa\" in SC09-S008 but \"lampaan\" (sheep, mutton) here; should be \"Otan karitsan, kiitos.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S010": [
+   {
+    "sha": "b3fe3c79d4cf0498",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S011": [
+   {
+    "sha": "8bb66b74e425224b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S012": [
+   {
+    "sha": "db7159e0b1c9eced",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S013": [
+   {
+    "sha": "5c0145f8db65a1c1",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S014": [
+   {
+    "sha": "af3ca51355ae7e92",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S015": [
+   {
+    "sha": "d7595ef5fcf13840",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S016": [
+   {
+    "sha": "9eedf1faaaaba3a7",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S017": [
+   {
+    "sha": "a00ab90d441f5039",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S018": [
+   {
+    "sha": "ad246333b4875a5c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S001": [
+   {
+    "sha": "9ceb060f525de9ab",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S002": [
+   {
+    "sha": "fc3c97c7ad04c4e3",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S003": [
+   {
+    "sha": "9a5c6eba5dd13d48",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S004": [
+   {
+    "sha": "fdce96d8dc06597d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S005": [
+   {
+    "sha": "5dc5aba6b26ec7b4",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S006": [
+   {
+    "sha": "1dd0489a3ac89139",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S007": [
+   {
+    "sha": "667ab1a25dad4593",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S008": [
+   {
+    "sha": "649d1a5275196f73",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S009": [
+   {
+    "sha": "8e74bbf930fd475d",
+    "verdict": "fault",
+    "note": "piece 9: \"että puhun suomea\" alone means \"that I speak Finnish\", not \"to speak Finnish\"; the LONG reason is false, because adding \"suomea\" does not cure it. Only with \"paremmin\" does it read as a purpose (\"so that I speak Finnish better\") | FIX: \"Se on / tosi ystävällistä / sulta! / Joo, / oon / lomalla, / ja mun pitää / harjoitella lisää, / että puhun suomea paremmin. / Kiitos paljon, moi moi.\" = \"That's / very kind / of you! / Yes, / I'm / on holiday, / and I need to / practice more / to speak Finnish better. / Thank you very much, and goodbye.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "aec6e1eb0ca43da8",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC10-S010": [
+   {
+    "sha": "4647a74b9e26f090",
+    "verdict": "wording",
+    "note": ": \"12. 13. 14.\" with full stops are ordinals in Finnish (12th, 13th, 14th) and may be read aloud that way; other number turns are spelled out: \"Kaksitoista. Kolmetoista. Neljätoista.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ]
+ }
+}

@@ -1,0 +1,625 @@
+{
+ "note": "WRITTEN by read-record.cjs: independent readers' verdicts, each against the sha of the exact pieces read (cs #963)",
+ "turns": {
+  "SC01-S002": [
+   {
+    "sha": "c74308cb598bb6ce",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC01-S003": [
+   {
+    "sha": "627b48435165f638",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC01-S004": [
+   {
+    "sha": "b2ef0ae9de87d959",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S001": [
+   {
+    "sha": "a0bc47102ba3ae93",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S002": [
+   {
+    "sha": "204cf1c24910e6c2",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S001": [
+   {
+    "sha": "27ab92c1aa2495c2",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S002": [
+   {
+    "sha": "45d5c287798cada9",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S003": [
+   {
+    "sha": "400b50e9832c0b10",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC04-S001": [
+   {
+    "sha": "28bf64acd5348790",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC04-S002": [
+   {
+    "sha": "34e312764652f69c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC04-S003": [
+   {
+    "sha": "33904d13caf85166",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC05-S001": [
+   {
+    "sha": "a14f4242e30c03dc",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC05-S002": [
+   {
+    "sha": "599f841e731f24ac",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S001": [
+   {
+    "sha": "8c2b856ce533f00f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S002": [
+   {
+    "sha": "1b163af4d56b8b9a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S003": [
+   {
+    "sha": "bd74e896e24bea19",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S004": [
+   {
+    "sha": "12fcd8c0e203f217",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S005": [
+   {
+    "sha": "067458d1a15387e9",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S006": [
+   {
+    "sha": "ee85d039ec48c995",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S007": [
+   {
+    "sha": "360d9bc0f640f4cb",
+    "verdict": "fault",
+    "note": "piece 1: \"Burası\" alone means \"this place\"; it does not say \"This is\", because the \"is\" comes only with the whole sentence | FIX: \"Burası çok güzel bir şehir. / Ne iş yapıyorsunuz?\" = \"This is a lovely city. / What do you do?\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "3a1ab62fb99265fe",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC06-S008": [
+   {
+    "sha": "93ebdd7a0edd0128",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S009": [
+   {
+    "sha": "a4bb191cde594b8d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S010": [
+   {
+    "sha": "136dd6fe37952b31",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S011": [
+   {
+    "sha": "5ce25b749a7f46a9",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S012": [
+   {
+    "sha": "4d78678bfe1c1054",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S013": [
+   {
+    "sha": "8dc5c0b1606f84ed",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S001": [
+   {
+    "sha": "edcdeab33413f943",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S002": [
+   {
+    "sha": "0f22820e1efdc8f8",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S003": [
+   {
+    "sha": "d81ebd6e66130ff0",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S004": [
+   {
+    "sha": "26242b875795c5ca",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S005": [
+   {
+    "sha": "6f0e4441405835f2",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S006": [
+   {
+    "sha": "09300a2b018df434",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S007": [
+   {
+    "sha": "c43a1c888acf242f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S009": [
+   {
+    "sha": "ff8aaf3396f2711f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S010": [
+   {
+    "sha": "33883195356c60f2",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S011": [
+   {
+    "sha": "800cd3fd618caee7",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S012": [
+   {
+    "sha": "2b585b840b7454fc",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S013": [
+   {
+    "sha": "ffcf15c45840610b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S014": [
+   {
+    "sha": "1bbef1a9410cbd42",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S015": [
+   {
+    "sha": "f7e9f868b2b38a99",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S001": [
+   {
+    "sha": "b6e55fd93bd65e55",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S002": [
+   {
+    "sha": "95335568c16cce5a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S003": [
+   {
+    "sha": "6d281afe29044022",
+    "verdict": "fault",
+    "note": "piece 2: \"ikisi de\" alone means \"both of them\"; it has no \"and\" and no \"they are\", so the \"are\" belongs with \"yerel\" | FIX: \"Bir açık renkli bira ve bir koyu bira var, / ikisi de yerel.\" = \"We have a pale ale and a dark beer, / and they're both local.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "3f7daa5e6cb9265e",
+    "verdict": "wording",
+    "note": "piece 2: English says \"and they're both local\"; the Turkish has no \"and\" (\"both of them are local\")",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC08-S004": [
+   {
+    "sha": "38ddcd750c91237d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S005": [
+   {
+    "sha": "a86bba17f2de3267",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S006": [
+   {
+    "sha": "c0603ffbc9a2052f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S007": [
+   {
+    "sha": "babf706e9430dbe4",
+    "verdict": "wording",
+    "note": ": unsure - \"ev kırmızısı, ev beyazı\" reads as a word-for-word copy of \"house red, house white\"; \"kırmızı ev şarabı, beyaz ev şarabı\" would be the clearer Turkish (the same phrase is in SC09-S013). A native speaker should confirm.",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S008": [
+   {
+    "sha": "85be12c39225b7f6",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S009": [
+   {
+    "sha": "84410b651db4bc71",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S010": [
+   {
+    "sha": "23d1805792d10ecd",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S011": [
+   {
+    "sha": "780ecb7da4876914",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S012": [
+   {
+    "sha": "af7bec617e5d1dcd",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S013": [
+   {
+    "sha": "2c556b8eeb55ad6e",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S014": [
+   {
+    "sha": "9b9bc4df3e087569",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S015": [
+   {
+    "sha": "e62512dceb7a6b91",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S016": [
+   {
+    "sha": "3649a00a1a98c291",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S001": [
+   {
+    "sha": "64659b7b801edc83",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S002": [
+   {
+    "sha": "26821cd62050923e",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S003": [
+   {
+    "sha": "2c108be08cbf960a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S004": [
+   {
+    "sha": "ff2ffe4a23aadb53",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S005": [
+   {
+    "sha": "5a59c0e36a5605c2",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S006": [
+   {
+    "sha": "e98c07b0b95cafe2",
+    "verdict": "fault",
+    "note": "piece 4: \"ikisi de\" alone means \"both of them\", not \"are both\"; the \"are\" belongs with \"glutensiz\" | FIX: \"Evet, / somon / ve risotto / ikisi de glutensiz. / Ayrıca birkaç çeşit salatamız var.\" = \"Yes, / the salmon / and the risotto / are both gluten-free. / We also have some salads.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "dad37e98af8a8ccb",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC09-S007": [
+   {
+    "sha": "9113186163d5ff32",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S008": [
+   {
+    "sha": "9f5d909ae81e2b3b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S009": [
+   {
+    "sha": "45e03721de5bebc9",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S010": [
+   {
+    "sha": "f84ad5e65c778251",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S011": [
+   {
+    "sha": "cfe028761190d17f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S012": [
+   {
+    "sha": "9d31781cba2c7d1a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S013": [
+   {
+    "sha": "31458041fb737f18",
+    "verdict": "fault",
+    "note": "piece 2: \"ev kırmızısı\" alone means \"the house red\"; the \"of\" is a leftover of \"a bottle of\" and has no Turkish in this piece | FIX: \"Bir şişe ev kırmızısı / olsa harika olur.\" = \"A bottle of the house red / would be lovely.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "fbfea160bdebff55",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC09-S014": [
+   {
+    "sha": "d742f20b58f73c24",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S015": [
+   {
+    "sha": "a4cda0406f3b78e4",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S016": [
+   {
+    "sha": "32bb9aa051f8d8e9",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S017": [
+   {
+    "sha": "192c5d52eb6a9824",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S018": [
+   {
+    "sha": "1e0a4dfc28fc89e7",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S001": [
+   {
+    "sha": "593c40c5d6cdccff",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S002": [
+   {
+    "sha": "b8591ca25a7cf23b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S003": [
+   {
+    "sha": "5833ce77fb9e7158",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S004": [
+   {
+    "sha": "5d1c7bbd21812c6e",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S005": [
+   {
+    "sha": "b0f492ade5c4021e",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S006": [
+   {
+    "sha": "8b9411f629093cb2",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S007": [
+   {
+    "sha": "7d2e4e2b207a8c64",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S008": [
+   {
+    "sha": "f019b6c9fa55f4ea",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S009": [
+   {
+    "sha": "8f67b6b06758855a",
+    "verdict": "fault",
+    "note": "piece 6: \"hoşça kalın\" alone means \"goodbye\", not \"and goodbye\"; there is no \"and\" in the Turkish | FIX: \"Çok naziksiniz! / Evet, / tatildeyim / ve daha iyi Türkçe konuşmak için daha fazla pratik yapmam gerekiyor. / Çok teşekkürler, hoşça kalın.\" = \"That's very kind of you! / Yes, / I'm on holiday, / and I need to practice more to speak Turkish better. / Thank you very much, and goodbye.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "e3a800b120234b20",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC10-S010": [
+   {
+    "sha": "08c5687927f5c4b6",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ]
+ }
+}

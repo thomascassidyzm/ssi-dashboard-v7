@@ -1,0 +1,633 @@
+{
+ "note": "WRITTEN by read-record.cjs: independent readers' verdicts, each against the sha of the exact pieces read (cs #963)",
+ "turns": {
+  "SC01-S001": [
+   {
+    "sha": "98d29d03c4f39680",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC01-S002": [
+   {
+    "sha": "dd0a8ad1e37278c8",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC01-S003": [
+   {
+    "sha": "d064ba880ceb267c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC01-S004": [
+   {
+    "sha": "7e742ab2061cb41c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S001": [
+   {
+    "sha": "27b659869ee33b9b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S002": [
+   {
+    "sha": "cd6ab7df3f0336f8",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S001": [
+   {
+    "sha": "1420974311867385",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S002": [
+   {
+    "sha": "b3d6aa113582096a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S003": [
+   {
+    "sha": "aa9fd7452486698c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC04-S001": [
+   {
+    "sha": "ebded8f8154407d9",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC04-S002": [
+   {
+    "sha": "caf475a602ee06e4",
+    "verdict": "fault",
+    "note": "piece 3: the English says \"but\", and nothing in the Persian piece says it (\"I can't talk now\"); joined to \"ببخشید\" the pair reads as one natural apology | FIX: سلام! / ببخشید، الان نمی‌تونم حرف بزنم. / باید الان برم خونه. / می‌تونیم / فردا حرف بزنیم؟ = Hello! / I'm sorry but I can't talk at the moment. / I need to go home now. / Can we / talk tomorrow?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "1e27d55d36f10686",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC04-S003": [
+   {
+    "sha": "73c742821daaaf95",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC05-S001": [
+   {
+    "sha": "0fbddaa1b5298638",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC05-S002": [
+   {
+    "sha": "46c5ed2188f11cbb",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S001": [
+   {
+    "sha": "2c2a5c0b318bf156",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S002": [
+   {
+    "sha": "339d9550806d54f5",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S003": [
+   {
+    "sha": "337828d32362f9a1",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S004": [
+   {
+    "sha": "b97d7079fd5054bd",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S005": [
+   {
+    "sha": "7aea1e8f9fa27196",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S006": [
+   {
+    "sha": "9716ee22e3a317c2",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S007": [
+   {
+    "sha": "4833d98b428f1f85",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S008": [
+   {
+    "sha": "cc47d0dfed0e7856",
+    "verdict": "fault",
+    "note": "piece 2: the ending of \"بیمارستانی\" only points forward to the \"که\" clause, so alone it says \"in a hospital (that...)\", not \"at the hospital\", and piece 3 is left as a \"which is...\" clause | FIX: من پرستارم، / توی بیمارستانی که همین نزدیکیه. / شما چطور؟ = I'm a nurse, / at the hospital just round the corner. / And you?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "264541aba8e953a5",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC06-S009": [
+   {
+    "sha": "3fb2f4576f1aefc9",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S010": [
+   {
+    "sha": "576aff7dad8856f0",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S011": [
+   {
+    "sha": "ba1ec27d68e2ea69",
+    "verdict": "wording",
+    "note": ": \"تعطیلاتم\" reads as \"my holidays\", not \"I'm on holiday\"; correct: \"با خانم و بچه‌هام برای تعطیلات اومدم اینجا.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S012": [
+   {
+    "sha": "d3eff3b5a11950a5",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S013": [
+   {
+    "sha": "2c91f82f280e6ab2",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S001": [
+   {
+    "sha": "057eeb3f335ee31a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S002": [
+   {
+    "sha": "91a26290022cf80d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S003": [
+   {
+    "sha": "70b664c546a42c4e",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S004": [
+   {
+    "sha": "bee964892a8dac92",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S005": [
+   {
+    "sha": "630698400cc5e465",
+    "verdict": "fault",
+    "note": "piece 4: \"برمی‌داری\" alone means \"do you pick it up\", not \"takeaway\" | FIX: WHOLE",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S006": [
+   {
+    "sha": "d9eb82c388aef16b",
+    "verdict": "fault",
+    "note": "piece 1: \"برمی‌دارم\" alone means \"I'll pick it up\", not \"I'd like takeaway\" | FIX: WHOLE",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S007": [
+   {
+    "sha": "e6a9da327d922a4e",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S008": [
+   {
+    "sha": "65bcb4dc682d8319",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S009": [
+   {
+    "sha": "b95255802f9fb898",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S010": [
+   {
+    "sha": "d57ff78c7ee4a13e",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S011": [
+   {
+    "sha": "b3b2d2bf36b2484d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S012": [
+   {
+    "sha": "15b6e509e534e78e",
+    "verdict": "fault",
+    "note": "piece 2: Persian says \"the machine is here\"; English says \"there's the machine\", so \"اینجاست\" is taught as \"there\" | FIX: WHOLE",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S013": [
+   {
+    "sha": "bc93ee80338a2917",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S014": [
+   {
+    "sha": "601649a5a865cd8d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S015": [
+   {
+    "sha": "99d904191c85bb88",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S001": [
+   {
+    "sha": "dba8b1c533a8a7be",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S002": [
+   {
+    "sha": "32772fc01493ba75",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S003": [
+   {
+    "sha": "d19c5455a8587cf4",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S004": [
+   {
+    "sha": "cc0ef39cfca45217",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S005": [
+   {
+    "sha": "c524277cdc9a8ff8",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S006": [
+   {
+    "sha": "79256621b15d7777",
+    "verdict": "fault",
+    "note": "piece 4: the Persian piece contains the verb \"drink\", so alone it is \"(to) drink a glass of drink\", not \"a glass of drink\"; the verb belongs with \"می‌خوام\" | FIX: می‌تونم / لیست نوشیدنی‌ها رو ببینم؟ / می‌خوام یه لیوان نوشیدنی بخورم. = Could I / see the drinks list? / I want a glass of drink.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "19fb901a0bdb6761",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC08-S007": [
+   {
+    "sha": "978da689018bb7ca",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S008": [
+   {
+    "sha": "53ff6b3f1d5a6e95",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S009": [
+   {
+    "sha": "6b7466e69f3bba1c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S010": [
+   {
+    "sha": "ddb8c2966388cebe",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S011": [
+   {
+    "sha": "a0d10c0cab70b5fb",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S012": [
+   {
+    "sha": "a82fb505ddc8446b",
+    "verdict": "wording",
+    "note": ": after \"مطمئن نیستم\" the verb should be subjunctive, or \"or not\" is needed; correct: \"مطمئن نیستم گشنه‌م باشه.\" or \"مطمئن نیستم گشنمه یا نه.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S013": [
+   {
+    "sha": "15a235d139c5f2c8",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S014": [
+   {
+    "sha": "c7cb9d52c5d2909b",
+    "verdict": "fault",
+    "note": "piece 3: \"یه بشقاب\" is \"a plate\", not \"a bowl\"; the LONG reason is false, because the whole piece still says \"a plate of chips\" | FIX: WHOLE",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S015": [
+   {
+    "sha": "6747acc383f704e1",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S016": [
+   {
+    "sha": "547abe8bc58bea15",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S001": [
+   {
+    "sha": "e13bb2d7d7203667",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S002": [
+   {
+    "sha": "4fa7a13f28f6fd97",
+    "verdict": "fault",
+    "note": "piece 3: \"اینم\" alone means \"this one too\", singular, not \"here are\"; it only means that together with \"منوها\" | FIX: خوش اومدید. / بفرمایید دنبالم. / اینم منوها. = Welcome. / Please come with me. / Here are the menus.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "5c4ed9fdf623a111",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC09-S003": [
+   {
+    "sha": "d1fed40553883cc1",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S004": [
+   {
+    "sha": "305738c9486f9cc5",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S005": [
+   {
+    "sha": "55488ea23132913f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S006": [
+   {
+    "sha": "1831db2346965788",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S007": [
+   {
+    "sha": "01176b8aa910d7d0",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S008": [
+   {
+    "sha": "2caa1a612681e927",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S009": [
+   {
+    "sha": "d79a7fb606e34744",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S010": [
+   {
+    "sha": "8027cb79b13486dc",
+    "verdict": "wording",
+    "note": ": \"برای اول\" is not how Persian says \"to start\"; correct: \"برای شروع\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S011": [
+   {
+    "sha": "992132795b4e743e",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S012": [
+   {
+    "sha": "bb89c63425f2e5e0",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S014": [
+   {
+    "sha": "245c28bc53974e7c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S015": [
+   {
+    "sha": "8691df1ad5518378",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S016": [
+   {
+    "sha": "0d8b24aea47b71ee",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S017": [
+   {
+    "sha": "f0e4ed70b263a792",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S018": [
+   {
+    "sha": "e392c6de0d8a69de",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S001": [
+   {
+    "sha": "24413a24f1e3a781",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S002": [
+   {
+    "sha": "b552fa2db9f5e7b3",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S003": [
+   {
+    "sha": "91879c6c8b8334c2",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S004": [
+   {
+    "sha": "0fec4e4d89f053ae",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S005": [
+   {
+    "sha": "820bc9070480f417",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S006": [
+   {
+    "sha": "14badb2692d9e28c",
+    "verdict": "wording",
+    "note": ": \"پیچ که بزنید\" is not the verb for turning a corner; correct: \"بپیچید\" (e.g. \"خمیر دندان رو همین دور و بر، سر پیچ که بپیچید پیداش می‌کنید\"). Unsure of the best full sentence, sure of the verb.",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S007": [
+   {
+    "sha": "2184de821658286f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S008": [
+   {
+    "sha": "ec1253ed3c43c02d",
+    "verdict": "wording",
+    "note": ", SC10-S009: unsure: \"تعطیلات اینجایید / اینجام\" drops \"برای\"; it can be heard in speech, but \"برای تعطیلات\" is the safe form",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S009": [
+   {
+    "sha": "e30f781562f82167",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S010": [
+   {
+    "sha": "4849982fdd7282a8",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ]
+ }
+}

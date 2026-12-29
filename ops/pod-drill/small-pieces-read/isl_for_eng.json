@@ -1,0 +1,684 @@
+{
+ "note": "WRITTEN by read-record.cjs: independent readers' verdicts, each against the sha of the exact pieces read (cs #963)",
+ "turns": {
+  "SC01-S002": [
+   {
+    "sha": "9e21eba56ead0587",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC01-S003": [
+   {
+    "sha": "a08eabd9440cfbc9",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC01-S004": [
+   {
+    "sha": "13d4903ebdc211a4",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S001": [
+   {
+    "sha": "04950dbd5029b1c4",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S002": [
+   {
+    "sha": "bdd3814f23f02801",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S003": [
+   {
+    "sha": "5ea07a3dae9cfe38",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S004": [
+   {
+    "sha": "852b9fd70894a101",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S005": [
+   {
+    "sha": "8716b52afd1c833d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S001": [
+   {
+    "sha": "8c1dc17da14eef38",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S002": [
+   {
+    "sha": "5bfac52bcb84dc86",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S003": [
+   {
+    "sha": "a270091afe7b77ba",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S004": [
+   {
+    "sha": "b39bc80a98966591",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S005": [
+   {
+    "sha": "ec0e463a55e7c6e2",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S006": [
+   {
+    "sha": "1249275a75269b01",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S007": [
+   {
+    "sha": "b578841b1273eb29",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S009": [
+   {
+    "sha": "77da5c36ef792550",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S010": [
+   {
+    "sha": "d535b7142cfdcdd7",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC04-S001": [
+   {
+    "sha": "5982eee2a4baaf43",
+    "verdict": "wording",
+    "note": ": \"gott kvöldið\" mixes two greetings; correct is \"góða kvöldið\" or \"gott kvöld\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC04-S002": [
+   {
+    "sha": "f83b6dc362216e67",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC05-S001": [
+   {
+    "sha": "212d26e9b798ef04",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC05-S002": [
+   {
+    "sha": "5fe1109851ed7669",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S001": [
+   {
+    "sha": "a13e933c4c105c48",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S002": [
+   {
+    "sha": "20b2368f2780dd01",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S003": [
+   {
+    "sha": "b515d80251501760",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S004": [
+   {
+    "sha": "712c2ab03a582154",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S005": [
+   {
+    "sha": "70a0e05516177a8a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S006": [
+   {
+    "sha": "3f6766e16c44d450",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S007": [
+   {
+    "sha": "ace32fec23593419",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S008": [
+   {
+    "sha": "03d3630f3840cf3b",
+    "verdict": "wording",
+    "note": ": \"hér um horn\" is not Icelandic for \"just round the corner\"; correct: \"rétt handan við hornið\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S009": [
+   {
+    "sha": "f186844fa09b3236",
+    "verdict": "wording",
+    "note": ": language names take a small letter: \"íslensku\", not \"Íslensku\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S010": [
+   {
+    "sha": "5d3e6f08e049bde6",
+    "verdict": "wording",
+    "note": ": \"nálægt hér\" copies English word order; correct: \"Það er hér nálægt.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S011": [
+   {
+    "sha": "4418e371daf816d2",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S013": [
+   {
+    "sha": "f725ac61a0eeadc0",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S001": [
+   {
+    "sha": "5863c65526c0cd74",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S002": [
+   {
+    "sha": "0357b25401c51f71",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S003": [
+   {
+    "sha": "9bd51f2b727cf662",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S004": [
+   {
+    "sha": "58a4fa2a3399a17d",
+    "verdict": "wording",
+    "note": ": unsure - \"stóran\" (masculine) does not agree with \"stórt\" in the question it answers (SC07-S003, neuter for \"kaffi\"); probably \"stórt\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S005": [
+   {
+    "sha": "e45b5f9d7f491eef",
+    "verdict": "wording",
+    "note": ": English \"sit-in\" with a hyphen is a noun (a protest); the verb is \"sit in\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S006": [
+   {
+    "sha": "0c885b2430d2beca",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S007": [
+   {
+    "sha": "a4c7bc4bf0f4f916",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S008": [
+   {
+    "sha": "8d3493cac3dfda96",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S009": [
+   {
+    "sha": "538098e0040b4514",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S010": [
+   {
+    "sha": "0d1f6ac703e9ec23",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S011": [
+   {
+    "sha": "aa9df3a53e0023c4",
+    "verdict": "wording",
+    "note": ": \"snertilaus greiðslu\" has the wrong ending; correct: \"snertilausa greiðslu\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S012": [
+   {
+    "sha": "463637e129aac811",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S013": [
+   {
+    "sha": "2723df52a3028ab0",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S014": [
+   {
+    "sha": "9f20547a083b088d",
+    "verdict": "wording",
+    "note": ": English \"sit-in\" should be \"sit in\" (verb)",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S015": [
+   {
+    "sha": "5debf16529e6a783",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S001": [
+   {
+    "sha": "15771944043d0e5c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S002": [
+   {
+    "sha": "3c8064c64530ae5b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S003": [
+   {
+    "sha": "ad4ad2b858b81b25",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S004": [
+   {
+    "sha": "dd893c16b30ccb37",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S005": [
+   {
+    "sha": "59fc81d80e60a743",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S006": [
+   {
+    "sha": "483d2fcd0867ace3",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S007": [
+   {
+    "sha": "f65369d99c50c41b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S008": [
+   {
+    "sha": "fb16ae477b105213",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S009": [
+   {
+    "sha": "b125fb0317e88f71",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S010": [
+   {
+    "sha": "521d44b37f777164",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S011": [
+   {
+    "sha": "4e0a7df629dc0bc7",
+    "verdict": "wording",
+    "note": ": unsure - \"Eruð þið að borða í kvöld?\" copies the English future use of \"are you -ing\"; probably \"Ætlið þið að borða í kvöld?\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S012": [
+   {
+    "sha": "eda554549eacdd41",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S013": [
+   {
+    "sha": "058a8973021cc147",
+    "verdict": "fault",
+    "note": "piece 3: LONG reason does not hold; a smaller cut exists that matches on both sides | FIX: Já, auðvitað. / Hér er hann. / Fiskurinn / og franskar kartöflur / eru mjög góðar. = Yes, of course. / Here it is. / The fish / and chips / are very good.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "3bd1a39cb461b9c8",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC08-S014": [
+   {
+    "sha": "72b717c95d7f04ba",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S015": [
+   {
+    "sha": "a1fc7f3165e67db1",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S016": [
+   {
+    "sha": "5bfd0c78e624a174",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S001": [
+   {
+    "sha": "713f6cd720afa1ed",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S002": [
+   {
+    "sha": "384726f59ffc107f",
+    "verdict": "fault",
+    "note": "piece 3: alone \"að fylgja mér\" means \"to follow me\", not the instruction \"follow me\"; and \"Gjörðu svo vel\" alone is \"go ahead / here you are\" (as in SC02-S002), not \"please\" | FIX: Velkomin. / Gjörðu svo vel að fylgja mér. / Hérna eru / matseðlarnir. = Welcome. / Please follow me. / Here are / the menus.",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S003": [
+   {
+    "sha": "608cf6f407b583b0",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S004": [
+   {
+    "sha": "e74e811e95a5862c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S005": [
+   {
+    "sha": "d24958ab3bbcc031",
+    "verdict": "wording",
+    "note": ": spelling: \"glútenlaust\", not \"glutenlaust\" (SC09-S006 has it right)",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S006": [
+   {
+    "sha": "849165c18972743b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S007": [
+   {
+    "sha": "34daecc53ca5d5b6",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S008": [
+   {
+    "sha": "b1100a51011235dc",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S009": [
+   {
+    "sha": "ae0436403ec6d28c",
+    "verdict": "wording",
+    "note": ": \"Með grænmeti með\" says \"with\" twice; correct: \"Og grænmeti með.\" or \"Með grænmeti til hliðar.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S010": [
+   {
+    "sha": "6ab69ba0962ec037",
+    "verdict": "wording",
+    "note": ": \"salat\" is neuter singular; correct: \"Með litlu grænu salati\", not \"litlum grænum\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S011": [
+   {
+    "sha": "9a3e3483cfa846d3",
+    "verdict": "fault",
+    "note": "piece 4: \"hafa\" (have) belongs with \"would you like\", not with \"to drink\"; \"hafa að drekka\" alone is not \"to drink\" | FIX: Auðvitað. / Og hvað / viljið þið hafa / að drekka? = Of course. / And what / would you like / to drink?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "5d266bc3bc3e9389",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC09-S012": [
+   {
+    "sha": "58e17c0244238059",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S013": [
+   {
+    "sha": "6ecc4dec9935ca68",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S014": [
+   {
+    "sha": "7b556202d575ccde",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S015": [
+   {
+    "sha": "4128679f008436a4",
+    "verdict": "wording",
+    "note": ": unsure - \"Gengur þetta?\" is nearer \"is this working / are you managing?\"; for \"Is everything alright?\" probably \"Er allt í lagi?\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S016": [
+   {
+    "sha": "747e15758ad26228",
+    "verdict": "wording",
+    "note": ": \"kaffibolli\" is masculine and here an object; correct: \"Bara tvo kaffibolla\", not \"tvær kaffibollar\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S017": [
+   {
+    "sha": "b1c979fc12c3fcfe",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S018": [
+   {
+    "sha": "aa1eb57ac7ca72c3",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S001": [
+   {
+    "sha": "69afe2528ec5bb93",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S002": [
+   {
+    "sha": "c8242f27582ab37b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S003": [
+   {
+    "sha": "674fed948757ff60",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S004": [
+   {
+    "sha": "3eefec19c5ab18ba",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S005": [
+   {
+    "sha": "defdcd3ed086addb",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S006": [
+   {
+    "sha": "c4c66f40c2025011",
+    "verdict": "wording",
+    "note": ": \"rétt hér um hornið\" is not the idiom; correct: \"rétt handan við hornið\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S007": [
+   {
+    "sha": "b35561818012bd69",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S008": [
+   {
+    "sha": "4d04cfcc5376287f",
+    "verdict": "wording",
+    "note": ": small letter: \"íslensku\", not \"Íslensku\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S009": [
+   {
+    "sha": "ae28ad82400bfe80",
+    "verdict": "fault",
+    "note": "piece 9: \"betri íslensku\" alone means \"better Icelandic\"; \"Icelandic better\" is not a phrase by itself, as \"better\" belongs to \"speak\" | FIX: Það er mjög vinsamlegt / af þér! / Já, / ég er / í fríi, / og ég þarf að / æfa mig meira / til að tala betri íslensku. / Kærar þakkir, / og bless. = That's very kind / of you! / Yes, / I'm / on holiday, / and I need to / practice more / to speak Icelandic better. / Thank you very much, / and goodbye.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "7b85d6ca5a42fc5c",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC10-S010": [
+   {
+    "sha": "388a01010b18e092",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ]
+ }
+}

@@ -21,6 +21,8 @@
 //   node tools/pods/pod-drill/pieces/wire-staging.cjs --app <ssi-learning-app checkout>          write
 //   node tools/pods/pod-drill/pieces/wire-staging.cjs --app <ssi-learning-app checkout> --check  write nothing, fail if the files on disk differ
 //   ... --course=<course>   that course alone (job #865)
+//   ... --course=<course> --voices-only   name the voice of each piece the course ALREADY plays, changing no cut (cs #963): for a
+//                           course whose new pieces are only partly recorded
 // A piece with either side unresolved leaves its whole turn playing as today, listed, and the run exits 1.
 // Refuses, writing nothing, to wire fewer pieces for a course than its file already holds: pass --allow-shrink to mean it.
 // Refuses, writing nothing, any turn whose pieces do not match in both languages (splits-match.cjs, cs #963).
@@ -38,7 +40,7 @@ const root = appRoot();
 const OUT = path.join(root, APP_DATA_REL);
 const { piecesJson } = require('./pieces-format.cjs');
 const master = require('./master.cjs');
-const { splitFaults } = require('./splits-match.cjs');
+const { splitFaults, planFaults, readOf } = require('./splits-match.cjs');
 const { sizeFaults, twoSentences, longPhrases, LAST_SMALL_SCENE, MAX_SYLLABLES } = require('./size.cjs');
 const WIRED = path.join(dir, 'wired.json');
 const rowMap = JSON.parse(fs.readFileSync(ROW_MAP, 'utf8'));
@@ -78,6 +80,18 @@ function recastKnown(course, turns) {
 const KNOWN_CUTS = path.join(SPANS, 'known-cuts');
 const knownCutsOf = (c) => { const f = path.join(KNOWN_CUTS, `${c}.json`); return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')).turns || {} : {}; };
 const knownCutReasons = (c) => { const f = path.join(KNOWN_CUTS, `${c}.plan.json`); return fs.existsSync(f) ? Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync(f, 'utf8'))).map(([sid, p]) => [sid, p.why || {}])) : {}; };
+// WHOSE VOICE EACH PIECE IS IN (cs #963, Tom's Watson 2026-12-29: small pieces played at 1.0 where Tom-006's whole lines play
+// at 1.15): voice -> side -> turn ids, for the player's voice pace. Only pieces that are recordings of their own (a span
+// already has its line's voice). A turn's side is one voice, or nothing is written: a side in two voices is a fault.
+function voicesOf(turns) {
+  const out = {};
+  for (const [id, ps] of Object.entries(turns)) for (const [side, clip, span] of [['target', 2, 4], ['known', 3, 5]]) {
+    const vs = new Set(ps.filter((p) => p[clip] && !p[span]).map((p) => voiceOfClip.get(p[clip])).filter(Boolean));
+    if (vs.size > 1) throw new Error(`${id}: ${side} pieces in ${vs.size} voices (${[...vs].join(', ')}). Nothing written.`);
+    for (const v of vs) ((out[v] = out[v] || {})[side] = out[v][side] || []).push(id.split(':').pop());
+  }
+  return Object.fromEntries(Object.entries(out).sort(([a], [b]) => (a < b ? -1 : 1)).map(([v, o]) => [v, Object.fromEntries(Object.entries(o).map(([k, ids]) => [k, ids.sort().join(' ')]))]));
+}
 // SMALL PIECES (cs #963): course -> turn -> {pieces, clips}, only turns whose every side is in the ledger under that file's planUses.
 const SMALL = path.join(dir, 'small-pieces');
 function smallPieces(ledger) {
@@ -97,22 +111,30 @@ function smallPieces(ledger) {
 }
 // A small-pieces file's "whole" list ({turn id: why}, cs #963): no cut matches in both languages, so the turn plays its whole
 // sentence, never its older pieces ("A turn that fails stays whole", 2026-12-29). Another file's recorded pieces still win.
-function wholeOf(course) {
+function wholeWhy(course) {
   const f = path.join(SMALL, `${course}.json`);
-  return new Set(Object.keys(fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')).whole || {} : {}));
+  // A plan nobody has recorded yet changes nothing that plays today, so its whole turns wait with its pieces.
+  if (!((recorded.planUses || {})[`${course}.json`] || {})[course]) return {};
+  return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')).whole || {} : {};
 }
-// --course=<c> wires that one course alone (job #865): its two files are written, every other course's files are left as
+function wholeOf(course) {
+  return new Set(Object.keys(wholeWhy(course)));
+}
+// --course=<c>[,<c>...] wires those courses alone (job #865): its two files are written, every other course's files are left as
 // they are and wired.json keeps their last counts. A human-take course needs nothing from Popty's API this way.
 const ONLY = (process.argv.find((a) => a.startsWith('--course=')) || '').slice('--course='.length) || null;
 const WITH_KNOWN_CUTS = fs.existsSync(KNOWN_CUTS) ? fs.readdirSync(KNOWN_CUTS).filter((f) => f.endsWith('.json') && !f.endsWith('.plan.json')).map((f) => f.slice(0, -5)) : [];
 const recorded = JSON.parse(fs.readFileSync(path.join(dir, 'recorded.json'), 'utf8'));
 const small = smallPieces(recorded);
+const voiceOfClip = new Map(Object.values(recorded.clips).map((c) => [c.audioId, String(c.voice || '').replace(/^azure_/, '')])); // one spelling: the ledger writes Azure voices both ways
+const ita = JSON.parse(fs.readFileSync(path.join(dir, 'ita/clips.json'), 'utf8'));
+for (const t of ita.turns) for (const p of t.pieces || []) for (const [c, v] of [[p.it, t.targetVoice], [p.en, t.knownVoice]]) if (c && c.trialClip && v && !voiceOfClip.has(c.trialClip)) voiceOfClip.set(c.trialClip, v);
+for (const [id, v] of [...voiceOfClip]) if (rowMap[id]?.audioId) voiceOfClip.set(rowMap[id].audioId, v); // the served files name rows, not trials
 const ALL = [...new Set([...PLANNED, ...HUMAN_TAKES, ...WITH_KNOWN_CUTS, ...Object.keys(small)])].sort();
-const COURSES = ALL.filter((c) => !ONLY || c === ONLY);
+const COURSES = ALL.filter((c) => !ONLY || ONLY.split(',').includes(c));
 if (ONLY && !COURSES.length) throw new Error(`--course=${ONLY}: not a planned, human-take or known-cuts course`);
 if (PLANNED.some((c) => c.startsWith('cym'))) throw new Error('Welsh has a plan folder: this tool must not wire it');
 const reused = new Set(); // ita's whole-take course clips (#82): wired, but not recorded pieces, so not counted as clips
-const ita = JSON.parse(fs.readFileSync(path.join(dir, 'ita/clips.json'), 'utf8'));
 
 // One [targetClip, knownClip] per planned piece of one turn, in plan order, or a reason there is not.
 function clipsFor(course, turn) {
@@ -161,7 +183,26 @@ function checkSize(course, turns, why = {}) {
   }
 }
 
+// The pod scripts, four at a time: one after another they are most of this tool's running time.
+const scripts = new Map();
+async function readScripts(courses) {
+  const queue = [...courses];
+  await Promise.all([1, 2, 3, 4].map(async () => { for (let c; (c = queue.shift());) scripts.set(c, await (await fetch(`http://localhost:3470/api/pod-scripts/${c}`, { signal: AbortSignal.timeout(30000) })).json()); }));
+}
+const scriptOf = (c) => scripts.get(c);
+
+if (process.argv.includes('--voices-only')) {
+  if (!ONLY || check) throw new Error('--voices-only needs --course and writes: it has no --check');
+  for (const c of COURSES.filter((x) => !HUMAN_TAKES.includes(x))) {
+    const { turns, voices, ...head } = JSON.parse(fs.readFileSync(path.join(OUT, `${c}.json`), 'utf8')), body = piecesJson({ ...head, voices: voicesOf(turns) }, turns);
+    for (const d of [OUT, SERVED]) fs.writeFileSync(path.join(d, `${c}.json`), body);
+    console.log(`${c}: voices named, no cut changed`);
+  }
+  process.exit(0);
+}
+
 (async () => {
+  await readScripts(COURSES.filter((c) => !HUMAN_TAKES.includes(c)));
   const summary = {}, files = {}, unresolved = [], ids = new Set(), masterRed = [], mismatched = [];
   for (const course of COURSES) {
     if (HUMAN_TAKES.includes(course)) {
@@ -176,17 +217,18 @@ function checkSize(course, turns, why = {}) {
     // A course with no plan is here for its known cuts alone (cs #963).
     const plan = PLANNED.includes(course) ? JSON.parse(fs.readFileSync(path.join(dir, planDir(course), 'plan.json'), 'utf8')) : { throughScene: 10, turns: [] };
     if (plan.throughScene !== 10) throw new Error(`${course}: plan runs through scene ${plan.throughScene}, not 10`);
-    const d = await (await fetch(`http://localhost:3470/api/pod-scripts/${course}`, { signal: AbortSignal.timeout(30000) })).json();
+    const d = await scriptOf(course);
     if (d.slug !== 'pod-1') throw new Error(`${course}: slug ${d.slug}`);
     const lines = new Map();
     for (const s of d.scenes) for (const l of s.lines) lines.set(l.id.split(':').pop(), l);
-    const keepWhole = wholeOf(course);
+    const keepWhole = wholeOf(course), read = readOf(course);
     const turns = {}, why = {}, s = { turns: plan.turns.length, whole: 0, split: 0, pieces: 0, unresolved: [] };
     for (const [sid, t] of Object.entries(small[course] || {})) {
       const l = lines.get(sid);
       if (!t.clips) { s.smallWaiting = (s.smallWaiting || 0) + 1; continue; }
       const bad = !l ? 'no such turn in the pod' : [[0, l.target_text], [1, l.known_text]].some(([i, x]) => letters(t.pieces.map((p) => p[i]).join('')) !== letters(x)) ? 'small pieces do not join back to the turn' : null;
       if (bad) { s.unresolved.push({ turn: sid, why: bad }); unresolved.push(`${course} ${sid}: ${bad}`); continue; }
+      mismatched.push(...planFaults(sid, t.pieces, read).map((f) => `${course} ${f}`));
       turns[l.id] = t.pieces.map(([tg, kn], i) => [tg, kn, t.clips[i][0], t.clips[i][1]]);
       why[l.id] = t.pieces.map((p) => p[2]);
       for (const pair of t.clips) for (const c of pair) ids.add(c);
@@ -232,13 +274,14 @@ function checkSize(course, turns, why = {}) {
     for (const l of lines.values()) {
       if (turns[l.id] || !l.target_text || !l.known_text) continue;
       const pair = [l.target_text, l.known_text], two = twoSentences(course, pair);
-      if (two && had[l.id] && keepWhole.has(l.id.split(':').pop())) tooBig.push(`${l.id} would play whole and holds more than one sentence: cut it at its sentence ends`);
+      const sid = l.id.split(':').pop(), faulted = (read[sid] || []).some((r) => r.verdict === 'fault') || /no cut cures it|has a mistake/.test(wholeWhy(course)[sid] || ''); // no matching cut: whole beats a wrong match
+      if (two && had[l.id] && keepWhole.has(sid) && !faulted) tooBig.push(`${l.id} would play whole and holds more than one sentence: cut it at its sentence ends`);
       else if (two) runOn.add(l.id); else if (l.scene_number > LAST_SMALL_SCENE && longPhrases(course, pair)) longOnes.add(l.id);
     }
     summary[course] = s;
     mismatched.push(...splitFaults(course, turns));
     checkSize(course, turns, why);
-    files[course] = piecesJson({ course, note: s.knownCuts ? NOTE_CUTS : NOTE }, Object.fromEntries(Object.entries(turns).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))));
+    files[course] = piecesJson({ course, note: s.knownCuts ? NOTE_CUTS : NOTE, voices: voicesOf(turns) }, Object.fromEntries(Object.entries(turns).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))));
   }
   if (masterRed.length) { console.error(`REFUSED: ${masterRed.length} turn(s) do not follow the cut master (master.cjs). Nothing written.\n${masterRed.join('\n')}`); process.exit(4); }
   if (mismatched.length) { console.error(`REFUSED: ${mismatched.length} fault(s) where a turn's pieces do not match in both languages (splits-match.cjs). Nothing written.\n${mismatched.join('\n')}`); process.exit(4); }

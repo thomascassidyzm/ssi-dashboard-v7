@@ -1,0 +1,1032 @@
+{
+ "note": "WRITTEN by read-record.cjs: independent readers' verdicts, each against the sha of the exact pieces read (cs #963)",
+ "turns": {
+  "SC01-S003": [
+   {
+    "sha": "5ee41f78a8ffec1d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC01-S004": [
+   {
+    "sha": "c24944cb9f35d5ca",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S001": [
+   {
+    "sha": "c1297fadb62b28ca",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S003": [
+   {
+    "sha": "0d9ef96f6355cdec",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S004": [
+   {
+    "sha": "865aa6720f6bb30f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S005": [
+   {
+    "sha": "027889f3a516556c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S002": [
+   {
+    "sha": "22786df1afc1fc4d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S003": [
+   {
+    "sha": "502556219cc02b59",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S005": [
+   {
+    "sha": "f55afeaa95cff644",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S006": [
+   {
+    "sha": "965e92d864bb5ccd",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S007": [
+   {
+    "sha": "5310b0a865ee28f6",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC04-S002": [
+   {
+    "sha": "fb8684dbf226771a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC04-S003": [
+   {
+    "sha": "8f2c950116e81762",
+    "verdict": "fault",
+    "note": "piece 7: \"A presto\" means \"See you soon\"; \"See you then\" points back to Saturday, which the Italian does not say. No cut mends this, one side's wording must change | FIX: \"A presto.\" = \"See you soon.\" (or \"Ci vediamo allora.\" = \"See you then.\")",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "8f2c950116e81762",
+    "verdict": "wording",
+    "note": "piece 7: \"A presto\" means \"See you soon\"; \"See you then\" (on that day) would be \"Ci vediamo allora\" or \"A sabato\"",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC05-S001": [
+   {
+    "sha": "c94b8f072050eeef",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC05-S002": [
+   {
+    "sha": "7ef5ae2e0e6c1e86",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S001": [
+   {
+    "sha": "b5653d6447ca5f88",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC06-S005": [
+   {
+    "sha": "7870c1be02769805",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S006": [
+   {
+    "sha": "1b4787c6bff4ae65",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S007": [
+   {
+    "sha": "60b8840884d7a152",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S008": [
+   {
+    "sha": "ddfd1a57ec950158",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S009": [
+   {
+    "sha": "2362a332a8885734",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S010": [
+   {
+    "sha": "af65e3b007cc8b9f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S011": [
+   {
+    "sha": "0d6642b66b84f834",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S012": [
+   {
+    "sha": "bed4a67d989594ae",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S013": [
+   {
+    "sha": "d0d8c6f07008045a",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC07-S002": [
+   {
+    "sha": "20b0733a90fa55cf",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S003": [
+   {
+    "sha": "ff442c7012ec902d",
+    "verdict": "fault",
+    "note": "piece 1: \"Lo vuole\" alone means \"Do you want it\"; the English has no \"it\" | FIX: \"Lo vuole normale / o grande?\" = \"Do you want regular / or large?\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "ff442c7012ec902d",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC07-S004": [
+   {
+    "sha": "dd6d844d1614481e",
+    "verdict": "fault",
+    "note": "piece 1: \"Lo vorrei\" alone means \"I'd like it\"; the English has no \"it\", and \"I'd like\" is \"Vorrei\" elsewhere | FIX: \"Lo vorrei grande, / per favore. / Con latte d'avena, / se ce l'avete.\" = \"I'd like large, / please. / With oat milk / if you have it.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "dd6d844d1614481e",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC07-S005": [
+   {
+    "sha": "979374ebb2266e65",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S006": [
+   {
+    "sha": "7372942fe3748822",
+    "verdict": "fault",
+    "note": "piece 3: \"grazie\" alone means \"thank you\", not \"please\" | FIX: \"Vorrei / da asporto, grazie.\" = \"I'd like / takeaway, please.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "65c594358e1117c1",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC07-S007": [
+   {
+    "sha": "92cb7c10ad4a473a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S008": [
+   {
+    "sha": "3572d7c0daf4986d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S009": [
+   {
+    "sha": "5522124fd5a6dff5",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S010": [
+   {
+    "sha": "fc3fb2b34a7e603a",
+    "verdict": "fault",
+    "note": "piece 3: \"e quaranta\" alone says \"and forty\"; the English has no \"and\" | FIX: \"Fanno / otto euro e quaranta / in tutto.\" = \"That's / eight euros forty / altogether.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "fc3fb2b34a7e603a",
+    "verdict": "fault",
+    "note": "piece 1: \"Fanno\" alone means \"they do/make\", not \"That's\"; it only means that with the price | FIX: \"Fanno otto euro e quaranta / in tutto.\" = \"That's eight euros forty / altogether.\"",
+    "reader": "independent reader, reads3, 2026-12-29"
+   },
+   {
+    "sha": "a796c458fea5d5d4",
+    "verdict": "ok",
+    "reader": "independent reader, reads3 part c, 2026-12-29"
+   }
+  ],
+  "SC07-S011": [
+   {
+    "sha": "3a9c0b7663fff622",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S013": [
+   {
+    "sha": "acb5b8580d813705",
+    "verdict": "fault",
+    "note": "piece 3: LONG reason is false; \"and a cup\" can stand, as \"a glass / of wine\" and \"And a bowl / of chips\" do elsewhere | FIX: \"Buongiorno. / Due caffè americani / e una tazza / di tè, / per favore.\" = \"Good morning. / Two Americanos / and a cup / of tea, / please.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "be311f7c1e2e0793",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC07-S014": [
+   {
+    "sha": "cd250b54f93bde7c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S015": [
+   {
+    "sha": "da3fe1f1439044a3",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S002": [
+   {
+    "sha": "5cd15ec852ba7879",
+    "verdict": "fault",
+    "note": "piece 5: LONG reason is false; \"on\" belongs with \"alla spina\" (= \"on tap\"), so \"avete\" does match \"do you have\" | FIX: \"Che birre / avete / alla spina?\" = \"What beers / do you have / on tap?\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "ea2cfdcdf104a7f2",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC08-S003": [
+   {
+    "sha": "7cdc6d3e3dda1a1d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S004": [
+   {
+    "sha": "da7353cfee6bcab1",
+    "verdict": "fault",
+    "note": "piece 4: \"grazie\" alone means \"thank you\", not \"please\" | FIX: \"Vorrei / una media / della chiara, grazie.\" = \"I'd like / a medium / of the light one, please.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "b56083708815429e",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC08-S005": [
+   {
+    "sha": "b972cdcc8244a9cb",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S006": [
+   {
+    "sha": "34bff12686d95803",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S007": [
+   {
+    "sha": "6b44c2c5b9f64a37",
+    "verdict": "fault",
+    "note": "piece 5: \"una\" alone is a stranded word, heard as the article \"a\" | FIX: \"Abbiamo / un rosso della casa, / un bianco della casa, / oppure potrebbe scegliere / una delle nostre bottiglie.\" = \"We have / a house red, / a house white, / or you could have / one of our bottles.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "ad97e21355b2b094",
+    "verdict": "wording",
+    "note": "piece 4: Italian says \"you could choose\" (\"scegliere\"); English says \"you could have\"",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC08-S008": [
+   {
+    "sha": "2a11ffd92e116681",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S009": [
+   {
+    "sha": "552ca13fb33df5af",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S010": [
+   {
+    "sha": "454f1c54b94f6fd4",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S011": [
+   {
+    "sha": "50910c3143d70200",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S012": [
+   {
+    "sha": "795d7bf6eb1ae9cb",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S013": [
+   {
+    "sha": "f952a2c056b04baf",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S014": [
+   {
+    "sha": "de7c9e338e74276c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S015": [
+   {
+    "sha": "bb86afe29f5e1991",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S016": [
+   {
+    "sha": "01d0bbd09e23dcff",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC09-S001": [
+   {
+    "sha": "36c84469c6cfcf7e",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S003": [
+   {
+    "sha": "cdefdb117d2e17d4",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S004": [
+   {
+    "sha": "3c65331fd3e48493",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S005": [
+   {
+    "sha": "c24e04f125bf7311",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S006": [
+   {
+    "sha": "ad7910a586e93b66",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S007": [
+   {
+    "sha": "0f34d87a7f28868f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S008": [
+   {
+    "sha": "99eead729d85c50c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S009": [
+   {
+    "sha": "15b4bde4febe6fd3",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S010": [
+   {
+    "sha": "c109c9ad1555671a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S011": [
+   {
+    "sha": "39edb13e6cadf35b",
+    "verdict": "fault",
+    "note": "piece 3: LONG reason is false; \"da bere\" does match \"to drink\", and \"Desiderano\" = \"Would you like\" is already used in SC09-S003 | FIX: \"Certamente. / E cosa / desiderano / da bere?\" = \"Of course. / And what / would you like / to drink?\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "da52fd5e201730fa",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC09-S012": [
+   {
+    "sha": "1684a3b1530326ef",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S013": [
+   {
+    "sha": "b88e83148e8bae87",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S014": [
+   {
+    "sha": "59b07bdcc9e97354",
+    "verdict": "fault",
+    "note": "piece 3: \"subito\" alone means \"right away\"; \"right over\" only makes sense with \"bring it\" | FIX: \"Ottima scelta. / Gliela porto subito.\" = \"Excellent choice. / I'll bring it right over.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "3e5c695877160331",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC09-S015": [
+   {
+    "sha": "6b03b38a64d2aa14",
+    "verdict": "fault",
+    "note": "piece 3: \"ancora posto\" alone means \"still room\"; \"ancora\" does not mean \"any\" | FIX: \"Va tutto bene? / Hanno ancora posto / per il dolce?\" = \"Is everything alright? / Do you have any room / for dessert?\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "67eab09928cdac0e",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC09-S016": [
+   {
+    "sha": "41c4dbf7ade7b9ca",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S017": [
+   {
+    "sha": "3bcb8bd484d14369",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S018": [
+   {
+    "sha": "f570c54d38f14b81",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S001": [
+   {
+    "sha": "310d4b4b6fddab79",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S002": [
+   {
+    "sha": "2ba4fe9df08a3549",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S003": [
+   {
+    "sha": "ecdc417fa6f1f620",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S004": [
+   {
+    "sha": "b5938841d8ddf025",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S005": [
+   {
+    "sha": "18a7c55c6e421c5b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S006": [
+   {
+    "sha": "aed1fd84905c13b0",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S007": [
+   {
+    "sha": "eda80d4b6ae763f5",
+    "verdict": "fault",
+    "note": "piece 3: \"molto gentile\" alone means \"very kind\" (as in SC10-S009), not \"very helpful\" | FIX: \"Grazie, / è stato molto gentile. / Le sono molto grata.\" = \"Thank you, / you've been very helpful. / I'm very grateful.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "9840aa17a3a5d8c0",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC10-S008": [
+   {
+    "sha": "41abdbdb85b2bd2b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S009": [
+   {
+    "sha": "6e77810656cd8b58",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S010": [
+   {
+    "sha": "05ece6fb7e8af4d6",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC11-S001": [
+   {
+    "sha": "0a2c98d72ff8a427",
+    "verdict": "wording",
+    "note": "piece 1: \"Buonasera\" heard alone is \"Good evening\"; it is used from late afternoon, but \"Good afternoon\" is \"Buon pomeriggio\"",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S002": [
+   {
+    "sha": "9197a07ded7f0282",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S003": [
+   {
+    "sha": "bbef2e79e27f5b1c",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S004": [
+   {
+    "sha": "02e8f870f18bc0c7",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S008": [
+   {
+    "sha": "fc14e5d67295e307",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S009": [
+   {
+    "sha": "62ddb61576cf0275",
+    "verdict": "fault",
+    "note": "piece 2: 13-syllable English sentence left whole with no reason given, though it has a clean phrase end | FIX: È possibile per noi / avere un check-out posticipato? = Is it possible for us / to have a late check-out?",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S012": [
+   {
+    "sha": "4eb1756a753ee1ff",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S013": [
+   {
+    "sha": "3692bab0dfc40235",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S001": [
+   {
+    "sha": "bf420ef26e453f62",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S002": [
+   {
+    "sha": "d9720a0b1e4a0b4a",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S003": [
+   {
+    "sha": "5c79160716b3b50f",
+    "verdict": "fault",
+    "note": "piece 1: \"Ho mal di testa\" alone means \"I have a headache\"; the sense of \"I've had\" comes only from \"da ieri\" in piece 2 | FIX: Ho mal di testa e mal di gola da ieri. = I've had a headache and a sore throat since yesterday. (keep whole, LONG: \"da ieri\" governs the verb)",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S004": [
+   {
+    "sha": "6dcf6959a65547d7",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S006": [
+   {
+    "sha": "fc790e05acf14cb7",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S009": [
+   {
+    "sha": "e0f23aad44d05750",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S010": [
+   {
+    "sha": "9d715d37888145aa",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S001": [
+   {
+    "sha": "ffb7d7aa4b303d6f",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S002": [
+   {
+    "sha": "3fd2a0fade02b8bf",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S007": [
+   {
+    "sha": "f11c7892e982f82e",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S008": [
+   {
+    "sha": "7ae1b2fdc6edfdab",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S009": [
+   {
+    "sha": "5ece7392147e525c",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S010": [
+   {
+    "sha": "b93a6705f72e0884",
+    "verdict": "wording",
+    "note": "piece 2: \"gentile\" is \"kind\", not \"helpful\"",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S011": [
+   {
+    "sha": "9e727893c347db37",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S001": [
+   {
+    "sha": "524e0a6094117db5",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S002": [
+   {
+    "sha": "cbc32eb8b51a2b43",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S004": [
+   {
+    "sha": "1940db791176699f",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S007": [
+   {
+    "sha": "abe642ff93ce7a5c",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S009": [
+   {
+    "sha": "d6eacb6b059c9f3d",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S010": [
+   {
+    "sha": "0d23ba10b4095256",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC15-S009": [
+   {
+    "sha": "7052f4a7db295a08",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC15-S011": [
+   {
+    "sha": "c4ef634f7b7908b1",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC16-S002": [
+   {
+    "sha": "1274896603a25b69",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC16-S011": [
+   {
+    "sha": "90ffd3ecdff3f762",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC17-S002": [
+   {
+    "sha": "5a8c7a9691e34304",
+    "verdict": "fault",
+    "note": "piece 1: English has \"or\" (\"cash or card\"), Italian alone is \"in cash, by card,\" with its only \"o\" in piece 2 | FIX: Vuole pagare in contanti, con la carta, o metterlo sul conto della camera? = Do you want to pay by cash or card or put it on the room? (keep whole, LONG: one \"o\" serves the whole list; to keep the cut, the Italian would need rewording to \"in contanti o con la carta\")",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC17-S004": [
+   {
+    "sha": "20046d8f6dc0d2f2",
+    "verdict": "fault",
+    "note": "piece 1: same as SC17-S002: the \"or\" of \"cash or card\" is not in the Italian piece, its only \"o\" is in piece 2 | FIX: Vuole pagare in contanti, con la carta, o sulla camera? = Would you like to pay by cash or card or on the room? (keep whole, LONG: one \"o\" serves the whole list)",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC17-S011": [
+   {
+    "sha": "9aed9fc0cbcfa4f1",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC18-S007": [
+   {
+    "sha": "f60af07481cfa6ef",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC18-S011": [
+   {
+    "sha": "b983588cda8f9fa6",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC19-S003": [
+   {
+    "sha": "2bcf1533dc3ace4f",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC19-S011": [
+   {
+    "sha": "84abd59b970adfb4",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC20-S001": [
+   {
+    "sha": "e23a764d7864f107",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC20-S002": [
+   {
+    "sha": "d0312e774a69c31f",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC20-S011": [
+   {
+    "sha": "8bbc414a325e6e0a",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC21-S014": [
+   {
+    "sha": "6bf1bb4ff95c8125",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S001": [
+   {
+    "sha": "869ff19c80ff132f",
+    "verdict": "fault",
+    "note": "piece 1: 16-syllable English sentence left whole with no reason given, though it has a clean phrase end | FIX: Ti dispiacerebbe / se provassi a parlare italiano con te? = Would you mind / if I tried to practise speaking Italian with you?",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S002": [
+   {
+    "sha": "142aadde0baffbf2",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S003": [
+   {
+    "sha": "211cf5af8c12f1ea",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S005": [
+   {
+    "sha": "4fd95219c7e89c24",
+    "verdict": "fault",
+    "note": "piece 3: 14-syllable English sentence left whole with no reason given, though it has a clean phrase end | FIX: È un po' difficile / pensare a cosa dire, però. = It's a bit difficult / thinking of something to say, though.",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S006": [
+   {
+    "sha": "faf1680637445988",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S007": [
+   {
+    "sha": "f64691694c9fdcd4",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S008": [
+   {
+    "sha": "915d69248515d915",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S009": [
+   {
+    "sha": "ac0aaf2bfccb87a9",
+    "verdict": "fault",
+    "note": "piece 7: 14-syllable English piece runs on past a clear phrase end | FIX: quando parlo in una lingua / che non parlo molto bene. = when I'm talking in a language / I don't speak very well.",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S010": [
+   {
+    "sha": "32622dc71234aedf",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S011": [
+   {
+    "sha": "b5426d09ddead6cc",
+    "verdict": "fault",
+    "note": "piece 4: 18-syllable English piece runs on past clear phrase ends | FIX: E spero / che potremo avere più conversazioni / in futuro, = And I hope / we'll be able to have more conversations / in the future",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ]
+ }
+}

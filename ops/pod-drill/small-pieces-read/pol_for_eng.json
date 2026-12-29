@@ -1,0 +1,601 @@
+{
+ "note": "WRITTEN by read-record.cjs: independent readers' verdicts, each against the sha of the exact pieces read (cs #963)",
+ "turns": {
+  "SC01-S002": [
+   {
+    "sha": "d21460b2ffb4f42c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC01-S003": [
+   {
+    "sha": "21b5cfd697a02dc1",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC01-S004": [
+   {
+    "sha": "fcd8ba985466ba88",
+    "verdict": "fault",
+    "note": "piece 2: a smaller cut exists that keeps rules 1-3: \"today\" and \"a busy day\" can stay together after \"mam\", as was done with \"teraz\" in SC05-S002 | FIX: \"Tak, / mam / dziś pracowity dzień. / Życzę / miłego dnia. / Do widzenia.\" = \"Yes, / I've got / a busy day today. / I wish you / a good day. / Goodbye.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "b4f14745feb8307a",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC02-S001": [
+   {
+    "sha": "f458d8e1366d5228",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S002": [
+   {
+    "sha": "9ccbfe794cd9479d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S002": [
+   {
+    "sha": "e5ecca2164f46022",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S003": [
+   {
+    "sha": "b91f71f198900f46",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC04-S001": [
+   {
+    "sha": "123ff597b2827a03",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC04-S002": [
+   {
+    "sha": "5ae628504c890ebe",
+    "verdict": "fault",
+    "note": "piece 3: a smaller cut exists that keeps rules 1-3: \"ale nie mogę\" is \"but I can't\", and \"teraz rozmawiać\" is \"talk at the moment\" | FIX: \"Cześć! / Przepraszam, / ale nie mogę / teraz rozmawiać. / Muszę / teraz iść do domu. / Czy możemy / porozmawiać / jutro?\" = \"Hello! / I'm sorry, / but I can't / talk at the moment. / I need to / go home now. / Can we / talk / tomorrow?\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "52fe008b7dfa6edd",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC04-S003": [
+   {
+    "sha": "472d5cbe18c6f93d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC05-S001": [
+   {
+    "sha": "58dafedefa5ab621",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC05-S002": [
+   {
+    "sha": "cd34b711aa7b0fda",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S001": [
+   {
+    "sha": "f5faa0ad7f3513dc",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S002": [
+   {
+    "sha": "56556030dfc254d1",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S003": [
+   {
+    "sha": "3bc5491b8e67ecad",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S004": [
+   {
+    "sha": "044cb60758b6856d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S005": [
+   {
+    "sha": "dc5b95513e94c7eb",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S006": [
+   {
+    "sha": "99961b1295b62171",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S007": [
+   {
+    "sha": "2ad9d10bd817aaaf",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S008": [
+   {
+    "sha": "841a0d1a000188bb",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S009": [
+   {
+    "sha": "eb2e8067bce859ab",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S010": [
+   {
+    "sha": "c974939368316184",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S011": [
+   {
+    "sha": "9aad8451e42cbcba",
+    "verdict": "fault",
+    "note": "piece 7: a smaller cut exists that keeps rules 1-3: \"jestem\" is \"I'm\", and \"tu na wakacjach\" is \"on holiday here\" | FIX: \"Uczę / angielskiego, / ale nie / w szkole. / Pracuję / z dorosłymi. / Jestem / tu na wakacjach / z żoną / i dziećmi. / Świetnie się bawimy.\" = \"I teach / English, / but not / in a school. / I work / with adults. / I'm / on holiday here / with my wife / and children. / We're having a lovely time.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "3e0e599d42e6ab15",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC06-S012": [
+   {
+    "sha": "8fd216b5608a7419",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S013": [
+   {
+    "sha": "8cac01b285c02b61",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S002": [
+   {
+    "sha": "e3479ac1acbf7d97",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S003": [
+   {
+    "sha": "540fcb97d6d0d2d4",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S004": [
+   {
+    "sha": "a25339d1a546f282",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S005": [
+   {
+    "sha": "522a6bffb24e03c2",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S007": [
+   {
+    "sha": "6eafd74c29b6a2a5",
+    "verdict": "wording",
+    "note": ": \"Czy mogę prosić ... poproszę?\" asks twice, and \"prosić\" needs \"o\" in standard Polish; correct: \"Czy mogę prosić o dwie białe kawy i dwie czarne kawy i jedno z tamtych?\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S008": [
+   {
+    "sha": "4bbb2eb59e515c6a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S009": [
+   {
+    "sha": "89aba1cbd9c25780",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S010": [
+   {
+    "sha": "383b3d5d8e93b738",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S011": [
+   {
+    "sha": "5d65e9bfb1cd4c32",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S013": [
+   {
+    "sha": "d4f5a89154475f12",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S014": [
+   {
+    "sha": "d814ed91af7c03f1",
+    "verdict": "fault",
+    "note": "piece 2: \"usiąść\" alone means \"to sit down\", not \"to sit in\" (stay in the café rather than take away); the \"in\" is not said anywhere in the Polish, so no cut cures it | FIX: WHOLE",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S015": [
+   {
+    "sha": "ee213637b15e1004",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S001": [
+   {
+    "sha": "cab28eeb843762a1",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S002": [
+   {
+    "sha": "f3226aa99ed85972",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S003": [
+   {
+    "sha": "b72636f114e7a1e0",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S004": [
+   {
+    "sha": "bef057978a99ef5f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S005": [
+   {
+    "sha": "722b698cece38013",
+    "verdict": "fault",
+    "note": "piece 2: \"małe jabłkowe\" alone means \"a small apple one\"; it does not say \"cider\" (which is \"cydr\"), so no cut cures it | FIX: WHOLE",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S006": [
+   {
+    "sha": "cc90044f9a822392",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S007": [
+   {
+    "sha": "88556d5c1ff868af",
+    "verdict": "wording",
+    "note": ": \"jedno z naszych butelek\" does not agree with \"butelka\" (feminine); correct: \"wybrać jedną z naszych butelek\".",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S008": [
+   {
+    "sha": "4702f5307eab913a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S009": [
+   {
+    "sha": "9def7a64b8b7474f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S010": [
+   {
+    "sha": "f91aac25f7f93e10",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S011": [
+   {
+    "sha": "7eafd474a058f886",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S012": [
+   {
+    "sha": "c45074ab82d6ef16",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S013": [
+   {
+    "sha": "55fb151c77185cc9",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S014": [
+   {
+    "sha": "25e8af1fdf69eb86",
+    "verdict": "wording",
+    "note": ": unsure - \"dla stołu\" is a word-for-word copy of \"for the table\"; \"na stół\" or \"do podziału\" sounds more like Polish.",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S015": [
+   {
+    "sha": "2766eee879218738",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S016": [
+   {
+    "sha": "18518141fb2a6b51",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S001": [
+   {
+    "sha": "f451915d5ad308a9",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S002": [
+   {
+    "sha": "d2a6c97db2aa7ef9",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S003": [
+   {
+    "sha": "c1e222c4c8dedf5b",
+    "verdict": "wording",
+    "note": ": \"życzyć sobie\" takes the genitive; correct: \"Czy życzą sobie Państwo wody niegazowanej czy gazowanej na początek?\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S004": [
+   {
+    "sha": "8a13ee5aaeb6e98a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S005": [
+   {
+    "sha": "bcb969c553563e14",
+    "verdict": "fault",
+    "note": "piece 3: \"coś\" alone means \"something\"; it only becomes \"anything\" inside the question | FIX: \"Przepraszam — / czy mają Państwo / coś bezglutenowego? / Albo dla wegetarian?\" = \"Excuse me — / do you have / anything gluten-free? / Or for vegetarians?\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "e1246ae14bf3e355",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC09-S007": [
+   {
+    "sha": "e233447fc1150dfd",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S008": [
+   {
+    "sha": "b0dabdc98dc74dac",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S009": [
+   {
+    "sha": "696ccd3a1800a377",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S010": [
+   {
+    "sha": "8e4f620b0c6dab6d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S011": [
+   {
+    "sha": "002d5bce3793bd27",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S012": [
+   {
+    "sha": "6902b04cc28a23cc",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S013": [
+   {
+    "sha": "370e9a15f368ceec",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S014": [
+   {
+    "sha": "5a46844d47d0445b",
+    "verdict": "fault",
+    "note": "piece 3: \"zaraz\" alone means \"right away\"; \"right over\" alone does not say that, and its \"over\" belongs with \"bring\" | FIX: \"Doskonały wybór. / Przyniosę ją zaraz.\" = \"Excellent choice. / I'll bring it right over.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "646db63e392dbf70",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC09-S016": [
+   {
+    "sha": "62b3bfe1ddc0af5f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S017": [
+   {
+    "sha": "e2446e792384b54e",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S018": [
+   {
+    "sha": "1e1fa9292a65af5d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S001": [
+   {
+    "sha": "b86606c1181d4dfc",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S002": [
+   {
+    "sha": "e7747606770a5a41",
+    "verdict": "fault",
+    "note": "piece 1: \"Tak, są\" alone means \"Yes, there are\"; \"Yes, they're\" is left hanging and cannot be said alone | FIX: \"Tak, / są w tamtym przejściu, / po lewej stronie.\" = \"Yes, / they're down that aisle, / on the left.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "bbf99227900adc0b",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC10-S003": [
+   {
+    "sha": "794357e209957dee",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S004": [
+   {
+    "sha": "c8f6e796278b9236",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S005": [
+   {
+    "sha": "16f40e356af0769e",
+    "verdict": "wording",
+    "note": ": \"potrzebuję kupić\" is not standard Polish (\"potrzebować\" does not take a verb); correct: \"Muszę też kupić krem z filtrem i pastę do zębów.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S006": [
+   {
+    "sha": "aa6b9c2b475bd96c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S007": [
+   {
+    "sha": "30b0b2d7b2e8e362",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S008": [
+   {
+    "sha": "b8ea9a476ce3073a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S009": [
+   {
+    "sha": "e9b3d8f9b5a3897a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S010": [
+   {
+    "sha": "59a694b45528fce6",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ]
+ }
+}

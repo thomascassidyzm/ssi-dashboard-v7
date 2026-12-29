@@ -1,0 +1,668 @@
+{
+ "note": "WRITTEN by read-record.cjs: independent readers' verdicts, each against the sha of the exact pieces read (cs #963)",
+ "turns": {
+  "SC01-S001": [
+   {
+    "sha": "18bb12075ffdf727",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC01-S002": [
+   {
+    "sha": "93f007c743a3c846",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC01-S003": [
+   {
+    "sha": "ac570e0df081ce6f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC01-S004": [
+   {
+    "sha": "0ea12117db4907c1",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S001": [
+   {
+    "sha": "efa9e1ed74fae454",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S002": [
+   {
+    "sha": "d8262730185cc981",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S003": [
+   {
+    "sha": "786c349baaa6ec66",
+    "verdict": "wording",
+    "note": ": spelling: \"ايه\" should be \"إيه\", as elsewhere in the course; also, unsure, الوسط alone is \"the middle\", and the usual Egyptian for the town centre is \"وسط البلد\": \"وسط البلد بعيدة قد إيه من هنا؟\" (the same in SC02-S004)",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S004": [
+   {
+    "sha": "06e1fa49ef38d9f8",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S005": [
+   {
+    "sha": "5af7aba3187ee7f2",
+    "verdict": "wording",
+    "note": ": spelling: \"او اربع\" should be \"أو أربع\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S002": [
+   {
+    "sha": "3f5c57b180ab8a79",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S003": [
+   {
+    "sha": "9e780b08c1c0d28b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S004": [
+   {
+    "sha": "13c4864025b82c0f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S005": [
+   {
+    "sha": "8000d3847201e6b9",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S006": [
+   {
+    "sha": "f375f3f67db6321a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S007": [
+   {
+    "sha": "0e286c5b466b576e",
+    "verdict": "wording",
+    "note": ": unsure who is spoken to: the customer in SC03-S002 is a woman (عايزة), so this should be \"تحبي تشوفي المنيو؟\", and SC03-S009 \"اتفضلي قهوتك.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S008": [
+   {
+    "sha": "5144e168a6619e88",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S009": [
+   {
+    "sha": "83a5eb740e388b43",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S010": [
+   {
+    "sha": "7c7399f61535843c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC04-S001": [
+   {
+    "sha": "d253649e0649b69c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC04-S002": [
+   {
+    "sha": "80c7dfc2cdcd291c",
+    "verdict": "fault",
+    "note": "piece 9: نروح نشرب alone means \"shall we go and drink\"; \"drink\" has no partner in \"Shall we go for\", so only the phrase with the coffee matches | FIX: أهلاً! / آسفة / بس مش قادرة / أتكلم / دلوقتي. / لازم / أروح البيت / دلوقتي. / نروح نشرب قهوة / بكرة؟ = Hello! / I'm sorry / but I can't / talk / at the moment. / I need to / go home / now. / Shall we go for a coffee / tomorrow?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "8a53ce8b311d90c6",
+    "verdict": "fault",
+    "note": "piece 6: لازم alone is impersonal (\"must / it is necessary\"); the \"I\" of \"I need to\" is only in أروح, in piece 7 | FIX: أهلاً! / آسفة / بس مش قادرة / أتكلم / دلوقتي. / لازم أروح البيت / دلوقتي. / نروح نشرب قهوة / بكرة؟ = Hello! / I'm sorry / but I can't / talk / at the moment. / I need to go home / now. / Shall we go for a coffee / tomorrow?",
+    "reader": "independent reader, reads3, 2026-12-29"
+   },
+   {
+    "sha": "31118ae89aea1056",
+    "verdict": "ok",
+    "reader": "independent reader, reads3 part c, 2026-12-29"
+   }
+  ],
+  "SC05-S002": [
+   {
+    "sha": "df96b9fbea9432d4",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S001": [
+   {
+    "sha": "f901d36e852d84bd",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S002": [
+   {
+    "sha": "43805a62def64650",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S003": [
+   {
+    "sha": "409c7c1449591661",
+    "verdict": "fault",
+    "note": "piece 2: تشرفت alone already means \"pleased to meet you\" (as SC06-S004 has it), and بمعرفتك alone means \"by knowing you\", not \"to meet you\"; SC06-S012 keeps the same phrase whole | FIX: أنا جيمس. / تشرفت بمعرفتك. = I'm James. / Pleased to meet you.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "364512875276436a",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC06-S004": [
+   {
+    "sha": "85f93c16efe1e560",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S005": [
+   {
+    "sha": "c7a9abb31202bd09",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S006": [
+   {
+    "sha": "10166314ad3b835b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S007": [
+   {
+    "sha": "3b0bae9f3b791aeb",
+    "verdict": "wording",
+    "note": ": spoken to Anna, who answers \"أنا ممرضة\", so it needs the feminine: \"بتشتغلي إيه؟\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S008": [
+   {
+    "sha": "2c41a0c08f5a9ef3",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S010": [
+   {
+    "sha": "033bfa8bb8c7c562",
+    "verdict": "wording",
+    "note": ": unsure: مستشفى is usually feminine in Egyptian, so \"هي قريبة من هنا.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S011": [
+   {
+    "sha": "0e768a61b774d0b4",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S012": [
+   {
+    "sha": "8d50f9eb6ba90575",
+    "verdict": "fault",
+    "note": "piece 2: يلا alone means \"come on\" or \"let's go\", not \"Well\"; it only works as \"Well\" leading into the goodbye | FIX: ده كلام مثير للاهتمام. / يلا، تشرفت بمعرفتك. = How interesting. / Well, lovely to meet you.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "fe40e5b1dc69330e",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC06-S013": [
+   {
+    "sha": "b05391a2ddfa9e8d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S002": [
+   {
+    "sha": "ade7d1fd261e7982",
+    "verdict": "wording",
+    "note": ": \"قهوة سادة\" in Egypt means coffee with no sugar, not coffee with no milk; for \"a black coffee\", \"قهوة من غير لبن\" or \"قهوة سودا\" (the same in SC07-S007)",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S003": [
+   {
+    "sha": "10fa8842222bb545",
+    "verdict": "wording",
+    "note": ": unsure: the customer in SC07-S002 is a woman (عايزة) but is asked \"عايز\" here and answers \"عايز\" in SC07-S004; if it is one customer the gender should agree throughout",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S004": [
+   {
+    "sha": "55ac272e8a78c788",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S005": [
+   {
+    "sha": "7d480bd4bcdfb7ea",
+    "verdict": "wording",
+    "note": ": the English \"sit-in\" is a protest; the verb is \"sit in\" with no hyphen (also SC07-S014)",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S006": [
+   {
+    "sha": "24c4a8a569529601",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S007": [
+   {
+    "sha": "93af97430d893afd",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S008": [
+   {
+    "sha": "71c6cef4f3130a28",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S009": [
+   {
+    "sha": "4f3a8045122fee5f",
+    "verdict": "fault",
+    "note": "piece 2: the English piece says \"please\" but the Arabic has no word for it; no cut can cure this | FIX: WHOLE",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S010": [
+   {
+    "sha": "53fb8bfc889e0b10",
+    "verdict": "wording",
+    "note": ": spelling: \"واربعين\" should be \"وأربعين\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S011": [
+   {
+    "sha": "1a08e4710925d70d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S012": [
+   {
+    "sha": "ecb4adb755602545",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S013": [
+   {
+    "sha": "607cbc9403e2c8f6",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S014": [
+   {
+    "sha": "fb4eecd77934302a",
+    "verdict": "wording",
+    "note": ": spelling: \"التربيزة\" should be \"الترابيزة\", as in SC08-S014",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S015": [
+   {
+    "sha": "48dfb0802a402a1d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S003": [
+   {
+    "sha": "2ada0de935dc8484",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S004": [
+   {
+    "sha": "1eaea198915d2f2f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S005": [
+   {
+    "sha": "c42f3f368523b004",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S006": [
+   {
+    "sha": "1baf2b50a0466476",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S007": [
+   {
+    "sha": "6153618c0b5b5fdf",
+    "verdict": "wording",
+    "note": ": \"بيتي\" on wine means \"homemade\"; for \"house red\" and \"house white\", \"نبيت أحمر بتاع البيت\" and \"نبيت أبيض بتاع البيت\", as SC09-S013 has it",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S008": [
+   {
+    "sha": "1cfdf27e53f80a6c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S009": [
+   {
+    "sha": "b16d1427ebdcbe9c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S010": [
+   {
+    "sha": "beb3073e5296357c",
+    "verdict": "wording",
+    "note": ": the dual of كوباية is \"كوبايتين\", not \"كوباتين\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S011": [
+   {
+    "sha": "f3b5cf1886ffba12",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S012": [
+   {
+    "sha": "c4ff5c9af3e86e7c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S013": [
+   {
+    "sha": "abf4430553954450",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S014": [
+   {
+    "sha": "15376b02d0d0db16",
+    "verdict": "wording",
+    "note": ": \"ناخذ\" is the standard Arabic form; Egyptian is \"ناخد\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S015": [
+   {
+    "sha": "3d487897a0761fa5",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S016": [
+   {
+    "sha": "4ecc7a2913ac79fe",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S001": [
+   {
+    "sha": "901659ceded7e7b5",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S002": [
+   {
+    "sha": "de58a1b9e72cf578",
+    "verdict": "wording",
+    "note": ": \"تفضلوا وراي\" is not Egyptian; \"اتفضلوا ورايا.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S003": [
+   {
+    "sha": "73a708ad70d826aa",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S004": [
+   {
+    "sha": "b37f700faacd507a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S005": [
+   {
+    "sha": "75c100f2bb65e80d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S006": [
+   {
+    "sha": "66a08053eeaac926",
+    "verdict": "fault",
+    "note": "piece 4: \"are both\" is a stranded fragment in English, while الاتنين alone is simply \"both\" or \"the two\" | FIX: أيوه، / السلمون / والريزوتو / الاتنين خاليين من الجلوتين. / وعندنا كمان / بعض السلطات. = Yes, / the salmon / and the risotto / are both gluten-free. / We also have / some salads.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "5fcba34888ddc081",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC09-S007": [
+   {
+    "sha": "f9668aece860c121",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S008": [
+   {
+    "sha": "0443a1047772460d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S009": [
+   {
+    "sha": "1eb532a90d279c53",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S010": [
+   {
+    "sha": "c163f2e24cadbd8a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S011": [
+   {
+    "sha": "8c47c3bd3cead8e2",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S012": [
+   {
+    "sha": "2389ba8aa87a6a81",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S013": [
+   {
+    "sha": "19e45f2a0f3c3573",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S014": [
+   {
+    "sha": "fbb287488edc5691",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S015": [
+   {
+    "sha": "d294fe39b4e83bfb",
+    "verdict": "wording",
+    "note": ": \"كل شي\" is Levantine or Gulf; Egyptian is \"كل حاجة تمام؟\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S016": [
+   {
+    "sha": "83fe1ffc96987de3",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S018": [
+   {
+    "sha": "dc7f0108eae6d93b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S001": [
+   {
+    "sha": "1e402ac9cf274a1f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S002": [
+   {
+    "sha": "fdd4ae907a76059b",
+    "verdict": "fault",
+    "note": "piece 1: \"Yes, they're\" is a stranded fragment, while أيوه، موجودين is complete alone (\"Yes, we have them\") | FIX: أيوه، / موجودين في الممر ده، / على الشمال. = Yes, / they're down that aisle, / on the left.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "7862d5932219f723",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC10-S003": [
+   {
+    "sha": "cea9cf833f05b5ac",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S004": [
+   {
+    "sha": "197cee7a4fe9b484",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S005": [
+   {
+    "sha": "78f2e25949f44726",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S006": [
+   {
+    "sha": "4f050c8e5c87a725",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S007": [
+   {
+    "sha": "e1270b1e9eda0f27",
+    "verdict": "wording",
+    "note": ": \"ممنونك\" is Levantine; Egyptian is \"أنا ممنون ليك جداً.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S009": [
+   {
+    "sha": "ec881b6b16db2869",
+    "verdict": "fault",
+    "note": "piece 6: the reason for LONG is false; \"to speak\" and \"Egyptian Arabic\" are both real chunks in the same order on both sides | FIX: ده كلام حلو منك! / أيوه، / أنا هنا في أجازة، / ومحتاج / أتمرن أكتر / عشان أتكلم / لغة مصري / أحسن. / شكراً جزيلاً، / ومع السلامة. = That's very kind of you! / Yes, / I'm on holiday, / and I need to / practice more / to speak / Egyptian Arabic / better. / Thank you very much, / and goodbye.",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S010": [
+   {
+    "sha": "4e45dd5053059e4e",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ]
+ }
+}

@@ -798,14 +798,9 @@
      "We'd like"
     ],
     [
-     "一瓶气泡水，",
-     "one bottle of sparkling water",
-     "The only cut would leave \"one bottle of\" without its noun."
-    ],
-    [
-     "一瓶普通水，谢谢。",
-     "and one bottle of still water, please.",
-     "The Chinese word used for \"please\" means \"thank you\" on its own."
+     "一瓶气泡水，一瓶普通水，谢谢。",
+     "one bottle of sparkling water and one bottle of still water, please.",
+     "English \"and\" has no word in the Chinese, so the list only matches whole."
     ]
    ]
   },
@@ -1204,72 +1199,6 @@
   },
   {
    "course": "zho_for_eng",
-   "id": "SC09-S014",
-   "pieces": [
-    [
-     "好的。",
-     "Excellent choice."
-    ],
-    [
-     "我马上给你们拿过来。",
-     "I'll bring it right over.",
-     "Chinese says \"right away\" before \"bring\"; English says it last."
-    ]
-   ]
-  },
-  {
-   "course": "zho_for_eng",
-   "id": "SC05-S002",
-   "pieces": [
-    [
-     "是啊，很累。",
-     "Yes, very."
-    ],
-    [
-     "我现在非常累了。",
-     "I'm very tired now.",
-     "Chinese says \"now\" first; English says it last."
-    ],
-    [
-     "晚安，",
-     "Good night."
-    ],
-    [
-     "明天见。",
-     "See you tomorrow."
-    ]
-   ]
-  },
-  {
-   "course": "zho_for_eng",
-   "id": "SC06-S010",
-   "pieces": [
-    [
-     "当然可以。",
-     "Yes, of course."
-    ],
-    [
-     "我是护士。",
-     "I'm a nurse."
-    ],
-    [
-     "我在医院工作。",
-     "I work at the hospital.",
-     "Chinese says \"at the hospital\" before \"work\"; English says it last."
-    ],
-    [
-     "医院就在附近。",
-     "It's near here."
-    ],
-    [
-     "那你是做什么工作的？",
-     "And what do you do?",
-     "One set question; Chinese adds \"work\", which English leaves out."
-    ]
-   ]
-  },
-  {
-   "course": "zho_for_eng",
    "id": "SC06-S001",
    "pieces": [
     [
@@ -1417,5 +1346,10 @@
    ]
   }
  ],
- "whole": {}
+ "whole": {
+  "SC09-S004": "recut to match (independent reader, 2026-12-29): plays whole until the new pieces are recorded",
+  "SC09-S014": "the two sides are worded differently, and no cut cures it: plays whole (independent reader, 2026-12-29)",
+  "SC05-S002": "the two sides are worded differently, and no cut cures it: plays whole (independent reader, 2026-12-29)",
+  "SC06-S010": "the two sides are worded differently, and no cut cures it: plays whole (independent reader, 2026-12-29)"
+ }
 }

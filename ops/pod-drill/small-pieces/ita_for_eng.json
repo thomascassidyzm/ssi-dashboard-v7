@@ -558,43 +558,6 @@
   },
   {
    "course": "ita_for_eng",
-   "id": "SC07-S003",
-   "pieces": [
-    [
-     "Lo vuole normale",
-     "Do you want regular"
-    ],
-    [
-     "o grande?",
-     "or large?"
-    ]
-   ]
-  },
-  {
-   "course": "ita_for_eng",
-   "id": "SC07-S004",
-   "pieces": [
-    [
-     "Lo vorrei grande,",
-     "I'd like large,"
-    ],
-    [
-     "per favore.",
-     "please."
-    ],
-    [
-     "Con latte d'avena,",
-     "With oat milk",
-     "The name of one thing."
-    ],
-    [
-     "se ce l'avete.",
-     "if you have it."
-    ]
-   ]
-  },
-  {
-   "course": "ita_for_eng",
    "id": "SC07-S005",
    "pieces": [
     [
@@ -695,13 +658,9 @@
    "id": "SC07-S010",
    "pieces": [
     [
-     "Fanno",
-     "That's"
-    ],
-    [
-     "otto euro e quaranta",
-     "eight euros forty",
-     "\"E quaranta\" alone means \"and forty\"; the price is one phrase."
+     "Fanno otto euro e quaranta",
+     "That's eight euros forty",
+     "\"Fanno\" alone means \"they make\"; it only means \"that's\" with the price."
     ],
     [
      "in tutto.",
@@ -1766,40 +1725,6 @@
   },
   {
    "course": "ita_for_eng",
-   "id": "SC04-S003",
-   "pieces": [
-    [
-     "No,",
-     "No,"
-    ],
-    [
-     "mi dispiace,",
-     "I'm sorry,"
-    ],
-    [
-     "sono occupato",
-     "I'm busy"
-    ],
-    [
-     "domani.",
-     "tomorrow."
-    ],
-    [
-     "Ma andiamo",
-     "But let's go"
-    ],
-    [
-     "sabato.",
-     "on Saturday."
-    ],
-    [
-     "A presto.",
-     "See you then."
-    ]
-   ]
-  },
-  {
-   "course": "ita_for_eng",
    "id": "SC06-S001",
    "pieces": [
     [
@@ -1869,5 +1794,10 @@
    ]
   }
  ],
- "whole": {}
+ "whole": {
+  "SC07-S003": "\"Lo vuole\" alone means \"do you want it\", so only the whole question matches: plays whole",
+  "SC07-S004": "the two sides are worded differently, and no cut cures it: plays whole (independent reader, 2026-12-29)",
+  "SC07-S010": "recut to match (independent reader, 2026-12-29): plays whole until the new pieces are recorded",
+  "SC04-S003": "the two sides are worded differently, and no cut cures it: plays whole (independent reader, 2026-12-29)"
+ }
 }

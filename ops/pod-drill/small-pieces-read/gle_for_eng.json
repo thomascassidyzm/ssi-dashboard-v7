@@ -1,0 +1,1162 @@
+{
+ "note": "WRITTEN by read-record.cjs: independent readers' verdicts, each against the sha of the exact pieces read (cs #963)",
+ "turns": {
+  "SC01-S002": [
+   {
+    "sha": "be9d58c3b92dd37b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC01-S003": [
+   {
+    "sha": "b8456cfc33ba02f4",
+    "verdict": "fault",
+    "note": "piece 1: \"go maith\" is \"well\"; nothing in the Irish says \"very\" (compare \"an-mhaith\" = \"very good\" in SC08-S013); the wording is wrong, not the cut | FIX: Táim go han-mhaith, / go raibh maith agat. = I'm very well, / thank you.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "b8456cfc33ba02f4",
+    "verdict": "wording",
+    "note": "piece 1: Irish says \"I'm well\"; \"very\" is not there (very well = go han-mhaith).",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC01-S004": [
+   {
+    "sha": "37aa8af94bc6e4cb",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S001": [
+   {
+    "sha": "c6b40d45903833f6",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S002": [
+   {
+    "sha": "85155790511071f3",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S003": [
+   {
+    "sha": "0046b49764c8b147",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S004": [
+   {
+    "sha": "f82ac27485c39e11",
+    "verdict": "fault",
+    "note": "piece 1: LONG reason is false; \"Can you\" and \"tell me\" run in the same order in Irish | FIX: An féidir leat / a rá liom / cá fhad atá sé / go dtí an baile mór? = Can you / tell me / how far it is / into town?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "c720234a04150b89",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC02-S005": [
+   {
+    "sha": "34a756559b2db215",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S001": [
+   {
+    "sha": "3574258cef6a5fb5",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S002": [
+   {
+    "sha": "01436bf505ac0278",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S004": [
+   {
+    "sha": "09e68e6e0f7f6501",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S005": [
+   {
+    "sha": "ad71df85632ba045",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S006": [
+   {
+    "sha": "4df5a344e58eb563",
+    "verdict": "fault",
+    "note": "piece 2: \"níl againn\" alone means \"we don't have\", the opposite of \"we've only got\"; \"only\" needs the \"ach\" in piece 3, which alone says \"but drinks\" | FIX: Níl, / níl againn ach deochanna. = No, / we've only got drinks.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "ef66dd676352bd95",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC03-S007": [
+   {
+    "sha": "afdb03676d30b346",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S010": [
+   {
+    "sha": "18fd2f9b7970e8cb",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC04-S002": [
+   {
+    "sha": "154fde200dfe7f56",
+    "verdict": "fault",
+    "note": "piece 3: LONG reason does not hold; a smaller cut matches in the same order | FIX: ach ní féidir liom / labhairt = but I can't / talk",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "041eb0521563fe27",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC04-S003": [
+   {
+    "sha": "141e3e24720a4e65",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC05-S001": [
+   {
+    "sha": "41e52bd9002eb057",
+    "verdict": "fault",
+    "note": "piece 1: \"Oíche mhaith\" means \"Good night\" (as SC05-S002 piece 4 has it), not the greeting \"Good evening\"; the wording is wrong, not the cut | FIX: Tráthnóna maith, / a Shára. / An raibh lá fada agat? = Good evening, / Sarah. / Did you have a long day?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "41e52bd9002eb057",
+    "verdict": "wording",
+    "note": "piece 1: \"Oíche mhaith\" is \"Good night\", said on parting, not the greeting \"Good evening\" (Tráthnóna maith, as in SC11-S001).",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC05-S002": [
+   {
+    "sha": "8a8cc4a323fedfea",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S001": [
+   {
+    "sha": "8af3e938f0b5f559",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S002": [
+   {
+    "sha": "fccb126fd1ebf9e6",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S003": [
+   {
+    "sha": "5a60f6f313a3ca2f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S004": [
+   {
+    "sha": "cc3ce0df47333380",
+    "verdict": "fault",
+    "note": "piece 1: \"Deas\" alone means \"nice\", not \"pleased\"; it only matches as part of the whole greeting | FIX: Deas bualadh leatsa freisin. / Cad as duit? = Pleased to meet you too. / Where are you from?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "50ca23751859daef",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC06-S005": [
+   {
+    "sha": "35363a114314eb1d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S006": [
+   {
+    "sha": "9b7ade5158ca77f3",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S007": [
+   {
+    "sha": "0c811d3c6127478f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S008": [
+   {
+    "sha": "b071ba53d36817e4",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S009": [
+   {
+    "sha": "0a7378815edbf24f",
+    "verdict": "fault",
+    "note": "piece 2: LONG reason is false; \"mé\" is a separate word, not inside the verb. Keeping it whole is still right, because the only cut strands \"thú\" = \"you\" | FIX: níor thuig mé thú. = I didn't understand you. (unchanged, correct the reason)",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "0a7378815edbf24f",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC06-S010": [
+   {
+    "sha": "64b929bbed9f43be",
+    "verdict": "fault",
+    "note": "piece 5: LONG reason is false; \"It's\" matches alone, as \"tá siad\" = \"they're\" does in SC10-S002 | FIX: Tá sé / in aice linn anseo. = It's / near here.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "70eb39983e858622",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC06-S011": [
+   {
+    "sha": "1b84d3070f917263",
+    "verdict": "fault",
+    "note": "piece 8: LONG reason does not prevent a cut; \"ar laethanta saoire\" = \"on holiday\" already stands alone in SC10-S008 | FIX: Táim / ar laethanta saoire / anseo = I'm / on holiday / here",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "b77e92d88c9ea4ee",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC06-S012": [
+   {
+    "sha": "c760716a66921d95",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S013": [
+   {
+    "sha": "6da9c9f5289de1cf",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S001": [
+   {
+    "sha": "e898f7c7232abbbf",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S002": [
+   {
+    "sha": "dfd6b1006d81d685",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S003": [
+   {
+    "sha": "021e7066555a0935",
+    "verdict": "fault",
+    "note": "piece 2: \"gnáth\" is a prefix in Irish, not a word that stands alone for \"regular\" (dictionary: \"gnáth- pref\", example \"Gnáthbhurgar nó ceann mór?\" = \"Regular or large?\"); the wording is wrong, not only the cut | FIX: An bhfuil tú ag iarraidh / gnáthchaife / nó ceann mór? = Do you want / a regular coffee / or a large one?",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S004": [
+   {
+    "sha": "d0dfb81dd697f69f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S005": [
+   {
+    "sha": "db947eb4c4360657",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S006": [
+   {
+    "sha": "63535868319082ed",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S007": [
+   {
+    "sha": "00d6caadb8ba03a8",
+    "verdict": "fault",
+    "note": "piece 1: smaller cut exists; \"have\" can stay with the order, as \"see\" does in SC08-S006 | FIX: An bhféadfainn / dhá chaife bán agus dhá chaife dubh agus ceann de na cinn sin a fháil, / le do thoil? = Could I / have two white coffees and two black coffees and one of those, / please?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "5e6996b3a2ca9914",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC07-S008": [
+   {
+    "sha": "67fcd9f4d007d7e6",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S009": [
+   {
+    "sha": "49ac7c0ec2c1ddc5",
+    "verdict": "fault",
+    "note": "piece 2: smaller cut exists; \"have\" can stay with the glass of water | FIX: Sea, / an féidir liom / gloine uisce a fháil freisin, / le do thoil. = Yes, / can I / have a glass of water as well, / please.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "b3dc994bc9d4ebb9",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC07-S010": [
+   {
+    "sha": "ec3212a87230c842",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S011": [
+   {
+    "sha": "0a306a69f6809589",
+    "verdict": "fault",
+    "note": "piece 1: \"An féadfainn\" is a misspelling; the question form is \"An bhféadfainn\", as in SC07-S007 and SC08-S006; the wording is wrong, not the cut | FIX: An bhféadfainn / a íoc le cárta? = Could I / pay by card?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "0a306a69f6809589",
+    "verdict": "wording",
+    "note": "piece 1: \"An féadfainn\" is missing its eclipsis; the correct form is \"An bhféadfainn\", as in SC11-S002 and SC12-S009.",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC07-S012": [
+   {
+    "sha": "473deda31511981b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S013": [
+   {
+    "sha": "82c154fb2d9d5c2c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S014": [
+   {
+    "sha": "5b39219e2bb1adc3",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S015": [
+   {
+    "sha": "9a8475a01b17d69c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S001": [
+   {
+    "sha": "99e6da857b5ca54f",
+    "verdict": "fault",
+    "note": "piece 1: \"Oíche mhaith\" means \"Good night\", not the greeting \"Good evening\"; the wording is wrong, not the cut | FIX: Tráthnóna maith. / Cad a bhéarfaidh mé duit? = Good evening. / What can I get you?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "99e6da857b5ca54f",
+    "verdict": "wording",
+    "note": "piece 1: \"Oíche mhaith\" is \"Good night\", not the greeting \"Good evening\".",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC08-S002": [
+   {
+    "sha": "3b368e3e4f2a6e39",
+    "verdict": "fault",
+    "note": "piece 4: \"Cad iad na leanna\" alone says \"What are the ales\", not \"What ales\", and \"atá agat\" (piece 5) alone says \"that you have\", not \"do you have on?\" | FIX: Cad iad na leanna atá agat? = What ales do you have on?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "1ea8e9c735e4804f",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC08-S003": [
+   {
+    "sha": "45d822c4b2abb726",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S004": [
+   {
+    "sha": "d3b660c4cf440047",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S005": [
+   {
+    "sha": "411067d12b45177f",
+    "verdict": "fault",
+    "note": "piece 1: smaller cut exists; \"have\" can stay with the cider | FIX: An bhféadfainn / leath de chiodair a fháil? = Can I / have a half of cider?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "5f5bc3ce351da863",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC08-S006": [
+   {
+    "sha": "782dd50405a6ecf0",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S007": [
+   {
+    "sha": "4d48050d29f307a5",
+    "verdict": "fault",
+    "note": "piece 1: LONG reason does not prevent a cut; the missing \"we\" affects only the first wine, and the second stands alone | FIX: Tá fíon dearg tí, / fíon bán tí, / nó d'fhéadfá / ceann dár mbuidéil a fháil. = We have a house red, / a house white, / or you could / have one of our bottles.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "b77274e8e9d90b93",
+    "verdict": "wording",
+    "note": "piece 1: Irish says \"there is a house red\" (no \"againn\"); English says \"We have\"",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC08-S008": [
+   {
+    "sha": "e96406797bc861d8",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S009": [
+   {
+    "sha": "ec53b439089b155a",
+    "verdict": "fault",
+    "note": "piece 1: smaller cut exists; \"have\" can stay with the wine | FIX: An bhféadfainn / gloine bheag de fhíon dearg a fháil? = Can I / have a small glass of red wine?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "ef60dcb5b7d601ae",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC08-S010": [
+   {
+    "sha": "027c231305fb7324",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S011": [
+   {
+    "sha": "49d593895c27cc8b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S012": [
+   {
+    "sha": "3ddc4cec20d19453",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S013": [
+   {
+    "sha": "6d3a9683a0cca0b5",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S014": [
+   {
+    "sha": "0273fb4f5a31b622",
+    "verdict": "fault",
+    "note": "piece 1: smaller cut exists; \"have\" can stay with the bread | FIX: An bhféadfaimis / roinnt aráin a fháil? = Can we / have some bread?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "67645b1b361581e1",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC08-S015": [
+   {
+    "sha": "9475d21186597678",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S016": [
+   {
+    "sha": "f335faf6174c02b4",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC09-S001": [
+   {
+    "sha": "8988a987d4e62536",
+    "verdict": "fault",
+    "note": "piece 1: \"Oíche mhaith\" means \"Good night\", not the greeting \"Good evening\"; the wording is wrong, not the cut | FIX: Tráthnóna maith. / Tá áit in áirithe againn / do bheirt, / faoin ainm Davies. = Good evening. / We have a booking / for two, / under the name Davies.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "8988a987d4e62536",
+    "verdict": "wording",
+    "note": "piece 1: \"Oíche mhaith\" is \"Good night\", not the greeting \"Good evening\".",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC09-S002": [
+   {
+    "sha": "1cc79fe0a3ec6a2b",
+    "verdict": "fault",
+    "note": "piece 3: \"Seo iad\" alone means \"Here they are\" (compare \"Seo é\" = \"Here it is\" in SC08-S013), not \"Here are\" | FIX: Seo iad na biachláir. = Here are the menus.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "ddafffbcb13fea10",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC09-S003": [
+   {
+    "sha": "83c6db0d996bebd8",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S004": [
+   {
+    "sha": "5afaf2d5705ffd5f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S005": [
+   {
+    "sha": "f3f9709d86d60149",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S006": [
+   {
+    "sha": "24061f122f2225cc",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S007": [
+   {
+    "sha": "a8461dfc8c5753f0",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S008": [
+   {
+    "sha": "413384f3312e69c8",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S009": [
+   {
+    "sha": "a65e22fadf21aa7a",
+    "verdict": "fault",
+    "note": "piece 3: \"taobhghéis\" is not in the Ó Dónaill dictionary; the Foras na Gaeilge dictionary gives \"mias taoibh\" for a side order; the wording is wrong, not the cut | FIX: Le mias taoibh / glasraí. = With a side / of greens.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "786b8017acc67742",
+    "verdict": "wording",
+    "note": "piece 3: \"taobhghéis\" is not a recognisable word for a side dish (taobh-mhias), and \"glasraí\" is vegetables in general rather than \"greens\".",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC09-S010": [
+   {
+    "sha": "c3250a2558b58758",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S011": [
+   {
+    "sha": "6c760951496be27a",
+    "verdict": "fault",
+    "note": "piece 3: \"ba mhaith libh\" alone is the statement \"you would like\", not the question \"would you like\" (that is \"ar mhaith libh\"); it is a question only after \"cad\" | FIX: Ar ndóigh. / Agus cad ba mhaith libh / le hól? = Of course. / And what would you like / to drink?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "80100d8f334ba6d4",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC09-S012": [
+   {
+    "sha": "296028b7e11acc69",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S013": [
+   {
+    "sha": "8abdd59307c0c3bf",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S014": [
+   {
+    "sha": "40b336907ba05f0f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S015": [
+   {
+    "sha": "1cfea1cdccc902ee",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S016": [
+   {
+    "sha": "66497e2ab2f6d512",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S017": [
+   {
+    "sha": "ed46b27709ae6f7b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S018": [
+   {
+    "sha": "21489829af601237",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S001": [
+   {
+    "sha": "d2bdf93daecdb2e8",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S002": [
+   {
+    "sha": "a7f5549c6f958b8d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S003": [
+   {
+    "sha": "cd4eaeea560c7c7f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S004": [
+   {
+    "sha": "ca3bc342eda4474d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S005": [
+   {
+    "sha": "8670022617b440ba",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S006": [
+   {
+    "sha": "99e7266d10056d4c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S007": [
+   {
+    "sha": "80271c6d0c3f3b54",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S008": [
+   {
+    "sha": "816c878bf03c5176",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S009": [
+   {
+    "sha": "afb34987b48c49ba",
+    "verdict": "fault",
+    "note": "piece 5: smaller cut exists; only the second half changes order inside itself | FIX: agus tá orm / cleachtadh níos mó a dhéanamh = and I need to / practice more",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "661167b31d224589",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC10-S010": [
+   {
+    "sha": "36277181a1874af3",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC11-S001": [
+   {
+    "sha": "5321b6e26c17b319",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S002": [
+   {
+    "sha": "5a5d2a12e10e325d",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S003": [
+   {
+    "sha": "3d68f29bebe8653b",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S004": [
+   {
+    "sha": "84963b17beadfc05",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S008": [
+   {
+    "sha": "a363abb1b05b85a5",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S009": [
+   {
+    "sha": "514ffe9837d6c265",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S012": [
+   {
+    "sha": "e6949c3c213eaf3b",
+    "verdict": "wording",
+    "note": "piece 2: Irish says \"May your journey go well\"; English says \"Have a lovely stay\".",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S013": [
+   {
+    "sha": "133a3fcfcdb36a5c",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S001": [
+   {
+    "sha": "44926534ad7f7cef",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S002": [
+   {
+    "sha": "1dcfaece5f7ab3fe",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S003": [
+   {
+    "sha": "a1849119fb81da7d",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S004": [
+   {
+    "sha": "9d0d26484b16f1bb",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S006": [
+   {
+    "sha": "2d3bd07f2f5d8359",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S009": [
+   {
+    "sha": "6be14c013b6e8b0a",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S010": [
+   {
+    "sha": "51701b4a48eb0f1f",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S001": [
+   {
+    "sha": "f569c8b77959a6c7",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S002": [
+   {
+    "sha": "20f935c06f1732fb",
+    "verdict": "wording",
+    "note": "piece 2: \"ar aghaidh an bhóthair seo\" reads as \"facing this road\", not \"along this road\" (feadh an bhóthair seo).",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S007": [
+   {
+    "sha": "82c70d5ef6c62c27",
+    "verdict": "wording",
+    "note": "piece 2: \"stáisiún bus\" is a bus station; English says \"bus stop\" (stad an bhus).",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S008": [
+   {
+    "sha": "5a0500dafd8f4339",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S009": [
+   {
+    "sha": "553914247f9f437a",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S010": [
+   {
+    "sha": "3aa1bf1e511f3a53",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S011": [
+   {
+    "sha": "d5c0bcdc8e652966",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S001": [
+   {
+    "sha": "bf8f4a20e7948233",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S002": [
+   {
+    "sha": "f4ce4820f33c17fb",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S004": [
+   {
+    "sha": "be35a24fc8e309fa",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S007": [
+   {
+    "sha": "2b073b5bb91047d1",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S009": [
+   {
+    "sha": "33f0afe55973ed77",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S010": [
+   {
+    "sha": "da85ea86a956419c",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC15-S009": [
+   {
+    "sha": "195c7cf3a84b4ed8",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC15-S011": [
+   {
+    "sha": "707dc16c1f396b7e",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC16-S002": [
+   {
+    "sha": "ec7f5a1d564da4d7",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC16-S011": [
+   {
+    "sha": "2e2fd7521c0223ba",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC17-S002": [
+   {
+    "sha": "b0aa717ef5301dd1",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC17-S004": [
+   {
+    "sha": "7c07687dcff1b566",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC17-S011": [
+   {
+    "sha": "945258aa5520241e",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC18-S007": [
+   {
+    "sha": "4581b949350ea160",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC18-S011": [
+   {
+    "sha": "fd04e45b31a3bac4",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC19-S011": [
+   {
+    "sha": "9fdfa06f25316904",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC20-S001": [
+   {
+    "sha": "2c718f13aa583b39",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC20-S002": [
+   {
+    "sha": "b06d602bd31d4bc0",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC20-S011": [
+   {
+    "sha": "5523779912b4f25d",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC21-S014": [
+   {
+    "sha": "ccab7db0775fff58",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S001": [
+   {
+    "sha": "10c170f1e7f0f2c0",
+    "verdict": "fault",
+    "note": "piece 1: 16-syllable sentence left whole with no reason given, past a clear phrase end; a cut keeps sense and order | FIX: An miste leat dá ndéanfainn iarracht / Gaeilge a chleachtadh leat? = Would you mind if I tried / to practise speaking Irish with you?",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S002": [
+   {
+    "sha": "0c993879d3c1c14d",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S003": [
+   {
+    "sha": "728d8f0c5033f731",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S005": [
+   {
+    "sha": "d2640e50ecb75eaf",
+    "verdict": "fault",
+    "note": "piece 3: 14-syllable sentence left whole with no reason given, past a clear phrase end; a cut keeps sense and order | FIX: Bíonn sé beagáinín deacair / rud éigin le rá a smaoineamh air, áfach. = It's a bit difficult / thinking of something to say, though.",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S006": [
+   {
+    "sha": "4f9add5cf69dc50d",
+    "verdict": "wording",
+    "note": "piece 2: \"Tá iontas orm\" is \"I'm surprised/amazed\", not \"I'm impressed\".",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S007": [
+   {
+    "sha": "b8f8333ee8f17b0a",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S008": [
+   {
+    "sha": "41bfd1e153019ce9",
+    "verdict": "fault",
+    "note": "piece 2: 13-syllable sentence left whole with no reason given (just over the limit), past a clear phrase end | FIX: Ceapaim go bhfuil tú ag déanamh i bhfad níos fearr / ná mar a thuigeann tú. = I think you're doing much better / than you realise.",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S009": [
+   {
+    "sha": "063efbc24add24b5",
+    "verdict": "wording",
+    "note": "piece 2: \"a mhothú á athrú mo inchinn\" is broken Irish and does not clearly say \"feel it changing my brain\" (e.g. a mhothú go bhfuil sé ag athrú m'inchinne).",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S010": [
+   {
+    "sha": "498f88d8bbc6c8c0",
+    "verdict": "wording",
+    "note": "piece 3: \"chomh greannmhar sin\" is \"so funny\", not \"so much fun\".",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S011": [
+   {
+    "sha": "b6722bf84e1077b9",
+    "verdict": "fault",
+    "note": "piece 4: about 18 syllables, left whole with no reason given, past clear phrase ends; a cut keeps sense and order | FIX: Agus tá súil agam / go mbeidh muid in ann tuilleadh comhrá a dhéanamh / amach anseo = And I hope / we'll be able to have more conversations / in the future",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ]
+ }
+}

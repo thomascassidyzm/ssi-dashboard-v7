@@ -1,0 +1,1052 @@
+{
+ "note": "WRITTEN by read-record.cjs: independent readers' verdicts, each against the sha of the exact pieces read (cs #963)",
+ "turns": {
+  "SC01-S004": [
+   {
+    "sha": "10cebb80d073f3af",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S001": [
+   {
+    "sha": "6d1abcdd7920707d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S003": [
+   {
+    "sha": "2ca005451c9bb957",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S004": [
+   {
+    "sha": "c9532c5647c708be",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S005": [
+   {
+    "sha": "fbe786eac1ceed40",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S002": [
+   {
+    "sha": "37610f0b9a912d3e",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S003": [
+   {
+    "sha": "cdd94e59a604d8cb",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S004": [
+   {
+    "sha": "8581892769f0c778",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S005": [
+   {
+    "sha": "2d8bc831b81a14a6",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S006": [
+   {
+    "sha": "6f8bfa64b8e90534",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S007": [
+   {
+    "sha": "68c6202b7bec6a4f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S009": [
+   {
+    "sha": "bf7e5755599b607f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC04-S002": [
+   {
+    "sha": "06195bd3efdb66fe",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "06195bd3efdb66fe",
+    "verdict": "approved",
+    "note": "\"Are these pieces the right size and properly matched? Y\"",
+    "reader": "Tom, 2026-12-29, by ear"
+   }
+  ],
+  "SC04-S003": [
+   {
+    "sha": "ff58936eae2d34b2",
+    "verdict": "fault",
+    "note": "piece 6: \"Hasta luego\" alone is \"see you later\" (as in SC01-S004), not \"see you then\"; the wording is wrong, no recut cures it | FIX: \"Hasta entonces.\" = \"See you then.\" (or keep the Spanish and use \"See you later.\")",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "ff58936eae2d34b2",
+    "verdict": "wording",
+    "note": "piece 6: \"Hasta luego\" is a general \"see you later\"; \"See you then\" points back to Saturday (\"Hasta entonces\" / \"Hasta el sábado\").",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC05-S001": [
+   {
+    "sha": "6a0dc77227cad0bd",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC05-S002": [
+   {
+    "sha": "4350a132d891e238",
+    "verdict": "fault",
+    "note": "piece 1: Spanish says \"yes, very long\"; \"long\" is missing from the English, so \"largo\" has no match; the wording is wrong, no recut cures it | FIX: \"Sí, muy largo.\" = \"Yes, very long.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "4350a132d891e238",
+    "verdict": "wording",
+    "note": "piece 1: Spanish says \"Yes, very long\"; \"largo\" (long) has nothing in the English \"Yes, very.\"",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC06-S001": [
+   {
+    "sha": "1bd39c3696bd2432",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC06-S003": [
+   {
+    "sha": "12c7289a22b1e801",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S004": [
+   {
+    "sha": "6b3feaed74c0ce9e",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S005": [
+   {
+    "sha": "aa3e042d548cd50d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S006": [
+   {
+    "sha": "7971ae908e10f03f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S007": [
+   {
+    "sha": "6f29ce41867e1526",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S008": [
+   {
+    "sha": "1e9fa77f11821dd5",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S009": [
+   {
+    "sha": "8f5d6b8264fa624b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S010": [
+   {
+    "sha": "4cfd23898030b0ae",
+    "verdict": "fault",
+    "note": "piece 6: \"de aquí\" alone is \"from here\", not \"here\"; \"de\" belongs with \"cerca\" (\"near\") in the piece before | FIX: \"Está / cerca de aquí.\" = \"It's / near here.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "a267a14780805449",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC06-S011": [
+   {
+    "sha": "5248e267befee56d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S012": [
+   {
+    "sha": "592a5b79723c62b7",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S013": [
+   {
+    "sha": "59521ac8783cf050",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC07-S002": [
+   {
+    "sha": "f700f0dd73d2074e",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S003": [
+   {
+    "sha": "9d6f7b2dbfd660e9",
+    "verdict": "fault",
+    "note": "piece 1: \"¿Lo quiere\" alone is \"do you want it\"; the \"it\" has no match in the English | FIX: \"¿Lo quiere normal / o grande?\" = \"Do you want regular / or large?\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "5d18604ed139f807",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC07-S004": [
+   {
+    "sha": "731ed67a591c948c",
+    "verdict": "fault",
+    "note": "piece 1: \"Lo quiero\" alone is \"I want it\", not \"I'd like\" | FIX: \"Lo quiero grande, / por favor. / Con leche de avena / si tiene.\" = \"I'd like large, / please. / With oat milk / if you have it.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "7b8aad7653001a0d",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC07-S005": [
+   {
+    "sha": "88e012c3b700424d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S006": [
+   {
+    "sha": "57991c821e319533",
+    "verdict": "fault",
+    "note": "piece 1: \"Para llevar\" alone is only \"takeaway\" (as in SC07-S005); \"I'd like\" is not in the Spanish; the wording is wrong, no recut cures it | FIX: \"Para llevar, / por favor.\" = \"Takeaway, / please.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S007": [
+   {
+    "sha": "d35d2e9074e168b6",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S008": [
+   {
+    "sha": "9bad95b256d2bed2",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S009": [
+   {
+    "sha": "ccd0ebb09c90faa0",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S010": [
+   {
+    "sha": "79f0bceb02ee16ad",
+    "verdict": "fault",
+    "note": "piece 3: \"con cuarenta\" alone is \"with forty\", not \"forty\"; it only works as part of the price | FIX: \"Son / ocho libras con cuarenta / en total.\" = \"That's / eight pound forty / altogether.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "be77e8f5592e5a5f",
+    "verdict": "fault",
+    "note": "piece 1: \"Son\" alone means \"they are\", not \"That's\"; it only means that with the price | FIX: \"Son ocho libras con cuarenta / en total.\" = \"That's eight pound forty / altogether.\"",
+    "reader": "independent reader, reads3, 2026-12-29"
+   },
+   {
+    "sha": "44061538b7b4a208",
+    "verdict": "ok",
+    "reader": "independent reader, reads3 part c, 2026-12-29"
+   }
+  ],
+  "SC07-S011": [
+   {
+    "sha": "4c2013e21cfbe841",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S012": [
+   {
+    "sha": "e0d9b8aee949d53f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S013": [
+   {
+    "sha": "4d9178090a927cba",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S014": [
+   {
+    "sha": "6fad6b9d9f3e5c2e",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S015": [
+   {
+    "sha": "0b1a0912cc4abc6c",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC08-S002": [
+   {
+    "sha": "0086cb61c83d4425",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S003": [
+   {
+    "sha": "d814b3a91b0fc0dc",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S004": [
+   {
+    "sha": "4028b633ee8eb724",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S005": [
+   {
+    "sha": "2747ed541f4347f1",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S006": [
+   {
+    "sha": "51af69713843053b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S007": [
+   {
+    "sha": "c3e914aa0a509b2e",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S008": [
+   {
+    "sha": "b793982265e8b46c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S009": [
+   {
+    "sha": "07a4b72c53b0ce75",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S010": [
+   {
+    "sha": "c7a8a2b9be1eac94",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S011": [
+   {
+    "sha": "065347ce0cd7cd80",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S012": [
+   {
+    "sha": "6a6283afb94c46ab",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S013": [
+   {
+    "sha": "782951a87b1d8840",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S014": [
+   {
+    "sha": "e54140b6337185a1",
+    "verdict": "fault",
+    "note": "piece 3: \"un plato\" alone is \"a plate\", not \"a bowl\"; the match only holds for the whole serving | FIX: \"¿Nos pone / un poco de pan? / Y un plato de patatas fritas / para la mesa.\" = \"Can we have / some bread? / And a bowl of chips / for the table.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "4bb27faa3c412067",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC08-S015": [
+   {
+    "sha": "3f7e7304f575ac16",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S016": [
+   {
+    "sha": "fabded42c3f3fa1c",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC09-S001": [
+   {
+    "sha": "4e25c53c8fa7e4de",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S002": [
+   {
+    "sha": "e97352899d0024bf",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S003": [
+   {
+    "sha": "a12beb12ef67cd54",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S004": [
+   {
+    "sha": "91798feb7dc9c145",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S005": [
+   {
+    "sha": "1cdce9bfac1f4ddc",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S006": [
+   {
+    "sha": "8d44aa56f9086675",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S007": [
+   {
+    "sha": "cbb6e481300331ee",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "00f400c5e4a7e9b1",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC09-S008": [
+   {
+    "sha": "d1cb8210e3b2a902",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S009": [
+   {
+    "sha": "b9b82d7c3bd57806",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S010": [
+   {
+    "sha": "2db347a37fccea46",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S011": [
+   {
+    "sha": "4aebb87b2bcca926",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "094849f6bf881b4a",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC09-S012": [
+   {
+    "sha": "5c9d6af081e1ede3",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S013": [
+   {
+    "sha": "bcd53ffd5d91af8d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S014": [
+   {
+    "sha": "133181671d9aa272",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S015": [
+   {
+    "sha": "fdd81e4acdd1a41c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S016": [
+   {
+    "sha": "27359b05489327d6",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S017": [
+   {
+    "sha": "f981883b4edcf85e",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S018": [
+   {
+    "sha": "6401e180749c4a28",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC10-S001": [
+   {
+    "sha": "f614d3320376ace5",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S002": [
+   {
+    "sha": "1de72069bbd5df48",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S003": [
+   {
+    "sha": "5aff39f53e4a94b8",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S004": [
+   {
+    "sha": "c9230c2d3a786226",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S005": [
+   {
+    "sha": "50cbc7cbc18fc317",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S006": [
+   {
+    "sha": "1cc4411f19f4e1a1",
+    "verdict": "fault",
+    "note": "piece 5: \"justo al doblar\" alone is \"just as you turn\", and \"just round\" is a stranded fragment; \"just round the corner\" is one set phrase | FIX: \"El protector solar / está por allí / a su derecha, / y la pasta de dientes la encuentra / justo al doblar la esquina.\" = \"Sunscreen / is down there / on your right, / and you'll find toothpaste / just round the corner.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "beb8e24809bfd6f5",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC10-S007": [
+   {
+    "sha": "20964835cd1203fa",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S008": [
+   {
+    "sha": "ed21411297d63deb",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S009": [
+   {
+    "sha": "83c202e21b3e7c67",
+    "verdict": "fault",
+    "note": "piece 8: \"español mejor\" alone sounds like \"better Spanish\", and \"Spanish better\" is not a real chunk; \"better\" goes with \"speak\" | FIX: \"para hablar español / mejor.\" = \"to speak Spanish / better.\" (other pieces unchanged)",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "a6e47256265d7719",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC10-S010": [
+   {
+    "sha": "eeed8fe92b2220ab",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC11-S001": [
+   {
+    "sha": "32a3fea75e6624be",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S002": [
+   {
+    "sha": "1fb35586cb81abea",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S003": [
+   {
+    "sha": "f02edb577c4a24a1",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S004": [
+   {
+    "sha": "46ebc3b9494456ce",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S008": [
+   {
+    "sha": "6a8e7ace7dd02120",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S009": [
+   {
+    "sha": "7964ab5b8edda79e",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S012": [
+   {
+    "sha": "2eb8257f11249751",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S013": [
+   {
+    "sha": "beb6d93c970e973e",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S001": [
+   {
+    "sha": "33aeaf91839f938c",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S002": [
+   {
+    "sha": "ea1b3fc19990ca37",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S003": [
+   {
+    "sha": "0fa6173b2cc56386",
+    "verdict": "fault",
+    "note": "piece 1: \"Tengo dolor de cabeza\" alone is \"I have a headache\"; \"I've had\" is only right because of \"desde ayer\", which sits in piece 2 | FIX: \"Tengo dolor de cabeza y me duele la garganta desde ayer.\" = \"I've had a headache and a sore throat since yesterday.\"",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S004": [
+   {
+    "sha": "82315c45e6025f33",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S006": [
+   {
+    "sha": "657e799ba264f985",
+    "verdict": "wording",
+    "note": "piece 1: \"cada cuatro o seis horas\" is \"every four or six hours\", not the range \"four to six\" (\"cada cuatro a seis horas\").",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S009": [
+   {
+    "sha": "3eb32569a109f9c8",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S010": [
+   {
+    "sha": "1ac7fd014278cb5b",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S001": [
+   {
+    "sha": "0b31038fa2cc54fa",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S002": [
+   {
+    "sha": "979f84f5e06a0f82",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S007": [
+   {
+    "sha": "28ee4a58b3dcc210",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S008": [
+   {
+    "sha": "873b54b1bde6ba7d",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S009": [
+   {
+    "sha": "579a856d0fd32d4e",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S010": [
+   {
+    "sha": "3fa7d215d8e4b7ec",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S011": [
+   {
+    "sha": "5d5114ddc87666b3",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S001": [
+   {
+    "sha": "a7d66a373c07e5d3",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S002": [
+   {
+    "sha": "9d71e8dafb81417f",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S004": [
+   {
+    "sha": "4aa64b7fdd0cd84f",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S007": [
+   {
+    "sha": "4648e512998ae248",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S009": [
+   {
+    "sha": "ea5eaead3de89753",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S010": [
+   {
+    "sha": "b9d13e4362b21bb3",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC15-S009": [
+   {
+    "sha": "222fe592d1a17f3b",
+    "verdict": "wording",
+    "note": "piece 2: \"más educado\" is \"more polite\"; the English says only \"polite\".",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC15-S011": [
+   {
+    "sha": "2e2b2cc29f848b41",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC16-S002": [
+   {
+    "sha": "420f565212a2d98f",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC16-S011": [
+   {
+    "sha": "af8432eb53179ebd",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC17-S002": [
+   {
+    "sha": "abf763d4ce2b9334",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC17-S004": [
+   {
+    "sha": "4512cf3034bea68e",
+    "verdict": "wording",
+    "note": "piece 2: \"o cargarlo a la habitación\" is \"or charge it to the room\"; the English \"or on the room\" has no verb for \"cargarlo\".",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC17-S011": [
+   {
+    "sha": "e89e95b30553b740",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC18-S007": [
+   {
+    "sha": "848f09520d49fdec",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC18-S011": [
+   {
+    "sha": "f695e0de0053ac84",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC19-S011": [
+   {
+    "sha": "971206639adc6f00",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC20-S001": [
+   {
+    "sha": "ff138e6abfd441f0",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC20-S002": [
+   {
+    "sha": "9f5ab8aaf3d0aa28",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC20-S011": [
+   {
+    "sha": "72f80196bcb74f34",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC21-S014": [
+   {
+    "sha": "5e5fd499ca9fecb5",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S001": [
+   {
+    "sha": "3f8a594af73bc45d",
+    "verdict": "fault",
+    "note": "piece 1: 15-syllable English sentence left whole with no reason given, and it cuts cleanly | FIX: \"¿Te importaría que intentara / practicar el español hablando contigo?\" = \"Would you mind if I tried / to practise speaking Spanish with you?\"",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S002": [
+   {
+    "sha": "7aaca1ac7026cfe9",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S003": [
+   {
+    "sha": "ec70bf649e393265",
+    "verdict": "fault",
+    "note": "piece 5: \"cuando no habla despacio\" alone is \"when he/she doesn't speak slowly\"; the singular verb means \"they\" only through \"la gente\" in piece 4 | FIX: \"No entiendo muy bien a la gente cuando no habla despacio.\" = \"I don't understand people very well when they don't speak slowly.\"",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S005": [
+   {
+    "sha": "c0f9d441d0a38371",
+    "verdict": "fault",
+    "note": "piece 3: 14-syllable English sentence left whole with no reason given, past a clear phrase end | FIX: \"Es un poco difícil / pensar en algo que decir, aunque.\" = \"It's a bit difficult / thinking of something to say, though.\"",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S006": [
+   {
+    "sha": "db1e0e80a6fabb62",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S007": [
+   {
+    "sha": "348041f9ad5f22e8",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S008": [
+   {
+    "sha": "4f9411e20e0bf11a",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S009": [
+   {
+    "sha": "2dbf5cbca3e2c7e7",
+    "verdict": "fault",
+    "note": "piece 7: runs on past a clear phrase end (14 English syllables) | FIX: \"cuando hablo en un idioma / que no hablo muy bien.\" = \"when I'm talking in a language / I don't speak very well.\"",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S010": [
+   {
+    "sha": "2bacceea1d28f925",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S011": [
+   {
+    "sha": "1213a2badf1da191",
+    "verdict": "fault",
+    "note": "piece 4: runs on past a clear phrase end (18 English syllables) | FIX: \"Y espero que podamos tener más conversaciones / en el futuro\" = \"And I hope we'll be able to have more conversations / in the future\"",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ]
+ }
+}

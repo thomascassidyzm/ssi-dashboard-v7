@@ -1,0 +1,1061 @@
+{
+ "note": "WRITTEN by read-record.cjs: independent readers' verdicts, each against the sha of the exact pieces read (cs #963)",
+ "turns": {
+  "SC01-S004": [
+   {
+    "sha": "67af8b4845256641",
+    "verdict": "fault",
+    "note": "piece 5: \"vous passez\" alone means \"you spend / you pass\", not \"you have\"; it only means \"have\" together with \"une bonne journée\" | FIX: vous passez une bonne journée. = you have a good day.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "b52ebc32f2e88ae6",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC02-S001": [
+   {
+    "sha": "82dd2ff0bf8cc9e0",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S003": [
+   {
+    "sha": "5eabf6261f660ac3",
+    "verdict": "fault",
+    "note": "piece 2: \"est la ville ?\" alone is \"is the town?\", not \"is it into town?\"; French has no \"it\" or \"into\" | FIX: À quelle distance est la ville ? = How far is it into town?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "405919eaa6f2c2ce",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC02-S004": [
+   {
+    "sha": "c0e88b2dee55cf2a",
+    "verdict": "fault",
+    "note": "piece 3: \"est la ville ?\" alone is \"is the town?\", not \"it is into town?\"; French has no \"it\" or \"into\" | FIX: Vous pouvez me dire / à quelle distance est la ville ? = Can you tell me / how far it is into town?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "193150967a3154b5",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC02-S005": [
+   {
+    "sha": "93c43ac546f54e1c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S001": [
+   {
+    "sha": "87bb23dd6ba4d986",
+    "verdict": "fault",
+    "note": "piece 3: \"vous proposer\" alone means \"offer you / suggest to you\", not \"get you\"; only the whole question is equivalent | FIX: Qu'est-ce que je peux vous proposer ? = What can I get you?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "b9cba0cdc50a8f8d",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC03-S002": [
+   {
+    "sha": "28b53ffa50b5a749",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S003": [
+   {
+    "sha": "92f22863a73a2e46",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S006": [
+   {
+    "sha": "f6d3bafaeb397f42",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S007": [
+   {
+    "sha": "8e28eb9f853c52f6",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC04-S002": [
+   {
+    "sha": "c671dacad871b43b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC04-S003": [
+   {
+    "sha": "22bcdd8f25bd913a",
+    "verdict": "fault",
+    "note": "piece 7: \"À bientôt\" means \"See you soon\", not \"See you then\"; this is a wording mismatch that no cut can cure | FIX: À bientôt. = See you soon. (or change the French to one that says \"then\")",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "22bcdd8f25bd913a",
+    "verdict": "wording",
+    "note": "piece 7: \"À bientôt\" is \"See you soon\"; \"See you then\" points to the Saturday just agreed (\"À samedi\")",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC05-S001": [
+   {
+    "sha": "81b5fea131cbf526",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC05-S002": [
+   {
+    "sha": "7260862312e8c127",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S001": [
+   {
+    "sha": "9583311e47da6ba7",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S005": [
+   {
+    "sha": "1c760e3869e81c91",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S006": [
+   {
+    "sha": "16ce1c2bb1a3a4f8",
+    "verdict": "fault",
+    "note": "piece 2: \"Je suis ici\" alone means \"I am here\", not \"I've been here\"; the \"have been\" sense comes only from \"depuis\" in the next piece | FIX: Je suis ici depuis deux ans. = I've been here for two years.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "b47a522d9c668bd5",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC06-S007": [
+   {
+    "sha": "1f17d2fa3e872bd3",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S008": [
+   {
+    "sha": "0b863f0d0347e1af",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S009": [
+   {
+    "sha": "2c0e6493b829e0d5",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S010": [
+   {
+    "sha": "f059aba178229f58",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S011": [
+   {
+    "sha": "de425448e41656e1",
+    "verdict": "fault",
+    "note": "piece 11: \"Nous passons\" alone means \"we spend / we pass\", not \"we're having\" | FIX: Nous passons un très bon moment. = We're having a lovely time.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "a7100e33bacbe707",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC06-S012": [
+   {
+    "sha": "8a5315de05e94e5e",
+    "verdict": "fault",
+    "note": "piece 4: \"vous avoir rencontré\" is \"to have met you\", not \"meet you\", and the \"to\" has been put in piece 3 | FIX: ravie de vous avoir rencontré. = lovely to meet you.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "1a007a0defcd1c3d",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC06-S013": [
+   {
+    "sha": "d900eae7cc0513eb",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC07-S001": [
+   {
+    "sha": "208cdd710c8d8036",
+    "verdict": "fault",
+    "note": "piece 3: \"vous proposer\" alone means \"offer you / suggest to you\", not \"get you\" | FIX: Qu'est-ce que je peux vous proposer ? = What can I get you?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "09a1b8a697c23be3",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC07-S002": [
+   {
+    "sha": "1b54a3a92454ad6c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S003": [
+   {
+    "sha": "f8455d2a45af6ae0",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S004": [
+   {
+    "sha": "9f02ed84d54623e0",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S005": [
+   {
+    "sha": "5a5305a11a12fa32",
+    "verdict": "fault",
+    "note": "piece 2: \"Vous préférez\" alone means \"do you prefer\", not \"would you like\"; this is a wording mismatch that no cut can cure | FIX: Vous voulez / sur place / ou à emporter ? = Would you like / to sit-in / or takeaway? (French wording changed)",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "3780e67b297b159b",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC07-S006": [
+   {
+    "sha": "17eda849e28f54df",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S007": [
+   {
+    "sha": "3908e7e78e21f14a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S008": [
+   {
+    "sha": "bd9ef9cfdf2c8aa0",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S009": [
+   {
+    "sha": "f433a3a15a318377",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S010": [
+   {
+    "sha": "187a5d77421ec3bd",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S011": [
+   {
+    "sha": "496f17917974910a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S013": [
+   {
+    "sha": "91a4f8953141748f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S014": [
+   {
+    "sha": "748727e3f56607a4",
+    "verdict": "fault",
+    "note": "piece 1: \"Vous préférez\" alone means \"do you prefer\", not \"would you like\" | FIX: Vous préférez vous asseoir ? = Would you like to sit-in?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "d9ccf827eb43a705",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC07-S015": [
+   {
+    "sha": "23d8917107502223",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC08-S001": [
+   {
+    "sha": "ac18afdbc7462752",
+    "verdict": "fault",
+    "note": "piece 3: \"vous proposer\" alone means \"offer you / suggest to you\", not \"get you\" | FIX: Qu'est-ce que je peux vous proposer ? = What can I get you?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "86b5745274b622fa",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC08-S002": [
+   {
+    "sha": "def3ba6f2ee5a46e",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S003": [
+   {
+    "sha": "4c32e6860dbd03fa",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S004": [
+   {
+    "sha": "12e39544a37f4ec2",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S006": [
+   {
+    "sha": "b00dcb6164db3ba9",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S007": [
+   {
+    "sha": "f6e9bc764420bf22",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S008": [
+   {
+    "sha": "a44f4682669ba32c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S009": [
+   {
+    "sha": "38cc624f325df928",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S010": [
+   {
+    "sha": "34a2852e370a68a2",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S012": [
+   {
+    "sha": "1d9141f450bc899b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S013": [
+   {
+    "sha": "909ae48b07046be7",
+    "verdict": "fault",
+    "note": "piece 4: \"est très bon\" alone is \"is very good\", not \"are very good\"; singular against plural | FIX: Le fish and chips est très bon. = The fish and chips are very good.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "48e6538c5f08a508",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC08-S014": [
+   {
+    "sha": "5b8488f99cbfee40",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S015": [
+   {
+    "sha": "1adbc992e8006d0e",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S016": [
+   {
+    "sha": "c827066723402a45",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC09-S001": [
+   {
+    "sha": "87e7df1ce0819238",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S002": [
+   {
+    "sha": "c34465a1a6177538",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S003": [
+   {
+    "sha": "5809c676162a8d00",
+    "verdict": "fault",
+    "note": "piece 2: \"de l'eau plate\" is \"still water\" but the English piece is only \"still\"; its \"water\" sits in piece 3 | FIX: Vous désirez / de l'eau plate ou de l'eau gazeuse / pour commencer ? = Would you like / still or sparkling water / to start?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "6893e2372744591e",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC09-S004": [
+   {
+    "sha": "b354f1953bf46bb8",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S005": [
+   {
+    "sha": "56e313d7cd4d12f3",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S006": [
+   {
+    "sha": "cb99da293c4c858a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S007": [
+   {
+    "sha": "1fa81a744da1b30e",
+    "verdict": "fault",
+    "note": "piece 1: \"Et qu'est-ce que\" is \"And what\", with no \"would\"; the English \"would\" belongs with \"recommend\" in piece 2 | FIX: Et qu'est-ce que vous recommandez / ce soir ? = And what would you recommend / tonight?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "2345575d6a17e509",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC09-S008": [
+   {
+    "sha": "babfd830ebc35be7",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S009": [
+   {
+    "sha": "0c4c4cdbdd20b64a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S010": [
+   {
+    "sha": "c7c861112b3be8c1",
+    "verdict": "fault",
+    "note": "piece 3: \"Avec une petite\" / \"With a small\" is a stranded fragment, an adjective cut off from its noun | FIX: Avec une petite salade verte / pour commencer. = With a small green salad / to start.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "9d32704aa833df00",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC09-S011": [
+   {
+    "sha": "0c5faf7892f7ca27",
+    "verdict": "fault",
+    "note": "piece 1: \"Très bien\" means \"Very good / Very well\", not \"Of course\"; this is a wording mismatch that no cut can cure | FIX: Bien sûr. = Of course. (French wording changed)",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "0c5faf7892f7ca27",
+    "verdict": "wording",
+    "note": "piece 1: \"Très bien\" is \"Very good\"; \"Of course\" is \"Bien sûr\", as this course has it elsewhere",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC09-S012": [
+   {
+    "sha": "7e374ba22931f4ce",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S013": [
+   {
+    "sha": "9e16b2d813094e76",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S014": [
+   {
+    "sha": "6c3bb38e1edebd46",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S015": [
+   {
+    "sha": "b5e784113b494f25",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S016": [
+   {
+    "sha": "aeed469791d5a72c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S017": [
+   {
+    "sha": "91bc0c927ddf6a72",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S018": [
+   {
+    "sha": "4c07dfaba1c1f247",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC10-S001": [
+   {
+    "sha": "03032259e4e856ff",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S002": [
+   {
+    "sha": "07a9acb0e7db296a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S003": [
+   {
+    "sha": "12e729a493b60494",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S004": [
+   {
+    "sha": "f60391911a83ba23",
+    "verdict": "fault",
+    "note": "piece 3: \"vérifier\" alone means \"check\", not \"look\" | FIX: mais il faudra / vérifier pour être sûr. = but you'll have to / look to make sure.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "007335d967f196ce",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC10-S005": [
+   {
+    "sha": "6d408dd4467d6c2f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S006": [
+   {
+    "sha": "611b406c3d8ac488",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S007": [
+   {
+    "sha": "7dde70ccb9ebff8c",
+    "verdict": "fault",
+    "note": "piece 4: \"Je vous suis\" alone means \"I follow you\", not \"I'm\"; the \"vous\" belongs with \"reconnaissant\" | FIX: Je vous suis très reconnaissant. = I'm very grateful.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "c846d7a0728af215",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC10-S008": [
+   {
+    "sha": "fe392933c6d85d89",
+    "verdict": "fault",
+    "note": "piece 5: \"très bien le français\" alone is \"very well, French\" (how you speak), not \"very good French\" (a thing), and is not a chunk a person would say | FIX: Vous parlez très bien le français. = You speak very good French.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "0088d9856abb615b",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC10-S009": [
+   {
+    "sha": "2b7936278ccac2e5",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S010": [
+   {
+    "sha": "4856abb2f9611d9d",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC11-S001": [
+   {
+    "sha": "b7a78d0e9169ca57",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S002": [
+   {
+    "sha": "b6f7ff7a9f8e37e4",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S003": [
+   {
+    "sha": "66128633011227be",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S004": [
+   {
+    "sha": "f18599def048610f",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S008": [
+   {
+    "sha": "200a69f8c87b67df",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S009": [
+   {
+    "sha": "3a15527b934fafa3",
+    "verdict": "fault",
+    "note": "piece 2: 13-syllable English sentence left whole with no reason given, though it has a clean phrase end | FIX: \"Formidable. / Est-il possible / d'avoir un départ tardif ?\" = \"Wonderful. / Is it possible / for us to have a late check-out?\"",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S012": [
+   {
+    "sha": "b80454b89f5c69f4",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S013": [
+   {
+    "sha": "948e5f40ca07ac4e",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S001": [
+   {
+    "sha": "0bb7752dfb7bf31f",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S002": [
+   {
+    "sha": "60a8fd22a448654f",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S003": [
+   {
+    "sha": "0cf112804821a82c",
+    "verdict": "fault",
+    "note": "piece 1: heard alone, \"J'ai mal à la tête\" is \"I have a headache\"; the \"I've had\" sense comes only from \"depuis hier\", which sits in piece 2 | FIX: keep the sentence whole, \"J'ai mal à la tête et j'ai mal à la gorge depuis hier.\" = \"I've had a headache and a sore throat since yesterday.\"",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S004": [
+   {
+    "sha": "6f72cb0ad7bb92e6",
+    "verdict": "wording",
+    "note": "piece 1: \"Essaie\" is the familiar tu form, but this speaker says vous to the customer in SC12-S002 (\"vos symptômes\"); \"Essayez\" expected",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S006": [
+   {
+    "sha": "26f648f881d87944",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S009": [
+   {
+    "sha": "d8dd0f0975d208e4",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S010": [
+   {
+    "sha": "ebdf4e8057899bdf",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S001": [
+   {
+    "sha": "c473383cf1743c3c",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S002": [
+   {
+    "sha": "5073c654106cb70d",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S007": [
+   {
+    "sha": "2c80f88f075250d2",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S008": [
+   {
+    "sha": "984574e8aa4b0741",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S009": [
+   {
+    "sha": "046d443817c2ba5f",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S010": [
+   {
+    "sha": "108001e81689084a",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S011": [
+   {
+    "sha": "9778f4d6b1a6d3a9",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S001": [
+   {
+    "sha": "ab51737fe75d64ee",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S002": [
+   {
+    "sha": "101b9e245227c3eb",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S004": [
+   {
+    "sha": "9bea086c6b548aa7",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S007": [
+   {
+    "sha": "6831917852f58fbd",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S009": [
+   {
+    "sha": "8c4ee758d9902ca0",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S010": [
+   {
+    "sha": "dcce0d25f0ccde4f",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC15-S009": [
+   {
+    "sha": "b68b227dae13403c",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC15-S011": [
+   {
+    "sha": "a4df0f005e78cc1b",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC16-S002": [
+   {
+    "sha": "b6a76b2ad2fe5d7e",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC16-S011": [
+   {
+    "sha": "e25ce888514d90a3",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC17-S002": [
+   {
+    "sha": "a07bc471b4adb6f1",
+    "verdict": "wording",
+    "note": "piece 1: English says \"cash or card\", French only lists \"en espèces, par carte\" with no \"ou\"; \"en espèces ou par carte\" would match",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC17-S004": [
+   {
+    "sha": "5a6ab76004b93659",
+    "verdict": "wording",
+    "note": "piece 1: same as SC17-S002, English \"or\" between cash and card is not in the French",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC17-S011": [
+   {
+    "sha": "8121ac22bf7e79c2",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC18-S007": [
+   {
+    "sha": "3ea8b332f834c953",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC18-S011": [
+   {
+    "sha": "4d769ed671d78e0f",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC19-S011": [
+   {
+    "sha": "cb085d95cb3959fb",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC20-S001": [
+   {
+    "sha": "e168db2ffaaefc84",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC20-S002": [
+   {
+    "sha": "c106a80dd472749f",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC20-S011": [
+   {
+    "sha": "63500bf6adcf2397",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC21-S014": [
+   {
+    "sha": "da60212ec09bbedd",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S001": [
+   {
+    "sha": "77132db741fbdc45",
+    "verdict": "fault",
+    "note": "piece 1: 14-syllable English sentence left whole with no reason given, though it has a clean phrase end | FIX: \"Ça vous dérange si j'essaie / de pratiquer mon français avec vous ?\" = \"Would you mind if I tried / to practise speaking French with you?\" (other pieces unchanged)",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S002": [
+   {
+    "sha": "ba06ec3b286d9202",
+    "verdict": "wording",
+    "note": "piece 2: \"la parler\" refers to a feminine \"la langue\", but the language was named as \"mon français\" in SC22-S001; \"le parler\" expected for \"speak it\"",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S003": [
+   {
+    "sha": "7c5db79086505abb",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S005": [
+   {
+    "sha": "9eb81d73c65597f3",
+    "verdict": "fault",
+    "note": "piece 3: 14-syllable English sentence left whole with no reason given, though it has a clean phrase end | FIX: \"C'est un peu difficile / de trouver quelque chose à dire, quand même.\" = \"It's a bit difficult / thinking of something to say, though.\" (other pieces unchanged)",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S006": [
+   {
+    "sha": "908a98fcaec10b62",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S007": [
+   {
+    "sha": "f80d68e5aa2d8950",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S008": [
+   {
+    "sha": "f0d87b95b0f8fcd5",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S009": [
+   {
+    "sha": "5dc20061a539cde2",
+    "verdict": "fault",
+    "note": "piece 7: 14-syllable English piece runs on past a clear phrase end | FIX: \"quand je parle dans une langue / que je ne parle pas très bien.\" = \"when I'm talking in a language / I don't speak very well.\" (other pieces unchanged)",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S010": [
+   {
+    "sha": "89d4008eb1c9a7ac",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S011": [
+   {
+    "sha": "0dc8d0bae69a9f66",
+    "verdict": "fault",
+    "note": "piece 4: 18-syllable English piece runs on past a clear phrase end | FIX: \"Et j'espère qu'on pourra avoir / d'autres conversations à l'avenir,\" = \"And I hope we'll be able to have / more conversations in the future\" (other pieces unchanged)",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ]
+ }
+}

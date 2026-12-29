@@ -1,0 +1,883 @@
+{
+ "note": "WRITTEN by read-record.cjs: independent readers' verdicts, each against the sha of the exact pieces read (cs #963)",
+ "turns": {
+  "SC01-S002": [
+   {
+    "sha": "d69a00d4cadfa32c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC01-S003": [
+   {
+    "sha": "77576b9a97b98d7b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC01-S004": [
+   {
+    "sha": "2b1846323c689b0a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S001": [
+   {
+    "sha": "ab3c12fe345c2c9e",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S002": [
+   {
+    "sha": "ab67514e797026d3",
+    "verdict": "wording",
+    "note": "piece 3: Hebrew says \"Please, sit down\"; English says \"Please, go ahead\".",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC03-S001": [
+   {
+    "sha": "03f9764aba768634",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S002": [
+   {
+    "sha": "74ca4e18227e7ce7",
+    "verdict": "wording",
+    "note": "piece 7: Hebrew says \"to take away, please\"; English has no \"please\".",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC03-S003": [
+   {
+    "sha": "46e5e38d7433f8ee",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC04-S002": [
+   {
+    "sha": "236320ea7d3fba20",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC04-S003": [
+   {
+    "sha": "53ad25ad0467e640",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC05-S001": [
+   {
+    "sha": "ebe2f59de74f1530",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC05-S002": [
+   {
+    "sha": "9360e601206aa0c6",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S001": [
+   {
+    "sha": "bf125776e33b3432",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S002": [
+   {
+    "sha": "10aea338c9eefb86",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S003": [
+   {
+    "sha": "2c79eabda1e905db",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S004": [
+   {
+    "sha": "595457b15c73cd55",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S005": [
+   {
+    "sha": "076a0d97f5e75d21",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S006": [
+   {
+    "sha": "a64202d5382d5e53",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S007": [
+   {
+    "sha": "207a3aebbd1872fc",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S008": [
+   {
+    "sha": "3eb668c29766b835",
+    "verdict": "fault",
+    "note": "piece 3: LONG reason is false for the Hebrew: \"כאן ממש פה קרוב\" is not a set phrase but a clumsy \"here, really close by here\" (it says \"here\" twice). The sense is near enough and no smaller cut works, so the cut stays; the Hebrew wording needs a speaker's look | FIX: same pieces, \"אני אחות, / בבית החולים / כאן ממש פה קרוב. / ואתה?\" = \"I'm a nurse, / at the hospital / just round the corner. / And you?\", reason \"only the English is a set phrase; Hebrew says 'really close by here'\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "3eb668c29766b835",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC06-S009": [
+   {
+    "sha": "b93113f058d356ac",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S010": [
+   {
+    "sha": "7e9a6bd82f333bc5",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S011": [
+   {
+    "sha": "df39e1f9f80e1c99",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S012": [
+   {
+    "sha": "9d8d52e921442b47",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S013": [
+   {
+    "sha": "4555e5fea3a109c8",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S001": [
+   {
+    "sha": "c7b1677a5b5b205b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S002": [
+   {
+    "sha": "21bb3a86ab81f011",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S003": [
+   {
+    "sha": "ec2a5bf2043e7a78",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S004": [
+   {
+    "sha": "b870f169d5ff5239",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S005": [
+   {
+    "sha": "85a7f87c77ddec11",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S007": [
+   {
+    "sha": "cb2cba18559664b7",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S008": [
+   {
+    "sha": "3dbbadc3fe45b08a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S009": [
+   {
+    "sha": "a1bbe971f0b40ddc",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S010": [
+   {
+    "sha": "79aa5dd256d13f24",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S011": [
+   {
+    "sha": "888ffc02bee85371",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S012": [
+   {
+    "sha": "5679bc7c6b9a5aa6",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S013": [
+   {
+    "sha": "c18b20d630b87a24",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S014": [
+   {
+    "sha": "ca3118fcdb9f6e18",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S015": [
+   {
+    "sha": "a3206b23dc8556cf",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S001": [
+   {
+    "sha": "1ed9863c39a62a33",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S002": [
+   {
+    "sha": "a937d9d0eddb64f5",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S003": [
+   {
+    "sha": "f12375188ffe68be",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S004": [
+   {
+    "sha": "90cbe5a6415dcf29",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S005": [
+   {
+    "sha": "0976f82ad67bd6ea",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S006": [
+   {
+    "sha": "0313dc49e2a822e1",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S007": [
+   {
+    "sha": "d693286f16119ba6",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S008": [
+   {
+    "sha": "cdbddf6d02f52fe0",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S009": [
+   {
+    "sha": "b81c0610a278e83d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S010": [
+   {
+    "sha": "5ce0d05dbe4252c3",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S011": [
+   {
+    "sha": "0eb893188ae1a823",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S012": [
+   {
+    "sha": "cb662d7c536539a0",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S013": [
+   {
+    "sha": "65e51e2a9bacaec4",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S014": [
+   {
+    "sha": "386f15485b104d16",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S015": [
+   {
+    "sha": "5659969d3a808951",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S016": [
+   {
+    "sha": "c6ac7868636436ba",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S001": [
+   {
+    "sha": "38ee23615e22d8fb",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S002": [
+   {
+    "sha": "537082380a16d505",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S003": [
+   {
+    "sha": "423fee3caef182b8",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S004": [
+   {
+    "sha": "a55997f7c25e40f7",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S005": [
+   {
+    "sha": "86bdcff192581441",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S006": [
+   {
+    "sha": "94ea9794d12cb5b6",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S007": [
+   {
+    "sha": "480e9e20304b9d28",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S008": [
+   {
+    "sha": "85a45aa78ce3b7e9",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S009": [
+   {
+    "sha": "e8ca9c46a253d73f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S010": [
+   {
+    "sha": "7395523ce9ed8f2d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S011": [
+   {
+    "sha": "775a73c282055a66",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S012": [
+   {
+    "sha": "ce49cd1a328661fd",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S013": [
+   {
+    "sha": "dfb4f6a16e9f4059",
+    "verdict": "fault",
+    "note": "piece 1: LONG reason is false; a smaller cut keeps rules 1-3, the same cut already used in \"a large glass / of white wine\" (SC08-S008) and \"one bottle / of sparkling water\" (SC09-S004) | FIX: \"בקבוק / של יין אדום הבית / יהיה נפלא.\" = \"A bottle / of the house red / would be lovely.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "a434a85739d5720d",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC09-S014": [
+   {
+    "sha": "d9e6c18e2db464d2",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S015": [
+   {
+    "sha": "9e03ccafef002d67",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S016": [
+   {
+    "sha": "35faa4090dd14aee",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S017": [
+   {
+    "sha": "214fa33b363de01d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S018": [
+   {
+    "sha": "197845f1872e9645",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S001": [
+   {
+    "sha": "991846152d37a7e2",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S003": [
+   {
+    "sha": "0226b19e8bae2bd2",
+    "verdict": "fault",
+    "note": "piece 2: Hebrew \"גם\" (also) has no match in the English piece or anywhere in the turn, so heard alone the Hebrew says \"and do you also have painkillers\"; no cut can cure it, the text has to change | FIX: keep the cut and change one text: \"תודה רבה. / ויש לכם גם משככי כאבים / לילדים?\" = \"Thank you. / And do you also have painkillers / for children?\" (or drop \"גם\" from the Hebrew)",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "0226b19e8bae2bd2",
+    "verdict": "wording",
+    "note": "piece 1: Hebrew says \"thank you very much\"; English says only \"Thank you\" (the same Hebrew is \"Thank you very much\" in SC12-S009 and SC13-S010).",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC10-S004": [
+   {
+    "sha": "acdacd3790bb2c5b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S005": [
+   {
+    "sha": "8455e732a919eac5",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S006": [
+   {
+    "sha": "1bd3996172681dd2",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S007": [
+   {
+    "sha": "42449e4dd4d34952",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S008": [
+   {
+    "sha": "a401b3c42418d616",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S009": [
+   {
+    "sha": "76ea181d75a3c1f3",
+    "verdict": "fault",
+    "note": "piece 6: LONG reason is weak; \"to speak\" is a chunk like \"to drink\" and \"to start\" elsewhere, and \"Hebrew\" already stands alone in SC06-S009, so a smaller cut keeps rules 1-3 | FIX: \"זה מאוד נחמד מצדך! / כן, / אני בחופשה, / ואני צריך / לתרגל יותר / כדי לדבר / עברית / טוב יותר. / תודה רבה, / ולהתראות.\" = \"That's very kind of you! / Yes, / I'm on holiday, / and I need / to practise more / to speak / Hebrew / better. / Thank you very much, / and goodbye.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S010": [
+   {
+    "sha": "e02442d4021e47fd",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC11-S001": [
+   {
+    "sha": "b04363b21f52da55",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S002": [
+   {
+    "sha": "72a724e9e6e97ec1",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S003": [
+   {
+    "sha": "e3a53fdcfe5d3d6d",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S004": [
+   {
+    "sha": "f64cc16653b68ac9",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S008": [
+   {
+    "sha": "e4eebcc746e20e03",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S009": [
+   {
+    "sha": "dcd75ca24b09e5f8",
+    "verdict": "fault",
+    "note": "piece 2: 13 syllables in English, left whole with no reason, though there is a clean phrase end (marginal) | FIX: \"נהדר. / האם אפשר / לעשות צ'ק-אאוט מאוחר?\" = \"Wonderful. / Is it possible for us / to have a late check-out?\"",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S012": [
+   {
+    "sha": "893e446a520c4da6",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S013": [
+   {
+    "sha": "84dc5351acaf8427",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S001": [
+   {
+    "sha": "03dac8f3c9f6aed0",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S002": [
+   {
+    "sha": "7c781197f1819097",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S003": [
+   {
+    "sha": "e1577d85cc734423",
+    "verdict": "fault",
+    "note": "piece 1: alone, the Hebrew says \"I have a headache\" now, while \"I've had a headache\" sounds past; the English tense depends on \"since yesterday\", which sits in piece 2 | FIX: \"יש לי כאב ראש וכאב גרון מאתמול.\" = \"I've had a headache and a sore throat since yesterday.\" (one piece, LONG: the English tense needs \"since yesterday\")",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S004": [
+   {
+    "sha": "4adf9cb062c07439",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S006": [
+   {
+    "sha": "1bbd653e6c90569b",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S009": [
+   {
+    "sha": "94f549fb7a333cef",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S010": [
+   {
+    "sha": "3f15a702620f8c96",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S001": [
+   {
+    "sha": "f33392602f8711f8",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S002": [
+   {
+    "sha": "25ce0e3c3e54d01d",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S007": [
+   {
+    "sha": "3fc661f85ac1e780",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S008": [
+   {
+    "sha": "098c1ce6101d199f",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S009": [
+   {
+    "sha": "95efe011ce03a630",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S010": [
+   {
+    "sha": "75b5bfceb2c1365f",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S011": [
+   {
+    "sha": "8d8a599ba1165a7c",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S001": [
+   {
+    "sha": "2afaa53e37f1e362",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S002": [
+   {
+    "sha": "f33bb2a2cf4d982d",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S004": [
+   {
+    "sha": "8a205c89baf8a73a",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S007": [
+   {
+    "sha": "53638dd18d0ea622",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S009": [
+   {
+    "sha": "ba58df797b95458a",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S010": [
+   {
+    "sha": "f2cf2840ec82b499",
+    "verdict": "wording",
+    "note": "piece 5: Hebrew says only \"twelve\"; English adds \"o'clock\".",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC15-S001": [
+   {
+    "sha": "3a20b9c253040244",
+    "verdict": "wording",
+    "note": "piece 3: the Hebrew most naturally says \"I stopped learning a long time ago\"; the English is meant as \"I started only recently\".",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC15-S002": [
+   {
+    "sha": "362c8d584d63740c",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC15-S003": [
+   {
+    "sha": "9a3477ce0ec9e926",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC15-S005": [
+   {
+    "sha": "164be4cb1f09ff07",
+    "verdict": "fault",
+    "note": "piece 3: 14 syllables in English, left whole with no reason, though there is a clean phrase end | FIX: \"כן, תודה. / יותר קל לדבר עם אדם אחד. / קצת קשה / לחשוב על מה להגיד, אבל. / אני לא בטוח מה להגיד, / אבל אני מרגיש שאני יכול לדבר מספיק / כדי להתחיל לנהל שיחות.\" = \"Yes, thank you. / It's easier talking to just one person. / It's a bit difficult / thinking of something to say, though. / I'm not sure what to say, / but I feel that I can speak enough / to start having conversations.\"",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC15-S006": [
+   {
+    "sha": "85e4188d0e00fa2a",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC15-S007": [
+   {
+    "sha": "c077f84707fe80de",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC15-S008": [
+   {
+    "sha": "a61967832208be49",
+    "verdict": "wording",
+    "note": "piece 1: Hebrew says roughly \"it's already worth your while to be sure\"; English says \"you should already be confident\".",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC15-S009": [
+   {
+    "sha": "e36e819e89305170",
+    "verdict": "fault",
+    "note": "piece 7: 14 syllables in English, running on past a clear phrase end after \"language\" | FIX: \"זה בדיוק סוג התרגול שאני צריך. / אני חושב שאני יכול להרגיש שזה משנה את המוח שלי / בזמן שאנחנו מדברים! / אני ממש מעריך את העזרה שלך. / אבל מפתיע / כמה אני מתעייף / כשאני מדבר בשפה / שאני לא מדבר אותה טוב.\" = \"This is exactly the kind of practice I need. / I think I can feel it changing my brain / while we're talking! / I really appreciate your help. / But it's surprising / how tired I get / when I'm talking in a language / I don't speak very well.\"",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC15-S010": [
+   {
+    "sha": "6e9eaca3bbfcc396",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC15-S011": [
+   {
+    "sha": "fc3483738d6ee31f",
+    "verdict": "fault",
+    "note": "piece 4: 18 syllables in English, running on past a clear phrase end, with no reason given | FIX: \"ממש כן. / אני ממש שמח / שאני יכול לנהל שיחה בהיקף כזה. / ואני מקווה שנוכל / לנהל עוד שיחות בעתיד / כשאני אמשיך להשתפר.\" = \"It really is. / I'm really happy / that I can have this much of a conversation. / And I hope we'll be able / to have more conversations in the future / as I keep on getting better.\"",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC15-S012": [
+   {
+    "sha": "02d56658e23bf41e",
+    "verdict": "wording",
+    "note": "piece 4: Hebrew says only \"one\"; English adds \"o'clock\".",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ]
+ }
+}

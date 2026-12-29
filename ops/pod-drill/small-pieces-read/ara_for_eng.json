@@ -1,0 +1,705 @@
+{
+ "note": "WRITTEN by read-record.cjs: independent readers' verdicts, each against the sha of the exact pieces read (cs #963)",
+ "turns": {
+  "SC01-S001": [
+   {
+    "sha": "18bb12075ffdf727",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC01-S002": [
+   {
+    "sha": "93f007c743a3c846",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC01-S003": [
+   {
+    "sha": "6c9cdf0c1e7aa0a1",
+    "verdict": "fault",
+    "note": "piece 4: \"الشغل\" alone means \"work\" or \"the job\"; the \"to\" of \"to work\" sits in \"رايحة\" | FIX: أنا كويس كتير، / شكراً. / إنتِ رايحة الشغل؟ = I'm very well, / thank you. / Are you going to work?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "6c9cdf0c1e7aa0a1",
+    "verdict": "approved",
+    "note": "\"Are these pieces the right size and properly matched? Y\"",
+    "reader": "Tom, 2026-12-29, by ear"
+   }
+  ],
+  "SC02-S001": [
+   {
+    "sha": "623cfc8bd688fb9a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S002": [
+   {
+    "sha": "8569c6e7c609697b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S003": [
+   {
+    "sha": "042030b0ee2f0119",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S004": [
+   {
+    "sha": "950549d7994b8dd2",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S005": [
+   {
+    "sha": "7d39f5cd34e6bcc6",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S001": [
+   {
+    "sha": "2e25773b17853541",
+    "verdict": "wording",
+    "note": ": unsure: \"يومك\" and \"لك\" are vowelled for a man, but the customer who answers in SC03-S002 is a woman (\"عايزة\"); if so: \"طابَ يَوْمُكِ. ماذا أُحْضِرُ لَكِ؟\" The same question applies to SC03-S007 (\"تُريدُ\") and SC03-S009 (\"تَفَضَّلْ قَهْوَتَكَ\")",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S002": [
+   {
+    "sha": "f853c7e290921a02",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S003": [
+   {
+    "sha": "390526a06eac11ee",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S004": [
+   {
+    "sha": "a41784328b2b43cb",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S005": [
+   {
+    "sha": "59bb2402792ace9a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S006": [
+   {
+    "sha": "177c2777c16650e5",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S007": [
+   {
+    "sha": "daa3d8cd553f407c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S008": [
+   {
+    "sha": "0c89a300bab3e0e6",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S009": [
+   {
+    "sha": "d1b2175b4f62f9db",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S010": [
+   {
+    "sha": "5efcd44e44d66bc2",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC04-S001": [
+   {
+    "sha": "d253649e0649b69c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC04-S002": [
+   {
+    "sha": "07cb0ffd1e153687",
+    "verdict": "fault",
+    "note": "piece 9: \"ممكن\" alone means \"can / is it possible\"; the \"we\" of \"shall we\" sits in \"نروح\" | FIX: أهلاً! / آسفة / بس مش قادرة / أتكلم / دلوقتي. / محتاجة / أروح البيت / دلوقتي. / ممكن نروح نشرب قهوة / بكرة؟ = Hello! / I'm sorry / but I can't / talk / at the moment. / I need to / go home / now. / Shall we go for a coffee / tomorrow?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "edf15570f3b60fec",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC04-S003": [
+   {
+    "sha": "96272c13d721c2a4",
+    "verdict": "fault",
+    "note": "piece 7: \"شوفك كمان\" says \"see you again / see you too\"; nothing in it means \"then\" | FIX: WHOLE",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC05-S001": [
+   {
+    "sha": "ac6b21b41f50ec53",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC05-S002": [
+   {
+    "sha": "0cc6cb87d61f0b22",
+    "verdict": "wording",
+    "note": ": \"شوفك بكرة\" lacks the \"I\" prefix; correct: \"أشوفك بكرة.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S001": [
+   {
+    "sha": "ce7c4b96fbb1b50b",
+    "verdict": "wording",
+    "note": ": unsure: \"معلش\" is mainly \"sorry / never mind\"; \"لو سمحت\" is the plain \"excuse me\", used elsewhere in the course",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S002": [
+   {
+    "sha": "43805a62def64650",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S003": [
+   {
+    "sha": "409c7c1449591661",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S004": [
+   {
+    "sha": "85f93c16efe1e560",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S005": [
+   {
+    "sha": "d26996ddafea8b59",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S006": [
+   {
+    "sha": "10166314ad3b835b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S007": [
+   {
+    "sha": "06b873cd1441e0e8",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S008": [
+   {
+    "sha": "afa801b1f855401b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S009": [
+   {
+    "sha": "8744101a69fafcd9",
+    "verdict": "fault",
+    "note": "piece 5: \"ممكن\" alone means \"can / is it possible\"; the \"you\" of \"could you\" sits in \"تعيدي\". Piece 7 also opens with \"بس\" (\"but / just\"), which the English piece does not say | FIX: آسف، / أنا مفهمتش. / أنا بتعلم / عربي. / ممكن تعيدي الكلام تاني مرة بس أبطأ شوية؟ = I'm sorry, / I didn't understand you. / I'm learning / Arabic. / Could you say that again more slowly?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "c224ae396854189b",
+    "verdict": "wording",
+    "note": "piece 2: Arabic says \"I didn't understand\", with no \"you\" anywhere in the sentence; piece 5 also adds \"but\" (بس) and \"a bit\" (شوية), which the English does not say",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC06-S010": [
+   {
+    "sha": "a00683854107f5f8",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S011": [
+   {
+    "sha": "04d2a757518a419c",
+    "verdict": "fault",
+    "note": "piece 7: \"أنا\" alone is only \"I\", and \"I'm\" is a stranded fragment | FIX: أنا بدرّس / إنجليزي، / بس مش / في مدرسة. / بشتغل / مع ناس كبار. / أنا في إجازة هنا / مع مراتي وأولادي. / إحنا بنقضي / وقت حلو جداً. = I teach / English, / but not / in a school. / I work / with adults. / I'm on holiday here / with my wife and children. / We're having / a lovely time.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "446f4627cb7f2256",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC06-S012": [
+   {
+    "sha": "f22d35af1d92e43f",
+    "verdict": "fault",
+    "note": "piece 2: \"يلا\" alone means \"come on / let's go\", not \"well\"; it only works as \"well\" leading into the goodbye | FIX: يا سلام، ده مثير للاهتمام. / يلا، تشرفت بمعرفتك. = How interesting. / Well, lovely to meet you.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "4e91b07445a761c3",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC06-S013": [
+   {
+    "sha": "b05391a2ddfa9e8d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S001": [
+   {
+    "sha": "c2d1659f762cbe4a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S002": [
+   {
+    "sha": "0bb9fc4dd087eec0",
+    "verdict": "fault",
+    "note": "piece 2: in Egyptian \"قهوة سادة\" is coffee without sugar, not black coffee | FIX: WHOLE",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S003": [
+   {
+    "sha": "10fa8842222bb545",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S004": [
+   {
+    "sha": "0e1ac3e8a7b77352",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S005": [
+   {
+    "sha": "67540d0b2e9ba15b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S006": [
+   {
+    "sha": "3d74a8b56951dcfe",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S007": [
+   {
+    "sha": "429c03f4f5cda8b6",
+    "verdict": "fault",
+    "note": "piece 3: in Egyptian \"قهوة سادة\" is coffee without sugar, not black coffee | FIX: WHOLE",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S008": [
+   {
+    "sha": "b55cfb1e9a59fd45",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S009": [
+   {
+    "sha": "27b26e8aae32362b",
+    "verdict": "wording",
+    "note": ": unsure: \"كمان كوباية مية\" can be heard as \"another glass of water\" rather than \"a glass of water as well\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S010": [
+   {
+    "sha": "7f1a6fc3e531df32",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S011": [
+   {
+    "sha": "74569d71e1d634b6",
+    "verdict": "wording",
+    "note": ": \"دفع إلكتروني\" is \"electronic payment\", wider than \"contactless\"; closer: \"دفع من غير تلامس\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S012": [
+   {
+    "sha": "2385b62bd9ccf916",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S013": [
+   {
+    "sha": "22de51235ec3e69e",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S014": [
+   {
+    "sha": "73ac393125c337ff",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S015": [
+   {
+    "sha": "48dfb0802a402a1d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S001": [
+   {
+    "sha": "d8a5f2beae2870f8",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S002": [
+   {
+    "sha": "131f8b83d7e3155c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S003": [
+   {
+    "sha": "c08a270d4f845747",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S004": [
+   {
+    "sha": "e4b847302bba14fb",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S005": [
+   {
+    "sha": "843ace1f0101804c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S006": [
+   {
+    "sha": "f1daffd3028fffa7",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S007": [
+   {
+    "sha": "93ef467a97b5b034",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S008": [
+   {
+    "sha": "68150b7ca0a93cef",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S009": [
+   {
+    "sha": "7a3d4fb20bb58911",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S010": [
+   {
+    "sha": "301975ede15fc256",
+    "verdict": "wording",
+    "note": ": \"اتنين كوباية\" is ungrammatical; correct: \"كوبايتين بيرة كمان\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S012": [
+   {
+    "sha": "67422cba3c8ac5b5",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S013": [
+   {
+    "sha": "7474de8882452ea9",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S014": [
+   {
+    "sha": "030897057d372849",
+    "verdict": "fault",
+    "note": "piece 3: \"طبق\" is \"a plate\", not \"a bowl\"; the LONG reason is false, because the whole piece still says \"a plate of chips\" | FIX: WHOLE",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S015": [
+   {
+    "sha": "c095409227ed9fe3",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S016": [
+   {
+    "sha": "4ecc7a2913ac79fe",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S001": [
+   {
+    "sha": "9d19ffd77fd952a4",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S002": [
+   {
+    "sha": "196fae4e0a4d8f93",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S003": [
+   {
+    "sha": "3a197d4cf739bbee",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S004": [
+   {
+    "sha": "830562696e589c7c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S005": [
+   {
+    "sha": "75c100f2bb65e80d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S006": [
+   {
+    "sha": "66a08053eeaac926",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S007": [
+   {
+    "sha": "818e5d8863d3b5a2",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S008": [
+   {
+    "sha": "418b7597fa8446c9",
+    "verdict": "wording",
+    "note": ", SC09-S009: unsure: \"الخروف\" is first of all the animal; on an Egyptian menu lamb is usually \"الضاني\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S009": [
+   {
+    "sha": "ef4ed04bfdf53a37",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S010": [
+   {
+    "sha": "136b238b1d39c4be",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S011": [
+   {
+    "sha": "163c4df847fe3494",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S012": [
+   {
+    "sha": "6ec52615c4b8ef18",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S013": [
+   {
+    "sha": "0684c349332db84e",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S014": [
+   {
+    "sha": "16faa450d3632061",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S015": [
+   {
+    "sha": "79235dd3caa6e675",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S016": [
+   {
+    "sha": "c5167a66850bf55d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S018": [
+   {
+    "sha": "b533c073a81cea9e",
+    "verdict": "wording",
+    "note": ": \"أحد عشر\" is formal Arabic inside an Egyptian set (the course has \"اتناشر\", \"خمستاشر\"); correct: \"حداشر\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S001": [
+   {
+    "sha": "517d23a64120cdeb",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S002": [
+   {
+    "sha": "d42e88b590137635",
+    "verdict": "fault",
+    "note": "piece 1: \"Yes, they're\" is a stranded fragment, and \"هي\" alone means \"she / it\"; it belongs with the place | FIX: نَعَمْ، / هِيَ في ذلِكَ المَمَرِّ، / عَلى اليَسارِ. = Yes, / they're down that aisle, / on the left.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "a85f8cc3233d5690",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC10-S003": [
+   {
+    "sha": "71c61d9a21453134",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S004": [
+   {
+    "sha": "197cee7a4fe9b484",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S005": [
+   {
+    "sha": "8dcd70e16921e9f8",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S006": [
+   {
+    "sha": "a33ffe2f88eee197",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S008": [
+   {
+    "sha": "9185a1f32c83ebf1",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S009": [
+   {
+    "sha": "bd7edb9d33266a43",
+    "verdict": "fault",
+    "note": "piece 3: \"أنا\" alone is only \"I\", and \"I'm\" is a stranded fragment | FIX: ده كلام حلو منك! / أيوه، / أنا في إجازة، / ومحتاج / أتدرب أكتر / عشان أتكلم عربي / أحسن. / شكراً كتير، / ومع السلامة. = That's very kind of you! / Yes, / I'm on holiday, / and I need to / practice more / to speak Arabic / better. / Thank you very much, / and goodbye.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "60f4d94086e2f0d5",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC10-S010": [
+   {
+    "sha": "4e45dd5053059e4e",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ]
+ }
+}

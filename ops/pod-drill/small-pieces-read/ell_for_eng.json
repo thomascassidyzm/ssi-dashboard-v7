@@ -1,0 +1,631 @@
+{
+ "note": "WRITTEN by read-record.cjs: independent readers' verdicts, each against the sha of the exact pieces read (cs #963)",
+ "turns": {
+  "SC01-S002": [
+   {
+    "sha": "82f5b2bf54647ec7",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC01-S003": [
+   {
+    "sha": "bf6d9dcec310e128",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC01-S004": [
+   {
+    "sha": "fd2831c611b42e1a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S001": [
+   {
+    "sha": "70f44ae4a8c6dd79",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S002": [
+   {
+    "sha": "18013ce5dab0f24c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S001": [
+   {
+    "sha": "bb1f82ce67c026fc",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S002": [
+   {
+    "sha": "351c73ef51e52095",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S003": [
+   {
+    "sha": "8139c574d712ca7a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC04-S001": [
+   {
+    "sha": "2ce5d94b842ffc8d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC04-S002": [
+   {
+    "sha": "86372175133b101b",
+    "verdict": "fault",
+    "note": "piece 6: \"Πρέπει\" alone is impersonal (\"must / it is necessary\"); the \"I\" is only in \"πάω\", in the next piece | FIX: Γεια σου! / Συγγνώμη, / αλλά δεν μπορώ / να μιλήσω / τώρα. / Πρέπει να πάω σπίτι / τώρα. / Πάμε / για καφέ / αύριο; = Hello! / I'm sorry, / but I can't / talk / now. / I need to go home / now. / Shall we go / for a coffee / tomorrow?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "96a9e63606e8c952",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   },
+   {
+    "sha": "f8f815195b6e2505",
+    "verdict": "approved",
+    "note": "\"Are these pieces the right size and properly matched? Y\"",
+    "reader": "Tom, 2026-12-29, by ear"
+   }
+  ],
+  "SC04-S003": [
+   {
+    "sha": "a4232b978a99d189",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC05-S001": [
+   {
+    "sha": "e6de15dabccb182b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC05-S002": [
+   {
+    "sha": "8ddd37fb44b10ff4",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S001": [
+   {
+    "sha": "6e180b401b5f104d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S002": [
+   {
+    "sha": "b03875a184bb6611",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S003": [
+   {
+    "sha": "85bfb62d6bd9dc71",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S004": [
+   {
+    "sha": "03a96e42a1f52b17",
+    "verdict": "fault",
+    "note": "piece 2: \"κι εγώ\" alone means \"me too / so am I\", not the bare word \"too\" | FIX: Χαίρω πολύ κι εγώ. / Από πού είσαι; = Pleased to meet you too. / Where are you from?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "fc7f9a0234abbcae",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC06-S005": [
+   {
+    "sha": "ea34a35a56d02880",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S006": [
+   {
+    "sha": "a79714cea1b740b4",
+    "verdict": "wording",
+    "note": ": \"Είμαι εδώ και δύο χρόνια\" uses up \"εδώ\" in the phrase \"εδώ και\" (\"for\"), so the place \"here\" is missing; correct: \"Είμαι εδώ δύο χρόνια.\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S007": [
+   {
+    "sha": "f3ab70576a273d68",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S008": [
+   {
+    "sha": "be3d462767faac09",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S009": [
+   {
+    "sha": "9255116af39bd50f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S010": [
+   {
+    "sha": "9fccb7f3e4929e91",
+    "verdict": "fault",
+    "note": "piece 7: heard alone, \"Και εσύ τι κάνεις;\" is most naturally \"And how are you?\" (or \"what are you doing?\"), not a question about work; see WORDING | FIX: WHOLE",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S011": [
+   {
+    "sha": "b5a4eef0383ac77f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S012": [
+   {
+    "sha": "56a7a03a8e63cb91",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S013": [
+   {
+    "sha": "8a424fb1b9edc8f3",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S001": [
+   {
+    "sha": "d7165950c1752a83",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S002": [
+   {
+    "sha": "78d635843d2266db",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S003": [
+   {
+    "sha": "29dac40ee1958559",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S004": [
+   {
+    "sha": "85714186b3397a07",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S005": [
+   {
+    "sha": "1b5fe95bc38455ef",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S006": [
+   {
+    "sha": "512783b7a9e67a00",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S007": [
+   {
+    "sha": "899c8c83ae797b87",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S008": [
+   {
+    "sha": "373191d090309a91",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S009": [
+   {
+    "sha": "3ecce118bb720c89",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S010": [
+   {
+    "sha": "efc72f0c35e956df",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S011": [
+   {
+    "sha": "ada15f9edb754ed3",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S012": [
+   {
+    "sha": "667cc30111024412",
+    "verdict": "fault",
+    "note": "piece 2: \"Να\" alone is a stranded syllable; everywhere else in the course \"να\" is the \"to\" before a verb, so it does not teach \"There's\" | FIX: Βεβαίως. / Να η μηχανή. = Of course. / There's the machine.",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S013": [
+   {
+    "sha": "d92e6e1329ff3c69",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S014": [
+   {
+    "sha": "90cf6e3e118693a1",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S015": [
+   {
+    "sha": "916757941c192276",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S001": [
+   {
+    "sha": "718d23b86ed6f75a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S002": [
+   {
+    "sha": "239457d91f8d776c",
+    "verdict": "wording",
+    "note": ": \"στη βαρέλα\" is not the Greek for \"on tap\"; correct: \"Τι βαρελίσιες μπύρες έχετε;\" or \"Τι μπύρες έχετε από βαρέλι;\"",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S003": [
+   {
+    "sha": "9cd3da1e1b393495",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S004": [
+   {
+    "sha": "1ce4e36252847037",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S005": [
+   {
+    "sha": "18fba3b5269eeee4",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S006": [
+   {
+    "sha": "f0ecf84715d2ffdc",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S007": [
+   {
+    "sha": "bcd71ddd809bb7ee",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S008": [
+   {
+    "sha": "1e7b85289f17718c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S009": [
+   {
+    "sha": "51818922354920a7",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S010": [
+   {
+    "sha": "7bfe1d116fbe18ed",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S011": [
+   {
+    "sha": "0b928ff094913727",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S012": [
+   {
+    "sha": "0a6b052212602655",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S013": [
+   {
+    "sha": "83dd354de75b303f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S014": [
+   {
+    "sha": "b89a3fb05d4a7e4d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S015": [
+   {
+    "sha": "d8ce7d22cc6bebcc",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S016": [
+   {
+    "sha": "87ff09db5ebcb83b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S001": [
+   {
+    "sha": "0b6b7745697baf6e",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S002": [
+   {
+    "sha": "d73ef6bd5497f49f",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S003": [
+   {
+    "sha": "e23ab9d08fffcf9c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S004": [
+   {
+    "sha": "e1cd57dcef7195b5",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S005": [
+   {
+    "sha": "ec0db7f123ba8d8a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S006": [
+   {
+    "sha": "4f9f7dd05be1b669",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S007": [
+   {
+    "sha": "e5608c82dd10419d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S008": [
+   {
+    "sha": "c177275612f8cd88",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S009": [
+   {
+    "sha": "1c262d43b97bcd76",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S010": [
+   {
+    "sha": "59ff948af43c9900",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S011": [
+   {
+    "sha": "8bb47891af6df3e4",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S012": [
+   {
+    "sha": "671b83476f23620b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S013": [
+   {
+    "sha": "547dce069b89ba70",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S014": [
+   {
+    "sha": "52f5d8fc9cf2e202",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S015": [
+   {
+    "sha": "657ba4913bc6d9c4",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S016": [
+   {
+    "sha": "1c020fd7d5919b7a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S017": [
+   {
+    "sha": "4974e70f4e1a952d",
+    "verdict": "wording",
+    "note": ": unsure: \"να διαιρέσουμε τον λογαριασμό\" uses the arithmetic word for \"divide\"; \"να μοιράσουμε τον λογαριασμό\" is the usual wording",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S018": [
+   {
+    "sha": "68fcee8d1c79c7d6",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S001": [
+   {
+    "sha": "6912ddc41c52b47a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S002": [
+   {
+    "sha": "8d90093f7c0e2a87",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S003": [
+   {
+    "sha": "0974fac84ad468a9",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S004": [
+   {
+    "sha": "5a60ab8bee03a0b2",
+    "verdict": "fault",
+    "note": "piece 2: \"θα πρέπει\" is impersonal (\"it will be necessary\"); the \"you\" is only in \"κοιτάξετε\", in the next piece | FIX: Νομίζω ναι, / αλλά θα πρέπει να κοιτάξετε / για να είστε σίγουροι. = I think so, / but you'll have to look / to make sure.",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S005": [
+   {
+    "sha": "aa0bafe5b13fd762",
+    "verdict": "fault",
+    "note": "piece 1: \"Χρειάζομαι επίσης\" alone is \"I also need\"; nothing in it says \"to get\", which only fits once the thing needed is named | FIX: Χρειάζομαι επίσης αντηλιακό / και οδοντόκρεμα. = I also need to get some sunscreen / and some toothpaste.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "d763189fc27af2ab",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC10-S006": [
+   {
+    "sha": "8d4dd05652c96f1c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S007": [
+   {
+    "sha": "907c6a3f4acc2f98",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S008": [
+   {
+    "sha": "ddbdc25b517385fa",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S009": [
+   {
+    "sha": "3b9f29f2d814dc88",
+    "verdict": "fault",
+    "note": "piece 5: \"και χρειάζεται\" alone is \"and it is necessary / it needs\"; the \"I\" is only in \"εξασκηθώ\", in the next piece | FIX: Είστε πολύ καλοί! / Ναι, / είμαι / σε διακοπές, / και χρειάζεται να εξασκηθώ / περισσότερο / για να μιλάω / καλύτερα ελληνικά. / Ευχαριστώ πολύ, / και αντίο. = That's very kind of you! / Yes, / I'm / on holiday, / and I need to practice / more / to speak / Greek better. / Thank you very much, / and goodbye.",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S010": [
+   {
+    "sha": "7013485bb306b641",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ]
+ }
+}

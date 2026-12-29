@@ -1,0 +1,1156 @@
+{
+ "note": "WRITTEN by read-record.cjs: independent readers' verdicts, each against the sha of the exact pieces read (cs #963)",
+ "turns": {
+  "SC01-S001": [
+   {
+    "sha": "40e658db226bc203",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC01-S002": [
+   {
+    "sha": "31b8bf7e511cd3d7",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC01-S003": [
+   {
+    "sha": "2408d902f0579628",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC01-S004": [
+   {
+    "sha": "a64fed6f6c0f7235",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S001": [
+   {
+    "sha": "547be40fb2e29f84",
+    "verdict": "fault",
+    "note": "piece 2: opposite question: Japanese asks \"is this seat free?\", so a yes/no answer means the reverse (wording, no cut cures it) | FIX: すみません、 / この席、空いていますか？ = Excuse me, / is this seat free?",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S002": [
+   {
+    "sha": "2b0e06e6da590b89",
+    "verdict": "fault",
+    "note": "piece 4: お先に alone is what you say when you yourself go or leave first; it means \"go ahead\" only with どうぞ | FIX: いいえ、 / 空いていますよ。 / どうぞ、お先に。 = No, / it's free. / Please, go ahead.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "e9273f3ef1576aa4",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC02-S003": [
+   {
+    "sha": "67914a8533d11477",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S004": [
+   {
+    "sha": "c71a7e4c4f8de2c9",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S005": [
+   {
+    "sha": "53c1cc67614ecc18",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S002": [
+   {
+    "sha": "7f0e1cdb21a56b75",
+    "verdict": "fault",
+    "note": "piece 4: \"but\" has no match in 砂糖なしで, which alone is just \"with no sugar\" | FIX: こんにちは。 / コーヒーをください。 / ミルクありで、砂糖なしで。 / お持ち帰りで。 = Good afternoon. / I'd like a coffee, please. / With milk but with no sugar. / To take away.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "8b6aad9da9790ba1",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC03-S003": [
+   {
+    "sha": "f84ba4738d88f463",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S004": [
+   {
+    "sha": "794647bf45b22b86",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S005": [
+   {
+    "sha": "a92b2996d0e593a4",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S006": [
+   {
+    "sha": "89c172973bae18d3",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S007": [
+   {
+    "sha": "97d4def3c8f5daf7",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S008": [
+   {
+    "sha": "c15e56bead7c32e9",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S009": [
+   {
+    "sha": "d0582f6ef29654b0",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S010": [
+   {
+    "sha": "89c987bf151972bb",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC04-S001": [
+   {
+    "sha": "b4d9ce768447acce",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC04-S002": [
+   {
+    "sha": "0f9bfe60268aeb54",
+    "verdict": "fault",
+    "note": "piece 3: \"but\" is the が at the end of piece 2, not in 今は話せないんです | FIX: こんにちは！ / すみませんが、 / 今は話せないんです。 / もう家に帰らないといけなくて。 / 明日コーヒーでも飲みに行きませんか？ = Hello! / I'm sorry but / I can't talk at the moment. / I need to go home now. / Shall we go for a coffee tomorrow?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "116875e711c44343",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC04-S003": [
+   {
+    "sha": "f165b55c6e0ecbc9",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC05-S001": [
+   {
+    "sha": "88e0475e0a72ba2c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC05-S002": [
+   {
+    "sha": "695f96cc07c0d7e8",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "695f96cc07c0d7e8",
+    "verdict": "approved",
+    "note": "\"Are these pieces the right size and properly matched? Y\"",
+    "reader": "Tom, 2026-12-29, by ear"
+   }
+  ],
+  "SC06-S001": [
+   {
+    "sha": "e52355fbbd26eea0",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S002": [
+   {
+    "sha": "6ebc130f5591aaab",
+    "verdict": "fault",
+    "note": "piece 1: \"is\" is the です in piece 2; 私の名前は alone is only \"my name\", and アンナです is \"it's Anna\" | FIX: 私の名前はアンナです。 / あなたは？ = My name is Anna. / And you?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "49fefc9252692768",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC06-S004": [
+   {
+    "sha": "849c52a8c58b2379",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S005": [
+   {
+    "sha": "9fe8fee99c6ee3a1",
+    "verdict": "fault",
+    "note": "piece 2: \"but\" is the が at the end of piece 1, not in 今はロンドンに住んでいます | FIX: マンチェスター出身ですが、 / 今はロンドンに住んでいます。 / あなたは？ = I'm from Manchester, but / I live in London now. / And you?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "2c2e0971f9c6b543",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC06-S006": [
+   {
+    "sha": "5e228d9bb0870d45",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S007": [
+   {
+    "sha": "becf1c06e846f04e",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S008": [
+   {
+    "sha": "470adaa34dfc435d",
+    "verdict": "fault",
+    "note": "piece 2: Japanese is a full sentence, \"I work at the hospital just round the corner\"; the English piece has no \"I work\" | FIX: 私は看護師です。すぐそこの角を曲がったところにある病院で働いています。 / あなたは？ = I'm a nurse, at the hospital just round the corner. / And you?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "470adaa34dfc435d",
+    "verdict": "wording",
+    "note": "piece 2: the Japanese is a full sentence, \"I work at a hospital just round the corner\"; the English has no \"I work\".",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC06-S009": [
+   {
+    "sha": "a52986379c42e419",
+    "verdict": "fault",
+    "note": "piece 4: Japanese says \"a little more slowly\" and has no \"again\", so もう少し would be learnt as \"again\" (wording, no cut cures it) | FIX: すみません、 / おっしゃっていることがわかりませんでした。 / 日本語を勉強しています。 / もう一度、もう少しゆっくり言っていただけますか？ = I'm sorry, / I didn't understand you. / I'm learning Japanese. / Could you say that again more slowly?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "a52986379c42e419",
+    "verdict": "wording",
+    "note": "piece 4: the English has \"again\"; the Japanese only asks \"could you say it a little more slowly?\".",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC06-S010": [
+   {
+    "sha": "6024002bc5a33510",
+    "verdict": "fault",
+    "note": "piece 1: LONG reason false; it is two phrases that cut cleanly in the same order, as はい and もちろんです do in other turns | FIX: はい、 / もちろんです。 / 私は看護師です。 / 病院で働いています。 / ここの近くです。 / あなたは何をされていますか？ = Yes, / of course. / I'm a nurse. / I work at the hospital. / It's near here. / And what do you do?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "4c6329c5290a4d17",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC06-S011": [
+   {
+    "sha": "68417c5c31a9b269",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S012": [
+   {
+    "sha": "47d5c107d58e06c7",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S013": [
+   {
+    "sha": "9dfd6779c7e0891b",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC07-S001": [
+   {
+    "sha": "960a17deb7d2280d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S002": [
+   {
+    "sha": "3e31e82e98030be3",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S003": [
+   {
+    "sha": "69f50abf9d3d303b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S004": [
+   {
+    "sha": "0c05c85a525372d4",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S005": [
+   {
+    "sha": "70d4fcfdc97f7c0a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S006": [
+   {
+    "sha": "7bda357bfdb9f0cc",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S007": [
+   {
+    "sha": "0551d0aab95b9b91",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S008": [
+   {
+    "sha": "44557be268513615",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S009": [
+   {
+    "sha": "313343e9d724f270",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S010": [
+   {
+    "sha": "15addb3e44e5e91b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S011": [
+   {
+    "sha": "a04c7a956449c6f8",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S012": [
+   {
+    "sha": "89d462478c20bca1",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S013": [
+   {
+    "sha": "b857fc7af878b93f",
+    "verdict": "fault",
+    "note": "piece 3: starts with a stranded と, which in Japanese attaches to the word before it and cannot open a phrase | FIX: おはようございます。 / アメリカーノをふたつと / 紅茶をひとつください。 = Good morning. / Two Americanos and / a cup of tea, please.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "711058910605d8cb",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC07-S014": [
+   {
+    "sha": "3a259124109d4d22",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S015": [
+   {
+    "sha": "7e4ed2530a19e687",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC08-S002": [
+   {
+    "sha": "ec2d44ed11c2d434",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S003": [
+   {
+    "sha": "c3e05a46662603f1",
+    "verdict": "fault",
+    "note": "piece 2: \"they're\" is the です in piece 3; どちらも alone is only \"both of them\" | FIX: ビターとスタウトがあって、 / どちらも地元のものです。 = We've got a bitter and a stout, / and they're both local.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "f0c280b571f623c6",
+    "verdict": "fault",
+    "note": "piece 2: English \"and\" is carried by the ending of \"あって\" in piece 1; \"どちらも地元のものです\" alone says only \"they're both local\" | FIX: \"ビターとスタウトがあって、 / どちらも地元のものです。\" = \"We've got a bitter and a stout, and / they're both local.\"",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC08-S004": [
+   {
+    "sha": "00bb2a9c7c7897d7",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S005": [
+   {
+    "sha": "7139a9347f6a372b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S006": [
+   {
+    "sha": "9c1dc6834101f914",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S007": [
+   {
+    "sha": "d45dd40883a38582",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S008": [
+   {
+    "sha": "cbf5691d750ef243",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S009": [
+   {
+    "sha": "2ea514e831bf22aa",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S010": [
+   {
+    "sha": "d573a27cc28926fa",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S011": [
+   {
+    "sha": "198a709568e18bec",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S012": [
+   {
+    "sha": "690ac3e0babcc02b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S013": [
+   {
+    "sha": "dd7e915acaded724",
+    "verdict": "fault",
+    "note": "piece 1: LONG reason false; it is two phrases that cut cleanly in the same order | FIX: はい、 / もちろんです。 / こちらどうぞ。 / フィッシュアンドチップスが / とてもおいしいですよ。 = Yes, / of course. / Here it is. / The fish and chips / are very good.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "d3390869ee4badd1",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC08-S014": [
+   {
+    "sha": "488179c18756355d",
+    "verdict": "fault",
+    "note": "piece 2: チップス alone means crisps in Japanese, and ひと皿 is \"a plate\", not \"a bowl\" (wording, no cut cures it) | FIX: パンをいただけますか？ / それとテーブル用にフライドポテトをひと皿お願いします。 = Can we have some bread? / And a plate of chips for the table.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "488179c18756355d",
+    "verdict": "wording",
+    "note": "piece 2: ひと皿 is \"a plate\", not \"a bowl\"; and チップス on its own normally means crisps in Japanese (chips are フライドポテト).",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC08-S015": [
+   {
+    "sha": "3dab92effc6ab37a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S016": [
+   {
+    "sha": "3bbf442cbba50ab8",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC09-S001": [
+   {
+    "sha": "6e8a30f357332791",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S002": [
+   {
+    "sha": "b7e2807645c86970",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S003": [
+   {
+    "sha": "e4104a519ac8873f",
+    "verdict": "fault",
+    "note": "piece 1: \"to start\" is nowhere in the Japanese (wording, no cut cures it) | FIX: お水は、ミネラルウォーターとスパークリングウォーター、どちらになさいますか？ = Would you like still or sparkling water?",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S004": [
+   {
+    "sha": "3c6102f631e5a416",
+    "verdict": "fault",
+    "note": "piece 1: \"We'd like\" is the お願いします in piece 2, and the \"and\" of English piece 2 is the と at the end of piece 1 | FIX: スパークリングウォーターを一本と、ミネラルウォーターを一本お願いします。 = We'd like one bottle of sparkling water and one bottle of still water, please.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "457fcb106659dca7",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC09-S005": [
+   {
+    "sha": "20404fc8ee6363ee",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S006": [
+   {
+    "sha": "2f876042a9ed1bad",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S007": [
+   {
+    "sha": "e2e03d9cdde51376",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S008": [
+   {
+    "sha": "0c67f10b111570b8",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S009": [
+   {
+    "sha": "de3bd1b3f39b4242",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S010": [
+   {
+    "sha": "6cbe8275be1f0a50",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S011": [
+   {
+    "sha": "07eb35758b148d98",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S012": [
+   {
+    "sha": "b08dc49679df8110",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S013": [
+   {
+    "sha": "013b4f4c15673c07",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S014": [
+   {
+    "sha": "8d063db71a0b4dbd",
+    "verdict": "fault",
+    "note": "piece 1: かしこまりました means \"certainly\", with no praise of the choice (wording, no cut cures it) | FIX: かしこまりました。 / すぐにお持ちいたします。 = Certainly. / I'll bring it right over.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "8d063db71a0b4dbd",
+    "verdict": "wording",
+    "note": "piece 1: かしこまりました means \"certainly\", not \"excellent choice\"; it says nothing about the choice.",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC09-S015": [
+   {
+    "sha": "c21c43def6c89502",
+    "verdict": "fault",
+    "note": "piece 1: Japanese asks \"how was the taste of your food?\", not \"is everything alright?\", and is not a set phrase for it (wording, no cut cures it) | FIX: お料理のお味はいかがでしたか？ / デザートはいかがですか？ = How was your food? / Do you have any room for dessert?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "c21c43def6c89502",
+    "verdict": "wording",
+    "note": "piece 1: the Japanese asks \"how did your food taste?\" (past, about the food); the English asks \"is everything alright?\".",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC09-S016": [
+   {
+    "sha": "96151cb93f64dd6c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S017": [
+   {
+    "sha": "9292ff38b41013b1",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S018": [
+   {
+    "sha": "eaa9865b8e3d6470",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC10-S001": [
+   {
+    "sha": "17779fad65c3c41b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S002": [
+   {
+    "sha": "09ab25da8cfebc56",
+    "verdict": "fault",
+    "note": "piece 2: あの通路を進んで alone is \"go down that aisle\"; \"they're\" is the ございます in piece 3 | FIX: はい、 / あの通路を進んで、左側にございます。 = Yes, / they're down that aisle, on the left.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "e755976e0a706362",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC10-S003": [
+   {
+    "sha": "f4097762b83b7104",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S004": [
+   {
+    "sha": "e267077b40151539",
+    "verdict": "fault",
+    "note": "piece 2: \"but\" is the が at the end of piece 1, not in piece 2 | FIX: あると思いますが、 / 確認のためにご覧いただく必要があります。 = I think so, but / you'll have to look to make sure.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "5ebf0b5005658a8d",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC10-S005": [
+   {
+    "sha": "c5fefe48af63cc85",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S006": [
+   {
+    "sha": "fccb31b49574408c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S007": [
+   {
+    "sha": "2f9a2fd611b6619d",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "c53d160c3c2327eb",
+    "verdict": "fault",
+    "note": "piece 2: the Japanese says \"thank you for being so kind\", but the English is only \"you've been very helpful\"; the thanks belongs with \"I'm very grateful\" in piece 3 | FIX: ありがとうございます。 / 親切にしていただいて、 / ありがとうございます。本当に助かりました。 = Thank you, / you've been very helpful. / I'm very grateful.",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC10-S008": [
+   {
+    "sha": "e0e6d9987a4b4ac6",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S009": [
+   {
+    "sha": "ff0562bb30d6baec",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S010": [
+   {
+    "sha": "c4297fa7e517baaa",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC11-S001": [
+   {
+    "sha": "6a4993a59998ada0",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S002": [
+   {
+    "sha": "0d7fe9695fb6a8ef",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S003": [
+   {
+    "sha": "85bb8b3325fb92e8",
+    "verdict": "wording",
+    "note": "piece 1: かしこまりました is what staff say to a customer; here the guest says it, so \"of course\" is taught in the wrong register (もちろんです or はい would fit).",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S004": [
+   {
+    "sha": "744aba8e146fa990",
+    "verdict": "wording",
+    "note": "piece 1: ありがとうございます means \"thank you\", not \"lovely\".",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S008": [
+   {
+    "sha": "4f64cb7a1b30b88c",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S009": [
+   {
+    "sha": "d9bb9723ff5fdc1e",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S010": [
+   {
+    "sha": "7a71bb89cda1defa",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S012": [
+   {
+    "sha": "1a93e825657ba57a",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S013": [
+   {
+    "sha": "fc59f66245e8cf08",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S001": [
+   {
+    "sha": "43cfce41b8747e40",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S002": [
+   {
+    "sha": "dd7e58eefef8eb8b",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S003": [
+   {
+    "sha": "aa16e642b928ba5b",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S004": [
+   {
+    "sha": "01dbe90922fbf18c",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S006": [
+   {
+    "sha": "9553fe8a61d1411d",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S009": [
+   {
+    "sha": "b6d4d5c8c84cc1b5",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S010": [
+   {
+    "sha": "2dcba5e6858815e6",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S001": [
+   {
+    "sha": "5cf2b672a62aebea",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S002": [
+   {
+    "sha": "10f8ef42f1f33e8b",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S007": [
+   {
+    "sha": "13e4bcb8bc033ad2",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S008": [
+   {
+    "sha": "da60e4eefe3bfccf",
+    "verdict": "wording",
+    "note": "piece 1: ありがとうございます means \"thank you\", not \"wonderful\".",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S009": [
+   {
+    "sha": "b27393107d8098f9",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S010": [
+   {
+    "sha": "80aa4c0b651766e6",
+    "verdict": "wording",
+    "note": "piece 2: the Japanese says \"thank you for being so kind\"; the English has no thanks in this piece, only \"you've been very helpful\".",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S011": [
+   {
+    "sha": "e100b024304a7ba1",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S001": [
+   {
+    "sha": "a166ad4f445d7021",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S002": [
+   {
+    "sha": "f8e0deb3d4474978",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S004": [
+   {
+    "sha": "f0a0d98174d605b1",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S007": [
+   {
+    "sha": "ac1775534ced6962",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S009": [
+   {
+    "sha": "fbdfe7a77abaadf3",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S010": [
+   {
+    "sha": "1f9d9bcca8649271",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC15-S009": [
+   {
+    "sha": "d66756f3b5a72907",
+    "verdict": "wording",
+    "note": "piece 1: the Japanese says \"I think I'll speak in your language\"; \"I prefer\" is missing.",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC15-S011": [
+   {
+    "sha": "d474d138bba5695b",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC16-S002": [
+   {
+    "sha": "e8bde767b8a411d3",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC16-S011": [
+   {
+    "sha": "bf9a99b269f1d92e",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC17-S002": [
+   {
+    "sha": "45f9eb6f9221f878",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC17-S004": [
+   {
+    "sha": "b4e3cb8485dc2e64",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC17-S011": [
+   {
+    "sha": "345e4f1bd97ce54b",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC18-S007": [
+   {
+    "sha": "0740c8405b6d8dc9",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC18-S011": [
+   {
+    "sha": "28a2236ddf77f435",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC19-S011": [
+   {
+    "sha": "28c6523a782ca4cd",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC20-S001": [
+   {
+    "sha": "7b8bd533fd9b28a4",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC20-S002": [
+   {
+    "sha": "8c74b8baf9f67553",
+    "verdict": "wording",
+    "note": "piece 2: the Japanese ends in a request, お願いします (\"please\"); the English has no request, only \"with one scoop of...\".",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC20-S011": [
+   {
+    "sha": "cfaf3c1b99a63e09",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC21-S014": [
+   {
+    "sha": "bde4c2561c5d2d17",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S001": [
+   {
+    "sha": "bc1f2082cd718cd9",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S002": [
+   {
+    "sha": "39a6cb2b0a72c645",
+    "verdict": "wording",
+    "note": "piece 3: ちゃんと is \"properly\", not \"easily\".",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S003": [
+   {
+    "sha": "1ab8ab4712f56e85",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S005": [
+   {
+    "sha": "ebc8e1698db257e4",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S006": [
+   {
+    "sha": "6e73b6738d9e9e16",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S007": [
+   {
+    "sha": "c8d3497b645c11c6",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S008": [
+   {
+    "sha": "4a0ca61b51374424",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S009": [
+   {
+    "sha": "82d92cc92fe383a0",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S010": [
+   {
+    "sha": "181121eb3c32432e",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S011": [
+   {
+    "sha": "38f54bf36975d89d",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ]
+ }
+}

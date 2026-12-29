@@ -1,0 +1,1024 @@
+{
+ "note": "WRITTEN by read-record.cjs: independent readers' verdicts, each against the sha of the exact pieces read (cs #963)",
+ "turns": {
+  "SC01-S004": [
+   {
+    "sha": "87235c8f07d4c621",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S001": [
+   {
+    "sha": "5d25f4734acb810b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S003": [
+   {
+    "sha": "591828807c4e1761",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S004": [
+   {
+    "sha": "af255f0477e27a27",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC02-S005": [
+   {
+    "sha": "7f7d21c70544e7a3",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S002": [
+   {
+    "sha": "43fda95739275d6a",
+    "verdict": "fault",
+    "note": "piece 4: 谢谢 alone means \"thank you\", not \"please\" (SC10-S003 teaches it as \"Thank you\") | FIX: 我想要 / 一杯咖啡，谢谢。 = I'd like / a coffee, please.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "4a0ad6afd1af4048",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   },
+   {
+    "sha": "43fda95739275d6a",
+    "verdict": "approved",
+    "note": "\"Are these pieces the right size and properly matched? Y\"",
+    "reader": "Tom, 2026-12-29, by ear"
+   }
+  ],
+  "SC03-S006": [
+   {
+    "sha": "2af5ae25c0177bf3",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC03-S007": [
+   {
+    "sha": "ac0f2e3d8ebb2121",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC04-S002": [
+   {
+    "sha": "c83ced680d53a31a",
+    "verdict": "fault",
+    "note": "piece 3: \"but\" has no Chinese in this piece; it belongs to the formula \"I'm sorry but\" | FIX: 不好意思，我现在没办法聊天。 = I'm sorry but I can't talk at the moment.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "c1e60d2da76d7cf4",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC04-S003": [
+   {
+    "sha": "5ee0ef6cb250b640",
+    "verdict": "fault",
+    "note": "piece 6: 回见 alone means \"see you later\" (as in SC01-S004); \"then\" points back to Saturday and is not in the Chinese | FIX: 我们周六去吧。回见。 = let's go on Saturday. See you then. (or reword the piece to 到时候见。 = See you then.)",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "5ee0ef6cb250b640",
+    "verdict": "fault",
+    "note": "piece 4: \"But\" / \"不过\" is a stranded joining word, not a chunk a person holds alone; joined to piece 5 it is still short | FIX: 不行， / 不好意思， / 我明天有事。 / 不过我们周六去吧。 / 回见。 = No, / I'm sorry, / I'm busy tomorrow. / But let's go on Saturday. / See you then.",
+    "reader": "independent reader, reads2, 2026-12-29"
+   },
+   {
+    "sha": "77bdf22ef14cb354",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC05-S001": [
+   {
+    "sha": "c72273372d5e551e",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC05-S002": [
+   {
+    "sha": "1ed878a73ac080f1",
+    "verdict": "fault",
+    "note": "piece 1: 很累 says \"very tired\"; the English piece says only \"very\", and \"tired\" sits in piece 2 | FIX: 是啊，很累。我现在非常累了。 = Yes, very. I'm very tired now.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "1ed878a73ac080f1",
+    "verdict": "wording",
+    "note": "piece 1: Chinese says \"Yes, very tired\"; English says only \"Yes, very\"",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC06-S001": [
+   {
+    "sha": "09626832ced2cfcf",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC06-S004": [
+   {
+    "sha": "b149893e81a0b798",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S005": [
+   {
+    "sha": "a4b7cb5c5195c2d3",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S006": [
+   {
+    "sha": "0ffdd8c544f1e815",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S007": [
+   {
+    "sha": "1f1d3244512bc4ed",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S008": [
+   {
+    "sha": "567735c266b4eeab",
+    "verdict": "fault",
+    "note": "piece 2: 工作 (\"work\") is in the Chinese but not in the English piece, and the LONG reason does not mention it | FIX: 我是护士，在附近的医院工作。 = I'm a nurse, at the hospital just round the corner.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "b92a6cf5084e32d7",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC06-S009": [
+   {
+    "sha": "99d296640a144e4d",
+    "verdict": "fault",
+    "note": "piece 7: 说慢一点 says \"speak more slowly\"; the English piece has no verb, its \"say\" sits in piece 6 | FIX: 你能 / 再说一遍吗，说慢一点？ = Could you / say that again more slowly?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "25fac6fd2f163f8d",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC06-S010": [
+   {
+    "sha": "a223af406bbc554e",
+    "verdict": "fault",
+    "note": "piece 4: the Chinese names \"the hospital\"; the English says only \"it\", which points back to piece 3 | FIX: 我在医院工作。医院就在附近。 = I work at the hospital. It's near here.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "a223af406bbc554e",
+    "verdict": "wording",
+    "note": "piece 4: Chinese says \"The hospital is nearby\"; English says \"It's near here\"",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC06-S011": [
+   {
+    "sha": "c3e4be88fa0ce97d",
+    "verdict": "fault",
+    "note": "piece 4: 在学校教 says \"teach in a school\"; the English piece has no \"teach\", which sits in piece 1 | FIX: 我教英语，但不是在学校教。 = I teach English, but not in a school.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "56b06a18508a9706",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC06-S012": [
+   {
+    "sha": "2fe8b3e612e9113e",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC06-S013": [
+   {
+    "sha": "adef8032c9e5ee38",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC07-S002": [
+   {
+    "sha": "6e5df7a288bba57b",
+    "verdict": "fault",
+    "note": "piece 3: 谢谢 alone means \"thank you\", not \"please\" | FIX: 我想要 / 一杯黑咖啡，谢谢。 = I'd like / a black coffee, please.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "957a2296b3984fc0",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC07-S003": [
+   {
+    "sha": "4078cfe45f8de5f6",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S004": [
+   {
+    "sha": "6f263dbbca1bd955",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S005": [
+   {
+    "sha": "9dea2a705456418a",
+    "verdict": "fault",
+    "note": "piece 2: 在这儿喝 alone says \"drink here\"; nothing in it says \"would you like\" | FIX: 在这儿喝还是外带？ = Would you like to sit-in or takeaway?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "c77948d1b6d9605f",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC07-S007": [
+   {
+    "sha": "9c691a48732995d9",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S008": [
+   {
+    "sha": "5512f977f8c36660",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S009": [
+   {
+    "sha": "0a1997797ca258c3",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S010": [
+   {
+    "sha": "49940bc53c47f0c1",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S011": [
+   {
+    "sha": "9a0ce994e0636180",
+    "verdict": "fault",
+    "note": "piece 4: 扫码付款 means paying by scanning a QR code, not contactless; a wording fault no cut can cure | FIX: 你们有 / 感应支付吗？ = Do you have / contactless?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "0aca26cb103abb3d",
+    "verdict": "fault",
+    "note": "piece 1: \"可以\" alone means \"OK / may\", with no \"I\" in it, and \"Could I\" is a stranded opening; the whole question is only 5-6 syllables | FIX: 可以刷卡吗？ / 你们有扫码付款吗？ = Could I pay by card? / Do you have contactless?",
+    "reader": "independent reader, reads2, 2026-12-29"
+   },
+   {
+    "sha": "184c4a187add340f",
+    "verdict": "wording",
+    "note": "piece 2: Chinese asks about paying by QR code; English asks about contactless",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC07-S013": [
+   {
+    "sha": "9c0d8f9ca8e724cc",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S014": [
+   {
+    "sha": "2eb278a44c18f7e4",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC07-S015": [
+   {
+    "sha": "1f8489f3c26a71c1",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC08-S002": [
+   {
+    "sha": "fb7508af8b5e1532",
+    "verdict": "fault",
+    "note": "piece 3: 谢谢 alone means \"thank you\", not \"please\" | FIX: 我想要 / 一品脱，谢谢。 = I'd like / a pint, please.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "049f20ffb74807ff",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC08-S003": [
+   {
+    "sha": "f2cdcf42fe52c263",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S005": [
+   {
+    "sha": "1aa9f8bd29f14a8a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S006": [
+   {
+    "sha": "70a02cb59187b97b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S007": [
+   {
+    "sha": "2cf07b96e99f815e",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S008": [
+   {
+    "sha": "bc653e4f3c8eed5b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S011": [
+   {
+    "sha": "a6bcb1aedb8e3d84",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S012": [
+   {
+    "sha": "9863bed8605a49f2",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S013": [
+   {
+    "sha": "44fade63aa634fb9",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S014": [
+   {
+    "sha": "98e46ee352430345",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S015": [
+   {
+    "sha": "9adb4dd9c69ffe20",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC08-S016": [
+   {
+    "sha": "4bb75945e91d5705",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC09-S001": [
+   {
+    "sha": "a8093f1d8058b48e",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S003": [
+   {
+    "sha": "9dc9f67928dddbaa",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S004": [
+   {
+    "sha": "e66b65f6e4a526a6",
+    "verdict": "fault",
+    "note": "piece 4: 谢谢 alone means \"thank you\", not \"please\" | FIX: 一瓶普通水，谢谢。 = and one bottle of still water, please.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "89f977d1373253b4",
+    "verdict": "fault",
+    "note": "piece 3: English \"and\" has no partner in the Chinese piece, which says only \"one bottle of still water, please\"; the list matches only whole | FIX: \"我们要 / 一瓶气泡水，一瓶普通水，谢谢。\" = \"We'd like / one bottle of sparkling water and one bottle of still water, please.\"",
+    "reader": "independent reader, reads3, 2026-12-29"
+   },
+   {
+    "sha": "17971714feff4b93",
+    "verdict": "ok",
+    "reader": "independent reader, reads3 part c, 2026-12-29"
+   }
+  ],
+  "SC09-S005": [
+   {
+    "sha": "830529afdb7d9a11",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S006": [
+   {
+    "sha": "659677e6d2c684df",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S007": [
+   {
+    "sha": "70688b1dd5e1c6c6",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S008": [
+   {
+    "sha": "56a16d8525405ff6",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S010": [
+   {
+    "sha": "0a714175a125a09a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S011": [
+   {
+    "sha": "38329024100b5ddf",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S012": [
+   {
+    "sha": "8adf6ef99c86b28a",
+    "verdict": "fault",
+    "note": "piece 1: 可以给我们 alone says \"could you give us\", not \"could we\" | FIX: 可以给我们看一下酒单吗？ = Could we see the wine list?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "4f58670bd57f3eb8",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC09-S013": [
+   {
+    "sha": "ee960deac3c7a50b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S014": [
+   {
+    "sha": "f7f97bf2cbca2c92",
+    "verdict": "fault",
+    "note": "piece 1: 好的 means \"OK\", not \"excellent choice\"; a wording fault no cut can cure | FIX: 选得真好。 = Excellent choice.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "f7f97bf2cbca2c92",
+    "verdict": "wording",
+    "note": "piece 1: Chinese says \"OK / all right\"; English says \"Excellent choice\"",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC09-S015": [
+   {
+    "sha": "4464bf70f5590b8c",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC09-S016": [
+   {
+    "sha": "5945edd501b6e8a2",
+    "verdict": "fault",
+    "note": "piece 2: 谢谢 alone means \"thank you\", not \"please\" | FIX: 就来两杯咖啡吧，谢谢。 = Just two coffees, please.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "38f2223c080e1543",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC09-S017": [
+   {
+    "sha": "de90d38bea63b329",
+    "verdict": "fault",
+    "note": "piece 2: the Chinese says \"give it to us when convenient\"; the English piece has no \"give\", and only makes sense with the bill | FIX: 还有账单，方便的时候给我们。 = And the bill, when you're ready.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "0646a08215d87e8e",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC09-S018": [
+   {
+    "sha": "641c8ef6b241c6a4",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC10-S001": [
+   {
+    "sha": "1c07d7a65cdbec4b",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S002": [
+   {
+    "sha": "3864ab0683b996da",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S003": [
+   {
+    "sha": "e7eaabbc0654dffb",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S004": [
+   {
+    "sha": "7d1e06cd6c2f6c67",
+    "verdict": "fault",
+    "note": "piece 3: 自己去看一下 says \"go and have a look yourself\"; the English is only \"look\" | FIX: 但你得自己去看一下 / 确认。 = but you'll have to look / to make sure.",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "a7815e828d581e23",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC10-S006": [
+   {
+    "sha": "3975ba2f6fd8081a",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S007": [
+   {
+    "sha": "ec08201a4acb7ec7",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S008": [
+   {
+    "sha": "dfb4e2cd32d58ed4",
+    "verdict": "fault",
+    "note": "piece 2: 你是来这里 alone is half of the 是…的 frame and says \"you came here\", not the question \"are you here\" | FIX: 你是来这里度假的吗？ = Are you here on holiday?",
+    "reader": "independent reader, reads, 2026-12-29"
+   },
+   {
+    "sha": "87aa0bdac24178e0",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC10-S009": [
+   {
+    "sha": "a8b8cb0808ef2c16",
+    "verdict": "ok",
+    "reader": "independent reader, reads, 2026-12-29"
+   }
+  ],
+  "SC10-S010": [
+   {
+    "sha": "8b1c4fcb22c90f26",
+    "verdict": "ok",
+    "reader": "independent reader, reads3, 2026-12-29"
+   }
+  ],
+  "SC11-S001": [
+   {
+    "sha": "8e200d16fab2080a",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S002": [
+   {
+    "sha": "da437558c6f7b225",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S003": [
+   {
+    "sha": "77b5ea4fb81f8dc8",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S004": [
+   {
+    "sha": "46e605296ffc845b",
+    "verdict": "fault",
+    "note": "piece 2: English is over 12 syllables, left whole with no reason given, and runs on past a clear phrase end at the comma | FIX: 好的。 / 房间在三楼， / 709号房。 = Lovely. / The room is on the third floor, / room 709.",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S008": [
+   {
+    "sha": "b5e2219aa38f8310",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S009": [
+   {
+    "sha": "1c92817a886ab17e",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S012": [
+   {
+    "sha": "febae34f0f466050",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC11-S013": [
+   {
+    "sha": "55428a67a919eca6",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S001": [
+   {
+    "sha": "47d4a77075c5f7b1",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S002": [
+   {
+    "sha": "3937e568b5125292",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S003": [
+   {
+    "sha": "f3a09fae6285e830",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S004": [
+   {
+    "sha": "87013b8668269ea0",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S006": [
+   {
+    "sha": "4ae0e2b2dac5a16d",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S009": [
+   {
+    "sha": "df44ee52c6459a13",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC12-S010": [
+   {
+    "sha": "cf1ebb1f721b9bd4",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S001": [
+   {
+    "sha": "985db5f5f19a1202",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S002": [
+   {
+    "sha": "25491faaace54f17",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S007": [
+   {
+    "sha": "596c6d964127f1ab",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S008": [
+   {
+    "sha": "f5e47f5ba168e4c8",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S009": [
+   {
+    "sha": "4f9e2c4e78563c33",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S010": [
+   {
+    "sha": "766c422d21808a08",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC13-S011": [
+   {
+    "sha": "3a01ecaee01eaeeb",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S001": [
+   {
+    "sha": "92e161a5d0941a63",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S002": [
+   {
+    "sha": "191d44e0aca0b4c1",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S004": [
+   {
+    "sha": "da8cc6978c181367",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S007": [
+   {
+    "sha": "7b514c72006fe299",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S009": [
+   {
+    "sha": "d251afbc1fe7cf63",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC14-S010": [
+   {
+    "sha": "3540940f44d3df17",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC15-S009": [
+   {
+    "sha": "e8017d7ebdff6e08",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC15-S011": [
+   {
+    "sha": "dee969c3c5d6b3ea",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC16-S002": [
+   {
+    "sha": "b1235ab01e1e89d5",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC16-S011": [
+   {
+    "sha": "e75341b0ff6bbd80",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC17-S002": [
+   {
+    "sha": "9ca0d0409fb259a1",
+    "verdict": "wording",
+    "note": "piece 1: Chinese lists \"pay cash, card\" with no word for \"or\" (还是 comes only in piece 2); English says \"cash or card\"",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC17-S004": [
+   {
+    "sha": "12fa540e811d70a7",
+    "verdict": "wording",
+    "note": "piece 1: Chinese lists \"pay cash, card\" with no word for \"or\" (还是 comes only in piece 2); English says \"cash or card\"",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC17-S011": [
+   {
+    "sha": "95c183470fec8942",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC18-S007": [
+   {
+    "sha": "0e17614be66db79f",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC18-S011": [
+   {
+    "sha": "f64bb2e504d7f8d1",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC19-S011": [
+   {
+    "sha": "ce7421561a54f7f6",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC20-S001": [
+   {
+    "sha": "5f4c8378d3ce5b67",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC20-S002": [
+   {
+    "sha": "a886ac28088a2221",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC20-S011": [
+   {
+    "sha": "5ad1b1161b65ed8a",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC21-S014": [
+   {
+    "sha": "bde4c2561c5d2d17",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S001": [
+   {
+    "sha": "a1479472be35bad8",
+    "verdict": "fault",
+    "note": "piece 1: English is about 15 syllables, left whole with no reason given, though a cut in the same order exists | FIX: 你介意我试着 / 用中文跟你练习说话吗？ / 我学习的时间还不长， / 跟别人说话的时候还是觉得有点紧张。 = Would you mind if I tried / to practise speaking Chinese with you? / I haven't been learning for very long, / and I still feel a little nervous about speaking with other people.",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S002": [
+   {
+    "sha": "b50d107a420d6925",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S003": [
+   {
+    "sha": "ca4b49b324191315",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S005": [
+   {
+    "sha": "8dfc19f1bbe0b977",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S006": [
+   {
+    "sha": "faab4125eee82b7e",
+    "verdict": "fault",
+    "note": "piece 3: the LONG reason holds only for the second half; the opening runs in the same order in both languages and can be cut off | FIX: 我觉得你做得很好。 / 我很惊讶。 / 我认为你已经可以开始 / 跟任何说中文的人说中文了。 = I think you're doing very well. / I'm impressed. / I think you're ready to start / speaking Chinese to anyone who speaks Chinese.",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S007": [
+   {
+    "sha": "b45703bc9579ab00",
+    "verdict": "fault",
+    "note": "piece 2: the LONG reason holds only after \"But I know\", which comes first in both languages and can be cut off | FIX: 就是有时候想得不够快，没办法好好表达自己，这让我有点沮丧。 / 但我知道 / 如果想说得更自信，就需要一直练习。 = It's just a little frustrating when I can't think quickly enough to express myself properly. / But I know / that I need to keep practising if I want to speak more confidently.",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S008": [
+   {
+    "sha": "560a04def0c892b7",
+    "verdict": "ok",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S009": [
+   {
+    "sha": "0837daa543881f53",
+    "verdict": "fault",
+    "note": "piece 2: the LONG reason holds only after \"I think\", which comes first in both languages and can be cut off | FIX: 这正是我需要的那种练习。 / 我觉得 / 我能感觉到我们说话的时候我的大脑在变化！ / 真的很感谢你的帮助。 / 不过用一门自己说得不太好的语言说话，会累得出乎意料。 = This is exactly the kind of practice I need. / I think / I can feel it changing my brain while we're talking! / I really appreciate your help. / But it's surprising how tired I get when I'm talking in a language I don't speak very well.",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S010": [
+   {
+    "sha": "cd00f04b7f849f87",
+    "verdict": "fault",
+    "note": "piece 3: the LONG reason does not cover the closing question, which comes last in both languages and can be cut off at the comma | FIX: 我觉得这很正常。 / 学一门新语言很难。 / 但开始能聊天的时候真的很有意思， / 不是吗？ = I think that's normal. / Learning a new language is difficult. / But it's so much fun when you start to have conversations, / isn't it?",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ],
+  "SC22-S011": [
+   {
+    "sha": "51be18be975a5150",
+    "verdict": "fault",
+    "note": "piece 4: the LONG reason holds only after \"And I hope\", which comes first in both languages and can be cut off | FIX: 确实是这样。 / 我真的很高兴 / 我能聊这么多。 / 我也希望 / 随着我越来越好，我们以后能有更多的对话。 = It really is. / I'm really happy / that I can have this much of a conversation. / And I hope / we'll be able to have more conversations in the future as I keep on getting better.",
+    "reader": "independent reader, reads2, 2026-12-29"
+   }
+  ]
+ }
+}
