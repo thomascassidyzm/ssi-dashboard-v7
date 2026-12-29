@@ -37,7 +37,12 @@ const fake = (mode, ms = () => Math.random() * 12) => {
   st.db = { from: () => ({ select: () => ({ in: (_c, ids) => ({ then: (ok, no) => answer(ids).then(ok, no) }) }) }) }
   return st
 }
-const idle = (L) => L.state && assert.deepStrictEqual([L.state.people, L.state.background, L.state.peopleWaiting.length, L.state.backgroundWaiting.length], [0, 0, 0, 0])
+// Every place is given back. clipVoicesById reads on after its first failure (as it always has), so allow it to finish.
+const idle = async (L) => {
+  const now = () => [L.state.people, L.state.background, L.state.peopleWaiting.length, L.state.backgroundWaiting.length]
+  for (let i = 0; i < 300 && now().some(Boolean); i += 1) await sleep(10)
+  assert.deepStrictEqual(now(), [0, 0, 0, 0])
+}
 const ids = (n) => Array.from({ length: n }, (_, i) => 'i' + i)
 ;(async () => {
   const O = load(false), N = load(true)
@@ -48,24 +53,24 @@ const ids = (n) => Array.from({ length: n }, (_, i) => 'i' + i)
       const st = fake(mode); let r
       const show = (m) => JSON.stringify(n === 'clipVoicesById' ? [...m].sort() : [...m]) // its order was never fixed
       try { r = show(await L[n](st.db, list)) } catch (e) { r = 'ERR ' + e.message }
-      await sleep(120); return { r, max: st.max }
+      await sleep(60); return { r, max: st.max }
     })
     const a = await run(O), b = await run(N)
     // clipVoicesById stops at its first failure to finish, so which batch it names was already down to timing
     if (n === 'clipVoicesById' && mode === 'error') assert.strictEqual(a.r.slice(0, 8), b.r.slice(0, 8)); else assert.strictEqual(b.r, a.r, `${n} ${size} ${mode}`)
-    assert(b.max <= (person ? 6 : 4)); idle(N)
+    assert(b.max <= (person ? 6 : 4)); await idle(N)
     if (size === 5950) console.log(person ? 'person    ' : 'background', n, mode, '| same | in flight old', a.max, 'new', b.max, mode === 'ok' ? '' : '| ' + b.r)
   }
   for (const [label, L] of [['old', O], ['new', N]]) {
     const st = fake('ok')
     await Promise.all([...names.map((n) => human.run(false, () => L[n](st.db, ids(5950)))), ...names.map((n) => human.run(true, () => L[n](st.db, ids(5950))))])
-    console.log('all six functions twice, together:', label, 'in flight', st.max); if (label === 'new') { assert(st.max <= 6); idle(N) }
+    console.log('all six functions twice, together:', label, 'in flight', st.max); if (label === 'new') { assert(st.max <= 6); await idle(N) }
   }
   const slow = fake('ok', () => 1500), quick = fake('ok', () => 5)
   const bg = human.run(false, () => N.audioVoicesById(slow.db, ids(900)))
   await sleep(20); const t = Date.now()
   await human.run(true, () => N.audioVoicesById(quick.db, ids(1000)))
   console.log('person finishes in', Date.now() - t, 'ms while background reads are stuck'); assert(Date.now() - t < 500)
-  await bg; idle(N)
+  await bg; await idle(N)
   console.log('ALL SAME')
 })().catch((e) => { console.error(e); process.exit(1) })
