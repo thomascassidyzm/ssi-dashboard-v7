@@ -1436,6 +1436,34 @@ async function usableHumanTakeKeys(db, language, role, texts, ownVoices, courseC
 }
 
 /**
+ * Run `read(batch)` over every batch, never more than `limit` at a time, and answer the results in
+ * batch order: what Promise.all(batches.map(read)) answers, without sending them all at once.
+ *
+ * WHY SIX (job #989, 29 Dec 2026): a course's clip ids make dozens of batches. Sent together, 29 of them
+ * filled the shared pool of 30 database connections at 10:08:54Z, beside a ~220 MB fall in the live
+ * database's free memory. A batch that answers { error } is kept in its place for the caller to throw on,
+ * so the first failing batch still names the failure; a read that rejects rejects the whole call.
+ */
+async function readBatches(batches, read, limit = 6) {
+  const results = new Array(batches.length)
+  let next = 0
+  let rejected = false
+  const worker = async () => {
+    while (!rejected && next < batches.length) {
+      const i = next++
+      try {
+        results[i] = await read(batches[i])
+      } catch (err) {
+        rejected = true
+        throw err
+      }
+    }
+  }
+  await Promise.all(Array.from({ length: Math.min(limit, batches.length) }, worker))
+  return results
+}
+
+/**
  * voice_id of each of a set of course_audio rows, in one paged read.
  *
  * PAGE is 100, not 500, and that is not a taste call. PostgREST echoes the
@@ -1450,13 +1478,13 @@ async function audioVoicesById(db, ids) {
   const wanted = [...new Set(ids.filter(Boolean))]
   const out = new Map()
   const PAGE = 100
-  // CONCURRENTLY. The id list is known in full before the first read, so the
-  // chunks depend on nothing but themselves — and run one after another they
-  // were 566ms of the coverage page's 2.3s, six round-trips of pure waiting.
+  // CONCURRENTLY, SIX AT A TIME (readBatches). The id list is known in full before
+  // the first read, so the chunks depend on nothing but themselves — and run one after
+  // another they were 566ms of the coverage page's 2.3s, six round-trips of pure waiting.
   const chunks = []
   for (let i = 0; i < wanted.length; i += PAGE) chunks.push(wanted.slice(i, i + PAGE))
-  const results = await Promise.all(chunks.map((ids) =>
-    db.from('course_audio').select('id, voice_id').in('id', ids)))
+  const results = await readBatches(chunks, (ids) =>
+    db.from('course_audio').select('id, voice_id').in('id', ids))
   for (const { data, error } of results) {
     if (error) throw new Error(`seed clip voice read failed: ${error.message}`)
     for (const row of data || []) out.set(row.id, row.voice_id)
@@ -1470,8 +1498,8 @@ async function audioVoiceTextById(db, ids) {
   const out = new Map()
   const chunks = []
   for (let i = 0; i < wanted.length; i += 100) chunks.push(wanted.slice(i, i + 100))
-  const results = await Promise.all(chunks.map((chunk) =>
-    db.from('course_audio').select('id, voice_id, text').in('id', chunk)))
+  const results = await readBatches(chunks, (chunk) =>
+    db.from('course_audio').select('id, voice_id, text').in('id', chunk))
   for (const { data, error } of results) {
     if (error) throw new Error(`lego clip read failed: ${error.message}`)
     for (const row of data || []) out.set(row.id, { voice: row.voice_id, text: row.text })
@@ -1485,8 +1513,8 @@ async function audioOriginsById(db, ids) {
   const out = new Map()
   const chunks = []
   for (let i = 0; i < wanted.length; i += 100) chunks.push(wanted.slice(i, i + 100))
-  const results = await Promise.all(chunks.map((chunk) =>
-    db.from('course_audio').select('id, origin').in('id', chunk)))
+  const results = await readBatches(chunks, (chunk) =>
+    db.from('course_audio').select('id, origin').in('id', chunk))
   for (const { data, error } of results) {
     if (error) throw new Error(`clip origin read failed: ${error.message}`)
     for (const row of data || []) out.set(row.id, row.origin || null)
@@ -2616,8 +2644,7 @@ async function allPages(build) {
 
 /**
  * The voice of each named clip: primary-key lookups, 100 ids a read, six reads at a time, each
- * retried twice. (audioVoicesById fires every chunk at once — fine for a few hundred ids, a flood
- * for the thousands a course's filled phrase slots can name.)
+ * retried twice. (audioVoicesById has the same limit of six, through readBatches, but no retry.)
  */
 async function clipVoicesById(db, ids) {
   const out = new Map()
@@ -3409,7 +3436,7 @@ async function fetchIntroSentenceInputs(db, recordist, { fresh = false } = {}) {
     const chunks = []
     for (let i = 0; i < ids.length; i += 100) chunks.push(ids.slice(i, i + 100))
     const introClips = new Map()
-    for (const { data, error } of await Promise.all(chunks.map((c) => db.from('course_audio').select('id, voice_id, spliced_from').in('id', c)))) {
+    for (const { data, error } of await readBatches(chunks, (c) => db.from('course_audio').select('id, voice_id, spliced_from').in('id', c))) {
       if (error) throw new Error(`intro clip read failed: ${error.message}`)
       for (const r of data || []) introClips.set(String(r.id), { voice: r.voice_id, spliced: Array.isArray(r.spliced_from) ? r.spliced_from.length > 0 : !!r.spliced_from })
     }
@@ -4198,12 +4225,12 @@ async function fetchClipVoices(db, audioIds) {
   const ids = [...new Set((audioIds || []).filter(Boolean))]
   const out = new Map()
   const CHUNK = 200
-  // CONCURRENTLY, for the same reason as audioVoicesById: the ids are all known
-  // up front and the chunks are independent.
+  // CONCURRENTLY, SIX AT A TIME, for the same reasons as audioVoicesById: the ids are
+  // all known up front and the chunks are independent.
   const chunks = []
   for (let i = 0; i < ids.length; i += CHUNK) chunks.push(ids.slice(i, i + CHUNK))
-  const results = await Promise.all(chunks.map((c) =>
-    db.from('course_audio').select('id, voice_id').in('id', c)))
+  const results = await readBatches(chunks, (c) =>
+    db.from('course_audio').select('id, voice_id').in('id', c))
   for (const { data, error } of results) {
     if (error) throw new Error(`clip voice lookup failed: ${error.message}`)
     for (const row of data || []) out.set(row.id, row.voice_id)
