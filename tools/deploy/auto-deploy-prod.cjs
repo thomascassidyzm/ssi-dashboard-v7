@@ -28,20 +28,22 @@
  * unused `vite build` on every tick for no server that reads it.
  *
  *   node tools/deploy/auto-deploy-prod.cjs [--once] [--no-notice]
+ *   node tools/deploy/auto-deploy-prod.cjs --check     read only: the commit each service runs, and any build running
  *
- * Exit codes: 0 ran (whether or not it deployed), 2 could not run at all.
+ * Exit codes: 0 ran (whether or not it deployed), 2 could not run at all, or a
+ * unit is down, not answering, or running code older than the deployed commit.
  */
 const { execFileSync } = require('child_process');
 const fs = require('fs');
 const path = require('path');
 
 const PROD_DIR = process.env.AUTO_DEPLOY_PROD_DIR || '/home/tomcassidy/SSi/ssi-dashboard-v7-clean-prod';
-const UNITS = ['popty-production-api', 'popty-course-builder-api', 'popty-phase8-audio'];
+const { UNITS, BUILDER, HEALTH_PORT, unitFor, isBridge, builderBusy } = require('./popty-units.cjs');
 // Each unit's ExecStart entry point, as in ops/systemd/popty-user/*.service;
 // every unit also runs SYNTAX_GATE in ExecStartPre, so it is in every graph.
 const UNIT_ENTRY = {
   'popty-production-api': 'services/production-api.cjs',
-  'popty-course-builder-api': 'services/course-builder-api.cjs',
+  [BUILDER]: 'services/course-builder-api.cjs',
   'popty-phase8-audio': 'services/phases/phase8-audio-v13.cjs',
 };
 const SYNTAX_GATE = 'tools/check-service-syntax.cjs';
@@ -64,13 +66,16 @@ const { graphOf, unitsFor } = require('./unit-restart-set.cjs');
 const SURFACE = process.env.CS_SURFACE || 'http://localhost:4317';
 const CHANNEL_CWD = '/home/tomcassidy/SSi/ssi-dashboard-v7-clean';
 const LOG = process.env.AUTO_DEPLOY_LOG || '/home/tomcassidy/.local/log/ssi-auto-deploy.log';
-const DIRTY_MARK = '/home/tomcassidy/.local/log/ssi-auto-deploy.dirty-notice';
+const DIRTY_MARK = process.env.AUTO_DEPLOY_DIRTY_MARK || '/home/tomcassidy/.local/log/ssi-auto-deploy.dirty-notice';
 // Written ONLY after every unit in UNITS comes back active. Read on the next
 // tick as "what HEAD is actually live", never inferred from git alone — see
 // the pure functions below for why comparing HEAD to origin/main was the bug.
 const DEPLOYED_MARK = process.env.AUTO_DEPLOY_DEPLOYED_MARK || '/home/tomcassidy/.local/log/ssi-auto-deploy.deployed-sha';
 // Dedup for the "still down" notice: only speak when the failing SET changes.
 const FAILED_MARK = process.env.AUTO_DEPLOY_FAILED_MARK || '/home/tomcassidy/.local/log/ssi-auto-deploy.failed-units';
+// {unit: sha}: restarted for that sha and still not running it. Not restarted again until main moves,
+// or a restart that cannot help would cut the service every tick.
+const STALE_MARK = process.env.AUTO_DEPLOY_STALE_MARK || '/home/tomcassidy/.local/log/ssi-auto-deploy.stale.json';
 
 /*
  * ── Pure decision logic (the part a test can hold still) ───────────────────
@@ -166,7 +171,7 @@ function gateDecision (wouldRestart, activeBefore, drain, requests = []) {
 function readRequests () {
   try {
     return fs.readdirSync(REQ_DIR).filter((n) => n.endsWith('.json')).map((n) => {
-      try { return { file: path.join(REQ_DIR, n), ...JSON.parse(fs.readFileSync(path.join(REQ_DIR, n), 'utf8')) }; } catch { return null; }
+      try { const r = { file: path.join(REQ_DIR, n), ...JSON.parse(fs.readFileSync(path.join(REQ_DIR, n), 'utf8')) }; if (Array.isArray(r.units)) r.units = r.units.map(unitFor); return r; } catch { return null; }
     }).filter(Boolean);
   } catch { return []; }
 }
@@ -205,6 +210,19 @@ function unitsToRestart (headSha, deployedSha, activeByUnit, needsRestart = true
  */
 function nextDeployedSha (headSha, deployedSha, activeByUnitAfter) {
   return allActive(activeByUnitAfter) ? headSha : deployedSha;
+}
+
+/**
+ * What is wrong with the commit a unit reports, or null. `active` alone is not proof: the builder was active on
+ * 25 Dec code for four days. A unit just restarted must report `head`; a spared one may be behind, as long as
+ * nothing changed since touches it. `changed` is the diff from its commit to `head`, null if git cannot say.
+ */
+function commitProblem (unit, { commit, head, changed, graphs, restarted = false }) {
+  if (!commit) return { stale: false, text: `${unit} is not reporting which commit it runs` };
+  if (commit === head) return null;
+  const text = `${unit} is running ${commit.slice(0, 7)}, not the deployed ${head.slice(0, 7)}`;
+  if (restarted || !changed) return { stale: true, text };
+  return restartDecision(changed, graphs).units.includes(unit) ? { stale: true, text } : null;
 }
 
 const noNotice = process.argv.includes('--no-notice');
@@ -266,7 +284,9 @@ function deliberatelyStopped(unit) {
 }
 
 function restartUnit(unit) {
-  execFileSync('systemctl', [...scopeArgs(unit), 'restart', unit], { stdio: 'pipe' });
+  // A refused restart must not end the tick here: the marker would stay put and every unit be restarted again next tick.
+  try { execFileSync('systemctl', [...scopeArgs(unit), 'restart', unit], { stdio: 'pipe' }); }
+  catch (e) { log(`RESTART FAILED ${unit}: ${String(e.stderr || e.message).trim().split('\n')[0]}`); return isActive(unit); }
   // Give the ExecStartPre syntax guard + startup a moment, then check it held.
   const deadline = Date.now() + 15000;
   let active = false;
@@ -275,6 +295,38 @@ function restartUnit(unit) {
     execFileSync('sleep', ['1']);
   }
   return active;
+}
+
+/** The commit the process answering this unit's port loaded at start (services/shared/build-identity.cjs), or null. */
+function reportedCommit(unit) {
+  return new Promise((resolve) => {
+    // agent:false closes the connection, so this never looks like a call in flight to builderBusy().
+    const req = require('http').get({ host: '127.0.0.1', port: HEALTH_PORT[unit], path: '/health', agent: false, timeout: 5000 }, (res) => {
+      let body = '';
+      res.on('data', (c) => { body += c; });
+      res.on('end', () => { try { resolve(JSON.parse(body).build.commit || null); } catch { resolve(null); } });
+      res.on('error', () => resolve(null));
+    });
+    req.on('timeout', () => req.destroy());
+    req.on('error', () => resolve(null));
+  });
+}
+
+/** {unit: problem} for the units whose reported commit is wrong against `head`, asking for up to `waitMs`. */
+async function commitProblems(units, head, { restarted = [], waitMs = 20000 } = {}) {
+  const deadline = Date.now() + waitMs;
+  let graphs = null;
+  const found = await Promise.all(units.filter((u) => !isBridge(u)).map(async (unit) => {
+    let commit = await reportedCommit(unit);
+    while (!commit && Date.now() < deadline) { await new Promise((r) => setTimeout(r, 1000)); commit = await reportedCommit(unit); }
+    let changed = null;
+    if (commit && commit !== head) {
+      try { changed = git(['diff', '--name-only', `${commit}..${head}`]).split('\n').filter(Boolean); } catch { /* unknown commit: stale */ }
+      graphs = graphs || unitGraphs(PROD_DIR);
+    }
+    return [unit, commitProblem(unit, { commit, head, changed, graphs, restarted: restarted.includes(unit) })];
+  }));
+  return Object.fromEntries(found.filter(([, p]) => p));
 }
 
 function readMark(file) {
@@ -347,6 +399,15 @@ async function main() {
   const honoured = stoppedBefore.filter((u) => !requested.includes(u));
   for (const u of honoured) log(`SPARED ${u}: ${stopKind[u]} before this tick (deliberate stop honoured)`);
 
+  // Units still running older code than the checkout already holds: an earlier restart missed or skipped them.
+  // Asked of the services themselves, because the marker only says the restarts were done.
+  const tried = (() => { try { return JSON.parse(fs.readFileSync(STALE_MARK, 'utf8')); } catch { return {}; } })();
+  const lagging = Object.entries(await commitProblems(UNITS.filter((u) => activeBefore[u]), before)).filter(([, p]) => p.stale);
+  const stale = lagging.map(([u]) => u).filter((u) => tried[u] !== before);
+  for (const [u, p] of lagging) log(`STALE ${p.text}${stale.includes(u) ? '' : ' — already restarted once for this commit, not trying again until main moves'}`);
+  // A running course build holds back the course builder alone; the other units still deploy.
+  const buildRunning = activeBefore[BUILDER] ? builderBusy() : null;
+
   // THE DRAIN GATE, before the served checkout is touched. While Popty is busy
   // the cheap question is enough: would this tick restart a running unit at
   // all? (STATIC_ONLY on the diff; the per-unit graph walk needs the new tree
@@ -360,7 +421,7 @@ async function main() {
     else if (deployedSha) {
       try { deployRestart = restartDecision(git(['diff', '--name-only', `${deployedSha}..${remote}`]).split('\n').filter(Boolean)).restart; } catch { deployRestart = true; }
     }
-    const wouldRestart = UNITS.filter((u) => deployRestart || requested.includes(u));
+    const wouldRestart = UNITS.filter((u) => (deployRestart || requested.includes(u) || stale.includes(u)) && !(u === BUILDER && buildRunning));
     const gate = gateDecision(wouldRestart, activeBefore, drain, requests);
     if (gate.hold) {
       const held = (() => { try { return JSON.parse(fs.readFileSync(HELD_MARK, 'utf8')); } catch { return null; } })();
@@ -421,10 +482,15 @@ async function main() {
     } catch (e) { decision = { restart: true, units: UNITS.slice(), reason: `diff failed (${e.message.split('\n')[0]}) — restarting to be safe` }; }
   }
   const fromDeploy = unitsToRestart(after, deployedSha, activeBefore, decision.restart ? decision.units : false);
-  const toRestart = UNITS.filter((u) => (fromDeploy.includes(u) && !honoured.includes(u)) || requested.includes(u));
+  const due = UNITS.filter((u) => (fromDeploy.includes(u) && !honoured.includes(u)) || requested.includes(u) || stale.includes(u));
+  // Asked again here: a build may have started since the gate.
+  const waiting = due.includes(BUILDER) && activeBefore[BUILDER] ? buildRunning || builderBusy() : null;
+  const toRestart = due.filter((u) => !(u === BUILDER && waiting));
+  if (waiting) log(`WAITING ${BUILDER}: not restarted, ${waiting}; asks again next tick`);
+  if (stale.length) decision.reason += `; running older code: ${stale.join(', ')}`;
   if (requests.length) decision.reason += `; ${requests.length} restart request(s): ${requests.map((r) => `${r.by || '?'} — ${r.why || 'no reason'}`).join(' | ').slice(0, 300)}`;
-  const downRetry = toRestart.length && !decision.restart && !requests.length;
-  const spared = decision.restart || requests.length ? UNITS.filter((u) => !toRestart.includes(u) && !honoured.includes(u)) : [];
+  const downRetry = toRestart.length && !decision.restart && !requests.length && !stale.length;
+  const spared = decision.restart || requests.length ? UNITS.filter((u) => !due.includes(u) && !honoured.includes(u)) : [];
   const honouredNote = honoured.map((u) => ` — SPARED ${u}: ${stopKind[u]} before ship (deliberate stop honoured)`).join('');
   log(`DEPLOY-DECISION ${after.slice(0, 7)}: ${toRestart.length && !downRetry ? `RESTARTING ${toRestart.join(', ')}${spared.length ? ` (spared ${spared.join(', ')})` : ''}${forced ? ' — FORCED by a --now request, drain skipped' : ''}` : (downRetry ? 'RESTARTING down unit(s) only' : 'SKIPPED restart')} — ${decision.reason}${heldMark ? ` — after a ${Math.round((Date.now() - Date.parse(heldMark.since)) / 60000)} min drain hold` : ''}${honouredNote}`);
 
@@ -437,21 +503,31 @@ async function main() {
   // Requests are served once every unit they named is back up; a failed one stays queued for the retry.
   for (const r of requests) {
     const named = Array.isArray(r.units) && r.units.length ? r.units : UNITS;
+    // The builder's part of a request stays queued while a build runs; the rest of it is done.
+    if (waiting && named.includes(BUILDER)) { const { file, ...rest } = r; writeMark(file, JSON.stringify({ ...rest, units: [BUILDER], now: false })); continue; }
     if (named.every((u) => activeAfter[u])) { try { fs.unlinkSync(r.file); } catch { /* already gone */ } }
   }
-  const failed = UNITS.filter((u) => !activeAfter[u]);
+  // Active is not enough: each service must also report the code it was just given.
+  const problems = await commitProblems(UNITS.filter((u) => activeAfter[u] && !honoured.includes(u)), after, { restarted: toRestart, waitMs: toRestart.length ? 60000 : 20000 });
+  if (waiting && problems[BUILDER] && problems[BUILDER].stale) delete problems[BUILDER];
+  const stillStale = Object.fromEntries(Object.keys(problems).filter((u) => problems[u].stale && (toRestart.includes(u) || tried[u] === after)).map((u) => [u, after]));
+  if (Object.keys(stillStale).length) writeMark(STALE_MARK, JSON.stringify(stillStale)); else clearMark(STALE_MARK);
+  for (const p of Object.values(problems)) log(`FAILED ${p.text}`);
+  const down = UNITS.filter((u) => !activeAfter[u]);
+  const failed = UNITS.filter((u) => !activeAfter[u] || problems[u]);
+  const failedText = [down.length ? `${down.join(', ')} not active` : '', ...Object.values(problems).map((p) => p.text)].filter(Boolean).join('; ');
 
   const newDeployedSha = nextDeployedSha(after, deployedSha, activeAfter);
   if (newDeployedSha !== deployedSha) writeMark(DEPLOYED_MARK, newDeployedSha);
 
-  if (after === before && toRestart.length === 0) {
-    log(`up to date and healthy at ${after.slice(0, 7)}`);
+  if (after === before && toRestart.length === 0 && !failed.length && !readMark(FAILED_MARK)) {
+    log(`up to date and healthy at ${after.slice(0, 7)}${waiting ? `, except ${BUILDER}, waiting: ${waiting}` : ''}`);
     process.exit(0);
   }
 
   log(
     `${after === before ? 'no new commit' : `deployed ${before.slice(0, 7)}→${after.slice(0, 7)} (${commits.length} commit(s))`}; ` +
-    `${toRestart.length ? `restarted ${toRestart.join(', ')}` : 'no restart needed'}; failed=${failed.join(',') || 'none'}`
+    `${toRestart.length ? `restarted ${toRestart.join(', ')}` : 'no restart needed'}; failed=${failedText || 'none'}`
   );
 
   // Dedup the "still down" notice on the failing SET, not on the tick — a
@@ -462,12 +538,12 @@ async function main() {
     if (failedDigest !== lastFailedDigest) {
       writeMark(FAILED_MARK, failedDigest);
       const lines = after === before
-        ? [`Auto-deploy: ${failed.join(', ')} still not active at ${after.slice(0, 7)} — retried this tick and it's still down. Needs a look now, not tomorrow.`]
+        ? [`Auto-deploy: at ${after.slice(0, 7)}, ${failedText}. Needs a look now, not tomorrow.`]
         : [
             `Auto-deploy: origin/main advanced (${before.slice(0, 7)} → ${after.slice(0, 7)}, ${commits.length} commit${commits.length === 1 ? '' : 's'}). Served checkout fast-forwarded.`,
             ...commits.slice(0, 10).map((c) => `  ${c}`),
             '',
-            `${failed.join(', ')} did NOT come back active after restart — needs a look now, not tomorrow. Will keep retrying every tick.`,
+            `This deploy did NOT fully take: ${failedText}. Needs a look now, not tomorrow. A unit that is down is retried every tick; one running old code is retried when main next moves.`,
           ];
       await notify(lines.join('\n'));
     } else {
@@ -486,10 +562,11 @@ async function main() {
         ...commits.slice(0, 10).map((c) => `  ${c}`),
         '',
         `${toRestart.join(', ')} restarted and active${spared.length ? `; ${spared.join(', ')} spared (no changed file in their require graph)` : ''}.`,
+        ...(waiting ? [`${BUILDER} is still on its old code: ${waiting}. It restarts when that ends.`] : []),
       ];
       await notify(lines.join('\n'));
     } else if (lastFailedDigest) {
-      await notify(`Auto-deploy: ${toRestart.join(', ')} came back active on retry at ${after.slice(0, 7)}. All clear.`);
+      await notify(`Auto-deploy: ${lastFailedDigest} healthy again at ${after.slice(0, 7)}. All clear.`);
     }
   }
 
@@ -521,9 +598,23 @@ function replay (since) {
   process.stdout.write(`\n${shas.length} commit(s): ${commitsRestarting} would restart something, ${shas.length - commitsRestarting} skipped; unit restarts ${before} before #96 → ${after} after\n`);
 }
 
-if (require.main === module) {
-  const i = process.argv.indexOf('--replay');
-  if (i > 0) replay(process.argv[i + 1] || 'midnight'); else main();
+/** --check: read only. Which commit each service runs against the served checkout, and whether a build is running. */
+async function check () {
+  const head = git(['rev-parse', 'HEAD']);
+  const active = UNITS.filter(isActive);
+  const problems = await commitProblems(active, head, { waitMs: 5000 });
+  process.stdout.write(`served checkout: ${head.slice(0, 7)}\n`);
+  for (const u of UNITS) {
+    const commit = active.includes(u) && !isBridge(u) ? await reportedCommit(u) : null;
+    process.stdout.write(`${u}: ${!active.includes(u) ? 'not running' : isBridge(u) ? 'a bridge, runs no code here' : problems[u] ? `WRONG — ${problems[u].text}` : `ok, runs ${commit ? commit.slice(0, 7) : '?'}`}\n`);
+  }
+  if (active.includes(BUILDER)) process.stdout.write(`course build: ${builderBusy() || 'none running'}\n`);
+  process.exit(Object.keys(problems).length ? 2 : 0);
 }
 
-module.exports = { allActive, unitsToRestart, nextDeployedSha, restartDecision, unitGraphs, gateDecision, STATIC_ONLY, UNITS, UNIT_ENTRY, SYNTAX_GATE };
+if (require.main === module) {
+  const i = process.argv.indexOf('--replay');
+  if (i > 0) replay(process.argv[i + 1] || 'midnight'); else if (process.argv.includes('--check')) check(); else main();
+}
+
+module.exports = { allActive, unitsToRestart, nextDeployedSha, restartDecision, unitGraphs, gateDecision, commitProblem, STATIC_ONLY, UNITS, UNIT_ENTRY, SYNTAX_GATE };
