@@ -1,5 +1,5 @@
 {
- "status": "ALL SEVEN APPLIED 2026-12-29: Noa 13:21:00Z, other six 13:23:31Z to 13:23:40Z, each read back (readback.json). Undo: send each row's \"restore\" PUT. TEN MORE ROWS (heb f onward) added from a live read at 13:26:55Z, Hebrew Ayala APPLIED 13:28:44Z and read back; stopped there because Popty took 7.6 s to answer (limit 3 s). The other NINE (ces m onward) are NOT APPLIED.",
+ "status": "ALL SEVEN APPLIED 2026-12-29: Noa 13:21:00Z, other six 13:23:31Z to 13:23:40Z, each read back (readback.json). Undo: send each row's \"restore\" PUT. TEN MORE ROWS (heb f onward) added from a live read at 13:26:55Z, Hebrew Ayala APPLIED 13:28:44Z and read back; stopped there because Popty took 7.6 s to answer (limit 3 s). Czech m Jan and f Milena APPLIED 21:26:02Z and 21:26:12Z and read back (phrase-rows-run.jsonl); stopped there because the second save took 9.9 s to answer (limit 3 s). The other SEVEN (nor f onward) are NOT APPLIED.",
  "readFrom": "GET /api/voicelab/languages",
  "registryBuiltAt": "2026-12-29T12:16:31.401Z",
  "limits": "restore puts back the voice and the exact old note, so the row reads as draft again. It cannot put back assigned_by (the route stamps the signer) or updated_at. created_at and updated_at are not exposed by the registry and were not read.",

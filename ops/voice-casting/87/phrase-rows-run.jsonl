@@ -1,0 +1,13 @@
+{"at":"2026-12-29T21:25:54.300Z","memory":1444,"sampledAt":"2026-12-29T21:25:20.445Z","ageS":34}
+{"at":"2026-12-29T21:25:57.358Z","call":"GET","url":"/api/voicelab/languages","started":"2026-12-29T21:25:54.337Z","answerMs":2901,"bytes":1660748}
+{"at":"2026-12-29T21:25:57.364Z","memory":1444,"sampledAt":"2026-12-29T21:25:20.445Z","ageS":37}
+{"at":"2026-12-29T21:26:02.933Z","call":"PUT","url":"/api/voicelab/languages/ces/slot","started":"2026-12-29T21:25:57.364Z","answerMs":5506,"bytes":198}
+{"at":"2026-12-29T21:26:02.934Z","wrote":"ces:phrase:m:0","reply":{"ok":true,"language":"ces","slot":"phrase","gender":"m","rank":0,"voiceId":"cartesia_82db1f84-5b96-4364-b04a-4c7ff80e2f8a","swapped":false,"displaced":null,"skipped":[],"skippedTotal":0,"reach":1},"answerMs":5506,"limitMs":20000,"fault":null}
+{"at":"2026-12-29T21:26:02.935Z","memory":1444,"sampledAt":"2026-12-29T21:25:20.445Z","ageS":42}
+{"at":"2026-12-29T21:26:12.866Z","call":"PUT","url":"/api/voicelab/languages/ces/slot","started":"2026-12-29T21:26:02.943Z","answerMs":9873,"bytes":198}
+{"at":"2026-12-29T21:26:12.866Z","wrote":"ces:phrase:f:0","reply":{"ok":true,"language":"ces","slot":"phrase","gender":"f","rank":0,"voiceId":"cartesia_b66b3a19-31b3-401f-8b08-40d46a61e4f1","swapped":false,"displaced":null,"skipped":[],"skippedTotal":0,"reach":1},"answerMs":9873,"limitMs":3000,"fault":null}
+{"at":"2026-12-29T21:26:18.817Z","call":"GET","url":"/api/voicelab/languages","started":"2026-12-29T21:26:12.867Z","answerMs":5773,"bytes":1660737}
+{"at":"2026-12-29T21:26:18.818Z","readBack":"ces:phrase:m:0","live":"[\"cartesia_82db1f84-5b96-4364-b04a-4c7ff80e2f8a\",\"Kai 2026-11-19 (cs #87): target male — the only voice Kai liked in round 1 (Kai, 19 Nov 14:01Z: single option may be picked)\",\"kai-key:kai-87\",true]","fault":null}
+{"at":"2026-12-29T21:26:18.819Z","readBack":"ces:phrase:f:0","live":"[\"cartesia_b66b3a19-31b3-401f-8b08-40d46a61e4f1\",\"Kai 2026-11-19 (cs #87): target female — the only voice Kai liked in round 1 (Kai, 19 Nov 14:01Z: single option may be picked)\",\"kai-key:kai-87\",true]","fault":null}
+{"at":"2026-12-29T21:26:18.819Z","otherSlotsChanged":[]}
+{"at":"2026-12-29T21:26:18.819Z","STOP":"ces:phrase:f:0 saved, but the answer took 9873 ms","tried":["ces:phrase:m:0","ces:phrase:f:0"]}
