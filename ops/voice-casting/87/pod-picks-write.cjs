@@ -8,17 +8,25 @@ const [from, to] = [process.argv[2], process.argv[3]].map((s) => Date.parse(s))
 const LOG = path.join(__dirname, 'pod-picks-run.jsonl'), TIMES = path.join(process.env.CS_SCRATCH || '/tmp', `pod-times-${process.pid}.jsonl`)
 const rows = JSON.parse(fs.readFileSync(path.join(__dirname, 'pod-picks-undo.json'), 'utf8')).rows.filter((r) => r.key.startsWith('pod_voice_picks.nld.'))
 const LIMIT = [20000, 3000]
+// #528 lowered the floor from 1,200 to 1,050 MB for these two single-row saves only (29 Dec 2026).
+const FLOOR_MB = 1050
 const say = (o) => { const l = JSON.stringify({ at: new Date().toISOString(), ...o }); console.log(l); if (GO) fs.appendFileSync(LOG, l + '\n') }
 const stop = (why) => { say({ STOP: why }); process.exit(1) }
 if (!Number.isFinite(from) || !Number.isFinite(to)) stop('give the slot start and end')
 if (rows.length !== 2 || rows[0].key !== 'pod_voice_picks.nld.m' || rows[1].key !== 'pod_voice_picks.nld.f') stop('expected exactly nld m then f')
 
-function memory () {
+function lastSample () {
   const day = new Date().toISOString().slice(0, 10)
-  const m = JSON.parse(fs.readFileSync(`/home/tomcassidy/.local/state/ssi-db-memory/${day}.jsonl`, 'utf8').trim().split('\n').pop())
+  return JSON.parse(fs.readFileSync(`/home/tomcassidy/.local/state/ssi-db-memory/${day}.jsonl`, 'utf8').trim().split('\n').pop())
+}
+function memory (after = 0) {
+  // The sampler writes once a minute: wait for a reading taken after the last save, 100 s at most.
+  for (let i = 0; after && i < 50 && !(Date.parse(lastSample().at) > after); i++) spawnSync('sleep', ['2'])
+  const m = lastSample()
+  if (after && !(Date.parse(m.at) > after)) stop('no new memory reading since the last save')
   const ageS = Math.round((Date.now() - Date.parse(m.at)) / 1000)
   say({ memory: m.freeMB, sampledAt: m.at, ageS })
-  if (!(m.freeMB >= 1200)) stop(`free memory ${m.freeMB} MB is under 1,200`)
+  if (!(m.freeMB >= FLOOR_MB)) stop(`free memory ${m.freeMB} MB is under ${FLOOR_MB}`)
   if (ageS > 180) stop('the memory reading is stale')
 }
 function call (method, url, body) {
@@ -49,13 +57,16 @@ memory()
 const before = slots()
 if (before.m || before.f) stop('a Dutch pod pick already exists')
 if (!GO) { say({ checksOnly: true }); process.exit(0) }
+let savedAt = 0
 rows.forEach((r, i) => {
-  if (i) { spawnSync('sleep', ['3']); memory() }
+  if (i) memory(savedAt)
   inSlot()
   const { json, ms } = call(r.apply.method, r.apply.path, r.apply.body)
   say({ wrote: r.key, saved: json.pick, answerMs: ms, limitMs: LIMIT[i] })
   if (!json.ok || !same(json.pick, r)) stop(`${r.key} did not read back as sent`)
+  savedAt = Date.now()
   if (!(ms <= LIMIT[i])) stop(`${r.key} saved, but the answer took ${ms} ms`)
+  if (!i && !same(slots().m, r)) stop(`${r.key} is not in the read-back`)
 })
 const after = slots()
 if (!same(after.m, rows[0]) || !same(after.f, rows[1])) stop('the final read does not show both picks')
