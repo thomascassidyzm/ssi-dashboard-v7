@@ -87,7 +87,8 @@
  *
  * Read-only without --apply — and a dry run still downloads, splices and runs
  * every gate, so the refusal list it prints is the real one, not an estimate.
- * Writes docs/pods/<course>-sentence-splice-<date>-{dryrun,applied}-log.json.
+ * Writes docs/pods/<course>-sentence-splice-<date>-{dryrun,applied}-log.json in the
+ * evidence store (tools/lib/evidence-path.cjs).
  */
 require('dotenv').config({ path: require('path').join(__dirname, '..', '..', '.env') })
 const fs = require('fs')
@@ -99,13 +100,13 @@ const { randomUUID } = require('crypto')
 const { createClient } = require('@supabase/supabase-js')
 const { PutObjectCommand } = require('@aws-sdk/client-s3')
 const p8 = require('../../services/phases/phase8-audio-v13.cjs')
+const { evidencePath } = require('../lib/evidence-path.cjs')
 // The SAME normaliser phase8 keys course_audio on. Never re-derive this: a
 // text_normalized computed any other way writes a row the dedup lookup cannot
 // find, and the next run pays to make it again.
 const { normalizeForAudio } = require('../../services/shared/text-normalize.cjs')
 
 const execFileP = promisify(execFile)
-const REPO = path.resolve(__dirname, '../..')
 /**
  * The splicer lives in tools/ because this tool cannot run without it.
  *
@@ -461,8 +462,9 @@ if (!COURSE) {
     stats, refusals, errors,
     linked: applied,
   }
-  const logPath = path.join(REPO, 'docs', 'pods',
-    `${COURSE}-sentence-splice-${at.slice(0, 10)}-${APPLY ? 'applied' : 'dryrun'}-log.json`)
+  // In the evidence store, not the checkout: run by Popty (pod-tool-routes.cjs) the checkout's docs/pods is not
+  // writable, and this runs AFTER the clips are linked, so a failure here would report a finished run as failed.
+  const logPath = evidencePath(`docs/pods/${COURSE}-sentence-splice-${at.slice(0, 10)}-${APPLY ? 'applied' : 'dryrun'}-log.json`)
   fs.writeFileSync(logPath, JSON.stringify(log, null, 2))
 
   console.log(`\n${APPLY ? '[APPLIED] ' : '[DRY] '}${COURSE}: ${stats.linked}/${todo.length} turns linked ` +

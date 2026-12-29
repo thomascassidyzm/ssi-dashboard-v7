@@ -5600,15 +5600,22 @@ app.get('/api/admin/pods/:courseCode/audio-plan', async (req, res) => {
 // (job #809, r-2026-11-03-agents-act-on-popty-only-thr). DRY RUN unless
 // "apply": true; body keys map to the tool's own flags, allow-listed, with every
 // human-only escape hatch left out — services/shared/pod-tool-routes.cjs.
+// Also rerecord | switch-clips | splice: the live-database steps of re-recording a
+// HELD pod copy (cs #149); their extra rules are in the same file.
 // Gate: an admin, or a signed agent key carrying pod:write.
 {
   const { podToolRoute } = require('./shared/pod-tool-routes.cjs')
   const podToolDeps = {
     gate: (req, res) => requireAdminOrAgent(req, res, agentAdminIdentity.SCOPES.POD_WRITE),
     databaseUrl: () => require('./shared/round-index-refresh.cjs').databaseUrl(), // owner login via ROUND_INDEX_ENV_PSQL on the unit
+    podVisibility: async (podId) => {
+      const { data, error } = await supabaseClient.getClient().from('listening_pods').select('visibility').eq('id', podId).maybeSingle()
+      if (error) throw new Error(error.message)
+      return data ? data.visibility : null
+    },
     logger,
   }
-  for (const tool of ['clone', 'language-text', 'switchover']) {
+  for (const tool of ['clone', 'language-text', 'switchover', 'rerecord', 'switch-clips', 'splice']) {
     app.post(`/api/admin/pods/:courseCode/${tool}`, podToolRoute(tool, podToolDeps))
   }
 }

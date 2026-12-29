@@ -23,11 +23,29 @@
 // --serve-now (a copy onto a slug learners are served), switchover's
 // --accept-miscredit / --accept-uncast-pod / --accept-inherited-split-audio /
 // --rehearsal. Those stay a person at a terminal, never a standing agent key.
+//
+// THE RE-RECORDING STEPS (cs #149, 2026-12-29): rerecord (snapshot | publish),
+// switch-clips and splice. A worker's own database connection reads last night's
+// copy and its writes are refused (command-surface ops/db-worker-guard.cjs), so
+// run by a worker the snapshot is stale, a "clean" switch dry run says nothing
+// about live, and publish/splice upload a file and then fail to file it. Here
+// they run on Popty's live login. Three extra rules, for these tools only:
+//   1. the pod must be HELD: a pod learners have is never edited in place;
+//   2. switch-clips takes no path. It reads the one plan pod-rerecord's plan
+//      stage wrote for that pod, and an apply must quote the sha256 the dry run
+//      returned, so what is applied is exactly what was read back;
+//   3. one run at a time per course, shared with an applying clone, language-text
+//      or switchover: a retry after a client timeout must not start a second one.
+// The render, cut and plan stages are not here: render already goes through
+// Popty, cut reads only finished takes, plan reads only files.
 
 'use strict'
 
 const path = require('path')
+const fs = require('fs')
+const crypto = require('crypto')
 const { execFile } = require('child_process')
+const { evidencePath } = require('../../tools/lib/evidence-path.cjs')
 
 const REPO_ROOT = path.join(__dirname, '..', '..')
 const SLUG = /^[a-z0-9][a-z0-9_.-]{0,63}$/
@@ -76,7 +94,64 @@ const POD_TOOLS = Object.freeze({
     required: ['staged'],
     bools: { rollback: 'rollback' },
   },
+  rerecord: {
+    script: 'tools/pods/pod-rerecord.cjs',
+    operation: 'pod-rerecord-publish',
+    values: {
+      stage: { re: /^(snapshot|publish)$/ },
+      pod: { flag: 'pod', re: SLUG },
+      job: { flag: 'job', re: /^#\d{1,4}$/ },
+    },
+    required: ['stage', 'pod', 'job'],
+    bools: {},
+    heldOnly: true,
+    applyFlag: '--go',
+    positional: (course, b) => [course, b.stage],
+    timeoutMs: 60 * 60 * 1000, // publish files a couple of hundred clips; a stopped run resumes from published.json
+  },
+  'switch-clips': {
+    script: 'tools/pods/switch-pod-clip-pointers.cjs',
+    operation: 'pod-clip-switch',
+    values: {
+      pod: { re: SLUG },
+      planSha256: { re: /^[0-9a-f]{64}$/ },
+    },
+    required: ['pod'],
+    bools: {},
+    heldOnly: true,
+    positional: (course, b) => [switchPlanPath(course, b.pod)],
+  },
+  splice: {
+    script: 'tools/pods/splice-sentence-clips.cjs',
+    operation: 'pod-splice',
+    values: {
+      pod: { flag: 'pod', re: SLUG },
+      orders: { flag: 'orders', re: /^\d{1,4}(,\d{1,4}){0,199}$/ }, // required: without it the tool walks the whole pod
+    },
+    required: ['pod', 'orders'],
+    bools: {},
+    heldOnly: true,
+    positional: (course) => [course],
+  },
 })
+
+/** Where pod-rerecord's plan stage writes its plan: the same expression as DIR in that tool. */
+function switchPlanPath (courseCode, slug) {
+  return evidencePath(`tools/pods/rerecord/${courseCode}_${slug}/switch-plan.json`)
+}
+
+/** The plan on disk must be for this pod, and an apply must quote the hash its dry run returned. */
+function checkSwitchPlan (file, podId, { apply, planSha256 }) {
+  let raw, plan
+  try { raw = fs.readFileSync(file); plan = JSON.parse(raw.toString('utf8')) } catch (e) {
+    return { error: `no readable plan at ${file} (${e.code || e.message}): run pod-rerecord's plan stage first` }
+  }
+  if (!plan || plan.podId !== podId) return { error: `the plan at ${file} is for ${plan && plan.podId}, not ${podId}` }
+  const sha = crypto.createHash('sha256').update(raw).digest('hex')
+  if (planSha256 && planSha256 !== sha) return { error: `the plan has changed since that dry run (now ${sha}): dry run again and read it back` }
+  if (apply && !planSha256) return { error: 'apply needs planSha256, the value the dry run returned' }
+  return { sha }
+}
 
 /**
  * PURE. Body -> argv for the tool, or a refusal. `apply` is the only write switch.
@@ -87,13 +162,13 @@ function buildPodToolArgv (toolName, courseCode, body) {
   if (!tool) return { error: `unknown pod tool ${toolName}` }
   if (!COURSE.test(String(courseCode || ''))) return { error: 'bad course code' }
   const b = body && typeof body === 'object' ? body : {}
-  const argv = [`--course=${courseCode}`]
+  const argv = tool.positional ? [] : [`--course=${courseCode}`]
   for (const key of Object.keys(b)) {
     if (key === 'apply') continue
     if (tool.values[key]) {
       const v = b[key]
       if (typeof v !== 'string' || !tool.values[key].re.test(v)) return { error: `${key}: not an accepted value` }
-      argv.push(`--${tool.values[key].flag}=${v}`)
+      if (tool.values[key].flag) argv.push(`--${tool.values[key].flag}=${v}`)
     } else if (tool.bools[key]) {
       if (typeof b[key] !== 'boolean') return { error: `${key} must be true or false` }
       if (b[key]) argv.push(`--${tool.bools[key]}`)
@@ -107,7 +182,9 @@ function buildPodToolArgv (toolName, courseCode, body) {
   // draft, whatever the tool's default ever becomes.
   if (toolName === 'clone' && !b.visibility) argv.push('--visibility=held')
   const apply = b.apply === true
-  if (apply) argv.push('--apply')
+  if (apply && b.stage === 'snapshot') return { error: 'snapshot changes nothing in the database: send it without apply' }
+  if (tool.positional) argv.unshift(...tool.positional(courseCode, b))
+  if (apply) argv.push(tool.applyFlag || '--apply')
   return { argv, apply }
 }
 
@@ -124,11 +201,13 @@ function runPodTool ({ script, argv, databaseUrl, agentId, timeoutMs = 15 * 60 *
   })
 }
 
+const running = new Map() // course code -> what is running on it
+
 /**
  * The express handler for POST /api/admin/pods/:courseCode/<tool>.
- * deps: { gate(req,res) -> user|null, databaseUrl() -> string, logger }
+ * deps: { gate(req,res) -> user|null, databaseUrl() -> string, podVisibility(podId) -> string|null, logger }
  */
-function podToolRoute (toolName, { gate, databaseUrl, logger = console, run = runPodTool }) {
+function podToolRoute (toolName, { gate, databaseUrl, podVisibility, logger = console, run = runPodTool }) {
   const tool = POD_TOOLS[toolName]
   return async function handler (req, res) {
     const who = await gate(req, res)
@@ -138,15 +217,36 @@ function podToolRoute (toolName, { gate, databaseUrl, logger = console, run = ru
     const agentId = (req.agentAdmin && req.agentAdmin.agent) || who.email || who.id || 'unknown'
     let url
     try { url = databaseUrl() } catch (e) { req.contentEdit?.wroteNothing(); return res.status(503).json({ error: `Popty has no database login for pod tools: ${e.message}` }) }
-    logger.info?.(`[PodTool] ${agentId} ${toolName} ${built.apply ? 'APPLY' : 'dry-run'} ${tool.script} ${built.argv.join(' ')}`)
-    const out = await run({ script: tool.script, argv: built.argv, databaseUrl: url, agentId })
+    const course = req.params.courseCode
+    const refuse = (code, error) => { req.contentEdit?.wroteNothing(); return res.status(code).json({ ok: false, error }) }
+    const locks = built.apply || !!tool.heldOnly
+    if (locks && running.has(course)) return refuse(409, `${running.get(course)} is still running on ${course}: wait for it, then read the state before trying again`)
+    if (locks) running.set(course, `${toolName} (by ${agentId}, since ${new Date().toISOString()})`)
+    let out, plan
+    try {
+      if (tool.heldOnly) {
+        const podId = `${course}:${req.body.pod}`
+        const visibility = await podVisibility(podId)
+        if (visibility !== 'held') return refuse(409, `${podId} is ${visibility || 'not in the database'}, not held: these steps run only on a held copy`)
+        if (toolName === 'switch-clips') {
+          plan = checkSwitchPlan(built.argv[0], podId, { apply: built.apply, planSha256: req.body.planSha256 })
+          if (plan.error) return refuse(409, plan.error)
+        }
+      }
+      logger.info?.(`[PodTool] ${agentId} ${toolName} ${built.apply ? 'APPLY' : 'dry-run'} ${tool.script} ${built.argv.join(' ')}`)
+      out = await run({ script: tool.script, argv: built.argv, databaseUrl: url, agentId, ...(tool.timeoutMs ? { timeoutMs: tool.timeoutMs } : {}) })
+    } catch (e) {
+      return refuse(500, `could not run ${tool.script}: ${e.message}`)
+    } finally {
+      if (locks) running.delete(course)
+    }
     logger.info?.(`[PodTool] ${agentId} ${toolName} -> exit ${out.exitCode}${out.killed ? ' (timed out)' : ''}`)
     const ok = out.exitCode === 0
     if (!ok || !built.apply) req.contentEdit?.wroteNothing()
     else if (req.contentEdit) await req.contentEdit.record({ operation: tool.operation, scope: { course_code: req.params.courseCode, tool: tool.script }, detail: { argv: built.argv, by: agentId } }).catch(() => {})
     // exit 2 = the tool's own reasoned refusal (language-text); 1 = refused/failed.
-    res.status(ok ? 200 : 409).json({ ok, tool: tool.script, apply: built.apply, by: agentId, argv: built.argv, ...out })
+    res.status(ok ? 200 : 409).json({ ok, tool: tool.script, apply: built.apply, by: agentId, argv: built.argv, ...(plan ? { planSha256: plan.sha } : {}), ...out })
   }
 }
 
-module.exports = { POD_TOOLS, buildPodToolArgv, runPodTool, podToolRoute }
+module.exports = { POD_TOOLS, buildPodToolArgv, switchPlanPath, checkSwitchPlan, runPodTool, podToolRoute }
