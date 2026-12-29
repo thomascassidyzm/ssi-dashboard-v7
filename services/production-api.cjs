@@ -213,6 +213,7 @@ app.use((req, res, next) => {
 // editor identity for each and refuses the request when it cannot, before the
 // handler touches Supabase. Every other route on this service is untouched.
 const { contentEditGate } = require('./shared/content-edit-gate.cjs')
+const { recordContentEdit } = require('./shared/content-edit-log.cjs')
 app.use(contentEditGate({ supabase: supabaseClient.getClient(), service: 'production-api', logger }))
 
 // =============================================================================
@@ -5515,18 +5516,42 @@ app.patch('/api/admin/pod-sentences/:id', async (req, res) => {
     // The three word maps cut up the TARGET line's own words, so they go when those words really change (cs #149): app
     // versions of about July to November 2026 build Drill's small chunks from them and would show the old words. With
     // empty maps those versions play the whole sentence. The same words handed back, or a known-only edit, leaves them.
+    // This route acts on live lines too, so the old words and maps are filed in the edit record FIRST: no record, no clear.
+    let mapsCleared = false
+    let editEventId = null
     if ('target_text' in patch) {
-      const { data: before, error: readErr } = await sb.from('listening_pod_sentences').select('target_text').eq('id', id).maybeSingle()
+      const { data: before, error: readErr } = await sb.from('listening_pod_sentences').select('id, pod_id, target_text, atom_map, atom_map_fine, window_known_map').eq('id', id).maybeSingle()
       if (readErr) throw readErr
       if (!before) return res.status(404).json({ error: `sentence not found: ${id}` })
-      if (patch.target_text !== (before.target_text || '').trim()) { patch.atom_map = null; patch.atom_map_fine = null; patch.window_known_map = null }
+      if (patch.target_text !== (before.target_text || '').trim()) {
+        const { atom_map, atom_map_fine, window_known_map } = before
+        if (atom_map != null || atom_map_fine != null || window_known_map != null) {
+          const { data: pod, error: podErr } = await sb.from('listening_pods').select('course_code').eq('id', before.pod_id).maybeSingle()
+          if (podErr) throw podErr
+          if (!pod?.course_code) throw new Error(`no course found for ${before.pod_id}; nothing was changed`)
+          const agent = req.agentAdmin && req.agentAdmin.agent
+          const actorId = agent || who.id || who.email
+          editEventId = await recordContentEdit(sb, {
+            identity: { kind: agent ? 'agent' : 'human', id: actorId, label: agent || who.name || who.email || actorId, role: who.role || null, verified: !agent },
+            courseCode: pod.course_code,
+            surface: 'production-api:PATCH /api/admin/pod-sentences/:id',
+            operation: 'pod-line-text',
+            scope: { pod_id: before.pod_id, pod_sentence_ids: [id] },
+            detail: { maps_cleared: true, new_target_text: patch.target_text, before: { target_text: before.target_text, atom_map, atom_map_fine, window_known_map } },
+            requestId: req.headers['x-request-id'] || null,
+            fromRequest: true,
+          })
+          mapsCleared = true
+        }
+        patch.atom_map = null; patch.atom_map_fine = null; patch.window_known_map = null
+      }
     }
     const { data, error } = await sb.from('listening_pod_sentences').update(patch).eq('id', id).select('id, target_text, known_text').maybeSingle()
     if (error) throw error
     if (!data) return res.status(404).json({ error: `sentence not found: ${id}` })
-    logger.info(`[PodSentence] ${id} edited by ${(req.agentAdmin && req.agentAdmin.agent) || who.email || who.id || '?'}: ${Object.keys(patch).filter((k) => k.endsWith('_text')).join(', ')}`)
+    logger.info(`[PodSentence] ${id} edited by ${(req.agentAdmin && req.agentAdmin.agent) || who.email || who.id || '?'}: ${Object.keys(patch).filter((k) => k.endsWith('_text')).join(', ')}${mapsCleared ? `; maps cleared (old maps in edit record ${editEventId})` : ''}`)
     speakabilityGrid.invalidate()
-    res.json({ ok: true, sentence: data })
+    res.json({ ok: true, sentence: data, maps_cleared: mapsCleared, ...(mapsCleared ? { message: 'maps cleared', edit_event_id: editEventId } : {}) })
   } catch (e) {
     logger.error('[PodSentence] patch error:', e?.message || e)
     res.status(500).json({ error: e?.message || 'unknown error' })
