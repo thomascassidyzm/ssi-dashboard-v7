@@ -5188,7 +5188,7 @@ function pickServingPodPerCourse (pods) {
 async function fetchAllPodSentences (supabase, podIds, { withSplitArrays = false } = {}) {
   const cols = 'id, pod_id, scene_number, sentence_number, global_order, beat_label, speaker, ' +
     'target_text, known_text, target_audio_id, known_audio_id' +
-    (withSplitArrays ? ', sentence_audio_ids, sentence_known_audio_ids, takeg_audio_ids' : '')
+    (withSplitArrays ? ', sentence_audio_ids, sentence_known_audio_ids, takeg_audio_ids, explainer_audio_id, note_audio_id' : '')
   // The pod script order (pod_id, global_order) is the product; readAllPages
   // appends its own order on id only as a tiebreak behind it.
   return readAllPages(() => supabase
@@ -5344,6 +5344,7 @@ app.get('/api/pod-scripts/:courseCode', async (req, res) => {
       updated_at: pod.updated_at,
       // Which database answered, and when: check-approved-cast.cjs refuses anything but live (cs #149).
       live_database: require('./shared/db-load-gate.cjs').isLiveRestUrl(`${process.env.SUPABASE_URL}/rest/v1/`),
+      database_host: new URL(process.env.SUPABASE_URL).host,
       read_at: new Date().toISOString(),
       retired: RETIRED_SLUG.test(pod.slug),
       siblings: (siblings || []).map(s => ({ ...s, retired: RETIRED_SLUG.test(s.slug) })),

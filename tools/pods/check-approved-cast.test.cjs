@@ -2,7 +2,7 @@
 import { describe, it, expect } from 'vitest'
 import { createRequire } from 'module'
 const require = createRequire(import.meta.url)
-const { checkApprovedCast, fromAnswer, parseArgs } = require('./check-approved-cast.cjs')
+const { checkApprovedCast, fromAnswer, parseArgs, podSourceOf } = require('./check-approved-cast.cjs')
 
 const approved = {
   voices: { target: { m: 'cartesia_man', f: 'cartesia_woman' }, known: { m: 'cartesia_tom', f: 'cartesia_charlotte' } },
@@ -17,6 +17,7 @@ const clips = {
 const good = {
   id: 'nld_for_eng:pod-1-new-voices:SC01-S001', global_order: 1, speaker: 'Jan', target_text: 'Hoi. Kom mee.', known_text: 'Hi. Come along.',
   target_audio_id: 't', known_audio_id: 'k', sentence_audio_ids: ['t1', 't2'], sentence_known_audio_ids: ['k1', 'k2'], takeg_audio_ids: null,
+  explainer_audio_id: null, note_audio_id: null,
 }
 const kinds = (change, left) => checkApprovedCast({ rows: [{ ...good, ...change }], clips, approved, left }).faults.map((f) => f.kind)
 
@@ -43,6 +44,20 @@ describe('checkApprovedCast', () => {
     expect(() => fromAnswer({ pod_id: 'a:b', live_database: false }, 'a:b')).toThrow(/live/)
     expect(() => fromAnswer({ pod_id: 'a:b', live_database: true, scenes: [{ lines: [{ id: 'l', audio: { loaded: true } }] }] }, 'a:b')).toThrow(/not read/)
   })
+  it('fails a clip in a field nothing plays', () => expect([...kinds({ explainer_audio_id: 'old' }), ...kinds({ note_audio_id: 'old' })]).toEqual(['unread', 'unread']))
+  it('fails different accents, lists different punctuation', () => {
+    const one = (said) => checkApprovedCast({ rows: [{ ...good, target_text: 'Å gå.', known_text: 'Go.', sentence_audio_ids: null, sentence_known_audio_ids: null }], approved,
+      clips: { t: { text: said, voice_id: 'cartesia_man' }, k: { text: 'Go.', voice_id: 'cartesia_tom' } } })
+    expect(one('A ga.').tally).toEqual({ words: 1 })
+    expect([one('Å gå?').ok, one('Å gå?').toHear.length, one('å gå.').toHear.length]).toEqual([true, 1, 0])
+  })
+  it('counts the lines for each approved voice', () => expect(checkApprovedCast({ rows: [good], clips, approved }).voiceLines).toEqual({ 'target m cartesia_man': 1, 'known m cartesia_tom': 1 }))
+  it("follows the app to the pod it really serves", () => {
+    const src = "export function podSourceCourse(courseCode: string): string {\n  if (courseCode === 'cym_nv2_for_eng') return 'cym_n_for_eng'\n  return courseCode\n}\n"
+    expect([podSourceOf(src, 'cym_nv2_for_eng'), podSourceOf(src, 'nld_for_eng')]).toEqual(['cym_n_for_eng', 'nld_for_eng'])
+    expect(() => podSourceOf('export const map = {}', 'nld_for_eng')).toThrow(/cannot be told/)
+  })
+  it('refuses a retired pod', () => expect(() => fromAnswer({ pod_id: 'a:b', live_database: true, retired: true, scenes: [] }, 'a:b')).toThrow(/retired/))
   it('refuses a missing, misspelt or pathless flag', () => {
     for (const a of [['a.json', '--app', 'x'], ['a.json', '--lft', 'l', '--app', 'x'], ['a.json', '--left', '--app', 'x'], ['a.json', '--no-left']]) expect(() => parseArgs(a)).toThrow()
     expect(parseArgs(['a.json', '--no-left', '--app', 'x'])).toMatchObject({ approved: 'a.json', noLeft: true })
