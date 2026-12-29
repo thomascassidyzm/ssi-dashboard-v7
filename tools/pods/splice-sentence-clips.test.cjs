@@ -88,6 +88,7 @@ async function main () {
     assert.strictEqual(T.wrongVoice({ voice_id: 'cartesia_96355f3d-0179-4c9a-a8d8-11ef0779a9b8' }, cast).reason, 'whole_turn_clip_other_voice')
     assert.strictEqual(T.wrongVoice({ voice_id: null }, cast).reason, 'whole_turn_clip_other_voice')
     assert.strictEqual(T.wrongVoice(null, cast).reason, 'no_whole_turn_clip')
+    assert.strictEqual(T.wrongVoice({ voice_id: cast }, null).reason, 'no_cast_voice')
   })
 
   console.log('level measurement (synthesised audio, true levels known by construction)')
@@ -211,7 +212,7 @@ async function main () {
 
   it('scopes the rule to courses whose text has been read', () => {
     assert.ok(T.ELLIPSIS_IS_HESITATION.has('hrv_for_eng'))
-    for (const c of ['fra_for_eng', 'gle_for_eng', 'zho_for_eng']) {
+    for (const c of ['fra_for_eng', 'gle_for_eng', 'zho_for_eng', 'cym_s_for_eng']) {
       assert.ok(!T.ELLIPSIS_IS_HESITATION.has(c), `${c} must not be swept in silently`)
     }
   })

@@ -87,7 +87,7 @@
  *
  * --held-only (how Popty's route runs it, cs #149): a held copy only, one line at a time, the pod and the line checked
  * in the same transaction as the write, stopping at the first difference or error, and leaving an undo file the switch
- * tool runs: held-run.cjs. A line whose own recording is not in the cast voice is refused (wrongVoice).
+ * tool runs: held-run.cjs. A line is refused unless its own recordings, both languages, are in the cast voices (wrongVoice).
  *
  * Read-only without --apply — and a dry run still downloads, splices and runs
  * every gate, so the refusal list it prints is the real one, not an estimate.
@@ -244,6 +244,7 @@ const sameWords = (a, b) => {
  * voice's name, so a line still on its old recording would put the old voice under the new name (cs #149).
  */
 function wrongVoice (clip, castVoiceId) {
+  if (!castVoiceId) return { reason: 'no_cast_voice' }
   if (!clip) return { reason: 'no_whole_turn_clip' }
   if (clip.voice_id && canonicalVoiceId(clip.voice_id) === canonicalVoiceId(castVoiceId)) return null
   return { reason: 'whole_turn_clip_other_voice', clip_voice: clip.voice_id || null, cast_voice: castVoiceId }
@@ -366,17 +367,26 @@ if (!COURSE) {
       const voiceId = p8.canonicalClipVoiceId
         ? p8.canonicalClipVoiceId(voice.voice_id, voice.provider || 'azure')
         : voice.voice_id
+      // A held run cuts nothing for a line unless BOTH its own recordings, target and spoken translation, are in the
+      // voices its speaker is cast in. Before the free lookup, so a line whose pieces all exist is held to it too.
       if (HELD_ONLY) {
-        let clip = null
-        if (row.target_audio_id) {
-          const { data, error: cerr } = await supabase.from('course_audio').select('id, voice_id').eq('id', row.target_audio_id).maybeSingle()
-          if (cerr) throw new Error(cerr.message)
-          clip = data
-        }
-        const wrong = wrongVoice(clip, voiceId)
-        if (wrong) {
-          refusals.push({ id: row.id, order: row.global_order, n, ...wrong, text: row.target_text, target_audio_id: row.target_audio_id })
-          stats.refused++; return
+        const known = p8.resolvePodSpeakerVoice(pod.speakers, row.speaker, 'known')
+        const sides = [
+          { side: 'target', clipId: row.target_audio_id, castVoice: voiceId },
+          { side: 'known', clipId: row.known_audio_id, castVoice: known && p8.canonicalClipVoiceId(known.voice_id, known.provider) },
+        ]
+        for (const { side, clipId, castVoice } of sides) {
+          let clip = null
+          if (clipId) {
+            const { data, error: cerr } = await supabase.from('course_audio').select('id, voice_id').eq('id', clipId).maybeSingle()
+            if (cerr) throw new Error(cerr.message)
+            clip = data
+          }
+          const wrong = wrongVoice(clip, castVoice)
+          if (wrong) {
+            refusals.push({ id: row.id, order: row.global_order, n, side, ...wrong, text: row.target_text, clip_id: clipId })
+            stats.refused++; return
+          }
         }
       }
 
