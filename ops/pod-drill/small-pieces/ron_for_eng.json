@@ -252,7 +252,7 @@
     [
      "Poftiți cafeaua dumneavoastră.",
      "Here's your coffee.",
-     "Romanian says \"coffee\" before \"your\"; English says it last."
+     "\"Poftiți\" alone means \"go ahead\", so only the whole sentence matches."
     ]
    ]
   },
@@ -267,40 +267,6 @@
     [
      "Pa.",
      "Goodbye."
-    ]
-   ]
-  },
-  {
-   "course": "ron_for_eng",
-   "id": "SC04-S003",
-   "pieces": [
-    [
-     "Nu,",
-     "No,"
-    ],
-    [
-     "îmi pare rău,",
-     "I'm sorry,"
-    ],
-    [
-     "sunt ocupat",
-     "I'm busy"
-    ],
-    [
-     "mâine.",
-     "tomorrow."
-    ],
-    [
-     "Dar hai să vorbim",
-     "But let's talk"
-    ],
-    [
-     "sâmbătă.",
-     "on Saturday."
-    ],
-    [
-     "Până atunci.",
-     "See you then."
     ]
    ]
   },
@@ -467,15 +433,12 @@
     [
      "Sunt asistentă medicală,",
      "I'm a nurse,",
-     "\"Nurse\" is two long words in Romanian."
+     "\"Nurse\" is two words in Romanian."
     ],
     [
-     "la spitalul",
-     "at the hospital"
-    ],
-    [
-     "de după colț.",
-     "just round the corner."
+     "la spitalul de după colț.",
+     "at the hospital just round the corner.",
+     "The Romanian word for \"the hospital\" keeps this form only with \"round the corner\" after it."
     ],
     [
      "Dar tu?",
@@ -529,7 +492,7 @@
     [
      "Sunt asistentă medicală.",
      "I'm a nurse.",
-     "\"Nurse\" is two long words in Romanian."
+     "\"Nurse\" is two words in Romanian."
     ],
     [
      "Lucrez",
@@ -540,12 +503,9 @@
      "at the hospital."
     ],
     [
-     "Este aproape",
-     "It's near"
-    ],
-    [
-     "de aici.",
-     "here."
+     "Este aproape de aici.",
+     "It's near here.",
+     "\"De aici\" alone means \"from here\"."
     ],
     [
      "Și tu ce faci?",
@@ -784,13 +744,9 @@
    "id": "SC07-S010",
    "pieces": [
     [
-     "Sunt",
-     "That's"
-    ],
-    [
-     "opt lire și patruzeci",
-     "eight pound forty",
-     "One price."
+     "Sunt opt lire și patruzeci",
+     "That's eight pound forty",
+     "\"Sunt\" alone means \"I am\"; it matches only with the price."
     ],
     [
      "în total.",
@@ -1131,29 +1087,12 @@
   },
   {
    "course": "ron_for_eng",
-   "id": "SC08-S011",
-   "pieces": [
-    [
-     "Mâncați ceva",
-     "Are you eating"
-    ],
-    [
-     "în seara asta?",
-     "tonight?"
-    ]
-   ]
-  },
-  {
-   "course": "ron_for_eng",
    "id": "SC08-S012",
    "pieces": [
     [
-     "Nu știu",
-     "I'm not sure"
-    ],
-    [
-     "dacă mi-e foame.",
-     "if I'm hungry."
+     "Nu știu dacă mi-e foame.",
+     "I'm not sure if I'm hungry.",
+     "\"Nu știu\" alone means \"I don't know\"; the match needs \"if\"."
     ],
     [
      "Aveți",
@@ -1178,12 +1117,9 @@
      "Here it is."
     ],
     [
-     "Fish and chips-ul",
-     "The fish and chips"
-    ],
-    [
-     "este foarte bun.",
-     "are very good."
+     "Fish and chips-ul este foarte bun.",
+     "The fish and chips are very good.",
+     "Romanian says \"is\", English \"are\", so the verb must stay with \"fish and chips\"."
     ]
    ]
   },
@@ -1275,14 +1211,17 @@
      "Good evening."
     ],
     [
-     "Avem o rezervare",
-     "We have a booking",
-     "One phrase; it is cut nowhere without leaving \"we have\" for a long word."
+     "Avem",
+     "We have"
+    ],
+    [
+     "o rezervare",
+     "a booking"
     ],
     [
      "pentru două persoane,",
      "for two,",
-     "Romanian says \"for two people\"; the parts do not match alone."
+     "\"For two\" is \"for two people\" in Romanian."
     ],
     [
      "pe numele Davies.",
@@ -1307,12 +1246,9 @@
      "follow me."
     ],
     [
-     "Poftim,",
-     "Here are"
-    ],
-    [
-     "meniurile.",
-     "the menus."
+     "Poftim, meniurile.",
+     "Here are the menus.",
+     "\"Poftim\" alone means \"here you are\"."
     ]
    ]
   },
@@ -1682,13 +1618,9 @@
      "Yes,"
     ],
     [
-     "sunt",
-     "they're"
-    ],
-    [
-     "pe culoarul acela,",
-     "down that aisle,",
-     "Romanian says \"aisle\" before \"that\"; English says it last."
+     "sunt pe culoarul acela,",
+     "they're down that aisle,",
+     "\"Sunt\" alone is heard as \"I'm\"."
     ],
     [
      "în stânga.",
@@ -1727,12 +1659,9 @@
      "I think so,"
     ],
     [
-     "dar trebuie",
-     "but you'll have to"
-    ],
-    [
-     "să te uiți",
-     "look"
+     "dar trebuie să te uiți",
+     "but you'll have to look",
+     "The Romanian \"you\" comes only with \"look\"."
     ],
     [
      "să fii sigur.",
@@ -1745,12 +1674,9 @@
    "id": "SC10-S005",
    "pieces": [
     [
-     "Am nevoie și",
-     "I also need to get"
-    ],
-    [
-     "de cremă de soare",
-     "some sunscreen"
+     "Am nevoie și de cremă de soare",
+     "I also need to get some sunscreen",
+     "The Romanian \"need\" is unfinished without the thing needed."
     ],
     [
      "și pastă de dinți.",
@@ -1838,7 +1764,7 @@
     [
      "Ești foarte amabil!",
      "That's very kind of you!",
-     "One set reply; Romanian says \"you are very kind\"."
+     "Romanian says \"you are very kind\"; only the whole phrase matches."
     ],
     [
      "Da,",
@@ -1849,17 +1775,14 @@
      "I'm on holiday,"
     ],
     [
-     "și trebuie",
-     "and I need"
-    ],
-    [
-     "să exersez mai mult",
-     "to practice more"
+     "și trebuie să exersez mai mult",
+     "and I need to practice more",
+     "The Romanian \"I\" comes only with \"practice\"."
     ],
     [
      "ca să vorbesc mai bine română.",
      "to speak Romanian better.",
-     "Romanian says \"better\" before \"Romanian\"; English says it last."
+     "Romanian says \"better\" before \"Romanian\"."
     ],
     [
      "Mulțumesc mult",
