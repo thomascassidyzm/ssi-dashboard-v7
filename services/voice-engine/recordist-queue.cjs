@@ -1436,15 +1436,48 @@ async function usableHumanTakeKeys(db, language, role, texts, ownVoices, courseC
 }
 
 /**
- * Run `read(batch)` over every batch, never more than `limit` at a time, and answer the results in
- * batch order: what Promise.all(batches.map(read)) answers, without sending them all at once.
+ * ONE LIMIT OF SIX for this process's clip reads by id (job #989, 29 Dec 2026): every batch that reads
+ * clips by id through readBatches or clipVoicesById takes one of these six places, whichever list
+ * wants it, so two lists building together still send six and not twelve. Before this each call sent
+ * all its batches at once: 29 together filled the shared pool of 30 database connections at 10:08:54Z,
+ * beside a ~220 MB fall in the live database's free memory.
  *
- * WHY SIX (job #989, 29 Dec 2026): a course's clip ids make dozens of batches. Sent together, 29 of them
- * filled the shared pool of 30 database connections at 10:08:54Z, beside a ~220 MB fall in the live
- * database's free memory. A batch that answers { error } is kept in its place for the caller to throw on,
- * so the first failing batch still names the failure; a read that rejects rejects the whole call.
+ * TWO OF THE SIX ARE KEPT FOR PEOPLE. A background read can hold its place for a long time, because the
+ * load governor makes it wait while the database is busy; a person opening their booth is never governed
+ * and must not queue behind that. So background work (keep-warm, scripts) uses four, and people go first.
  */
-async function readBatches(batches, read, limit = 6) {
+const CLIP_READS_AT_ONCE = 6
+const CLIP_READS_BACKGROUND = 4
+const clipReads = { people: 0, background: 0, peopleWaiting: [], backgroundWaiting: [] }
+function admitClipReads() {
+  while (clipReads.people + clipReads.background < CLIP_READS_AT_ONCE) {
+    if (clipReads.peopleWaiting.length) {
+      clipReads.people += 1
+      clipReads.peopleWaiting.shift()()
+    } else if (clipReads.backgroundWaiting.length && clipReads.background < CLIP_READS_BACKGROUND) {
+      clipReads.background += 1
+      clipReads.backgroundWaiting.shift()()
+    } else return
+  }
+}
+async function inClipReadPlace(read) {
+  const lane = inHumanRequest() ? 'people' : 'background'
+  await new Promise((admitted) => { clipReads[`${lane}Waiting`].push(admitted); admitClipReads() })
+  try {
+    return await read()
+  } finally {
+    clipReads[lane] -= 1
+    admitClipReads()
+  }
+}
+
+/**
+ * Run `read(batch)` over every batch within the shared limit above, and answer the results in batch
+ * order: what Promise.all(batches.map(read)) answers, without sending them all at once. A batch that
+ * answers { error } is kept in its place for the caller to throw on, so the first failing batch still
+ * names the failure; a read that rejects rejects the whole call, and its unsent batches are not sent.
+ */
+async function readBatches(batches, read) {
   const results = new Array(batches.length)
   let next = 0
   let rejected = false
@@ -1452,14 +1485,14 @@ async function readBatches(batches, read, limit = 6) {
     while (!rejected && next < batches.length) {
       const i = next++
       try {
-        results[i] = await read(batches[i])
+        results[i] = await inClipReadPlace(() => read(batches[i]))
       } catch (err) {
         rejected = true
         throw err
       }
     }
   }
-  await Promise.all(Array.from({ length: Math.min(limit, batches.length) }, worker))
+  await Promise.all(Array.from({ length: Math.min(CLIP_READS_AT_ONCE, batches.length) }, worker))
   return results
 }
 
@@ -1478,7 +1511,7 @@ async function audioVoicesById(db, ids) {
   const wanted = [...new Set(ids.filter(Boolean))]
   const out = new Map()
   const PAGE = 100
-  // CONCURRENTLY, SIX AT A TIME (readBatches). The id list is known in full before
+  // CONCURRENTLY, within the shared limit (readBatches). The id list is known in full before
   // the first read, so the chunks depend on nothing but themselves — and run one after
   // another they were 566ms of the coverage page's 2.3s, six round-trips of pure waiting.
   const chunks = []
@@ -2643,15 +2676,15 @@ async function allPages(build) {
 }
 
 /**
- * The voice of each named clip: primary-key lookups, 100 ids a read, six reads at a time, each
- * retried twice. (audioVoicesById has the same limit of six, through readBatches, but no retry.)
+ * The voice of each named clip: primary-key lookups, 100 ids a read, within the limit of six
+ * it shares with readBatches, each retried twice.
  */
 async function clipVoicesById(db, ids) {
   const out = new Map()
   const chunks = []
   for (let i = 0; i < ids.length; i += 100) chunks.push(ids.slice(i, i + 100))
   let next = 0
-  const read = (chunk) => db.from('course_audio').select('id, voice_id').in('id', chunk)
+  const read = (chunk) => inClipReadPlace(() => db.from('course_audio').select('id, voice_id').in('id', chunk))
   const worker = async () => {
     while (next < chunks.length) {
       const chunk = chunks[next++]
@@ -4225,7 +4258,7 @@ async function fetchClipVoices(db, audioIds) {
   const ids = [...new Set((audioIds || []).filter(Boolean))]
   const out = new Map()
   const CHUNK = 200
-  // CONCURRENTLY, SIX AT A TIME, for the same reasons as audioVoicesById: the ids are
+  // CONCURRENTLY, within the shared limit, for the same reasons as audioVoicesById: the ids are
   // all known up front and the chunks are independent.
   const chunks = []
   for (let i = 0; i < ids.length; i += CHUNK) chunks.push(ids.slice(i, i + CHUNK))
