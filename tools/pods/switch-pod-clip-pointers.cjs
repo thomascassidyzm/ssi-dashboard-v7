@@ -36,9 +36,11 @@ require('dotenv').config({ path: path.join(__dirname, '..', '..', '.env.psql'), 
 // the other voice — Kai's #508 shape for the scene-21 "October. November. December." Narrator line, which otherwise
 // answers the Interlocutor in the same voice. Learner progress is filed under the slot id, which a relabel does not
 // move; the cast itself travels in the plan's `speakers` block, so a relabel and its cast land in one transaction.
-const SWITCHABLE = ['target_text', 'target_audio_id', 'known_audio_id', 'speaker', 'sentence_audio_ids', 'takeg_audio_ids', 'atom_map_fine'];
+// sentence_known_audio_ids (cs #149): only EMPTIED on a held pod, for a line that cannot be split alike in both languages
+// and so plays whole, or put back by the rollback. Swapping one set of English clips for another is refused.
+const SWITCHABLE = ['target_text', 'target_audio_id', 'known_audio_id', 'speaker', 'sentence_audio_ids', 'sentence_known_audio_ids', 'takeg_audio_ids', 'atom_map_fine'];
 const JSONB = new Set(['atom_map_fine']);
-const UUID_ARRAYS = new Set(['sentence_audio_ids', 'takeg_audio_ids']);
+const UUID_ARRAYS = new Set(['sentence_audio_ids', 'sentence_known_audio_ids', 'takeg_audio_ids']);
 const BOUNDARY = /(?<=[.!?])\s+/; // the player's POD_SENTENCE_BOUNDARY
 const sentenceCount = (t) => String(t || '').split(BOUNDARY).map((s) => s.trim()).filter(Boolean).length;
 const clipCount = (ids) => (Array.isArray(ids) ? ids.filter(Boolean).length : 0);
@@ -52,8 +54,9 @@ function clipIdsOf(fields) {
   return ids;
 }
 
-/** Pure: what is wrong with a plan (empty = fine). `existing` = Set of course_audio ids that exist. */
-function planProblems(plan, existing) {
+/** Pure: what is wrong with a plan (empty = fine). `existing` = Set of course_audio ids that exist. `held` = the pod is
+ *  held: no learner progress is filed under its slots, so a row's unit count may change there (cs #149). */
+function planProblems(plan, existing, { held = false } = {}) {
   const out = [];
   if (!plan || !plan.podId || !Array.isArray(plan.rows) || !plan.rows.length) return ['plan needs podId and rows'];
   const seen = new Set();
@@ -70,7 +73,11 @@ function planProblems(plan, existing) {
     if ('sentence_audio_ids' in r.after) {
       const b = clipCount(r.before.sentence_audio_ids), a = clipCount(r.after.sentence_audio_ids);
       const unitsBefore = b >= 2 ? b : 1, unitsAfter = a >= 2 ? a : 1;
-      if (unitsBefore !== unitsAfter) out.push(`${tag}: per-sentence units ${unitsBefore} → ${unitsAfter} moves learner slots — use pod-switchover.cjs`);
+      if (unitsBefore !== unitsAfter && !held) out.push(`${tag}: per-sentence units ${unitsBefore} → ${unitsAfter} moves learner slots — use pod-switchover.cjs`);
+    }
+    if ('sentence_known_audio_ids' in r.after) {
+      if (!held) out.push(`${tag}: sentence_known_audio_ids may change on a held pod only`);
+      if (clipCount(r.before?.sentence_known_audio_ids) && clipCount(r.after.sentence_known_audio_ids)) out.push(`${tag}: sentence_known_audio_ids may only be emptied or put back here`);
     }
     if ('known_audio_id' in r.after && r.before.known_audio_id && r.after.known_audio_id &&
         r.before.known_audio_id !== r.after.known_audio_id) {
@@ -108,7 +115,8 @@ async function main() {
   await pg.connect();
   const allIds = [...new Set(plan.rows.flatMap((r) => clipIdsOf(r.after || {})))];
   const { rows: found } = await pg.query('select id::text from course_audio where id = any($1::uuid[])', [allIds]);
-  const problems = planProblems(plan, new Set(found.map((f) => f.id)));
+  const { rows: [pod] } = await pg.query('select visibility from listening_pods where id = $1', [plan.podId]);
+  const problems = planProblems(plan, new Set(found.map((f) => f.id)), { held: pod?.visibility === 'held' });
   const { rows: cur } = await pg.query(`select id, pod_id, ${SWITCHABLE.join(', ')} from listening_pod_sentences where id = any($1::text[])`, [plan.rows.map((r) => r.id)]);
   const byId = new Map(cur.map((c) => [c.id, c]));
   for (const r of plan.rows) {
@@ -145,6 +153,9 @@ async function main() {
 
   await pg.query('begin');
   try {
+    // The checks above allowed for a held pod; lock the pod so it cannot be put live between those checks and the commit.
+    const { rows: [now] } = await pg.query('select visibility from listening_pods where id = $1 for update', [plan.podId]);
+    if (now?.visibility !== pod?.visibility) throw new Error(`the pod went from ${pod?.visibility} to ${now?.visibility} under the switch`);
     for (const r of plan.rows) {
       const keys = Object.keys(r.after);
       const cast = (k) => (JSONB.has(k) ? '::jsonb' : UUID_ARRAYS.has(k) ? '::uuid[]' : (k === 'target_audio_id' || k === 'known_audio_id') ? '::uuid' : '');

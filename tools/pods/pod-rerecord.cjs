@@ -30,7 +30,8 @@
  * WHAT GOES LIVE AND WHAT DOES NOT. Only fields a learner's slots do not hang on: the per-row unit count
  * (sentence_audio_ids length) is preserved exactly — a split row is re-pointed onto the same number of new
  * sentence clips, an unsplit row stays unsplit — so learner progress is untouched (switch-pod-clip-pointers.cjs
- * enforces it again). The English known side is not touched.
+ * enforces it again). The English known side is not touched. On a HELD copy only, `plan --whole-if-unmatched` may
+ * empty both sides' sentence clips on a line that cannot be split alike in both languages, so it plays whole.
  */
 const fs = require('fs')
 const path = require('path')
@@ -125,6 +126,57 @@ function newTakeg (row, sentenceCount, takeId, sentenceClip) {
     if (a === b) return sentenceClip(a)
     return null
   })
+}
+
+/**
+ * Pure: one row's switch, or {left: why}. NO OLD-VOICE CLIP SURVIVES A SWITCHED ROW (cs #149, 2026-12-29): the whole
+ * line moves to the new take, so an array this step cannot refill from that take is emptied, never left pointing at
+ * the retired voice; the player then drills from the sentence clips or plays the whole line.
+ * `attachSplits` (a HELD copy only) also gives a several-sentence row its sentence clips when it has none or another
+ * number, e.g. after a wording edit emptied them. That changes the unit count learner progress is filed under, so it
+ * is opt-in, and switch-pod-clip-pointers.cjs refuses it on any pod that is not held.
+ * `wholeIfUnmatched` (a HELD copy only): a line whose two languages would not end with the same number of sentence
+ * clips, or whose cut was refused (`sentences` null), moves to the new take and has its sentence clips emptied on BOTH
+ * sides, so it plays whole; splice-sentence-clips.cjs may later cut both sides together.
+ * `emptyTakeg` empties takeg_audio_ids and never refills it (cs #149: the player downloads that column, never plays it).
+ */
+function rowSwitch (r, sentences, takeId, sentenceClip, { attachSplits = false, wholeIfUnmatched = false, emptyTakeg = false } = {}) {
+  for (const k of ['target_audio_id', 'sentence_audio_ids', 'takeg_audio_ids', 'atom_map_fine', ...(wholeIfUnmatched ? ['sentence_known_audio_ids'] : [])]) {
+    if (!(k in r)) throw new Error(`rows-before.json has no ${k}: run the snapshot stage first`)
+  }
+  if (!sentences && !wholeIfUnmatched) return { left: 'cut refused' }
+  const n = sentences ? sentences.length : 0
+  const before = { target_audio_id: r.target_audio_id }; const after = { target_audio_id: takeId }
+  const old = (r.sentence_audio_ids || []).filter(Boolean).length
+  const known = (r.sentence_known_audio_ids || []).filter(Boolean).length
+  const matched = n >= 2 && known === n && (old === n || attachSplits) && sentences.every((_, i) => sentenceClip(i))
+  // One sentence by the text but several clips (Thai) stays a decision: it falls through to `left` below.
+  const whole = wholeIfUnmatched && !matched && !(n === 1 && old >= 2)
+  if (whole) {
+    for (const k of ['sentence_audio_ids', 'sentence_known_audio_ids']) {
+      if ((r[k] || []).length) { before[k] = r[k]; after[k] = null }
+    }
+  } else if (old >= 2 || (attachSplits && n >= 2)) {
+    // Thai has no . ! ? so its lines read as ONE sentence here: flattening their clips is a decision, never a default.
+    if (n < 2) return { left: `has ${old} sentence clips but the text reads as one sentence` }
+    const ids = sentences.map((_, i) => sentenceClip(i))
+    if (ids.some((x) => !x)) return { left: 'sentence clips incomplete' }
+    if (n !== old && !attachSplits) return { left: `has ${old} sentence clips but the text has ${n} sentences` }
+    before.sentence_audio_ids = r.sentence_audio_ids; after.sentence_audio_ids = ids
+  } else if (old) {
+    before.sentence_audio_ids = r.sentence_audio_ids; after.sentence_audio_ids = null
+  }
+  let tg = emptyTakeg || whole ? undefined : newTakeg(r, n, takeId, sentenceClip)
+  if (tg === undefined && (r.takeg_audio_ids || []).some(Boolean)) tg = null
+  if (tg !== undefined) {
+    before.takeg_audio_ids = r.takeg_audio_ids; after.takeg_audio_ids = tg
+    // ms spans in atom_map_fine described the OLD Take G's timebase; nothing measures them on the new take.
+    if (Array.isArray(r.atom_map_fine) && r.atom_map_fine.some((u) => u && (u.target_start_ms != null || u.target_end_ms != null))) {
+      before.atom_map_fine = r.atom_map_fine
+      after.atom_map_fine = r.atom_map_fine.map((u) => (u && (u.target_start_ms != null || u.target_end_ms != null) ? { ...u, target_start_ms: null, target_end_ms: null } : u))
+    }
+  }
+  return { before, after }
 }
 
 // ── IO ──────────────────────────────────────────────────────────────────────────────────────────────────────
@@ -332,35 +384,36 @@ async function publish () {
   console.log(`${GO ? 'PUBLISH' : 'DRY RUN'} ${POD_ID}:`, JSON.stringify(tally))
 }
 
+/** Pure: why this row's take may not be used (null = fine). A fresh snapshot can hold newer words or picks than the take. */
+function takeProblem (r, t, e, voiceNow) {
+  if (!t) return 'no take'
+  if (!t.result.ok) return 'take refused'
+  if (t.text !== r.target_text) return 'the words changed since the take'
+  if (t.voiceId !== voiceNow) return 'the picked voice changed since the take'
+  if (!e) return 'not cut'
+  if (e.takeId !== t.result.audioId) return 'cut from another take'
+  return null
+}
+
 function plan () {
   const rows = readJ('rows-before.json'); const speakers = readJ('speakers-before.json'); const picks = readJ('picks.json')
   const takes = readJ('takes.json'); const out = readJ('cuts.json'); const pub = readJ('published.json', {})
   const switchPlan = { podId: POD_ID, jobLabel: JOB, rows: [], speakers: { before: speakers, after: recastSpeakers(speakers, picks, LANG) } }
   const left = []
+  const voiceNow = new Map(castedRows().map((c) => [c.row.id, c.voiceId]))
+  const opts = { attachSplits: argv.includes('--attach-splits'), wholeIfUnmatched: argv.includes('--whole-if-unmatched'), emptyTakeg: argv.includes('--empty-takeg') }
   for (const r of rows) {
     const t = takes[r.id]; const e = out[r.id]
-    if (!t || !t.result.ok || !e || e.refused) { left.push({ g: r.global_order, why: !t ? 'no take' : !t.result.ok ? 'take refused' : 'cut refused' }); continue }
-    const n = e.sentences.length
-    const sentenceClip = (i) => (n === 1 ? e.takeId : (pub[`${r.id}:${i}`] || {}).id || null)
-    const before = { target_audio_id: r.target_audio_id }; const after = { target_audio_id: e.takeId }
-    const split = (r.sentence_audio_ids || []).filter(Boolean).length >= 2
-    if (split) {
-      const ids = e.sentences.map((_, i) => sentenceClip(i))
-      if (ids.length !== r.sentence_audio_ids.filter(Boolean).length || ids.some((x) => !x)) { left.push({ g: r.global_order, why: 'sentence clips incomplete' }); continue }
-      before.sentence_audio_ids = r.sentence_audio_ids; after.sentence_audio_ids = ids
-    }
-    const tg = newTakeg(r, n, e.takeId, sentenceClip)
-    if (tg !== undefined) {
-      before.takeg_audio_ids = r.takeg_audio_ids; after.takeg_audio_ids = tg
-      // ms spans in atom_map_fine described the OLD Take G's timebase; nothing measures them on the new take.
-      if (Array.isArray(r.atom_map_fine) && r.atom_map_fine.some((u) => u && (u.target_start_ms != null || u.target_end_ms != null))) {
-        before.atom_map_fine = r.atom_map_fine
-        after.atom_map_fine = r.atom_map_fine.map((u) => (u && (u.target_start_ms != null || u.target_end_ms != null) ? { ...u, target_start_ms: null, target_end_ms: null } : u))
-      }
-    }
-    switchPlan.rows.push({ id: r.id, before, after })
+    const why = takeProblem(r, t, e, voiceNow.get(r.id))
+    if (why) { left.push({ g: r.global_order, why }); continue }
+    const sentences = e.refused ? null : e.sentences
+    const sentenceClip = (i) => (sentences.length === 1 ? e.takeId : (pub[`${r.id}:${i}`] || {}).id || null)
+    const sw = rowSwitch(r, sentences, e.takeId, sentenceClip, opts)
+    if (sw.left) { left.push({ g: r.global_order, why: sw.left }); continue }
+    switchPlan.rows.push({ id: r.id, ...sw })
   }
-  writeJ('switch-plan.json', switchPlan)
+  writeJ('switch-plan.json', switchPlan); writeJ('switch-left.json', left)
+  if (left.length) console.log(`WARNING: ${left.length} rows stay WHOLLY in the old voice; settle them (switch-left.json) before learners get this pod`)
   console.log(`switch plan: ${switchPlan.rows.length}/${rows.length} rows; not switchable: ${left.length}${left.length ? ' ' + JSON.stringify(left) : ''}`)
   console.log(`dry run:  node tools/pods/switch-pod-clip-pointers.cjs ${st('switch-plan.json')}`)
 }
@@ -399,10 +452,10 @@ function page () {
   console.log(`page: ${path.join(outDir, 'index.html')} (${nT} takes, ${nP} cuts, ${flags.length} flagged)`)
 }
 
-module.exports = { findExistingClip, speakerGenders, recastSpeakers, newTakeg, partitionUnits, glueLeadingInterjection }
+module.exports = { findExistingClip, speakerGenders, recastSpeakers, newTakeg, rowSwitch, takeProblem, partitionUnits, glueLeadingInterjection }
 
 if (require.main === module) {
   const stages = { snapshot, render, cut, publish, plan, page }
-  if (!COURSE || !stages[STAGE]) { console.error(`usage: pod-rerecord.cjs <course> <${Object.keys(stages).join('|')}> [--pod=pod-1] [--job=#N] [--go] [--out=dir]`); process.exit(1) }
+  if (!COURSE || !stages[STAGE]) { console.error(`usage: pod-rerecord.cjs <course> <${Object.keys(stages).join('|')}> [--pod=pod-1] [--job=#N] [--go] [--attach-splits] [--whole-if-unmatched] [--empty-takeg] [--out=dir]`); process.exit(1) }
   Promise.resolve(stages[STAGE]()).catch((e) => { console.error('FATAL', e.message || e); process.exit(1) })
 }
