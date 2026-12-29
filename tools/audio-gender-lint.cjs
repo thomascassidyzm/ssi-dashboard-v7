@@ -45,6 +45,7 @@ require('dotenv').config({ path: path.resolve(__dirname, '..', '.env') })
 // Gendered-speech markers live in one shared module so this lint and the voice
 // picker (tools/pod-recolour.cjs) judge gender identically.
 const { GENDERED_FORMS } = require('./gendered-speech.cjs')
+const { canonicalLanguage } = require('../services/shared/clip-identity.cjs')
 
 const supabase = createClient(process.env.SUPABASE_URL, process.env.SUPABASE_SERVICE_KEY)
 
@@ -93,7 +94,7 @@ async function fetchAllAudio(courseCode) {
   let rows = [], from = 0, page = 1000
   while (true) {
     const { data, error } = await supabase.from('course_audio')
-      .select('id, role, text, voice_id, origin, s3_key, lego_id')
+      .select('id, role, language, text, voice_id, origin, s3_key, lego_id')
       .eq('course_code', courseCode).range(from, from + page - 1)
     if (error) throw new Error(error.message)
     if (!data || !data.length) break
@@ -118,7 +119,9 @@ async function lintCourse(courseCode, langCode) {
     return { courseCode, langCode, supported: false, note: forms && forms.note }
   }
   const castMap = loadCastMap(courseCode)
-  const rows = (await fetchAllAudio(courseCode)).filter(r => SPOKEN_ROLES.has(r.role))
+  // pod_atom holds both sides of a small pod piece (cs #963): only the ones in this course's target language are read here.
+  const rows = (await fetchAllAudio(courseCode)).filter(r => SPOKEN_ROLES.has(r.role) &&
+    (r.role !== 'pod_atom' || !r.language || canonicalLanguage(r.language) === canonicalLanguage(langCode)))
 
   const flags = []
   let unknownVoice = 0
