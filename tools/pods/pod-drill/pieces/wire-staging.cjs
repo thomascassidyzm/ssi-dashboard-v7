@@ -16,6 +16,7 @@
 //   ... --course=<course>   that course alone (job #865)
 // A piece with either side unresolved leaves its whole turn playing as today, listed, and the run exits 1.
 // Refuses, writing nothing, to wire fewer pieces for a course than its file already holds: pass --allow-shrink to mean it.
+// Refuses, writing nothing, any turn whose pieces do not match in both languages (splits-match.cjs, cs #963).
 // Welsh is not in the plans and is never recorded (HUMAN_VOICE_COURSE): its file is its span pieces, unchanged.
 // NO TRIAL CLIP REACHES A LEARNER (job #628): every trial_ id (recorded.json from before podSide, ita/clips.json) is mapped
 // to its pod-only course_audio row through Popty's ops/pod-audio-rows/trial-to-row.json; a new render with podSide is
@@ -27,6 +28,7 @@ const root = appRoot();
 const OUT = path.join(root, APP_DATA_REL);
 const { piecesJson } = require('./pieces-format.cjs');
 const master = require('./master.cjs');
+const { splitFaults } = require('./splits-match.cjs');
 const WIRED = path.join(dir, 'wired.json');
 const rowMap = JSON.parse(fs.readFileSync(ROW_MAP, 'utf8'));
 // The note the served files carry, unchanged from the app-side generator and apply-row-ids.cjs, so the move is byte-identical.
@@ -105,12 +107,13 @@ function clipsFor(course, turn) {
 }
 
 (async () => {
-  const summary = {}, files = {}, unresolved = [], ids = new Set(), masterRed = [];
+  const summary = {}, files = {}, unresolved = [], ids = new Set(), masterRed = [], mismatched = [];
   for (const course of COURSES) {
     if (!PLANNED.includes(course)) {
       const { turns, red } = recastKnown(course, spansOf(course));
       if (red.length) { console.error(`REFUSED: ${course} English recast (spans/known-voice.json) does not fit the span pieces. Nothing written.\n${red.join('\n')}`); process.exit(4); }
       summary[course] = { turns: Object.keys(turns).length, whole: 0, split: 0, pieces: Object.values(turns).flat().length, spans: Object.keys(turns).length, recastKnown: knownVoice.filter((x) => x.turn.startsWith(`${course}:`)).length, unresolved: [] };
+      mismatched.push(...splitFaults(course, turns));
       files[course] = piecesJson({ course, note: NOTE_HUMAN }, turns);
       continue;
     }
@@ -140,9 +143,11 @@ function clipsFor(course, turn) {
       s.split++; s.pieces += t.pieces.length;
     }
     summary[course] = s;
+    mismatched.push(...splitFaults(course, turns));
     files[course] = piecesJson({ course, note: NOTE }, Object.fromEntries(Object.entries(turns).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))));
   }
   if (masterRed.length) { console.error(`REFUSED: ${masterRed.length} turn(s) do not follow the cut master (master.cjs). Nothing written.\n${masterRed.join('\n')}`); process.exit(4); }
+  if (mismatched.length) { console.error(`REFUSED: ${mismatched.length} fault(s) where a turn's pieces do not match in both languages (splits-match.cjs). Nothing written.\n${mismatched.join('\n')}`); process.exit(4); }
   // Trial ids to pod rows, in the files' own text (the apply-row-ids.cjs rule, _xNN variants included).
   const unmapped = new Set();
   const toRows = (body) => body.replace(/"(trial_[0-9A-Fa-f-]{36}(?:_x\d{2,3})?)"/g, (whole, id) => {
