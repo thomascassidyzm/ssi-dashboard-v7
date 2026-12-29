@@ -42,6 +42,7 @@ require('dotenv').config({ path: path.join(__dirname, '..', '..', '.env'), quiet
 require('dotenv').config({ path: path.join(__dirname, '..', '..', '.env.psql'), quiet: true })
 const { evidencePath } = require('../lib/evidence-path.cjs')
 const cuts = require('./drill-cuts.cjs')
+const { startGuard, recordRun, report } = require('./held-run.cjs')
 const { normalizeForAudio, normalizeForDb } = require('../../services/shared/text-normalize.cjs')
 
 const execFileP = promisify(execFile)
@@ -54,6 +55,7 @@ const [COURSE, STAGE] = argv.filter((a) => !a.startsWith('--'))
 const POD_ID = `${COURSE}:${flag('pod', 'pod-1')}`
 const JOB = String(flag('job', ''))
 const GO = flag('go', false) === true
+const HELD_ONLY = flag('held-only', false) === true // how Popty's route runs snapshot and publish: held-run.cjs
 const LANG = String(COURSE || '').split('_for_')[0]
 const DIR = path.dirname(evidencePath(`tools/pods/rerecord/${String(POD_ID).replace(/[:]/g, '_')}/x`))
 const st = (f) => path.join(DIR, f)
@@ -183,6 +185,7 @@ function rowSwitch (r, sentences, takeId, sentenceClip, { attachSplits = false, 
 async function pgClient () { const { Client } = require('pg'); const c = new Client({ connectionString: process.env.DATABASE_URL }); await c.connect(); return c }
 
 async function snapshot () {
+  if (HELD_ONLY) startGuard('pod-rerecord')
   const pg = await pgClient()
   const { rows } = await pg.query('select * from listening_pod_sentences where pod_id = $1 order by global_order', [POD_ID])
   const { rows: [pod] } = await pg.query('select speakers from listening_pods where id = $1', [POD_ID])
@@ -337,25 +340,45 @@ const dbKey = (x) => normalizeForDb(x).replace(/\s+/g, ' ').trim()
  * Pages the whole (course, language, voice) set, so >1000 rows cannot truncate it.
  */
 async function findExistingClip (sb, course, lang, tn, voiceId, role = 'target1') {
-  const want = dbKey(tn)
+  return (await voiceClips(sb, course, lang, voiceId, role)).get(dbKey(tn)) || null
+}
+/** Every clip of one voice in one role, by dbKey (first by id wins). publish reads this once per voice and role, never per clip. */
+async function voiceClips (sb, course, lang, voiceId, role = 'target1') {
+  const out = new Map()
   for (let from = 0; ; from += 1000) {
     const { data, error } = await sb.from('course_audio').select('id,text_normalized').eq('course_code', course).eq('language', lang)
       .eq('role', role).eq('voice_id', voiceId).order('id').range(from, from + 999)
     if (error) throw error
-    const hit = (data || []).find((c) => dbKey(c.text_normalized) === want)
-    if (hit) return hit
-    if (!data || data.length < 1000) return null
+    for (const c of data || []) { const k = dbKey(c.text_normalized); if (!out.has(k)) out.set(k, c) }
+    if (!data || data.length < 1000) return out
   }
 }
 async function publish () {
   const out = readJ('cuts.json'); if (!out) throw new Error('run cut first')
   const pub = readJ('published.json', {})
+  // Ids are chosen and saved before their upload: a run stopped between the upload and the row reuses the same id and
+  // file name next time, so no file is left over and none is made twice.
+  const pending = readJ('publish-pending.json', {})
+  const between = HELD_ONLY ? startGuard('pod-rerecord') : async () => {}
   const { createClient } = require('@supabase/supabase-js')
   const sb = createClient(process.env.SUPABASE_URL, process.env.SUPABASE_SERVICE_KEY, { auth: { persistSession: false } })
   const clipIndex = require('../../services/shared/clip-index.cjs')
   const { S3Client, PutObjectCommand, HeadObjectCommand } = require('@aws-sdk/client-s3')
-  const s3 = new S3Client({ region: process.env.AWS_REGION })
+  const s3 = require('../../services/shared/audio-store.cjs').wrapAudioClient(new S3Client({ region: process.env.AWS_REGION })) // R2 as well
+  const mustBeHeld = async () => {
+    if (!HELD_ONLY) return
+    const { data, error } = await sb.from('listening_pods').select('visibility').eq('id', POD_ID).maybeSingle()
+    if (error) throw error
+    if (data?.visibility !== 'held') throw new Error(`${POD_ID} is ${data?.visibility || 'not in the database'}, not held`)
+  }
+  await mustBeHeld()
+  const clips = new Map() // `${role}|${voiceId}` -> voiceClips
+  const run = { done: [], alreadyDone: [], notDone: [], stopped: null }
+  for (const e of Object.values(out)) for (const p of e.pieces) (pub[`${e.rowId}:${p.i}`] ? run.alreadyDone : run.notDone).push(`${e.rowId}:${p.i}`)
+  const settled = (k) => { run.done.push(k); run.notDone = run.notDone.filter((x) => x !== k) }
+  let recorded = false
   const tally = { reused: 0, inserted: 0, wouldInsert: 0, skippedSeam: 0 }
+  try {
   for (const e of Object.values(out)) {
     for (const p of e.pieces) {
       const key = `${e.rowId}:${p.i}`
@@ -364,11 +387,20 @@ async function publish () {
       const tn = normalizeForAudio(p.text)
       // An exact eq never finds the row (trigger strips trailing ?, PostgREST eq loses trailing spaces) and the insert then
       // hits unique_course_audio_per_voice (French #229): compare in JS on the DB key (findExistingClip).
-      const hit = await findExistingClip(sb, COURSE, LANG, tn, e.voiceId, role)
-      if (hit) { pub[key] = { id: hit.id, reused: true }; tally.reused++; if (GO) writeJ('published.json', pub); continue }
-      if (!GO) { tally.wouldInsert++; continue }
+      const vk = `${role}|${e.voiceId}`
+      if (!clips.has(vk)) clips.set(vk, await voiceClips(sb, COURSE, LANG, e.voiceId, role))
+      const known = clips.get(vk)
+      const hit = known.get(dbKey(tn))
+      if (hit) { pub[key] = { id: hit.id, reused: true }; tally.reused++; if (GO) { writeJ('published.json', pub); settled(key) } continue }
+      if (!GO) { tally.wouldInsert++; known.set(dbKey(tn), { id: 'would be filed by this run' }); continue }
       const body = fs.readFileSync(st(`pieces/${p.file}`))
-      const id = randomUUID()
+      await between(1)
+      await mustBeHeld()
+      // This row landing proves the login may write, so nothing is uploaded that could not then be filed.
+      if (HELD_ONLY && !recorded) { await recordRun(sb, { tool: 'pod-rerecord', operation: 'pod-rerecord-publish', podId: POD_ID, scope: { clips: run.notDone.length }, detail: { job: JOB } }); recorded = true }
+      const pk = `${vk}|${dbKey(tn)}`
+      const id = pending[pk] || randomUUID()
+      if (!pending[pk]) { pending[pk] = id; writeJ('publish-pending.json', pending) }
       const s3Key = `mastered/${id.toUpperCase()}.mp3`
       await s3.send(new PutObjectCommand({ Bucket: process.env.S3_BUCKET, Key: s3Key, Body: body, ContentType: 'audio/mpeg', CacheControl: 'public, max-age=31536000, immutable' }))
       await s3.send(new HeadObjectCommand({ Bucket: process.env.S3_BUCKET, Key: s3Key }))
@@ -376,11 +408,19 @@ async function publish () {
         voice_id: e.voiceId, origin: 'tts', s3_key: s3Key, duration_ms: Math.round(p.dur * 1000), file_size_bytes: body.length, word_timings: p.timings })
       if (insErr) throw new Error(`${key}: ${insErr.message}`)
       await clipIndex.writeThrough(sb, [{ id, course_code: COURSE, text: p.text, language: LANG, voice_id: e.voiceId, s3_key: s3Key, origin: 'tts' }], `pod-rerecord${JOB}`, console)
+      known.set(dbKey(tn), { id, text_normalized: tn })
       pub[key] = { id, reused: false, s3Key }
       tally.inserted++
       writeJ('published.json', pub)
+      settled(key)
     }
   }
+  } catch (err) {
+    if (!GO) throw err
+    run.stopped = err.message || String(err)
+    process.exitCode = 2
+  }
+  if (GO) report(`PUBLISH ${POD_ID}`, run)
   console.log(`${GO ? 'PUBLISH' : 'DRY RUN'} ${POD_ID}:`, JSON.stringify(tally))
 }
 
@@ -452,10 +492,10 @@ function page () {
   console.log(`page: ${path.join(outDir, 'index.html')} (${nT} takes, ${nP} cuts, ${flags.length} flagged)`)
 }
 
-module.exports = { findExistingClip, speakerGenders, recastSpeakers, newTakeg, rowSwitch, takeProblem, partitionUnits, glueLeadingInterjection }
+module.exports = { findExistingClip, voiceClips, speakerGenders, recastSpeakers, newTakeg, rowSwitch, takeProblem, partitionUnits, glueLeadingInterjection }
 
 if (require.main === module) {
   const stages = { snapshot, render, cut, publish, plan, page }
-  if (!COURSE || !stages[STAGE]) { console.error(`usage: pod-rerecord.cjs <course> <${Object.keys(stages).join('|')}> [--pod=pod-1] [--job=#N] [--go] [--attach-splits] [--whole-if-unmatched] [--empty-takeg] [--out=dir]`); process.exit(1) }
+  if (!COURSE || !stages[STAGE]) { console.error(`usage: pod-rerecord.cjs <course> <${Object.keys(stages).join('|')}> [--pod=pod-1] [--job=#N] [--go] [--attach-splits] [--whole-if-unmatched] [--empty-takeg] [--held-only] [--out=dir]`); process.exit(1) }
   Promise.resolve(stages[STAGE]()).catch((e) => { console.error('FATAL', e.message || e); process.exit(1) })
 }

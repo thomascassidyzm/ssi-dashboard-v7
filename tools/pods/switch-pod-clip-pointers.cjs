@@ -23,6 +23,9 @@
 //   node tools/pods/switch-pod-clip-pointers.cjs <plan.json>                    # dry run: checks, prints the plan
 //   node tools/pods/switch-pod-clip-pointers.cjs <plan.json> --apply            # writes rollback file, then switches
 //   node tools/pods/switch-pod-clip-pointers.cjs <rollback.json> --apply        # a rollback file IS a plan (before/after swapped)
+// --held-only (how Popty's routes run it, cs #149): a held copy only, in small batches, each its own transaction, resumable
+// and undoable part-way: held-run.cjs. Without it the whole plan is one transaction, which a pod learners have needs.
+const heldRun = require('./held-run.cjs');
 const fs = require('fs');
 const path = require('path');
 require('dotenv').config({ path: path.join(__dirname, '..', '..', '.env'), quiet: true });
@@ -77,7 +80,7 @@ function planProblems(plan, existing, { held = false } = {}) {
     }
     if ('sentence_known_audio_ids' in r.after) {
       if (!held) out.push(`${tag}: sentence_known_audio_ids may change on a held pod only`);
-      if (clipCount(r.before?.sentence_known_audio_ids) && clipCount(r.after.sentence_known_audio_ids)) out.push(`${tag}: sentence_known_audio_ids may only be emptied or put back here`);
+      if (!plan.rollbackOf && clipCount(r.before?.sentence_known_audio_ids) && clipCount(r.after.sentence_known_audio_ids)) out.push(`${tag}: sentence_known_audio_ids may only be emptied or put back here`);
     }
     if ('known_audio_id' in r.after && r.before.known_audio_id && r.after.known_audio_id &&
         r.before.known_audio_id !== r.after.known_audio_id) {
@@ -93,7 +96,7 @@ function planProblems(plan, existing, { held = false } = {}) {
 
 /** A rollback plan is the applied plan with before/after swapped (the after-state becomes the drift check). */
 const invert = (plan) => ({
-  ...plan, rollbackOf: plan.jobLabel,
+  ...plan, rollbackOf: plan.jobLabel || 'unlabelled',
   speakers: plan.speakers ? { before: plan.speakers.after, after: plan.speakers.before } : undefined,
   rows: plan.rows.map((r) => ({ id: r.id, before: r.after, after: r.before })),
 });
@@ -110,6 +113,8 @@ async function main() {
   const apply = process.argv.includes('--apply');
   if (!file) { console.error('usage: switch-pod-clip-pointers.cjs <plan.json> [--apply]'); process.exit(1); }
   const plan = JSON.parse(fs.readFileSync(file, 'utf8'));
+  const heldOnly = process.argv.includes('--held-only');
+  const between = heldOnly ? heldRun.startGuard('switch-pod-clip-pointers') : null;
   const { Client } = require('pg');
   const pg = new Client({ connectionString: process.env.DATABASE_URL });
   await pg.connect();
@@ -118,20 +123,24 @@ async function main() {
   const { rows: [pod] } = await pg.query('select visibility from listening_pods where id = $1', [plan.podId]);
   const problems = planProblems(plan, new Set(found.map((f) => f.id)), { held: pod?.visibility === 'held' });
   const { rows: cur } = await pg.query(`select id, pod_id, ${SWITCHABLE.join(', ')} from listening_pod_sentences where id = any($1::text[])`, [plan.rows.map((r) => r.id)]);
+  if (heldOnly && pod?.visibility !== 'held') problems.push(`${plan.podId} is ${pod?.visibility || 'not in the database'}, not held`);
+  let already = 0; // rows an earlier, stopped run got to
   const byId = new Map(cur.map((c) => [c.id, c]));
   for (const r of plan.rows) {
     const c = byId.get(r.id);
     if (!c) { problems.push(`row ${r.id}: not in the database`); continue; }
     if (c.pod_id !== plan.podId) problems.push(`row ${r.id}: belongs to ${c.pod_id}, plan is for ${plan.podId}`);
+    if (heldOnly && heldRun.rowState(c, r) === 'done') { already++; continue; }
     for (const k of Object.keys(r.after)) if (!same(k, c[k], r.before[k])) problems.push(`row ${r.id}: ${k} drifted since planning`);
   }
   if (plan.speakers) {
     const { rows: [p] } = await pg.query('select speakers from listening_pods where id = $1', [plan.podId]);
-    if (!p || !same('speakers', p.speakers, plan.speakers.before)) problems.push('listening_pods.speakers drifted since planning');
+    const castDone = heldOnly && p && same('speakers', p.speakers, plan.speakers.after);
+    if (!p || (!castDone && !same('speakers', p.speakers, plan.speakers.before))) problems.push('listening_pods.speakers drifted since planning');
   }
   const changed = plan.rows.map((r) => Object.keys(r.after).filter((k) => !same(k, r.before[k], r.after[k]))).flat();
   const tally = changed.reduce((m, k) => (m[k] = (m[k] || 0) + 1, m), {});
-  console.log(`${plan.podId}: ${plan.rows.length} rows, ${allIds.length} clips (all exist: ${found.length === allIds.length}); fields changing: ${JSON.stringify(tally)}${plan.speakers ? '; speakers cast updated' : ''}`);
+  console.log(`${plan.podId}: ${plan.rows.length} rows, ${allIds.length} clips (all exist: ${found.length === allIds.length}); fields changing: ${JSON.stringify(tally)}${plan.speakers ? '; speakers cast updated' : ''}${heldOnly ? `; already done: ${already}` : ''}`);
   if (problems.length) { console.error(`REFUSED — ${problems.length} problem(s):\n  ${problems.slice(0, 40).join('\n  ')}`); await pg.end(); process.exit(2); }
   if (!apply) { console.log('dry run clean — pass --apply to switch'); await pg.end(); return; }
 
@@ -148,8 +157,18 @@ async function main() {
     identity: serviceIdentity('switch-pod-clip-pointers', { role: 'content-sweep' }),
     courseCode: course, surface: 'tools/pods/switch-pod-clip-pointers.cjs', operation: plan.rollbackOf ? 'pod-clip-pointer-rollback' : 'pod-clip-pointer-switch',
     scope: { rows: plan.rows.length, pod_id: plan.podId },
-    detail: { job: plan.jobLabel || null, rollbackOf: plan.rollbackOf || null, rollbackFile: rollbackPath, fields: tally },
+    detail: { by: process.env.CS_JOB_LABEL || null, job: plan.jobLabel || null, rollbackOf: plan.rollbackOf || null, rollbackFile: rollbackPath, fields: tally },
   });
+
+  if (heldOnly) {
+    const castOf = (k) => (JSONB.has(k) ? '::jsonb' : UUID_ARRAYS.has(k) ? '::uuid[]' : (k === 'target_audio_id' || k === 'known_audio_id') ? '::uuid' : '');
+    const store = heldRun.pgStore(pg, plan.podId, { fields: SWITCHABLE, castOf });
+    const r = await heldRun.runBatches({ rows: plan.rows, speakers: plan.speakers, store, between });
+    heldRun.report(`${plan.rollbackOf ? 'UNDO' : 'SWITCH'} ${plan.podId}`, r);
+    if (r.stopped) process.exitCode = 2;
+    await pg.end();
+    return;
+  }
 
   await pg.query('begin');
   try {

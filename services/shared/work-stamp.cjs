@@ -56,6 +56,7 @@ const WORK_ROUTE = [
   /^\/api\/production\/[^/]+\/(edit|edit-batch|regeneration\/trigger(-all)?)$/,
   /^\/api\/admin\/course-edit\/[^/]+\/edit-batch$/,
   /^\/api\/recording\/enhancement\/batch\/next$/,
+  /^\/api\/admin\/pods\/[^/]+\/(rerecord|switch-clips|undo-clips|splice)$/,   // an applied run holds a restart until it ends (cs #149)
   TAKE_ROUTE_RE(),
 ];
 
@@ -72,7 +73,7 @@ const TAKE_HOLD_MAX_MS = 10 * 60 * 1000;
 // Routes that are a DRY RUN unless the caller opts in (their own defaults, production-api.cjs): the stamp must read
 // a call exactly as the route will, or a default dry run holds a restart (cs #433 follow-up, 2026-12-01).
 const DRY_UNLESS_FALSE = [/^\/api\/audio\/(regenerate-role|regenerate-presentations|reuse-apply)(\/|$)/];   // dryRun defaults true
-const DRY_UNLESS_APPLY = [/\/edit-batch$/];                                                                    // runs only with apply: true
+const DRY_UNLESS_APPLY = [/\/edit-batch$/, /^\/api\/admin\/pods\//];                                                                   // runs only with apply: true
 const DRY_ONLY_IF_TRUE = [/^\/api\/production\/[^/]+\/edit$/];                                                // apply: dryRun !== true
 
 /** True when the route itself will treat this call as a dry run (renders, writes and spends nothing). */
@@ -141,7 +142,10 @@ function middleware (unit, { dir = STAMP_DIR } = {}) {
       if (isTake) state.lastTakeEnd = state.lastEnd;
       save();
     };
-    res.on('finish', end); res.on('close', end);
+    res.on('finish', end);
+    // A caller that hangs up does not stop work running in a child process: a handler that sets req.workDone (a promise)
+    // keeps this call counted, and so the restart held, until that work ends (cs #149, pod-tool-routes.cjs).
+    res.on('close', () => { if (req.workDone) req.workDone.then(end, end); else end(); });
     next();
   };
 }

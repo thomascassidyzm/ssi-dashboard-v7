@@ -85,6 +85,10 @@
  *   node tools/pods/splice-sentence-clips.cjs <course> [--pod=pod-1]
  *        [--apply] [--conc=4] [--limit=N] [--margin=1.5]
  *
+ * --held-only (how Popty's route runs it, cs #149): a held copy only, one line at a time, the pod and the line checked
+ * in the same transaction as the write, stopping at the first difference or error, and leaving an undo file the switch
+ * tool runs: held-run.cjs.
+ *
  * Read-only without --apply — and a dry run still downloads, splices and runs
  * every gate, so the refusal list it prints is the real one, not an estimate.
  * Writes docs/pods/<course>-sentence-splice-<date>-{dryrun,applied}-log.json in the
@@ -99,6 +103,7 @@ const { promisify } = require('util')
 const { randomUUID } = require('crypto')
 const { createClient } = require('@supabase/supabase-js')
 const { PutObjectCommand } = require('@aws-sdk/client-s3')
+const heldRun = require('./held-run.cjs')
 const p8 = require('../../services/phases/phase8-audio-v13.cjs')
 const { evidencePath } = require('../lib/evidence-path.cjs')
 // The SAME normaliser phase8 keys course_audio on. Never re-derive this: a
@@ -132,7 +137,8 @@ const arg = (name, dflt) => {
   return hit ? hit.slice(name.length + 3) : dflt
 }
 const POD_SLUG = arg('pod', 'pod-1')
-const CONC = Number(arg('conc', 4))
+const HELD_ONLY = process.argv.includes('--held-only')
+const CONC = HELD_ONLY ? 1 : Number(arg('conc', 4))
 const LIMIT = Number(arg('limit', 0))
 const MARGIN_FLOOR = Number(arg('margin', 1.5))
 // --orders=1,3,23 — restrict the pass to these global_orders. A scoped repair
@@ -157,12 +163,24 @@ const spliceAndGate = (src, n, outbase, cue) => gate(src, n, outbase, cue, MARGI
 
 const supabase = createClient(process.env.SUPABASE_URL, process.env.SUPABASE_SERVICE_KEY)
 
+const runFile = (f) => evidencePath(`tools/pods/rerecord/${COURSE}_${POD_SLUG}/${f}`)
+// Held runs choose and save an id before its upload: stopped between the upload and the row, the next run reuses the
+// same id and file name, so no file is left over and none is made twice.
+let pendingIds = null
+function idFor (key) {
+  if (!HELD_ONLY) return randomUUID()
+  const f = runFile('splice-pending.json')
+  if (!pendingIds) pendingIds = fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : {}
+  if (!pendingIds[key]) { pendingIds[key] = randomUUID(); fs.writeFileSync(f, JSON.stringify(pendingIds, null, 1)) }
+  return pendingIds[key]
+}
+
 /** Put one spliced piece in S3 and give it a course_audio row. Returns its id. */
 async function publishPiece (file, { text, language, role, voiceId, origin = 'tts' }) {
   const body = fs.readFileSync(file)
   const durationMs = Math.round((await ffprobeDur(file)) * 1000)
-  const audioId = randomUUID().toUpperCase()
-  const s3Key = `mastered/${audioId}.mp3`
+  const id = idFor(`${language}|${role}|${voiceId}|${normalizeForAudio(text)}`)
+  const s3Key = `mastered/${id.toUpperCase()}.mp3`
   for (let attempt = 1; ; attempt++) {
     try {
       await p8.s3.send(new PutObjectCommand({
@@ -178,7 +196,9 @@ async function publishPiece (file, { text, language, role, voiceId, origin = 'tt
       await new Promise((r) => setTimeout(r, 600 * attempt))
     }
   }
-  const { data, error } = await supabase.from('course_audio').upsert({
+  // insert, never upsert: a clip the lookup missed must stop the run, never be repointed at this piece.
+  const { data, error } = await supabase.from('course_audio').insert({
+    id,
     course_code: COURSE,
     text,
     text_normalized: normalizeForAudio(text),
@@ -190,8 +210,7 @@ async function publishPiece (file, { text, language, role, voiceId, origin = 'tt
     duration_ms: durationMs,
     file_size_bytes: body.length,
     word_boundaries: null,
-  }, { onConflict: 'course_code,text_normalized,language,role,voice_id' })
-    .select('id').single()
+  }).select('id').single()
   if (error) throw new Error(`[db] ${error.message}`)
   return data.id
 }
@@ -221,6 +240,14 @@ if (!COURSE) {
 
 ;(async () => {
   const POD_ID = `${COURSE}:${POD_SLUG}`
+  const between = HELD_ONLY ? heldRun.startGuard('splice-sentence-clips') : async () => {}
+  const mustBeHeld = async () => {
+    if (!HELD_ONLY) return
+    const { data, error } = await supabase.from('listening_pods').select('visibility').eq('id', POD_ID).single()
+    if (error) throw new Error(error.message)
+    if (data.visibility !== 'held') throw new Error(`${POD_ID} is ${data.visibility}, not held`)
+  }
+  await mustBeHeld()
   const { data: pod } = await supabase.from('listening_pods')
     .select('speakers, visibility').eq('id', POD_ID).single()
   if (!pod || !pod.speakers) { console.error(`ERR: no speakers cast on ${POD_ID}`); process.exit(1) }
@@ -265,6 +292,34 @@ if (!COURSE) {
   const refusals = []
   const applied = []
   const errors = []
+
+  const run = { done: [], alreadyDone: [], notDone: todo.map((w) => w.row.id), stopped: null }
+  const undo = { podId: POD_ID, jobLabel: 'splice undo', rollbackOf: 'splice', rows: [] }
+  const stamp = new Date().toISOString().replace(/[:.]/g, '-')
+  const undoFile = runFile(`splice.rollback-${stamp}.json`)
+  if (HELD_ONLY && APPLY && todo.length) {
+    // The lines as they are now, on disk before anything is written. Then who and which pod: that row landing also
+    // proves the login may write, so nothing is uploaded that could not then be filed.
+    fs.writeFileSync(runFile(`splice.before-${stamp}.json`), JSON.stringify(todo.map((w) => w.row), null, 1))
+    await heldRun.recordRun(supabase, { tool: 'splice-sentence-clips', operation: 'pod-splice', podId: POD_ID, scope: { rows: todo.length }, detail: { undoFile } })
+  }
+  /** Point one line at its clips, only if the pod is held and the line is still as it was read. Its undo is on disk first. */
+  async function linkHeld (row, ids, knownIds) {
+    const before = { sentence_audio_ids: row.sentence_audio_ids, sentence_known_audio_ids: row.sentence_known_audio_ids }
+    const after = { sentence_audio_ids: ids, sentence_known_audio_ids: knownIds }
+    undo.rows.push({ id: row.id, before: after, after: before })
+    fs.writeFileSync(undoFile, JSON.stringify(undo, null, 1))
+    const expect = {}
+    for (const k of ['speaker', 'target_text', 'known_text', 'target_audio_id', 'known_audio_id']) expect[k] = row[k]
+    const { Client } = require('pg')
+    const pg = new Client({ connectionString: process.env.DATABASE_URL })
+    await pg.connect()
+    try {
+      const store = heldRun.pgStore(pg, POD_ID, { fields: [...Object.keys(expect), ...Object.keys(after)], castOf: () => '::uuid[]' })
+      const r = await heldRun.runBatches({ rows: [{ id: row.id, expect, before, after }], store, between })
+      if (r.stopped) throw new Error(r.stopped)
+    } finally { await pg.end() }
+  }
 
   async function handle (item) {
     const { row, tSents, cue } = item
@@ -400,6 +455,7 @@ if (!COURSE) {
           if (!cut.ok) return refuseKnown(`known_${cut.reason}`, cut.measure)
         }
         knownIds = []
+        if (APPLY) { await between(n); await mustBeHeld() }
         for (let i = 0; i < n; i++) {
           if (have[i]) { knownIds.push(have[i]); stats.reused_clips++; continue }
           stats.spliced_clips++
@@ -411,6 +467,7 @@ if (!COURSE) {
       }
 
       const ids = []
+      if (APPLY) { await between(n); await mustBeHeld() }
       for (let i = 0; i < n; i++) {
         if (existing[i]) { ids.push(existing[i]); stats.reused_clips++; continue }
         if (!APPLY) { ids.push(`<would-splice:s${i}>`); stats.spliced_clips++; continue }
@@ -420,7 +477,8 @@ if (!COURSE) {
         stats.spliced_clips++
       }
 
-      if (APPLY) {
+      if (APPLY && HELD_ONLY) await linkHeld(row, ids, knownIds)
+      else if (APPLY) {
         const { error: werr } = await supabase.from('listening_pod_sentences')
           .update({ sentence_audio_ids: ids, sentence_known_audio_ids: knownIds }).eq('id', row.id)
         if (werr) throw new Error(`[link] ${werr.message}`)
@@ -437,10 +495,13 @@ if (!COURSE) {
         all_reused: !needSplice,
       })
       stats.linked++
+      run.done.push(row.id)
+      run.notDone = run.notDone.filter((id) => id !== row.id)
       console.log(`${tag}: ${n} pieces ${needSplice ? `spliced (margin ${result.measure.margin ?? 'n/a'})` : 'reused'} ✓`)
     } catch (e) {
       errors.push({ id: row.id, order: row.global_order, error: e.message.slice(0, 300) })
       stats.errors++
+      if (HELD_ONLY) run.stopped = `${tag}: ${e.message}`
       console.log(`${tag}: ERROR ${e.message.slice(0, 160)}`)
     } finally {
       for (const f of files) { try { fs.unlinkSync(f) } catch (_) {} }
@@ -448,7 +509,7 @@ if (!COURSE) {
   }
 
   let next = 0
-  const worker = async () => { while (next < todo.length) await handle(todo[next++]) }
+  const worker = async () => { while (next < todo.length && !run.stopped) await handle(todo[next++]) }
   await Promise.all(Array.from({ length: Math.min(CONC, todo.length) || 1 }, worker))
   try { fs.rmSync(scratch, { recursive: true, force: true }) } catch (_) {}
 
@@ -470,6 +531,13 @@ if (!COURSE) {
   console.log(`\n${APPLY ? '[APPLIED] ' : '[DRY] '}${COURSE}: ${stats.linked}/${todo.length} turns linked ` +
     `(${stats.spliced_clips} clips spliced, ${stats.reused_clips} reused), ` +
     `${stats.refused} refused, ${stats.errors} errors, ${stats.known_count_mismatch} known-count mismatches.`)
+  if (HELD_ONLY && APPLY) {
+    for (const r of refusals) console.log(`   stays whole, tried and refused: S${r.order} ${r.id} ${r.reason}`)
+    const refused = new Set(refusals.map((r) => r.id))
+    run.notDone = run.notDone.filter((id) => !refused.has(id))
+    heldRun.report(`SPLICE ${POD_ID}`, run)
+    if (undo.rows.length) console.log(`   undo file: ${path.basename(undoFile)}`)
+  }
   if (refusals.length) {
     const by = {}
     for (const r of refusals) by[r.reason] = (by[r.reason] || 0) + 1

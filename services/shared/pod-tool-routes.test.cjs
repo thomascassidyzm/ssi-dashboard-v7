@@ -18,23 +18,29 @@ function call (tool, body, over = {}) {
     gate: async () => ({ id: 'pods-test' }), databaseUrl: () => 'x', logger: quiet, podVisibility: async () => 'held',
     run: async (a) => { ran.push(a); return { exitCode: 0, stdout: '', stderr: '' } }, ...over,
   })
-  return handler({ params: { courseCode: C }, body }, res).then(() => ({ res, ran }))
+  return handler({ params: { courseCode: C }, body, contentEdit: over.contentEdit }, res).then(() => ({ res, ran }))
 }
 
 describe('arguments', () => {
   it('puts the course and stage first, and --go only on a publish apply', () => {
     expect(buildPodToolArgv('rerecord', C, { stage: 'publish', pod: POD, job: '#161', apply: true }).argv)
-      .toEqual([C, 'publish', `--pod=${POD}`, '--job=#161', '--go'])
+      .toEqual([C, 'publish', `--pod=${POD}`, '--job=#161', '--held-only', '--go'])
     expect(buildPodToolArgv('rerecord', C, { stage: 'snapshot', pod: POD, job: '#161', apply: true }).error).toBeTruthy()
     expect(buildPodToolArgv('rerecord', C, { stage: 'render', pod: POD, job: '#161' }).error).toBeTruthy()
   })
   it('splice needs named lines', () => {
     expect(buildPodToolArgv('splice', C, { pod: POD }).error).toBeTruthy()
-    expect(buildPodToolArgv('splice', C, { pod: POD, orders: '22,24' }).argv).toEqual([C, `--pod=${POD}`, '--orders=22,24'])
+    expect(buildPodToolArgv('splice', C, { pod: POD, orders: '22,24' }).argv).toEqual([C, `--pod=${POD}`, '--orders=22,24', '--held-only'])
   })
   it('switch-clips takes no path', () => {
     expect(buildPodToolArgv('switch-clips', C, { pod: POD, plan: '/tmp/x.json' }).error).toBeTruthy()
-    expect(buildPodToolArgv('switch-clips', C, { pod: POD, apply: true }).argv).toEqual([switchPlanPath(C, POD), '--apply'])
+    expect(buildPodToolArgv('switch-clips', C, { pod: POD, apply: true }).argv).toEqual([switchPlanPath(C, POD), '--held-only', '--apply'])
+  })
+  it('undo-clips takes only a rollback file name in this pod\'s own folder', () => {
+    const file = 'switch-plan.rollback-2027-01-04T10-00-00-000Z.json'
+    expect(buildPodToolArgv('undo-clips', C, { pod: POD, file, apply: true }).argv)
+      .toEqual([path.join(path.dirname(switchPlanPath(C, POD)), file), '--held-only', '--apply'])
+    for (const bad of ['switch-plan.json', '../' + file, '/tmp/' + file]) expect(buildPodToolArgv('undo-clips', C, { pod: POD, file: bad }).error).toBeTruthy()
   })
   it('leaves the older tools as they were', () => {
     expect(buildPodToolArgv('clone', C, { to: POD, apply: true }).argv)
@@ -43,6 +49,15 @@ describe('arguments', () => {
 })
 
 describe('the handler', () => {
+  it('records who and which pod before an apply runs, and does not run if that fails', async () => {
+    const order = []
+    const over = (record) => ({ run: async () => { order.push('run'); return { exitCode: 0, stdout: '', stderr: '' } }, contentEdit: { record, wroteNothing () {} } })
+    await call('splice', { pod: POD, orders: '1', apply: true }, over(async (r) => { order.push(r.scope.pod_id) }))
+    expect(order).toEqual([`${C}:${POD}`, 'run'])
+    const failed = await call('splice', { pod: POD, orders: '1', apply: true }, over(async () => { throw new Error('no') }))
+    expect(failed.res.code).toBe(503)
+    expect(order.length).toBe(2)
+  })
   it('refuses a pod that is not held', async () => {
     const { res, ran } = await call('splice', { pod: 'pod-1', orders: '1' }, { podVisibility: async () => 'live' })
     expect(res.code).toBe(409)

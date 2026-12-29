@@ -121,6 +121,20 @@ const POD_TOOLS = Object.freeze({
     heldOnly: true,
     positional: (course, b) => [switchPlanPath(course, b.pod)],
   },
+  // Puts lines back from a rollback file switch-clips or splice wrote: the same tool, checks and sha rule.
+  'undo-clips': {
+    script: 'tools/pods/switch-pod-clip-pointers.cjs',
+    operation: 'pod-clip-undo',
+    values: {
+      pod: { re: SLUG },
+      file: { re: /^(switch-plan|splice)(\.rollback-[0-9TZ-]{20,30}){1,4}\.json$/ }, // a bare name in this pod's own folder
+      planSha256: { re: /^[0-9a-f]{64}$/ },
+    },
+    required: ['pod', 'file'],
+    bools: {},
+    heldOnly: true,
+    positional: (course, b) => [path.join(path.dirname(switchPlanPath(course, b.pod)), b.file)],
+  },
   splice: {
     script: 'tools/pods/splice-sentence-clips.cjs',
     operation: 'pod-splice',
@@ -184,6 +198,7 @@ function buildPodToolArgv (toolName, courseCode, body) {
   const apply = b.apply === true
   if (apply && b.stage === 'snapshot') return { error: 'snapshot changes nothing in the database: send it without apply' }
   if (tool.positional) argv.unshift(...tool.positional(courseCode, b))
+  if (tool.heldOnly) argv.push('--held-only') // held is checked again at each write, small paced batches, stops on low memory: held-run.cjs
   if (apply) argv.push(tool.applyFlag || '--apply')
   return { argv, apply }
 }
@@ -228,13 +243,21 @@ function podToolRoute (toolName, { gate, databaseUrl, podVisibility, logger = co
         const podId = `${course}:${req.body.pod}`
         const visibility = await podVisibility(podId)
         if (visibility !== 'held') return refuse(409, `${podId} is ${visibility || 'not in the database'}, not held: these steps run only on a held copy`)
-        if (toolName === 'switch-clips') {
+        if (tool.values.planSha256) {
           plan = checkSwitchPlan(built.argv[0], podId, { apply: built.apply, planSha256: req.body.planSha256 })
           if (plan.error) return refuse(409, plan.error)
         }
+        // Who, and which pod, before anything runs: a run stopped part-way is on the record too.
+        if (built.apply && req.contentEdit) {
+          try {
+            await req.contentEdit.record({ operation: tool.operation, scope: { course_code: course, pod_id: podId, tool: tool.script }, detail: { argv: built.argv, by: agentId, phase: 'starting' } })
+          } catch (e) { return refuse(503, `could not record who is running this, so it did not run: ${e.message}`) }
+        }
       }
       logger.info?.(`[PodTool] ${agentId} ${toolName} ${built.apply ? 'APPLY' : 'dry-run'} ${tool.script} ${built.argv.join(' ')}`)
-      out = await run({ script: tool.script, argv: built.argv, databaseUrl: url, agentId, ...(tool.timeoutMs ? { timeoutMs: tool.timeoutMs } : {}) })
+      const work = run({ script: tool.script, argv: built.argv, databaseUrl: url, agentId, ...(tool.timeoutMs ? { timeoutMs: tool.timeoutMs } : {}) })
+      req.workDone = work // work-stamp.cjs: a restart waits for this even if the caller hangs up
+      out = await work
     } catch (e) {
       return refuse(500, `could not run ${tool.script}: ${e.message}`)
     } finally {
@@ -242,7 +265,7 @@ function podToolRoute (toolName, { gate, databaseUrl, podVisibility, logger = co
     }
     logger.info?.(`[PodTool] ${agentId} ${toolName} -> exit ${out.exitCode}${out.killed ? ' (timed out)' : ''}`)
     const ok = out.exitCode === 0
-    if (!ok || !built.apply) req.contentEdit?.wroteNothing()
+    if (tool.heldOnly && built.apply) { /* recorded before it ran */ } else if (!ok || !built.apply) req.contentEdit?.wroteNothing()
     else if (req.contentEdit) await req.contentEdit.record({ operation: tool.operation, scope: { course_code: req.params.courseCode, tool: tool.script }, detail: { argv: built.argv, by: agentId } }).catch(() => {})
     // exit 2 = the tool's own reasoned refusal (language-text); 1 = refused/failed.
     res.status(ok ? 200 : 409).json({ ok, tool: tool.script, apply: built.apply, by: agentId, argv: built.argv, ...(plan ? { planSha256: plan.sha } : {}), ...out })

@@ -132,9 +132,10 @@ const PRODUCTION_API = [
   // A listening pod's solo readers (job #391): who reads it, not what it says.
   { method: 'PATCH',  path: '/api/production/:courseCode/pod/:podId/solo-readers', operation: 'pod-solo-readers' },
   // Re-recording a held pod copy (cs #149, services/shared/pod-tool-routes.cjs): file the cut
-  // clips, point the lines at them, cut the lines still played whole.
+  // clips, point the lines at them, put them back, cut the lines still played whole.
   { method: 'POST',   path: '/api/admin/pods/:courseCode/rerecord',      operation: 'pod-rerecord-publish' },
   { method: 'POST',   path: '/api/admin/pods/:courseCode/switch-clips',  operation: 'pod-clip-switch' },
+  { method: 'POST',   path: '/api/admin/pods/:courseCode/undo-clips',    operation: 'pod-clip-undo' },
   { method: 'POST',   path: '/api/admin/pods/:courseCode/splice',        operation: 'pod-splice' },
   // The pod tools as routes (job #809, services/shared/pod-tool-routes.cjs): clone to a held
   // slug, move staged lines into the language's pod text, switch over with progress migrated.
