@@ -1,0 +1,1292 @@
+{
+ "note": "cs #963 roll-out, Tom 2026-12-29: small matched pieces, same sense and same order in both languages. A piece is [target, known] or [target, known, why it cannot be shorter].",
+ "turns": [
+  {
+   "course": "tha_for_eng",
+   "id": "SC01-S002",
+   "pieces": [
+    [
+     "สวัสดีค่ะ",
+     "Good morning."
+    ],
+    [
+     "เป็นยังไงบ้างคะ?",
+     "How are you?"
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC01-S004",
+   "pieces": [
+    [
+     "ค่ะ",
+     "Yes,"
+    ],
+    [
+     "วันนี้มีงานยุ่งมากเลยค่ะ",
+     "I've got a very busy day today.",
+     "Thai says \"today\" first; English says it last."
+    ],
+    [
+     "หวังว่า",
+     "I hope"
+    ],
+    [
+     "คุณจะมี",
+     "you have"
+    ],
+    [
+     "วันที่ดีนะคะ",
+     "a good day."
+    ],
+    [
+     "แล้วเจอกันค่ะ",
+     "See you later."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC02-S001",
+   "pieces": [
+    [
+     "ขอโทษนะคะ",
+     "Excuse me,"
+    ],
+    [
+     "ที่นี่มีคนนั่งอยู่ไหมคะ",
+     "is there someone sitting here?",
+     "Thai says \"here\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC02-S002",
+   "pieces": [
+    [
+     "ไม่มีครับ",
+     "No,"
+    ],
+    [
+     "ว่างอยู่ครับ",
+     "it's free."
+    ],
+    [
+     "เชิญได้เลยครับ",
+     "Please, go ahead."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC03-S001",
+   "pieces": [
+    [
+     "สวัสดีค่ะ",
+     "Good afternoon."
+    ],
+    [
+     "รับอะไรดีคะ",
+     "What can I get you?"
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC03-S002",
+   "pieces": [
+    [
+     "สวัสดีค่ะ",
+     "Good afternoon."
+    ],
+    [
+     "ขอกาแฟหนึ่งแก้วนะคะ",
+     "I'd like a coffee, please.",
+     "Thai says \"coffee\" before \"one cup\", and its asking word means only \"ask for\" by itself."
+    ],
+    [
+     "ใส่นม",
+     "With milk"
+    ],
+    [
+     "แต่ไม่ใส่น้ำตาล",
+     "but with no sugar."
+    ],
+    [
+     "แบบถือกลับบ้านค่ะ",
+     "To take away."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC03-S003",
+   "pieces": [
+    [
+     "ขอบคุณมากค่ะ",
+     "Thank you very much."
+    ],
+    [
+     "ลาก่อนค่ะ",
+     "Goodbye."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC04-S001",
+   "pieces": [
+    [
+     "สวัสดีค่ะ",
+     "Hello,"
+    ],
+    [
+     "สวัสดีตอนเย็นนะ",
+     "good evening!"
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC04-S002",
+   "pieces": [
+    [
+     "สวัสดีค่ะ",
+     "Hello!"
+    ],
+    [
+     "ขอโทษนะคะ",
+     "I'm sorry"
+    ],
+    [
+     "แต่ตอนนี้คุยไม่ได้ค่ะ",
+     "but I can't talk at the moment.",
+     "Thai says \"at the moment\" before \"can't talk\"; English says it last."
+    ],
+    [
+     "ต้องกลับบ้านแล้ว",
+     "I need to go home now."
+    ],
+    [
+     "คุยกันพรุ่งนี้ได้ไหมคะ",
+     "Can we talk tomorrow?",
+     "Thai says \"can we\" last; English says it first."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC05-S001",
+   "pieces": [
+    [
+     "สวัสดีค่ะ สาราห์",
+     "Good evening, Sarah."
+    ],
+    [
+     "วันนี้เหนื่อยมากไหม",
+     "Did you have a tiring day?",
+     "Thai asks \"were you very tired today\"; only the whole question matches."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC06-S001",
+   "pieces": [
+    [
+     "ขอโทษนะครับ",
+     "Excuse me."
+    ],
+    [
+     "สวัสดีครับ",
+     "Hello."
+    ],
+    [
+     "คุณชื่ออะไรครับ",
+     "What's your name?"
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC06-S002",
+   "pieces": [
+    [
+     "ฉันชื่อแอนนาค่ะ",
+     "My name is Anna."
+    ],
+    [
+     "แล้วคุณล่ะคะ",
+     "And you?"
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC06-S003",
+   "pieces": [
+    [
+     "ผมชื่อเจมส์ครับ",
+     "I'm James."
+    ],
+    [
+     "ยินดี",
+     "Pleased"
+    ],
+    [
+     "ที่ได้รู้จักคุณครับ",
+     "to meet you."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC06-S004",
+   "pieces": [
+    [
+     "ยินดี",
+     "Pleased"
+    ],
+    [
+     "ที่ได้รู้จักคุณ",
+     "to meet you"
+    ],
+    [
+     "เช่นกันค่ะ",
+     "too."
+    ],
+    [
+     "คุณมาจากที่ไหนคะ",
+     "Where are you from?"
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC06-S005",
+   "pieces": [
+    [
+     "ผมมาจาก",
+     "I'm from"
+    ],
+    [
+     "แมนเชสเตอร์ครับ",
+     "Manchester,"
+    ],
+    [
+     "แต่ตอนนี้ผมอาศัยอยู่ที่ลอนดอน",
+     "but I live in London now.",
+     "Thai says \"now\" before \"I live\"; English says it last."
+    ],
+    [
+     "แล้วคุณล่ะครับ",
+     "And you?"
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC06-S006",
+   "pieces": [
+    [
+     "ฉันมาจากฝรั่งเศสค่ะ",
+     "I'm from France."
+    ],
+    [
+     "ฉันอยู่ที่นี่มาสองปีแล้วค่ะ",
+     "I've been here for two years.",
+     "The first half alone means \"I am here\", not \"I've been here\"."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC06-S007",
+   "pieces": [
+    [
+     "เมืองนี้สวยงามมากเลยนะครับ",
+     "This is a lovely city.",
+     "Thai says \"this city\" before \"lovely\"; English says \"city\" last."
+    ],
+    [
+     "คุณทำงานอะไรครับ",
+     "What do you do?"
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC06-S008",
+   "pieces": [
+    [
+     "ฉันเป็นพยาบาลค่ะ ทำงานอยู่ที่โรงพยาบาล",
+     "I'm a nurse, at the hospital",
+     "Thai says \"work\" with the hospital; it matches only beside \"I'm a nurse\"."
+    ],
+    [
+     "แถวนี้เลยค่ะ",
+     "just round the corner."
+    ],
+    [
+     "แล้วคุณล่ะคะ",
+     "And you?"
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC06-S009",
+   "pieces": [
+    [
+     "ขอโทษนะครับ",
+     "I'm sorry,"
+    ],
+    [
+     "ผมไม่เข้าใจที่คุณพูดครับ",
+     "I didn't understand you.",
+     "Thai says \"what you said\" where English says \"you\", so the end would not match alone."
+    ],
+    [
+     "ผมกำลังเรียนภาษาไทยอยู่ครับ",
+     "I'm learning Thai.",
+     "Thai puts the two halves of \"I'm ...ing\" on either side of \"learn Thai\"."
+    ],
+    [
+     "พูดช้าๆ ใหม่ได้ไหมครับ",
+     "Could you say that again more slowly?",
+     "Thai says \"slowly\" before \"again\" and \"could you\" last; English says them the other way round."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC06-S011",
+   "pieces": [
+    [
+     "ผมสอน",
+     "I teach"
+    ],
+    [
+     "ภาษาอังกฤษครับ",
+     "English,"
+    ],
+    [
+     "แต่ไม่ใช่",
+     "but not"
+    ],
+    [
+     "ในโรงเรียนนะครับ",
+     "in a school."
+    ],
+    [
+     "ผมทำงาน",
+     "I work"
+    ],
+    [
+     "กับผู้ใหญ่ครับ",
+     "with adults."
+    ],
+    [
+     "ตอนนี้ผมมาพักร้อนที่นี่",
+     "I'm on holiday here",
+     "Thai says \"now I've come on holiday here\"; only the whole phrase matches."
+    ],
+    [
+     "กับภรรยา",
+     "with my wife"
+    ],
+    [
+     "และลูกๆ ครับ",
+     "and children."
+    ],
+    [
+     "เราสนุกมากเลยครับ",
+     "We're having a lovely time.",
+     "Thai has one word for \"having a lovely time\", so it cannot be cut there."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC06-S012",
+   "pieces": [
+    [
+     "น่าสนใจมากเลยนะคะ",
+     "How interesting."
+    ],
+    [
+     "ยินดีที่ได้รู้จักคุณนะคะ",
+     "Well, lovely to meet you.",
+     "Thai has no word for \"well\", so only the whole phrase stands."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC06-S013",
+   "pieces": [
+    [
+     "หนึ่ง",
+     "1."
+    ],
+    [
+     "สอง",
+     "2."
+    ],
+    [
+     "สาม",
+     "3."
+    ],
+    [
+     "ขาว",
+     "White."
+    ],
+    [
+     "ดำ",
+     "Black."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC07-S001",
+   "pieces": [
+    [
+     "สวัสดีค่ะ",
+     "Good morning."
+    ],
+    [
+     "อยากสั่งอะไรคะ",
+     "What would you like to order?",
+     "Thai says \"what\" last; English says it first."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC07-S002",
+   "pieces": [
+    [
+     "ขอกาแฟดำหนึ่งแก้วนะคะ",
+     "I'd like a black coffee, please.",
+     "Thai says \"black coffee\" before \"one cup\", and its asking word means only \"ask for\" by itself."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC07-S003",
+   "pieces": [
+    [
+     "เอาแก้วธรรมดาหรือแก้วใหญ่คะ",
+     "Do you want regular or large?",
+     "\"เอาแก้วธรรมดา\" alone is a statement, \"I'll take a regular cup\"; the question is only made by \"หรือ ... คะ\" in piece 2"
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC07-S005",
+   "pieces": [
+    [
+     "ได้เลยค่ะ",
+     "Of course."
+    ],
+    [
+     "นั่งทานที่ร้านหรือเอากลับบ้านคะ",
+     "Would you like to sit in or takeaway?",
+     "\"นั่งทานที่ร้าน\" alone is just \"eat in at the shop\", not a question; \"would you like\" is only made by \"หรือ ... คะ\" in piece 3"
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC07-S007",
+   "pieces": [
+    [
+     "ขอกาแฟนมสองแก้ว กาแฟดำสองแก้ว",
+     "Could I have two white coffees and two black coffees",
+     "\"กาแฟดำสองแก้ว\" alone means \"two black coffees\"; there is no \"and\" in the Thai"
+    ],
+    [
+     "แล้วก็อันนั้นอีกหนึ่งอันได้ไหมคะ",
+     "and one of those, please?",
+     "Thai says \"those\" before \"one\"; English says \"one\" first."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC07-S008",
+   "pieces": [
+    [
+     "ได้เลยค่ะ",
+     "Right away."
+    ],
+    [
+     "จะเพิ่มอะไรอีกไหมคะ",
+     "Would you like anything else?",
+     "Thai asks \"will you add anything more\"; only the whole question matches."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC07-S010",
+   "pieces": [
+    [
+     "ทั้งหมดแปดสิบสี่บาทค่ะ",
+     "That's eighty-four baht altogether.",
+     "Thai says \"altogether\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC07-S012",
+   "pieces": [
+    [
+     "ได้เลยค่ะ",
+     "Of course."
+    ],
+    [
+     "เครื่อง",
+     "The machine"
+    ],
+    [
+     "อยู่ตรงนี้ค่ะ",
+     "is right here."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC07-S013",
+   "pieces": [
+    [
+     "สวัสดีครับ",
+     "Good morning."
+    ],
+    [
+     "ขออเมริกาโน่สองแก้ว",
+     "Two Americanos",
+     "Thai says \"Americano\" before \"two\"; English says \"two\" first."
+    ],
+    [
+     "แล้วก็ชาหนึ่งถ้วยนะครับ",
+     "and a cup of tea, please.",
+     "Thai says \"tea\" before \"a cup\"; English says it after."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC07-S014",
+   "pieces": [
+    [
+     "นั่งทานที่ร้านไหมคะ",
+     "Would you like to sit in?"
+    ],
+    [
+     "โต๊ะ",
+     "The table"
+    ],
+    [
+     "ริมหน้าต่าง",
+     "by the window"
+    ],
+    [
+     "ว่างอยู่นะคะ",
+     "is free."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC07-S015",
+   "pieces": [
+    [
+     "ห้า.",
+     "Five."
+    ],
+    [
+     "สิบ.",
+     "Ten."
+    ],
+    [
+     "สิบห้า.",
+     "Fifteen."
+    ],
+    [
+     "สีแดง.",
+     "Red."
+    ],
+    [
+     "สีเขียว.",
+     "Green."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC08-S001",
+   "pieces": [
+    [
+     "สวัสดีครับ",
+     "Good evening."
+    ],
+    [
+     "อยากสั่งอะไรครับ",
+     "What would you like to order?",
+     "Thai says \"what\" last; English says it first."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC08-S002",
+   "pieces": [
+    [
+     "ขอเบียร์สักแก้วได้ไหมคะ",
+     "Could I have a beer please?",
+     "Thai says \"could I\" last; English says it first."
+    ],
+    [
+     "มีเบียร์อะไรบ้างคะ",
+     "What beers do you have?"
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC08-S003",
+   "pieces": [
+    [
+     "เรามี",
+     "We have"
+    ],
+    [
+     "เบียร์ขม",
+     "a bitter"
+    ],
+    [
+     "และเบียร์สเตาท์ครับ",
+     "and a stout,",
+     "The only cut would leave \"and\" alone as a clip."
+    ],
+    [
+     "ทั้งสองอย่างเป็นเบียร์ท้องถิ่นเลยครับ",
+     "and they're both local.",
+     "Thai says \"both\" before \"are\"; English says \"they're\" first."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC08-S005",
+   "pieces": [
+    [
+     "ขอไซเดอร์ครึ่งแก้วได้ไหมคะ",
+     "Can I have half a glass of cider?",
+     "Thai says \"cider\" first and \"can I\" last; English says them the other way round."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC08-S006",
+   "pieces": [
+    [
+     "ขอดูรายการไวน์ได้ไหมคะ",
+     "Could I see the wine list?",
+     "Thai says \"could I\" last; English says it first."
+    ],
+    [
+     "อยากได้",
+     "I want"
+    ],
+    [
+     "ไวน์สักแก้วค่ะ",
+     "a glass of wine."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC08-S007",
+   "pieces": [
+    [
+     "เรามี",
+     "We have"
+    ],
+    [
+     "ไวน์แดงของร้าน",
+     "a house red,"
+    ],
+    [
+     "ไวน์ขาวของร้าน",
+     "a house white,"
+    ],
+    [
+     "หรือจะเลือกจากขวดของเราก็ได้ครับ",
+     "or you could choose one of our bottles.",
+     "Thai says \"could\" last; English says it before \"choose\"."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC08-S008",
+   "pieces": [
+    [
+     "ขอไวน์ขาวแก้วใหญ่หน่อยนะคะ",
+     "I'd like a large glass of white wine, please.",
+     "Thai says \"white wine\" before \"large glass\"; English says it after."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC08-S009",
+   "pieces": [
+    [
+     "ขอไวน์แดงแก้วเล็กได้ไหมคะ",
+     "Can I have a small glass of red wine?",
+     "Thai says \"red wine\" before \"small glass\" and \"can I\" last."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC08-S011",
+   "pieces": [
+    [
+     "คืนนี้รับประทานอาหารด้วยไหมครับ",
+     "Are you eating tonight?",
+     "Thai says \"tonight\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC08-S012",
+   "pieces": [
+    [
+     "ยังไม่แน่ใจเลย",
+     "I'm not sure"
+    ],
+    [
+     "ว่าหิวไหม",
+     "if I'm hungry."
+    ],
+    [
+     "มีเมนูไหมคะ",
+     "Do you have a menu?"
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC08-S014",
+   "pieces": [
+    [
+     "ขอขนมปังหน่อยได้ไหมคะ",
+     "Can we have some bread?",
+     "Thai says \"can we\" last; English says it first."
+    ],
+    [
+     "แล้วก็ขอมันฝรั่งทอดชามนึง",
+     "And a bowl of chips",
+     "Thai says \"chips\" before \"a bowl\"; English says it after."
+    ],
+    [
+     "สำหรับโต๊ะด้วยนะคะ",
+     "for the table.",
+     "The only cut would leave \"for\" alone as a clip."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC08-S016",
+   "pieces": [
+    [
+     "สี่.",
+     "4."
+    ],
+    [
+     "หก.",
+     "6."
+    ],
+    [
+     "แปด.",
+     "8."
+    ],
+    [
+     "สีน้ำเงิน.",
+     "Blue."
+    ],
+    [
+     "สีเหลือง.",
+     "Yellow."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC09-S001",
+   "pieces": [
+    [
+     "สวัสดีครับ",
+     "Good evening."
+    ],
+    [
+     "ผมจองโต๊ะไว้",
+     "I have a booking"
+    ],
+    [
+     "สำหรับสองคน",
+     "for two,"
+    ],
+    [
+     "ชื่อเดวีส์ครับ",
+     "under the name Davies."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC09-S002",
+   "pieces": [
+    [
+     "ยินดีต้อนรับค่ะ",
+     "Welcome."
+    ],
+    [
+     "กรุณา",
+     "Please"
+    ],
+    [
+     "ตามมาได้เลยค่ะ",
+     "follow me."
+    ],
+    [
+     "นี่คือ",
+     "Here are"
+    ],
+    [
+     "เมนูค่ะ",
+     "the menus."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC09-S005",
+   "pieces": [
+    [
+     "ขอโทษนะครับ",
+     "Excuse me —"
+    ],
+    [
+     "มีอาหารที่ไม่มีกลูเตนไหมครับ",
+     "do you have anything gluten-free?",
+     "Thai puts the two halves of \"do you have\" on either side of the food."
+    ],
+    [
+     "หรือสำหรับมังสวิรัติ",
+     "Or for vegetarians?",
+     "The only cut would leave \"or\" alone as a clip."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC09-S006",
+   "pieces": [
+    [
+     "มีค่ะ",
+     "Yes,"
+    ],
+    [
+     "ปลาแซลมอน",
+     "the salmon"
+    ],
+    [
+     "และริซอตโต้",
+     "and the risotto"
+    ],
+    [
+     "ไม่มีกลูเตนทั้งคู่ค่ะ",
+     "are both gluten-free.",
+     "Thai says \"both\" last; English says it before \"gluten-free\"."
+    ],
+    [
+     "แล้วก็มีสลัดด้วยค่ะ",
+     "We also have some salads.",
+     "Thai says \"also\" on either side of \"have salads\", so neither half matches alone."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC09-S007",
+   "pieces": [
+    [
+     "แล้วคืนนี้คุณแนะนำอะไรครับ",
+     "And what would you recommend tonight?",
+     "Thai says \"tonight\" first and \"what\" last; English says them the other way round."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC09-S008",
+   "pieces": [
+    [
+     "เนื้อแกะ",
+     "The lamb"
+    ],
+    [
+     "อร่อยมากค่ะ",
+     "is excellent."
+    ],
+    [
+     "ทำแบบสโลว์คุก",
+     "It's been slow-cooked,"
+    ],
+    [
+     "กับโรสแมรี่ค่ะ",
+     "with rosemary."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC09-S009",
+   "pieces": [
+    [
+     "ผมขอเนื้อแกะครับ",
+     "I'll have the lamb, please.",
+     "Thai's asking word means only \"ask for\" by itself, so it needs the lamb beside it."
+    ],
+    [
+     "พร้อมผักด้วยครับ",
+     "With a side of greens."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC09-S011",
+   "pieces": [
+    [
+     "ได้เลยค่ะ",
+     "Of course."
+    ],
+    [
+     "แล้วคุณต้องการดื่มอะไรคะ",
+     "And what would you like to drink?",
+     "Thai says \"what\" last; English says it first."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC09-S012",
+   "pieces": [
+    [
+     "ขอดูรายการไวน์ได้ไหมครับ",
+     "Could we see the wine list?",
+     "Thai says \"could we\" last; English says it first."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC09-S013",
+   "pieces": [
+    [
+     "ขอไวน์แดงของทางร้านหนึ่งขวดครับ",
+     "A bottle of the house red would be lovely.",
+     "Thai says \"house red\" before \"a bottle\"; English says it after."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC09-S014",
+   "pieces": [
+    [
+     "เลือกได้ดีมากเลยค่ะ",
+     "Excellent choice."
+    ],
+    [
+     "จะนำมาให้เดี๋ยวนี้เลยค่ะ",
+     "I'll bring it right over.",
+     "\"เดี๋ยวนี้เลยค่ะ\" alone means \"right now\"; \"right over\" alone does not say that, and its \"over\" belongs with \"bring\""
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC09-S016",
+   "pieces": [
+    [
+     "ขอกาแฟสองแก้วพอครับ",
+     "Just two coffees, please.",
+     "Thai says \"just\" last; English says it first."
+    ],
+    [
+     "ของผมขอดีแคฟครับ",
+     "Decaf for me.",
+     "Thai says \"mine\" before \"decaf\"; English says \"decaf\" first."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC09-S017",
+   "pieces": [
+    [
+     "แล้วก็ขอบิลด้วยครับ",
+     "And the bill,",
+     "The only cut would leave \"and\" alone as a clip."
+    ],
+    [
+     "เมื่อพร้อมแล้วนะครับ",
+     "when you're ready.",
+     "The only cut would leave \"when\" alone as a clip."
+    ],
+    [
+     "แยกจ่ายได้ไหมครับ",
+     "Could we split it?"
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC09-S018",
+   "pieces": [
+    [
+     "เจ็ด.",
+     "Seven."
+    ],
+    [
+     "เก้า.",
+     "Nine."
+    ],
+    [
+     "สิบเอ็ด.",
+     "Eleven."
+    ],
+    [
+     "สีส้ม.",
+     "Orange."
+    ],
+    [
+     "สีม่วง.",
+     "Purple."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC10-S001",
+   "pieces": [
+    [
+     "ขอโทษนะคะ",
+     "Excuse me."
+    ],
+    [
+     "มียาแก้ปวดไหมคะ",
+     "Do you have any painkillers?",
+     "Thai puts the two halves of \"do you have\" on either side of \"painkillers\"."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC10-S002",
+   "pieces": [
+    [
+     "มีค่ะ",
+     "Yes,"
+    ],
+    [
+     "อยู่ทางนั้นเลยค่ะ ทางเดินนั้น",
+     "they're down that aisle,",
+     "Thai says \"that way\" and then \"that aisle\", where English has one phrase."
+    ],
+    [
+     "ด้านซ้ายมือเลยค่ะ",
+     "on the left."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC10-S003",
+   "pieces": [
+    [
+     "ขอบคุณค่ะ",
+     "Thank you."
+    ],
+    [
+     "แล้วมียาแก้ปวดสำหรับเด็กด้วยไหมคะ",
+     "And do you have any painkillers for children?",
+     "Thai puts the two halves of \"do you have\" at either end of the question."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC10-S004",
+   "pieces": [
+    [
+     "น่าจะมีนะคะ",
+     "I think so,"
+    ],
+    [
+     "แต่ต้องดู",
+     "but you'll have to look"
+    ],
+    [
+     "ให้แน่ใจก่อนนะคะ",
+     "to make sure.",
+     "The only cut would leave \"to\" alone as a clip."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC10-S005",
+   "pieces": [
+    [
+     "แล้วก็ต้องการ",
+     "I also need to get"
+    ],
+    [
+     "ครีมกันแดด",
+     "some sunscreen"
+    ],
+    [
+     "กับยาสีฟันด้วยค่ะ",
+     "and some toothpaste.",
+     "The only cut would leave \"and\" alone as a clip."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC10-S006",
+   "pieces": [
+    [
+     "ครีมกันแดด",
+     "Sunscreen"
+    ],
+    [
+     "อยู่ทางโน้นค่ะ",
+     "is down there"
+    ],
+    [
+     "ด้านขวามือ",
+     "on your right,"
+    ],
+    [
+     "ส่วนยาสีฟันอยู่",
+     "and you'll find toothpaste"
+    ],
+    [
+     "แถวหัวมุมนั้นเลยค่ะ",
+     "just round the corner."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC10-S007",
+   "pieces": [
+    [
+     "ขอบคุณมากค่ะ",
+     "Thank you,"
+    ],
+    [
+     "คุณช่วยได้มากเลยค่ะ",
+     "you've been very helpful.",
+     "Thai says \"you helped a lot\"; only the whole phrase matches."
+    ],
+    [
+     "ขอบคุณจริงๆ ค่ะ",
+     "I'm very grateful."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC10-S008",
+   "pieces": [
+    [
+     "ยินดีค่ะ",
+     "You're welcome."
+    ],
+    [
+     "คุณมาเที่ยวอยู่ใช่ไหมคะ",
+     "Are you here on holiday?",
+     "Thai has one word for \"here on holiday\", so it cannot be cut there."
+    ],
+    [
+     "พูดภาษาไทยเก่งมากเลยนะคะ",
+     "You speak very good Thai.",
+     "Thai says \"Thai\" before \"very good\"; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "tha_for_eng",
+   "id": "SC10-S010",
+   "pieces": [
+    [
+     "สิบสอง",
+     "12."
+    ],
+    [
+     "สิบสาม",
+     "13."
+    ],
+    [
+     "สิบสี่",
+     "14."
+    ],
+    [
+     "ชมพู",
+     "Pink."
+    ],
+    [
+     "เทา",
+     "Grey."
+    ]
+   ]
+  }
+ ],
+ "whole": {
+  "SC04-S003": "the two sides do not say the same thing, and no cut cures it: plays whole",
+  "SC05-S002": "the two sides do not say the same thing, and no cut cures it: plays whole",
+  "SC07-S009": "the two sides do not say the same thing, and no cut cures it: plays whole",
+  "SC09-S003": "the two sides do not say the same thing, and no cut cures it: plays whole",
+  "SC09-S004": "the two sides do not say the same thing, and no cut cures it: plays whole",
+  "SC09-S010": "the two sides do not say the same thing, and no cut cures it: plays whole",
+  "SC09-S015": "the two sides do not say the same thing, and no cut cures it: plays whole",
+  "SC10-S009": "the two sides do not say the same thing, and no cut cures it: plays whole",
+  "SC01-S003": "the two sides do not say the same thing, and no cut cures it: plays whole",
+  "SC08-S013": "the two sides do not say the same thing, and no cut cures it: plays whole",
+  "SC06-S010": "the two sides do not say the same thing, and no cut cures it: plays whole",
+  "SC07-S004": "the course text has a mistake to correct first: plays whole until then",
+  "SC07-S011": "the course text has a mistake to correct first: plays whole until then",
+  "SC08-S004": "the course text has a mistake to correct first: plays whole until then",
+  "SC08-S010": "the course text has a mistake to correct first: plays whole until then",
+  "SC08-S015": "the course text has a mistake to correct first: plays whole until then"
+ }
+}
