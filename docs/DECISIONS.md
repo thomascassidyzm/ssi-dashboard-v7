@@ -1,3 +1,10 @@
+## 2026-12-29 — 12 of the known cuts come out again and play whole (cs #963)
+Tom, after listening: each phrase must be isolated and matched in both languages. The turns were read piece by piece and the sound just after every cut was measured.
+- Out, meaning not matched: fra_for_jpn SC03-S005, SC09-S005, SC09-S015, SC13-S008; deu_for_jpn SC08-S007, SC12-S004.
+- Out, last consonant of the first phrase falls after the cut ("headache", "left", "stout"): SC12-S004 in deu_for_eng, por_for_eng, por_br_for_eng; SC13-S007 in fra_for_eng, jpn_for_eng; eng_for_spa SC08-S003. Only about 60 ms separates it from the next word and the app needs 80, so no cut can be clean.
+- `known-cuts.cjs` measures silence but does not know a final "k" or "t" after its closure from the start of the next word. Check for a short burst just after the cut before adding a plan.
+- Way back: restore the turn in its `.plan.json` from git, run `known-cuts.cjs`, wire again.
+
 ## 2026-12-29 — Pod 1 known lines are cut to match in 28 courses (cs #963)
 Tom: the splits must match in both languages; his 3 November ruling is to cut the known side from its full sentence where the order agrees.
 - 130 turns have plans in `ops/pod-drill/spans/known-cuts/`, measured by `known-cuts.cjs`. Every cut falls in silence. Nobody has listened to them yet.
