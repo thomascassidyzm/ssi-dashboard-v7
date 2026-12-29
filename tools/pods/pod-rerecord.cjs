@@ -145,6 +145,12 @@ async function snapshot () {
   console.log(`${POD_ID}: ${rows.length} rows, ${rows.reduce((a, r) => a + r.target_text.length, 0)} target chars; picks m=${picks.m.name} f=${picks.f.name} → ${DIR}`)
 }
 
+/**
+ * The render route's slot for a voice of this gender: a language's woman is cast as target1, its man as target2 (the same
+ * mapping the route's own podRecast uses). Sent as target1, every man's line is refused VOICE_POLICY (Dutch Stijn, cs #149).
+ */
+const roleFor = (gender) => (gender === 'm' ? 'target2' : 'target1')
+
 function castedRows () {
   const rows = readJ('rows-before.json'); const speakers = readJ('speakers-before.json'); const picks = readJ('picks.json')
   if (!rows) throw new Error('run snapshot first')
@@ -152,7 +158,7 @@ function castedRows () {
   return rows.filter((r) => String(r.target_text || '').trim()).map((r) => {
     const gender = g[cleanSpeaker(r.speaker)] || g[r.speaker]
     if (!picks[gender]) throw new Error(`row ${r.global_order}: speaker ${r.speaker} has no gender`)
-    return { row: r, voiceId: `cartesia_${picks[gender].voice_id}`, voiceName: picks[gender].name }
+    return { row: r, role: roleFor(gender), voiceId: `cartesia_${picks[gender].voice_id}`, voiceName: picks[gender].name }
   })
 }
 
@@ -161,10 +167,10 @@ async function render () {
   const file = GO ? 'takes.json' : 'takes-dry.json'
   const done = readJ(file, {})
   const tally = { library: 0, rendered: 0, wouldRender: 0, wouldSpendChars: 0, charsSpent: 0, refused: 0 }
-  for (const { row, voiceId } of work) {
+  for (const { row, role, voiceId } of work) {
     const prev = done[row.id]
     if (prev && prev.result && (prev.result.ok || prev.result.status !== 0)) continue // an answer, refusal included, is never re-asked
-    const body = { courseCode: COURSE, role: 'target1', text: row.target_text, voiceId, voiceBound: true, dryRun: !GO, job: JOB || undefined,
+    const body = { courseCode: COURSE, role, text: row.target_text, voiceId, voiceBound: true, dryRun: !GO, job: JOB || undefined,
       purpose: `${POD_ID} re-record, one take per turn, row ${row.global_order} (${row.speaker})${JOB ? ` — job ${JOB}` : ''} (Tom 2026-10-08)` }
     let result
     for (let i = 0; ; i++) {
@@ -176,7 +182,7 @@ async function render () {
       if (result.status !== 0 || !/ECONNREFUSED/.test(result.error || '') || i >= 12) break
       await new Promise((r) => setTimeout(r, 15000))
     }
-    done[row.id] = { g: row.global_order, text: row.target_text, voiceId, result }
+    done[row.id] = { g: row.global_order, text: row.target_text, role, voiceId, result }
     writeJ(file, done)
     if (!result.ok) { tally.refused++; console.log(`✗ row ${row.global_order}: ${result.status} ${result.code || ''} ${result.error || ''}`); if (result.status === 402) break; continue }
     if (result.source === 'library') tally.library++
@@ -236,7 +242,7 @@ async function cut () {
     if (!fs.existsSync(src)) await execFileP('curl', ['-sf', '--max-time', '60', '-o', src, s3Url(clip.s3_key)])
     const dur = await probe(src)
     const sents = cuts.sentencesOf(row.target_text)
-    const entry = { g: t.g, rowId, takeId: clip.id, dur, voiceId: clip.voice_id, sentences: sents, pieces: [] }
+    const entry = { g: t.g, rowId, takeId: clip.id, dur, role: t.role || 'target1', voiceId: clip.voice_id, sentences: sents, pieces: [] }
     if (sents.length > 1) {
       if (!clip.word_timings) { refusals.push({ g: t.g, reason: 'take has no word timings' }); out[rowId] = { ...entry, refused: 'no timings' }; continue }
       const healed = JSON.parse((await execFileP('python3', [SPLICER, src, '--silences'])).stdout).healed
@@ -275,14 +281,14 @@ async function cut () {
  */
 const dbKey = (x) => normalizeForDb(x).replace(/\s+/g, ' ').trim()
 /**
- * Existing target1 clip for this voice whose text_normalized equals the DB key of tn.
+ * Existing clip in this role for this voice whose text_normalized equals the DB key of tn.
  * Pages the whole (course, language, voice) set, so >1000 rows cannot truncate it.
  */
-async function findExistingClip (sb, course, lang, tn, voiceId) {
+async function findExistingClip (sb, course, lang, tn, voiceId, role = 'target1') {
   const want = dbKey(tn)
   for (let from = 0; ; from += 1000) {
     const { data, error } = await sb.from('course_audio').select('id,text_normalized').eq('course_code', course).eq('language', lang)
-      .eq('role', 'target1').eq('voice_id', voiceId).order('id').range(from, from + 999)
+      .eq('role', role).eq('voice_id', voiceId).order('id').range(from, from + 999)
     if (error) throw error
     const hit = (data || []).find((c) => dbKey(c.text_normalized) === want)
     if (hit) return hit
@@ -301,11 +307,12 @@ async function publish () {
   for (const e of Object.values(out)) {
     for (const p of e.pieces) {
       const key = `${e.rowId}:${p.i}`
+      const role = e.role || 'target1' // a cuts.json from before roles were recorded
       if (pub[key]) continue
       const tn = normalizeForAudio(p.text)
       // An exact eq never finds the row (trigger strips trailing ?, PostgREST eq loses trailing spaces) and the insert then
       // hits unique_course_audio_per_voice (French #229): compare in JS on the DB key (findExistingClip).
-      const hit = await findExistingClip(sb, COURSE, LANG, tn, e.voiceId)
+      const hit = await findExistingClip(sb, COURSE, LANG, tn, e.voiceId, role)
       if (hit) { pub[key] = { id: hit.id, reused: true }; tally.reused++; if (GO) writeJ('published.json', pub); continue }
       if (!GO) { tally.wouldInsert++; continue }
       const body = fs.readFileSync(st(`pieces/${p.file}`))
@@ -313,7 +320,7 @@ async function publish () {
       const s3Key = `mastered/${id.toUpperCase()}.mp3`
       await s3.send(new PutObjectCommand({ Bucket: process.env.S3_BUCKET, Key: s3Key, Body: body, ContentType: 'audio/mpeg', CacheControl: 'public, max-age=31536000, immutable' }))
       await s3.send(new HeadObjectCommand({ Bucket: process.env.S3_BUCKET, Key: s3Key }))
-      const { error: insErr } = await sb.from('course_audio').insert({ id, course_code: COURSE, text: p.text, text_normalized: tn, language: LANG, role: 'target1',
+      const { error: insErr } = await sb.from('course_audio').insert({ id, course_code: COURSE, text: p.text, text_normalized: tn, language: LANG, role,
         voice_id: e.voiceId, origin: 'tts', s3_key: s3Key, duration_ms: Math.round(p.dur * 1000), file_size_bytes: body.length, word_timings: p.timings })
       if (insErr) throw new Error(`${key}: ${insErr.message}`)
       await clipIndex.writeThrough(sb, [{ id, course_code: COURSE, text: p.text, language: LANG, voice_id: e.voiceId, s3_key: s3Key, origin: 'tts' }], `pod-rerecord${JOB}`, console)
