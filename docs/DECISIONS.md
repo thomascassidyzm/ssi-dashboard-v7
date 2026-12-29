@@ -1,3 +1,7 @@
+## 2026-12-29 — English for Spanish loses the 76 splits written for its old pod (cs #963)
+- The plan named turns SC01-S02 and so on; the pod now has SC01-S001 onwards, so none of the 76 could play. Plan, served file and app file are gone; the course plays every turn whole, as it already did.
+- The recordings and their `recorded.json` entries stay, so a new plan can reuse them. Way back: git.
+
 ## 2026-12-29 — A Pod 1 piece is a few syllables, matched in both languages, and the builder holds it (cs #963)
 Tom, on the Armenian line "this one is completely nuts": each clip is "a manageable cognitive 'chunk' - approximately only a few syllables in each clip, whatever the language pairing"; longer only where the sense and the order in both languages need it.
 - Why the cuts ignored his October sizes: nothing measured size. `known-cuts.cjs` followed the pauses already in the recording, and `master.cjs` refused any cut finer than the English master, which holds whole sentences as one piece.
