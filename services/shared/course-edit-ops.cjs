@@ -328,6 +328,7 @@ function planOp(op, index, courseCode) {
       return { ...base, table: 'course_qa_flags', kind: 'insert', row: stripNeverSet(row, 'course_qa_flags'), key: null, courseCode };
     }
     case 'pod.speaker.rename':
+    case 'pod.line.respell':
     case 'pod.line.text':
     case 'pod.cast.set': // cs #389·AN: a whole pod cast, any number of voices (pod-edit-ops.cjs)
     case 'pod.speaker.voice':
