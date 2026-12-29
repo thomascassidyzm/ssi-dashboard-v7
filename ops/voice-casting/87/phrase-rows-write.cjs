@@ -1,7 +1,7 @@
 // Writes the nine remaining phrase-cast rows from undo.json through the unchanged tools/agent-admin/call.cjs (cs #87).
 //   node ops/voice-casting/87/phrase-rows-write.cjs <startISO> <endISO> --go     (anything else writes nothing and calls nothing)
 // #528's terms, 29 Dec 2026: one row at a time, each save confirmed by its own reply, ONE read-back at the end. First save up to
-// 20 s, later ones 3 s (Popty's own answer), free memory 1,200 MB or more. The first error, odd or slow reply stops the run and
+// 20 s, later ones 3 s, the two list reads up to 60 s each (Popty's own answer), free memory 1,200 MB or more. The first error, odd or slow reply stops the run and
 // triggers the read-back there and then. No retries. Every save makes Popty rebuild its languages list on the next read,
 // which is why the live rows are compared once, before the first save, and not again between saves.
 'use strict'
@@ -9,8 +9,11 @@ const fs = require('fs'), path = require('path'), { spawnSync } = require('child
 const root = path.join(__dirname, '../../..')
 const { isTomCastRow } = require(path.join(root, 'services/shared/voice-cast-gate.cjs'))
 const KEYS = ['ces:m', 'ces:f', 'nor:f', 'rus:m', 'rus:f', 'guj:m', 'guj:f', 'pan:m', 'tam:m'].map((k) => k.replace(':', ':phrase:') + ':0')
-const FLOOR_MB = 1200, FIRST_MS = 20000, LATER_MS = 3000, READ_MS = 20000
-const LEAVE_MS = 45000 // no save starts this close to the end: room for the read-back
+const FLOOR_MB = 1200, FIRST_MS = 20000, LATER_MS = 3000, READ_MS = 60000
+// Give up waiting: a save after 25 s, a read after 65 s (60 s of answer plus start-up and signing). Neither is ever repeated.
+const GIVE_UP = { PUT: 25000, GET: 65000 }
+// No save starts this close to the end, so the slowest save and then the slowest read-back still finish inside the slot.
+const LEAVE_MS = GIVE_UP.PUT + GIVE_UP.GET + 5000
 
 function planned () {
   const all = JSON.parse(fs.readFileSync(path.join(__dirname, 'undo.json'), 'utf8')).rows
@@ -59,7 +62,7 @@ function main () {
     const args = ['tools/agent-admin/call.cjs', '--key', 'kai', '--agent', 'kai-87', method, url]
     if (body) args.push(JSON.stringify(body))
     const fd = fs.openSync(`${TMP}.out`, 'w'), started = new Date().toISOString()
-    const r = spawnSync('node', args, { cwd: root, timeout: 60000, stdio: ['ignore', fd, 'pipe'], encoding: 'utf8',
+    const r = spawnSync('node', args, { cwd: root, timeout: GIVE_UP[method], stdio: ['ignore', fd, 'pipe'], encoding: 'utf8',
       env: { ...process.env, ANSWER_TIMES: `${TMP}.times`, NODE_OPTIONS: `--require ${path.join(__dirname, 'time-answer.cjs')}` } })
     fs.closeSync(fd)
     const text = fs.readFileSync(`${TMP}.out`, 'utf8')
