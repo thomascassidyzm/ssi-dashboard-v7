@@ -1,0 +1,158 @@
+[
+ {
+  "op": "seed.update",
+  "seed_number": 357,
+  "set": {
+   "target_text": "Nac oedd, roedd hi jesd isio anfon neges ati hi."
+  },
+  "expect": {
+   "target_text": "Nac oedd, roedd hi jyst isio anfon neges ati hi."
+  }
+ },
+ {
+  "op": "seed.update",
+  "seed_number": 562,
+  "set": {
+   "target_text": "Dw i jesd isio cyrraedd yna'n saff."
+  },
+  "expect": {
+   "target_text": "Dw i jyst isio cyrraedd yna'n saff."
+  }
+ },
+ {
+  "op": "seed.update",
+  "seed_number": 106,
+  "set": {
+   "target_text": "Dan ni ddim angen teimlo'n hapus, dan ni jesd angen gweithio'n galed."
+  },
+  "expect": {
+   "target_text": "Dan ni ddim angen teimlo'n hapus, dan ni jyst angen gweithio'n galed."
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0106L03",
+  "set": {
+   "target_text": "dan ni jesd angen",
+   "components": [
+    {
+     "known": "kàn",
+     "target": "jesd"
+    }
+   ]
+  },
+  "expect": {
+   "target_text": "dan ni jyst angen"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "cym_for_yor:S0106L03B02",
+  "set": {
+   "target_text": "dan ni jesd angen cofio"
+  },
+  "expect": {
+   "target_text": "dan ni jyst angen cofio"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "cym_for_yor:S0106L03B03",
+  "set": {
+   "target_text": "dan ni jesd angen gorffen"
+  },
+  "expect": {
+   "target_text": "dan ni jyst angen gorffen"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "cym_for_yor:S0106L03B04",
+  "set": {
+   "target_text": "dan ni jesd angen darllen y stori"
+  },
+  "expect": {
+   "target_text": "dan ni jyst angen darllen y stori"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "cym_for_yor:S0106L03U01",
+  "set": {
+   "target_text": "dan ni jesd angen clywed pobl yn siarad Cymraeg"
+  },
+  "expect": {
+   "target_text": "dan ni jyst angen clywed pobl yn siarad Cymraeg"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "cym_for_yor:S0106L03U02",
+  "set": {
+   "target_text": "dan ni jesd angen cofio sut i ddeud rhywbeth"
+  },
+  "expect": {
+   "target_text": "dan ni jyst angen cofio sut i ddeud rhywbeth"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "cym_for_yor:S0106L03U03",
+  "set": {
+   "target_text": "dan ni jesd angen gwybod yr ateb heno"
+  },
+  "expect": {
+   "target_text": "dan ni jyst angen gwybod yr ateb heno"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "cym_for_yor:S0106L03U04",
+  "set": {
+   "target_text": "dan ni jesd angen newid be dan ni'n wneud yn fuan"
+  },
+  "expect": {
+   "target_text": "dan ni jyst angen newid be dan ni'n wneud yn fuan"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "cym_for_yor:S0106L03U05",
+  "set": {
+   "target_text": "dan ni jesd angen dysgu chydig o eiriau bore 'ma"
+  },
+  "expect": {
+   "target_text": "dan ni jyst angen dysgu chydig o eiriau bore 'ma"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "cym_for_yor:S0106L04B01",
+  "set": {
+   "target_text": "dan ni jesd angen gweithio'n galed"
+  },
+  "expect": {
+   "target_text": "dan ni jyst angen gweithio'n galed"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "cym_for_yor:S0106L03C01",
+  "set": {
+   "target_text": "jesd"
+  },
+  "expect": {
+   "target_text": "jyst"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "cym_for_yor:S0106L03B01",
+  "set": {
+   "target_text": "dan ni jesd angen dechrau"
+  },
+  "expect": {
+   "target_text": "dan ni jyst angen dechrau"
+  }
+ }
+]
