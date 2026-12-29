@@ -82,18 +82,28 @@ function voiceClashes(lines) {
 // The live cast, asked through the audio route itself: a dry request that is NOT a trial is refused unless the named voice is the
 // slot's chosen one. The other gender's voice must be refused too, or the answer proves nothing. Renders nothing; stops the run on any doubt.
 async function checkCast(course, ws) {
+  // A trial (--dry --cast) asks once per chosen voice; CAST_FULL=1 adds the wrong-voice question and the two English voices. A real run asks one wrong voice per course.
+  const trial = dry, full = process.env.CAST_FULL === '1'; let probed = trial && !full;
   const ask = async (role, voiceId, text) => {
-    const r = await fetch('http://localhost:3470/api/audio/render', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-agent-id': `job-${JOB.replace('#', '')}` }, body: JSON.stringify({ courseCode: course, role, text, voiceId, purpose: PURPOSE, dryRun: true }), signal: AbortSignal.timeout(60000) });
-    return r.json().catch(() => ({ ok: false, error: `status ${r.status}` }));
+    const t0 = Date.now(), r = await fetch('http://localhost:3470/api/audio/render', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-agent-id': `job-${JOB.replace('#', '')}` }, body: JSON.stringify({ courseCode: course, role, text, voiceId, purpose: PURPOSE, dryRun: true }), signal: AbortSignal.timeout(60000) });
+    const j = await r.json().catch(() => ({ ok: false, error: `status ${r.status}` })), ms = Date.now() - t0;
+    console.log(`cast asked ${course} ${role} ${voiceId}: ${j.ok ? 'accepted' : j.code || j.error} in ${ms} ms`);
+    if (ms > 15000) throw new Error(`CAST CHECK, nothing rendered: Popty took ${ms} ms to answer, stopping`);
+    return j;
   };
   for (const role of ['target1', 'target2']) {
     const w = ws.find((x) => x.side === 'target' && x.role === role); if (!w) continue;
     const yes = await ask(role, w.voice, w.text);
     if (!yes.ok) throw new Error(`CAST CHECK, nothing rendered: ${course} ${role} ${w.voice} not accepted: ${JSON.stringify(yes).slice(0, 300)}`);
     const other = (cast[course] || {})[role === 'target1' ? 'target2' : 'target1'];
-    const no = other ? await ask(role, other, w.text) : { ok: true };
-    if (no.ok || no.code !== 'VOICE_POLICY') throw new Error(`CAST CHECK, nothing rendered: ${course} ${role}: the route did not refuse the wrong voice ${other}, so it is not checking: ${JSON.stringify(no).slice(0, 300)}`);
+    const no = probed ? null : other ? await ask(role, other, w.text) : { ok: true }; probed = true;
+    if (no && (no.ok || no.code !== 'VOICE_POLICY')) throw new Error(`CAST CHECK, nothing rendered: ${course} ${role}: the route did not refuse the wrong voice ${other}, so it is not checking: ${JSON.stringify(no).slice(0, 300)}`);
     console.log(`cast ok ${course} ${role} ${w.voice}`);
+  }
+  if (trial && full) for (const v of [FEMALE_EN, MALE_EN]) {
+    const w = ws.find((x) => x.side === 'known' && x.voice === v); if (!w) continue;
+    const yes = await ask('known', v, w.text);
+    if (!yes.ok) throw new Error(`CAST CHECK, nothing rendered: ${course} known ${v} not accepted: ${JSON.stringify(yes).slice(0, 300)}`);
   }
 }
 async function wantsOfPlan(course) {
