@@ -94,7 +94,7 @@ const twoSentences = (course, [target, known]) => { const [t, k] = langsOf(cours
 // so "Yes, it overlooks the garden." is never cut at its comma.
 const LAST_SMALL_SCENE = 10, LONG_SYLLABLES = 12, MIN_PHRASE = 4;
 const PHRASE_END = /[,;:—–،、，]\s*|\s-\s/gu;
-const PHRASE_END_EN = /(?:[,;:—–]|\s-)\s*|\s+(?=(?:and|but|or|because|so|if|when|that|where|who|while|as|how|what|than|until|since|before|after)\s)/giu;
+const PHRASE_END_EN = /(?:[,;:—–]|\s-)\s*|(?<!\bas)\s+(?=(?:and|but|or|because|so|if|when|that|where|who|while|as|how|what|than|until|since|before|after)\s)/giu;
 function phrases(text, lang) {
   const out = []; let from = 0;
   for (const m of String(text).matchAll(base(lang) === 'eng' ? PHRASE_END_EN : PHRASE_END)) {
