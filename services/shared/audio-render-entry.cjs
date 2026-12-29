@@ -101,6 +101,9 @@ function validate(input) {
     // (pod_atom / pod_fine_known, shared/pod-audio.cjs) — never linked into a course slot. Pod Drill pieces and Talk
     // Bollocks lines are rendered this way; a trial WITHOUT podSide is an audition and stays a trial clip.
     podSide: input.podSide == null ? null : String(input.podSide),
+    // podPiece:true (cs #963) — this pod clip is one small matched PIECE, which the app plays by clip id. Its known side is
+    // filed pod_atom too, so it never joins the app's by-words list of pod_fine_known clips. Opt-in: absent = as before.
+    podPiece: input.podPiece === true,
     // TRIAL ONLY (job #751): a native speed for the provider (Cartesia generation_config.speed) instead of a time-stretch. Null = the voice's own speed.
     speed: input.speed == null ? null : Number(input.speed),
     // TRIAL ONLY, POST-RENDER-PACED VOICE (job #590): ONE take, stored once per pace in this list, so a pace comparison
@@ -175,6 +178,7 @@ function validate(input) {
     if (out.podSide !== 'target' && out.podSide !== 'known') throw new RenderRequestError('podSide is target or known', 400, 'BAD_POD_SIDE')
     if (!out.trial || out.paces) throw new RenderRequestError('a pod clip is one trial take (trial:true, no paces) filed as a pod-only row', 400, 'POD_SIDE_TRIAL_ONLY')
   }
+  if (out.podPiece && out.podSide == null) throw new RenderRequestError('podPiece says how a pod clip is filed — send it with podSide', 400, 'POD_PIECE_NEEDS_SIDE')
   if (out.trial) {
     // STARTED, NEVER UNATTENDED (job #23, r-2026-10-13): a trial names a person or a job, and keeps to one-off clips.
     if (!out.startedBy && !out.job) throw new RenderRequestError('a trial render names who started it — startedBy (a person) or job ("#23")', 400, 'TRIAL_NEEDS_STARTER')
@@ -530,7 +534,7 @@ async function trialRender(req, deps) {
     // A POD CLIP (job #628): rendered with a trial's free voice choice, then filed at once as a pod-only course_audio row
     // (shared/pod-audio.cjs) — the answer's audioId is the ROW, which is what the app plays; the trial object stays behind it.
     if (!deps.filePodClip) throw new RenderRequestError('this service cannot file pod clips', 501, 'NO_POD_FILE')
-    const filed = await deps.filePodClip({ courseCode: req.courseCode, trialId: stored.audioId, text: req.text, voiceId: r.voiceId, side: req.podSide })
+    const filed = await deps.filePodClip({ courseCode: req.courseCode, trialId: stored.audioId, text: req.text, voiceId: r.voiceId, side: req.podSide, ...(req.podPiece ? { piece: true } : {}) })
     return { ok: true, source: out.existingClip ? 'library' : 'rendered', charsSpent: out.charsSpent, ...stored, trialAudioId: stored.audioId, audioId: filed.audioId, s3Key: filed.s3Key, podRole: filed.role, ...echo }
   }
   return { ok: true, source: out.existingClip ? 'library' : 'rendered', charsSpent: out.charsSpent, ...stored, ...echo }
