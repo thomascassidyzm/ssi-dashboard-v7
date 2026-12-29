@@ -12,3 +12,6 @@ UNDO: before a switch, remove the phrase from the JSON. After it, remove it from
 POST /api/production/cym_sv2_for_eng/edit-batch {"undo_file":"<name>","apply":true}.
 
 Seed 1310 is separate (ops/580-ffeithiau-nad-ydan) and its switch is manual.
+
+READ BACK 2026-12-29 12:24Z on 26da4ecf7 (readback.json): Dan 41 lines, Eleri 41, none already recorded; all 41 live rows
+still say sgrifennu with their old clips. S1444L01U05 had no Eleri clip before this job (its words changed 24 Dec, aran-892).
