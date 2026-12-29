@@ -5342,6 +5342,9 @@ app.get('/api/pod-scripts/:courseCode', async (req, res) => {
     res.json({
       ...view,
       updated_at: pod.updated_at,
+      // Which database answered, and when: check-approved-cast.cjs refuses anything but live (cs #149).
+      live_database: require('./shared/db-load-gate.cjs').isLiveRestUrl(`${process.env.SUPABASE_URL}/rest/v1/`),
+      read_at: new Date().toISOString(),
       retired: RETIRED_SLUG.test(pod.slug),
       siblings: (siblings || []).map(s => ({ ...s, retired: RETIRED_SLUG.test(s.slug) })),
     })

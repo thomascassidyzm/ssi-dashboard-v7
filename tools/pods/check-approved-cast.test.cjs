@@ -2,7 +2,7 @@
 import { describe, it, expect } from 'vitest'
 import { createRequire } from 'module'
 const require = createRequire(import.meta.url)
-const { checkApprovedCast } = require('./check-approved-cast.cjs')
+const { checkApprovedCast, fromAnswer, parseArgs } = require('./check-approved-cast.cjs')
 
 const approved = {
   voices: { target: { m: 'cartesia_man', f: 'cartesia_woman' }, known: { m: 'cartesia_tom', f: 'cartesia_charlotte' } },
@@ -12,6 +12,7 @@ const clips = {
   t: { text: 'Hoi. Kom mee.', voice_id: 'man' }, t1: { text: 'Hoi.', voice_id: 'cartesia_man' }, t2: { text: 'Kom mee.', voice_id: 'cartesia_man' },
   k: { text: 'Hi. Come along.', voice_id: 'cartesia_tom' }, k1: { text: 'Hi.', voice_id: 'cartesia_tom' }, k2: { text: 'Come along.', voice_id: 'cartesia_tom' },
   w: { text: 'Hoi. Kom mee.', voice_id: 'cartesia_woman' }, old: { text: 'Hoi.', voice_id: 'xai_femke' },
+  blank: { text: ' ', voice_id: 'cartesia_man' }, c1: { text: 'Hoi. Kom', voice_id: 'cartesia_man' }, c2: { text: 'mee.', voice_id: 'cartesia_man' },
 }
 const good = {
   id: 'nld_for_eng:pod-1-new-voices:SC01-S001', global_order: 1, speaker: 'Jan', target_text: 'Hoi. Kom mee.', known_text: 'Hi. Come along.',
@@ -28,4 +29,22 @@ describe('checkApprovedCast', () => {
   it('fails a missing or dangling clip', () => expect([...kinds({ target_audio_id: null }), ...kinds({ known_audio_id: 'gone' })]).toEqual(['missing', 'dangling']))
   it('fails a line the plan left behind', () => expect(kinds({}, [{ g: 1, why: 'cut refused' }])).toEqual(['left']))
   it('never passes an empty pod', () => expect(checkApprovedCast({ rows: [], clips, approved: { ...approved, lines: {} } }).ok).toBe(false))
+  it('fails a clip with no words, even among good ones', () => expect(kinds({ sentence_audio_ids: ['t1', 't2', 'blank'] })).toEqual(['sentences', 'words']))
+  it('fails sentence clips cut in the wrong place', () => expect(kinds({ sentence_audio_ids: ['c1', 'c2'] })).toEqual(['words']))
+  it('fails drill pieces out of order', () => expect(kinds({ takeg_audio_ids: ['t2', 't1'] })).toEqual(['words']))
+  it('fails a line that is in the pod twice', () => expect(checkApprovedCast({ rows: [good, good], clips, approved }).faults.map((f) => f.kind)).toEqual(['cast']))
+  it('fails a course the app has a drill file for', () => expect(checkApprovedCast({ rows: [good], clips, approved, drillFiles: ['x.json'] }).ok).toBe(false))
+  it('refuses an approved voice that is only a prefix', () => expect(() => checkApprovedCast({ rows: [good], clips, approved: { ...approved, voices: { ...approved.voices, target: { m: 'cartesia_', f: 'x' } } } })).toThrow(/no target voice/))
+  it('lists a line approved to play whole', () => {
+    const r = checkApprovedCast({ rows: [{ ...good, sentence_audio_ids: null, sentence_known_audio_ids: null }], clips, approved: { ...approved, lines: { 'SC01-S001': { target: 'm', known: 'm', sentences: 1 } } } })
+    expect([r.ok, r.byApproval.length]).toEqual([true, 1])
+  })
+  it('refuses a reading that is not live, or lacks the stored clips', () => {
+    expect(() => fromAnswer({ pod_id: 'a:b', live_database: false }, 'a:b')).toThrow(/live/)
+    expect(() => fromAnswer({ pod_id: 'a:b', live_database: true, scenes: [{ lines: [{ id: 'l', audio: { loaded: true } }] }] }, 'a:b')).toThrow(/not read/)
+  })
+  it('refuses a missing, misspelt or pathless flag', () => {
+    for (const a of [['a.json', '--app', 'x'], ['a.json', '--lft', 'l', '--app', 'x'], ['a.json', '--left', '--app', 'x'], ['a.json', '--no-left']]) expect(() => parseArgs(a)).toThrow()
+    expect(parseArgs(['a.json', '--no-left', '--app', 'x'])).toMatchObject({ approved: 'a.json', noLeft: true })
+  })
 })

@@ -303,6 +303,14 @@ function buildPodScript ({ pod, rows, track = 'target', clips = null }) {
     known_splits: (r.sentence_known_audio_ids || []).map(clipRef).filter(Boolean),
     // present so the arrays can be told apart from "column not selected"
     has_split_arrays: Array.isArray(r.sentence_audio_ids),
+    // The three arrays exactly as stored, and the drill pieces' clips, for check-approved-cast.cjs: the lists above
+    // drop a gap, and a gap is a fault there (cs #149). null = the columns were not read.
+    stored: r.takeg_audio_ids === undefined ? null : {
+      sentence_audio_ids: r.sentence_audio_ids,
+      sentence_known_audio_ids: r.sentence_known_audio_ids,
+      takeg_audio_ids: r.takeg_audio_ids,
+    },
+    drill_pieces: (r.takeg_audio_ids || []).map(clipRef).filter(Boolean),
     loaded: Boolean(clips),
   })
 
