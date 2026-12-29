@@ -66,6 +66,30 @@ const ids = (n) => Array.from({ length: n }, (_, i) => 'i' + i)
     await Promise.all([...names.map((n) => human.run(false, () => L[n](st.db, ids(5950)))), ...names.map((n) => human.run(true, () => L[n](st.db, ids(5950))))])
     console.log('all six functions twice, together:', label, 'in flight', st.max); if (label === 'new') { assert(st.max <= 6); await idle(N) }
   }
+  // Two large callers together, one of them failing: six at most in all, and each answers what it answers alone.
+  for (const person of [false, true]) for (const mode of ['ok', 'error', 'reject']) await human.run(person, async () => {
+    const answer = async (L, st, n, size) => { try { return JSON.stringify([...await L[n](st.db, ids(size))]) } catch (e) { return 'ERR ' + e.message } }
+    const bad = fake(mode), good = fake('ok')
+    let most = 0
+    const watch = setInterval(() => { most = Math.max(most, bad.fly + good.fly) }, 1)
+    const got = await Promise.all([answer(N, bad, 'audioVoicesById', 5950), answer(N, good, 'audioVoiceTextById', 5950)])
+    clearInterval(watch)
+    assert.deepStrictEqual(got, [await answer(O, fake(mode), 'audioVoicesById', 5950), await answer(O, fake('ok'), 'audioVoiceTextById', 5950)])
+    assert(most <= (person ? 6 : 4)); await idle(N)
+    const next = fake('ok') // the caller after a failure still runs
+    assert.strictEqual(await answer(N, next, 'fetchClipVoices', 950), await answer(O, fake('ok'), 'fetchClipVoices', 950)); await idle(N)
+    console.log('two large callers together,', person ? 'people,' : 'background,', 'first one', mode, '| in flight', most, '| both as alone, next caller runs')
+  })
+  // Turns: a short list that starts behind a long one of the same kind finishes long before it.
+  for (const person of [false, true]) await human.run(person, async () => {
+    const st = fake('ok', () => 10); let longDone = false
+    const long = N.audioVoicesById(st.db, ids(20000)).then(() => { longDone = true })
+    await sleep(15); const before = st.calls
+    await N.audioVoicesById(st.db, ids(300))
+    const others = st.calls - before - 3
+    assert(!longDone); assert(others <= 18, `${others} reads of the long list went first`)
+    console.log('short list behind a long one,', person ? 'people:' : 'background:', others, 'of its 200 reads went meanwhile'); await long; await idle(N)
+  })
   const slow = fake('ok', () => 1500), quick = fake('ok', () => 5)
   const bg = human.run(false, () => N.audioVoicesById(slow.db, ids(900)))
   await sleep(20); const t = Date.now()

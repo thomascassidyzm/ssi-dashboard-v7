@@ -1436,15 +1436,18 @@ async function usableHumanTakeKeys(db, language, role, texts, ownVoices, courseC
 }
 
 /**
- * ONE LIMIT OF SIX for this process's clip reads by id (job #989, 29 Dec 2026): every batch that reads
- * clips by id through readBatches or clipVoicesById takes one of these six places, whichever list
- * wants it, so two lists building together still send six and not twelve. Before this each call sent
- * all its batches at once: 29 together filled the shared pool of 30 database connections at 10:08:54Z,
- * beside a ~220 MB fall in the live database's free memory.
+ * ONE LIMIT OF SIX for this process's clip reads by id (job #989, 29 Dec 2026). Every batch read through
+ * readBatches or clipVoicesById takes one of these six places, whichever list wants it, so two lists
+ * building together send six and not twelve. Before this each call sent all its batches at once; 29 were
+ * seen running together on a shared pool of 30 database connections.
  *
- * TWO OF THE SIX ARE KEPT FOR PEOPLE. A background read can hold its place for a long time, because the
- * load governor makes it wait while the database is busy; a person opening their booth is never governed
- * and must not queue behind that. So background work (keep-warm, scripts) uses four, and people go first.
+ * TURNS. A call has at most six batches in line and rejoins at the back for each one after, so callers
+ * take turns however long their lists are. People are served before background work, and background work
+ * (timers, scripts) holds at most four places: the load governor can keep a background read waiting while
+ * it holds its place, and a person opening their booth is never governed and must not wait behind that.
+ *
+ * NEVER NEST. What runs in a place is one database read and nothing else. A read that waited for a second
+ * place while holding its own could lock all six up. The place is given back however the read ends.
  */
 const CLIP_READS_AT_ONCE = 6
 const CLIP_READS_BACKGROUND = 4
