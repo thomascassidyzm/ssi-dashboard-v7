@@ -27,8 +27,8 @@ const fetch = () => B("Ga i nôl rhywbeth i chi", "Can I fetch you something",
 const beforeIGo = () => [Q("cyn i mi", "before I", null, "the twin of scene 1's 'cyn i ni' (before we)"), R("go", "fynd")];
 const ofCourse = () => B("Wrth gwrs", "Of course", [R("of course")], []);
 
-add("01", "SC10-F01-S01", "Jyst picio i mewn i'ch gweld chi.", "Just popping in to see you.", [seeYou()],
-  ["POD TEXT: the pod says 'jyst'; the build uses 'jesd' (your ruling). Same in 10.10 and 10.16."]);
+add("01", "SC10-F01-S01", "Jesd picio i mewn i'ch gweld chi.", "Just popping in to see you.", [seeYou()],
+  []);
 add("02", "SC10-F01-S01", "Dach chi'n gyfforddus?", "Are you comfortable?", [comfy()]);
 add("03", "SC10-F01-S01", "Dach chi angen y tŷ bach?", "Do you need the toilet?", [toilet()]);
 add("04", "SC10-F01-S01", "Ga i nôl rhywbeth i chi cyn i mi fynd?", "Can I fetch you something before I go?",
@@ -62,7 +62,7 @@ add("09", "SC10-F01-S05", "Mi ddo i heibio eto mewn rhyw awr, beth bynnag.", "I'
      ["I'll come by again", "I'll come by again in an hour or so", "I'll come by again in an hour or so, anyway"])],
   ["English 'come by' (pod 'be past')."]);
 
-add("10", "SC10-F02-S01", "Jyst picio i mewn.", "Just popping in.",
+add("10", "SC10-F02-S01", "Jesd picio i mewn.", "Just popping in.",
   [B("Jesd picio i mewn", "Just popping in", popIn(), ["just popping", "just popping in"])]);
 add("11", "SC10-F02-S01", "Dach chi'n gyfforddus?", "Are you comfortable?", [comfy()], ["Word for word 10.02: a revisit."]);
 add("12", "SC10-F02-S01", "Rhywbeth dach chi angen cyn i mi fynd?", "Something you need before I go?",
@@ -102,7 +102,7 @@ add("16", "SC10-F02-S05", "Canwch y gloch os dach chi isio help llaw i dacluso c
      ["to tidy up before they", "to tidy up before they come"])],
   ["2 builds, before 'i dacluso'."]);
 
-add("17", "SC10-F03-S01", "Jyst picio i mewn i'ch gweld chi.", "Just popping in to see you.", [seeYou()], ["Word for word 10.01: a revisit."]);
+add("17", "SC10-F03-S01", "Jesd picio i mewn i'ch gweld chi.", "Just popping in to see you.", [seeYou()], ["Word for word 10.01: a revisit."]);
 add("18", "SC10-F03-S01", "Dach chi angen y tŷ bach?", "Do you need the toilet?", [toilet()], ["Word for word 10.03: a revisit."]);
 add("19", "SC10-F03-S01", "Ga i nôl rhywbeth i chi?", "Can I fetch you something?", [fetch()], ["Word for word 10.04a: a revisit."]);
 

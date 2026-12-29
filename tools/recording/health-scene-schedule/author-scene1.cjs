@@ -171,7 +171,7 @@ add("s17","SC01-F03-S05","Gynta, dw i jesd angen cymryd eich pwysau gwaed chi.",
  [B(null,"Gynta, dw i jesd angen cymryd eich pwysau gwaed chi","First, I just need to take your blood pressure",
    [P("gynta","first","before anything else","cynta","met as 'gynta' in the chain; introduced unmutated as 'cynta'"),P("dw i jesd angen","I just need","saying the one small thing you need to do"),X.cymryd,X.eich,X.pwysau],
    ["first, I just need","first, I just need to take","first, I just need to take your","first, I just need to take your blood pressure"])],
- ["The pod text and its recording say 'jyst'; the build uses 'jesd' (your ruling). The pair still plays the recorded pod line, which says 'jyst'.","Question for you: 'gynta' here is the adverb 'firstly', always said mutated; introduced as 'cynta' by the standalone rule. Own wording if you want 'gynta' as it is."]);
+ ["Question for you: 'gynta' here is the adverb 'firstly', always said mutated; introduced as 'cynta' by the standalone rule. Own wording if you want 'gynta' as it is."]);
 
 add("s18","SC01-F04-S01","Dim Cymraeg ydy fy iaith gynta i, felly os dach chi'n cael unrhyw drafferth fy nallt i, rhowch wybod i mi — ac mi esbonia i'n gliriach.",
  "Welsh isn't my first language, so if you have any trouble understanding me, let me know and I'll explain more clearly.",

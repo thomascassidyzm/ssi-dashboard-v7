@@ -163,7 +163,7 @@ add("20", "SC08-F03-S05", "Ac mi ro i wybod i'r doctor, jesd fel ei fod o'n gwyb
      [P("ac mi ro i wybod", "and I'll let them know"), P("i'r doctor", "to the doctor")], ["and I'll let the doctor know"]),
    B("jesd fel ei fod o'n gwybod", "just so they know",
      [P("jesd", "just"), P("fel ei fod o'n gwybod", "so they know", null, "kept whole; see the pod-text flag")], ["just so they know"])],
-  ["2 builds at the comma.", "The pod says 'jyst'; the build says 'jesd' (your ruling), as scene 2 did.",
+  ["2 builds at the comma.",
    "'ac mi ro i wybod' is like scene 1's 'rhowch wybod i mi' (let me know): Welsh leaves 'them' out, so the piece's English says it."]);
 flag("gender-fixed", "SC08-F03-S05", "Kept: 'fel ei fod o'n gwybod' is the ward doctor of scene 8, who is not the female Doctor of scenes 13-23 (a different person, uncast), so 'o' stands. No change.");
 

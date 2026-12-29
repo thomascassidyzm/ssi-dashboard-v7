@@ -132,12 +132,11 @@ add("t04", "SC02-F01-S03", "Mae gen i chydig o jobsys bach i'w gneud efo chi bor
   ["2 builds, split after 'i'w gneud'. One build would be 8 pieces.", "Welsh puts 'bach' after 'jobsys', so C3 is 'a few jobs' and C4 'a few little jobs' (as scene 1's 'tsiecs sydyn').",
    "Chain English 'if that's okay' (pod English 'if that's alright'), as in scene 1."]);
 
-add("t05", "SC02-F01-S05", "Gynta, dw i jyst angen tsiecio'ch manylion chi.", "First, I just need to check your details.",
+add("t05", "SC02-F01-S05", "Gynta, dw i jesd angen tsiecio'ch manylion chi.", "First, I just need to check your details.",
   [B(null, "Gynta, dw i jesd angen tsiecio'ch manylion chi", "First, I just need to check your details",
      [S1("first", "gynta"), S1("I just need"), X.tsiecio, S1("your", null, "said 'tsiecio'ch' (vowel + eich contracts)"), X.manylion],
      ["first, I just need", "first, I just need to check", "first, I just need to check your", "first, I just need to check your details"])],
-  ["POD TEXT, for you: the pod line says 'jyst'. The build uses 'jesd' (your ruling), as scene 1's s17 did; the pod line and its recording are not touched here.",
-   "Same opening as scene 1's s17 ('Gynta, dw i jesd angen …'): every piece but two is a revisit."]);
+  ["Same opening as scene 1's s17 ('Gynta, dw i jesd angen …'): every piece but two is a revisit."]);
 
 add("t06", "SC02-F01-S05", "Fedrwch chi ddeud eich dyddiad geni wrtha i?", "Can you tell me your date of birth?",
   [dobBuild()],

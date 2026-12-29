@@ -35,6 +35,7 @@ const { piecesJson } = require('./pieces-format.cjs');
 const master = require('./master.cjs');
 const { splitFaults } = require('./splits-match.cjs');
 const { sizeFaults, MAX_SYLLABLES } = require('./size.cjs');
+const { ruledSpelling } = require('../../../../services/shared/pod-edit-ops.cjs');
 const WIRED = path.join(dir, 'wired.json');
 const rowMap = JSON.parse(fs.readFileSync(ROW_MAP, 'utf8'));
 // The note the served files carry, unchanged from the app-side generator and apply-row-ids.cjs, so the move is byte-identical.
@@ -123,7 +124,8 @@ function clipsFor(course, turn) {
 const tooBig = [], waiting = new Set();
 function checkSize(course, turns, why = {}) {
   const f = path.join(OUT, `${course}.json`), had = fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')).turns : {};
-  const say = (ps) => JSON.stringify((ps || []).map((p) => [p[0], p[1]]));
+  // A ruled respelling (jyst → jesd, cs #97) is the same words: the piece is no bigger than the one already playing.
+  const say = (ps) => JSON.stringify((ps || []).map((p) => [ruledSpelling(p[0]), p[1]]));
   for (const [id, ps] of Object.entries(turns)) {
     const faults = sizeFaults(course, ps, why[id]);
     if (!faults.length) continue;

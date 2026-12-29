@@ -31,7 +31,7 @@ const sendB = () => [
 
 // ---- F01 --------------------------------------------------------------------------------------------------------
 add("01", "SC19-F01-S01", "Mi faswn i'n licio'ch anfon chi am brawf gwaed, jesd i fedru diystyru cwpwl o betha.", "I'd like to send you for a blood test, just to rule out a couple of things.",
-  sendB(), ["2 builds at the comma.", "The pod says 'jyst'; the build says 'jesd' (your ruling).",
+  sendB(), ["2 builds at the comma.",
     "'mi faswn i' (I would) is scene 18's; 'yn licio' (like) is scene 8's."]);
 
 add("02", "SC19-F01-S01", "Mi wneith y nyrs o heddiw, ac mi ddylen ni gael canlyniadau erbyn dydd Gwener.", "The nurse will do it today, and we should have results by Friday.",

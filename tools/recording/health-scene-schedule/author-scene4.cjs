@@ -29,12 +29,12 @@ const sleeve = () => B("Fedrwch chi dorchi'ch llawes i mi", "Can you roll up you
   [R("can you"), R("roll up your sleeve", "dorchi'ch llawes"), R("for me")],
   ["can you roll up your sleeve", "can you roll up your sleeve for me"]);
 
-add("01", "SC04-F01-S01", "Dw i jyst yn mynd i gymryd eich pwysau gwaed chi a'ch tymheredd chi.", "I'm just going to take your blood pressure and your temperature.",
+add("01", "SC04-F01-S01", "Dw i jesd yn mynd i gymryd eich pwysau gwaed chi a'ch tymheredd chi.", "I'm just going to take your blood pressure and your temperature.",
   [bp("gymryd", "take"),
    B("a'ch tymheredd chi", "and your temperature",
      [R("and", "a", "'a' before a consonant (the 'ac' of scene 3)"), R("your", "eich", "said 'a'ch'"), P("tymheredd chi", "temperature", "tymheredd", "the chi goes with eich, as 'pwysau gwaed chi'; introduced as plain 'tymheredd'")],
      ["and your", "and your temperature"])],
-  ["2 builds: the second starts at 'a'ch'.", "POD TEXT: the pod says 'jyst'; the build uses 'jesd' (your ruling). Same in 4.07, 4.14, 4.17.",
+  ["2 builds: the second starts at 'a'ch'.",
    "'yn mynd i' (going to) is new as one piece; scene 3 met 'yn mynd' (going) alone."]);
 
 add("02", "SC04-F01-S01", "Fedrwch chi dorchi'ch llawes i mi?", "Can you roll up your sleeve for me?",
@@ -67,7 +67,7 @@ add("06", "SC04-F01-S05", "Mi fydd y doctor yn hapus efo hynna.", "The doctor wi
      ["the doctor will", "the doctor will be happy", "the doctor will be happy with that"])],
   ["English 'happy' (pod 'pleased'): it is what hapus says."]);
 
-add("07", "SC04-F02-S01", "Dw i jyst yn mynd i tsiecio'ch pwysau gwaed chi.", "I'm just going to check your blood pressure.",
+add("07", "SC04-F02-S01", "Dw i jesd yn mynd i tsiecio'ch pwysau gwaed chi.", "I'm just going to check your blood pressure.",
   [B("Dw i jesd yn mynd i tsiecio'ch pwysau gwaed chi", "I'm just going to check your blood pressure",
      [R("I am"), R("just"), X.ynMyndI, R("check"), R("your", "eich", "said 'tsiecio'ch'"), R("blood pressure")],
      ["I'm just", "I'm just going to", "I'm just going to check", "I'm just going to check your", "I'm just going to check your blood pressure"])],
@@ -110,7 +110,7 @@ add("12", "SC04-F02-S05", "Mi bicia i'n ôl ar ôl cinio i'w neud o eto.", "I'll
       R("to do", "i'w neud", "met as 'i'w neud' here (scene 2 'i'w gneud')"), R("it again")],
      ["I'll pop back", "I'll pop back after", "I'll pop back after lunch", "I'll pop back after lunch to do", "I'll pop back after lunch to do it again"])]);
 
-add("13", "SC04-F03-S01", "Dw i jyst yn mynd i gymryd eich pwysau gwaed chi.", "I'm just going to take your blood pressure.",
+add("13", "SC04-F03-S01", "Dw i jesd yn mynd i gymryd eich pwysau gwaed chi.", "I'm just going to take your blood pressure.",
   [bp("gymryd", "take")],
   ["Word for word 4.01a: a revisit, not a rebuild (the kit marks it)."]);
 
@@ -127,7 +127,7 @@ add("15", "SC04-F03-S03", "Dim ots — mi wnawn ni ddefnyddio'r fraich arall.", 
      ["we'll use", "we'll use the other arm"])],
   ["2 builds at the dash.", "English 'never mind' (pod 'Not to worry'): 'worry' is poeni, so 'not to worry' would ask for poeni."]);
 
-add("16", "SC04-F03-S03", "Gadwch i mi jyst symud y bwrdd 'ma o'ch ffordd chi.", "Let me just move this table out of your way.",
+add("16", "SC04-F03-S03", "Gadwch i mi jesd symud y bwrdd 'ma o'ch ffordd chi.", "Let me just move this table out of your way.",
   [B("Gadwch i mi jesd symud y bwrdd 'ma o'ch ffordd chi", "Let me just move this table out of your way",
      [P("gadwch i mi", "let me", null, "as the pod has it; see the pod-text flag ('gadewch i mi'?)"), R("just"), P("symud", "move"),
       P("y bwrdd 'ma", "this table", null, "y … 'ma wraps round the word, as 'y gloch 'ma' (scene 3)"),

@@ -130,6 +130,8 @@ function respell(text, from, to) {
     return m[0] === m[0].toUpperCase() ? to[0].toUpperCase() + to.slice(1) : to;
   });
 }
+/** The text in its ruled spelling (jyst → jesd), to compare two texts that say the same words. */
+const ruledSpelling = (text) => RESPELLINGS.reduce((t, [from, to]) => respell(t, from, to), String(text == null ? '' : text));
 /** respell over every string VALUE of a JSON value (keys are left alone). */
 function respellJson(v, from, to) {
   if (typeof v === 'string') return respell(v, from, to);
@@ -706,4 +708,4 @@ const POD_OP_HELP = {
     note: "held pods only (SERVING_POD); the clip must say the new words (CLIP_TEXT_MISMATCH) in the side's current or cast voice (CLIP_VOICE_MISMATCH); the side's split arrays are nulled" },
 };
 
-module.exports = { planPodOp, runPodOp, POD_OP_HELP, renamedLabel, sameWords, respell, respellJson,LINE_CLIP_COLS, castStateFingerprint, stableJson };
+module.exports = { planPodOp, runPodOp, POD_OP_HELP, renamedLabel, sameWords, respell, respellJson, ruledSpelling, LINE_CLIP_COLS, castStateFingerprint, stableJson };

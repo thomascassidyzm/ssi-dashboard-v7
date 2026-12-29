@@ -23,7 +23,7 @@ const X = {
   dyma: P("dyma", "here's"),
   clochAlw: P("cloch alw chi", "call bell", null, "contains its trigger: cloch is a she-word, so galw softens to alw inside the piece; the chi goes with eich (as 'manylion chi')"),
   ni: P("ni", "us"),
-  jesd: P("jesd", "just", null, "the pod says 'jyst'; built 'jesd' (your ruling)"),
+  jesd: P("jesd", "just"),
   drwy: P("drwy", "through"),
   fanna: P("fan'na", "there"),
   ynMynd: P("yn mynd", "going", null, "said 'chi'n mynd' after 'petha chi' (vowel + yn contracts)"),
@@ -51,12 +51,12 @@ add("02", "SC03-F01-S01", "Dyma'ch cloch alw chi — pwyswch hi unrhyw bryd dach
      ["press it any time", "press it any time you need", "press it any time you need us"])],
   ["2 builds at the dash.", "'dyma' is 'here's' (pod English 'This is'): it is what dyma says."]);
 
-add("03", "SC03-F01-S01", "Mae'r stafell molchi jyst drwy fan'na.", "The bathroom's just through there.",
+add("03", "SC03-F01-S01", "Mae'r stafell molchi jesd drwy fan'na.", "The bathroom's just through there.",
   [B("Mae'r stafell molchi jesd drwy fan'na", "The bathroom's just through there",
      [P("mae'r stafell molchi", "the bathroom is", null, "kept whole like scene 1's 'mae'r bobl' (the people are): 'mae' has no English of its own here ('is' is ydy)"),
       X.jesd, X.drwy, X.fanna],
      ["the bathroom's just", "the bathroom's just through", "the bathroom's just through there"])],
-  ["POD TEXT: the pod says 'jyst'; the build uses 'jesd' (your ruling). Same in 3.09."]);
+  []);
 
 add("04", "SC03-F01-S03", "Mae'ch petha chi'n mynd i'r cwpwrdd fan'na — ac mae'n well i betha gwerthfawr fynd adra efo'r teulu, os ydy hynny'n bosib.",
   "Your things go into the cupboard there, and it's better for valuables to go home with the family, if that's possible.",
@@ -98,7 +98,7 @@ add("07", "SC03-F01-S05", "Peidiwch ag ista'n fan'na'n poeni'n ddistaw.", "Don't
 add("08", "SC03-F02-S01", "Dewch i ni'ch setlo chi.", "Let's get you settled.",
   [B("Dewch i ni'ch setlo chi", "Let's get you settled", [P("dewch i ni'ch setlo chi", "let's get you settled", null, "kept whole, as 3.01's 'dewch i ni'ch gneud chi'")], [])]);
 
-add("09", "SC03-F02-S01", "Dyma'ch cloch alw chi, ac mae'r stafell molchi jyst drwy fan'na.", "Here's your call bell, and the bathroom's just through there.",
+add("09", "SC03-F02-S01", "Dyma'ch cloch alw chi, ac mae'r stafell molchi jesd drwy fan'na.", "Here's your call bell, and the bathroom's just through there.",
   [dupe(dyma(), "3.02a"),
    B("ac mae'r stafell molchi jesd drwy fan'na", "and the bathroom's just through there",
      [X.ac, P("mae'r stafell molchi", "the bathroom is"), X.jesd, X.drwy, X.fanna],

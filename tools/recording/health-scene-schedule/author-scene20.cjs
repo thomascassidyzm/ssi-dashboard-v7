@@ -123,7 +123,7 @@ add("13", "SC20-F03-S03", "Ac os ydyn nhw'n dal i'ch ypsetio chi, ffoniwch ni yn
    B("ydy sut mae heintiau'n dod yn ôl yn gryfach", "is how infections come back stronger",
      [R("is"), R("how"), P("mae heintiau", "infections are"), R("come back", "yn dod yn ôl"), P("yn gryfach", "stronger", null, "contains its trigger: 'yn' softens cryfach")],
      ["is how", "is how infections", "is how infections come back", "is how infections come back stronger"])],
-  ["4 builds at the comma and dash and before 'ydy'.", "The pod says 'jyst'; the build says 'jesd' (your ruling).",
+  ["4 builds at the comma and dash and before 'ydy'.",
    "'dod yn ôl' is scene 8's 'come back'."]);
 
 add("14", "SC20-F03-S05", "Mae 'na lot o bobl yn gneud — dyna'r peth mwya naturiol pan dach chi'n teimlo'n well.", "A lot of people do, it's the most natural thing when you feel better.",

@@ -47,7 +47,7 @@ add("01", "SC17-F01-S01", "Dw i jesd yn mynd i wrando ar eich brest chi.", "I'm 
   [B("Dw i jesd yn mynd i wrando ar eich brest chi", "I'm just going to listen to your chest",
      [R("I am"), R("just"), X.goingTo, X.listenTo, R("your"), X.chest],
      ["I'm just", "I'm just going to", "I'm just going to listen to", "I'm just going to listen to your", "I'm just going to listen to your chest"])],
-  ["The pod says 'jyst'; the build says 'jesd' (your ruling).", "'gwrando ar' kept with its 'ar' as 'listen to'."]);
+  ["'gwrando ar' kept with its 'ar' as 'listen to'."]);
 
 add("02", "SC17-F01-S01", "Cymrwch anadl ddofn i mewn i mi... ac allan.", "Take a deep breath in for me... and out.",
   breathe(), ["2 builds at the dots.", "'i mewn' is scene 7's 'into'; the chain says 'in'.", "'ac allan' kept whole as 'and out'."]);

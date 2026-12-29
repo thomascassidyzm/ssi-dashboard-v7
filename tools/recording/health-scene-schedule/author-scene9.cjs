@@ -80,7 +80,7 @@ add("12", "SC09-F02-S03", "Steddwch yn ôl i lawr am funud.", "Sit back down a m
      [Q("steddwch", "sit"), R("back"), R("down"), Q("am funud", "for a minute", null, "contains its trigger: am softens munud")],
      ["sit back", "sit back down", "sit back down for a minute"])]);
 
-add("13", "SC09-F02-S03", "Mi fedar penysgafnder wrth sefyll fod yn sgil y tabledi, neu jyst gorwedd yn rhy hir — mi wna i tsiecio'ch pwysau gwaed chi'n eistedd ac yn sefyll.",
+add("13", "SC09-F02-S03", "Mi fedar penysgafnder wrth sefyll fod yn sgil y tabledi, neu jesd gorwedd yn rhy hir — mi wna i tsiecio'ch pwysau gwaed chi'n eistedd ac yn sefyll.",
   "Dizziness when you stand can be because of the tablets, or just lying down too long, I'll check your blood pressure sitting and standing.",
   [B("Mi fedar penysgafnder wrth sefyll fod yn sgil y tabledi", "Dizziness when you stand can be because of the tablets",
      [R("can"), Q("penysgafnder", "dizziness"), Q("wrth sefyll", "when you stand", null, "wrth + verb: while standing"),
@@ -96,7 +96,6 @@ add("13", "SC09-F02-S03", "Mi fedar penysgafnder wrth sefyll fod yn sgil y table
      [Q("yn eistedd", "sitting", null, "said 'chi'n eistedd'"), R("and"), Q("yn sefyll", "standing")],
      ["sitting and", "sitting and standing"])],
   ["4 builds: at the comma, the dash, and before 'yn eistedd' (one build would be 7 pieces).",
-   "POD TEXT: the pod says 'jyst'; the build uses 'jesd' (your ruling). Same in 9.19.",
    "Welsh says 'can dizziness when standing be': the chain starts 'dizziness can'."]);
 
 add("14", "SC09-F02-S05", "Mi gymrwn ni hi'n ara deg iawn 'ta, a wna i ddim eich gollwng chi.", "We'll take it very slowly then, and I won't let go of you.",
@@ -125,7 +124,7 @@ add("18", "SC09-F03-S03", "Dw i'n eich dal chi, dw i'n gaddo — wna i ddim goll
    B("wna i ddim gollwng", "I won't let go", [wont(), Q("gollwng", "let go", null, "scene 4 met 'yn gollwng' (letting go)")], ["I won't let go"])],
   ["2 builds at the dash.", "English 'I'm holding you' (pod 'I've got you'): 'I've got' is 'mae gen i' (scene 1)."]);
 
-add("19", "SC09-F03-S03", "Ac mi awn ni jyst at y drws ac yn ôl.", "And we'll just go to the door and back.",
+add("19", "SC09-F03-S03", "Ac mi awn ni jesd at y drws ac yn ôl.", "And we'll just go to the door and back.",
   [B("Ac mi awn ni jesd at y drws ac yn ôl", "And we'll just go to the door and back",
      [R("and"), Q("mi awn ni", "we'll go"), R("just"), Q("at y drws", "to the door"), R("and"), R("back")],
      ["and we'll go", "and we'll just go", "and we'll just go to the door", "and we'll just go to the door and", "and we'll just go to the door and back"])]);

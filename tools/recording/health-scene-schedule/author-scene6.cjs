@@ -50,7 +50,7 @@ add("03", "SC06-F01-S01", "Dim ond y ddau wyn rŵan — mae'r llall ar ôl cinio
 // ---- SC06-F01-S03 ----
 add("04", "SC06-F01-S03", "Perffaith.", "Perfect.", [B("Perffaith", "Perfect", [P("perffaith", "perfect")], [])], []);
 
-add("05", "SC06-F01-S03", "Gadwch i mi jyst eich gwylio chi'n eu cymryd nhw, ac wedyn mi fedra i'w cofnodi nhw.", "Let me just watch you take them, and then I can record them.",
+add("05", "SC06-F01-S03", "Gadwch i mi jesd eich gwylio chi'n eu cymryd nhw, ac wedyn mi fedra i'w cofnodi nhw.", "Let me just watch you take them, and then I can record them.",
   [B("Gadwch i mi jesd eich gwylio chi'n eu cymryd nhw", "Let me just watch you take them",
      [P("gadwch i mi", "let me"), P("jesd", "just"), P("eich gwylio chi", "watch you", null, "Welsh wraps you round it, eich before and chi after"),
       P("yn eu cymryd nhw", "take them", null, "said 'chi'n eu cymryd nhw'; eu before and nhw after wrap 'them' round it")],
@@ -59,9 +59,9 @@ add("05", "SC06-F01-S03", "Gadwch i mi jyst eich gwylio chi'n eu cymryd nhw, ac 
      [P("ac wedyn", "and then"), R("I can", "mi fedra i'w", "said 'mi fedra i'w': the 'w is 'eu' (them) run on"),
       P("cofnodi nhw", "record them", "eu cofnodi nhw", "met after 'fedra i'w'; introduced whole as 'eu cofnodi nhw'")],
      ["and then I can", "and then I can record them"])],
-  ["2 builds at the comma.", "The pod says 'jyst'; built as 'jesd' (your ruling), as scene 1 and 2 did. The pod line is not touched.",
+  ["2 builds at the comma.",
    "'gadwch i mi' as scene 5 (see that pod-text note).", "Pod English 'sign them off'; 'cofnodi' is 'record'."]);
-flag("pod-text", "SC06-F01-S03", "'jyst' in the pod line; built as 'jesd' (your ruling). Also 'gadwch i mi' as in SC05-F02-S03 (scene 1 taught 'gadewch'); built as the pod has it.");
+flag("pod-text", "SC06-F01-S03", "'gadwch i mi' as in SC05-F02-S03 (scene 1 taught 'gadewch'); built as the pod has it.");
 
 // ---- SC06-F01-S05 ----
 add("06", "SC06-F01-S05", "Hyfryd.", "Lovely.",
