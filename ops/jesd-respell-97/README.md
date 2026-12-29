@@ -6,3 +6,6 @@ Taken read-only through Popty's API on 2026-12-29, before anything was applied.
 
 `undo-planned/` holds the undo ops the door itself returned for each dry run (the 8 `sv2_pod1` rows can only be dry-run
 once `s_pod1` is applied, as they share its clips). No batch is applied without #528's explicit go.
+
+Applied: `s_pod1` (4 rows), 2026-12-29 20:26:42Z, event 404d98b1-60c4-450f-9a17-89c201e2619d; undo dry run passes. The 8
+`sv2_pod1` rows then dry-ran clean (8 of 8) and their undo ops are saved; not applied.
