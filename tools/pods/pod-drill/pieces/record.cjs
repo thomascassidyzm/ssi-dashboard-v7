@@ -86,8 +86,8 @@ async function wants(course) {
   }
   return out;
 }
-// One render request: trial + podSide files the clip as a pod row. speed:1 on Cartesia keeps old cut pieces out of the library.
-const bodyOf = (w, dryRun) => ({ courseCode: w.course, role: w.role, text: w.text, voiceId: w.voice, purpose: PURPOSE, trial: true, podSide: w.side, job: JOB, ...(w.voice.startsWith('cartesia_') ? { speed: 1 } : {}), ...(dryRun ? { dryRun: true } : {}) });
+// One render request: trial + podSide files the clip as a pod row. A plan's small pieces also send podPiece, so both sides are filed pod_atom. speed:1 on Cartesia keeps old cut pieces out of the library.
+const bodyOf = (w, dryRun) => ({ courseCode: w.course, role: w.role, text: w.text, voiceId: w.voice, purpose: PURPOSE, trial: true, podSide: w.side, ...(PLAN ? { podPiece: true } : {}), job: JOB, ...(w.voice.startsWith('cartesia_') ? { speed: 1 } : {}), ...(dryRun ? { dryRun: true } : {}) });
 const rowMap = JSON.parse(fs.readFileSync(require('./paths.cjs').ROW_MAP, 'utf8'));
 (async () => {
   const args = process.argv.slice(2), dry = args.includes('--dry'), route = args.includes('--route'), courses = planned ? [...new Set(planned.map((t) => t.course))] : args.filter((a) => !a.startsWith('--'));
@@ -143,10 +143,13 @@ const rowMap = JSON.parse(fs.readFileSync(require('./paths.cjs').ROW_MAP, 'utf8'
       }
       if (!j.ok) { fs.writeFileSync(STORE, JSON.stringify(store, null, 1)); console.log(`REFUSED ${course} ${w.turn} ${w.side}: ${JSON.stringify(j).slice(0, 400)}`); process.exit(3); }
       if (!j.trialAudioId || String(j.audioId).startsWith('trial_')) { fs.writeFileSync(STORE, JSON.stringify(store, null, 1)); console.log(`NOT FILED AS A ROW ${course} ${w.turn} ${w.side}: ${JSON.stringify(j).slice(0, 400)}`); process.exit(3); }
+      const misfiled = PLAN && j.podRole !== 'pod_atom';
       // The new take is filed: only now does it replace the old entry (save-then-replace), which it keeps as `replaced`.
       store.clips[key] = { audioId: j.audioId, trialAudioId: j.trialAudioId, podRole: j.podRole, s3Key: j.s3Key, playPath: j.playPath, charsSpent: j.charsSpent, source: j.source, voice: w.voice, course, ...(prior ? { replaced: prior } : {}) };
       spent += j.charsSpent || 0; runSpent += j.charsSpent || 0; made++; fresh++;
       fs.writeFileSync(STORE, JSON.stringify(store, null, 1));
+      // Kept in the ledger (it is paid for), then stop: a service without podPiece would put every English piece in the app's course list.
+      if (misfiled) { console.log(`STOPPED, filed as ${j.podRole}, not pod_atom ${course} ${w.turn} ${w.side}: is podPiece on the running service?`); process.exit(3); }
     }
     if (!dry) fs.writeFileSync(STORE, JSON.stringify(store, null, 1));
     console.log(`${dry ? 'dry ' : ''}${course}: ${ws.length} sides, ${fresh} new, ${shared} shared${dry ? `, ${chars} chars, ${other} not Cartesia` : ''}`);
