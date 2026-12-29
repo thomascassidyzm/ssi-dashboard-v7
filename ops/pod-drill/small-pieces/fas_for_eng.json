@@ -1,0 +1,1530 @@
+{
+ "note": "cs #963 roll-out, Tom 2026-12-29: small matched pieces, same sense and same order in both languages. A piece is [target, known] or [target, known, why it cannot be shorter].",
+ "turns": [
+  {
+   "course": "fas_for_eng",
+   "id": "SC01-S001",
+   "pieces": [
+    [
+     "سلام،",
+     "Hello,"
+    ],
+    [
+     "صبح‌بخیر، سارا!",
+     "good morning, Sarah!"
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC01-S002",
+   "pieces": [
+    [
+     "سلام،",
+     "Hello,"
+    ],
+    [
+     "صبح‌بخیر.",
+     "good morning."
+    ],
+    [
+     "خوبید؟",
+     "How are you?"
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC01-S003",
+   "pieces": [
+    [
+     "خیلی خوبم،",
+     "I'm very well,"
+    ],
+    [
+     "ممنون.",
+     "thank you."
+    ],
+    [
+     "دارید می‌رید",
+     "Are you going"
+    ],
+    [
+     "سر کار؟",
+     "to work?"
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC01-S004",
+   "pieces": [
+    [
+     "بله،",
+     "Yes,"
+    ],
+    [
+     "امروز روز شلوغیه.",
+     "it's a busy day today.",
+     "Persian says \"today\" first; English says it last."
+    ],
+    [
+     "امیدوارم",
+     "I hope"
+    ],
+    [
+     "روز خوبی داشته باشید.",
+     "you have a good day.",
+     "Persian says \"a good day\" before \"have\"; English says it last."
+    ],
+    [
+     "فعلاً.",
+     "See you later."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC02-S001",
+   "pieces": [
+    [
+     "ببخشید،",
+     "Excuse me,"
+    ],
+    [
+     "این صندلی گرفته شده؟",
+     "is this seat taken?",
+     "The \"is\" sits in the Persian verb at the end; English says it first."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC02-S002",
+   "pieces": [
+    [
+     "نه،",
+     "No,"
+    ],
+    [
+     "خالیه.",
+     "it's free."
+    ],
+    [
+     "بفرمایید",
+     "Please,"
+    ],
+    [
+     "بنشینید.",
+     "take a seat."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC03-S001",
+   "pieces": [
+    [
+     "سلام،",
+     "Hello,"
+    ],
+    [
+     "بعدازظهربخیر.",
+     "good afternoon."
+    ],
+    [
+     "چی می‌تونم برات درست کنم؟",
+     "What can I get you?",
+     "Persian says \"make for you\" where English says \"get you\"; only the whole question matches."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC03-S002",
+   "pieces": [
+    [
+     "سلام،",
+     "Hello,"
+    ],
+    [
+     "بعدازظهربخیر.",
+     "good afternoon."
+    ],
+    [
+     "یه قهوه می‌خوام",
+     "I'd like a coffee"
+    ],
+    [
+     "لطفاً.",
+     "please."
+    ],
+    [
+     "با شیر",
+     "With milk"
+    ],
+    [
+     "ولی بدون شکر.",
+     "but without sugar."
+    ],
+    [
+     "برای بردن.",
+     "To take away."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC03-S003",
+   "pieces": [
+    [
+     "خیلی ممنونم.",
+     "Thank you very much."
+    ],
+    [
+     "خداحافظ.",
+     "Goodbye."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC04-S001",
+   "pieces": [
+    [
+     "سلام،",
+     "Hello,"
+    ],
+    [
+     "شب‌بخیر!",
+     "good evening!"
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC04-S002",
+   "pieces": [
+    [
+     "سلام!",
+     "Hello!"
+    ],
+    [
+     "ببخشید، الان نمی‌تونم حرف بزنم.",
+     "I'm sorry but I can't talk at the moment.",
+     "the English says \"but\", and nothing in the Persian piece says it (\"I can't talk now\"); joined to \"ببخشید\" the pair reads as one natural apology"
+    ],
+    [
+     "باید الان برم خونه.",
+     "I need to go home now.",
+     "Persian says \"now\" before \"go home\"; English says it last."
+    ],
+    [
+     "می‌تونیم",
+     "Can we"
+    ],
+    [
+     "فردا حرف بزنیم؟",
+     "talk tomorrow?",
+     "Persian says \"tomorrow\" before \"talk\"; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC04-S003",
+   "pieces": [
+    [
+     "نه،",
+     "No,"
+    ],
+    [
+     "ببخشید،",
+     "I'm sorry,"
+    ],
+    [
+     "فردا گرفتارم.",
+     "I'm busy tomorrow."
+    ],
+    [
+     "ولی بیا شنبه حرف بزنیم.",
+     "But let's talk on Saturday.",
+     "\"ولی بیا\" alone means \"but come\", and Persian says \"Saturday\" before \"talk\"."
+    ],
+    [
+     "اون موقع می‌بینمت.",
+     "See you then.",
+     "Persian says \"then\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC05-S001",
+   "pieces": [
+    [
+     "شب‌بخیر، سارا.",
+     "Good evening, Sarah."
+    ],
+    [
+     "روزت خیلی طولانی بود؟",
+     "Did you have a long day?",
+     "Persian asks \"was your day very long\", with the verb last; only the whole question matches."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC05-S002",
+   "pieces": [
+    [
+     "آره، خیلی.",
+     "Yes, very."
+    ],
+    [
+     "الان خیلی خسته‌ام.",
+     "I'm very tired now.",
+     "Persian says \"now\" first; English says it last."
+    ],
+    [
+     "شب‌بخیر.",
+     "Good night."
+    ],
+    [
+     "فردا می‌بینمت.",
+     "See you tomorrow."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC06-S001",
+   "pieces": [
+    [
+     "ببخشید.",
+     "Excuse me."
+    ],
+    [
+     "سلام.",
+     "Hello."
+    ],
+    [
+     "اسمت چیه؟",
+     "What's your name?"
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC06-S002",
+   "pieces": [
+    [
+     "اسمم آناست.",
+     "My name is Anna."
+    ],
+    [
+     "شما چطور؟",
+     "And you?"
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC06-S003",
+   "pieces": [
+    [
+     "من جیمزم.",
+     "I'm James."
+    ],
+    [
+     "از آشنایی‌تون خوشبختم.",
+     "Pleased to meet you.",
+     "Persian says \"to meet you\" before \"pleased\"; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC06-S004",
+   "pieces": [
+    [
+     "منم خیلی خوشحالم.",
+     "Pleased to meet you too.",
+     "Persian says \"me too\" first; English says \"too\" last."
+    ],
+    [
+     "شما اهل کجایید؟",
+     "Where are you from?",
+     "Persian says \"you\" first and \"where\" last; English says \"where\" first."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC06-S005",
+   "pieces": [
+    [
+     "من اهل منچسترم،",
+     "I'm from Manchester,",
+     "The \"am\" is joined to the end of \"Manchester\" in Persian; English says it first."
+    ],
+    [
+     "ولی الان توی لندن زندگی می‌کنم.",
+     "but I live in London now.",
+     "Persian says \"now\" first and \"live\" last; English says them the other way round."
+    ],
+    [
+     "شما چطور؟",
+     "And you?"
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC06-S006",
+   "pieces": [
+    [
+     "من اهل فرانسه‌ام.",
+     "I'm from France.",
+     "The \"am\" is joined to the end of \"France\" in Persian; English says it first."
+    ],
+    [
+     "دو ساله اینجام.",
+     "I've been here for two years."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC06-S007",
+   "pieces": [
+    [
+     "این شهر خیلی قشنگیه.",
+     "This is a lovely city.",
+     "Persian says \"city\" before \"lovely\" and \"is\" last; English says \"is\" first."
+    ],
+    [
+     "شما چیکار می‌کنید؟",
+     "What do you do?",
+     "Persian says \"you\" first; English says it inside the question."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC06-S008",
+   "pieces": [
+    [
+     "من پرستارم،",
+     "I'm a nurse,"
+    ],
+    [
+     "توی بیمارستانی که همین نزدیکیه.",
+     "at the hospital just round the corner.",
+     "the ending of \"بیمارستانی\" only points forward to the \"که\" clause, so alone it says \"in a hospital (that...)\", not \"at the hospital\", and piece 3 is left as a \"which is...\" clause"
+    ],
+    [
+     "شما چطور؟",
+     "And you?"
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC06-S009",
+   "pieces": [
+    [
+     "ببخشید،",
+     "I'm sorry,"
+    ],
+    [
+     "متوجه نشدم.",
+     "I didn't understand you.",
+     "One short statement: \"متوجه\" alone is only half of the verb \"understood\"."
+    ],
+    [
+     "من فارسی یاد می‌گیرم.",
+     "I'm learning Persian.",
+     "Persian says \"Persian\" before \"learning\"; English says it last."
+    ],
+    [
+     "می‌تونید",
+     "Could you"
+    ],
+    [
+     "دوباره، آهسته‌تر بگید؟",
+     "say that again more slowly?",
+     "Persian says \"say\" last; English says it first."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC06-S010",
+   "pieces": [
+    [
+     "بله، البته.",
+     "Yes, of course."
+    ],
+    [
+     "من پرستارم.",
+     "I'm a nurse."
+    ],
+    [
+     "توی بیمارستان کار می‌کنم.",
+     "I work at the hospital.",
+     "Persian says \"at the hospital\" before \"work\"; English says it last."
+    ],
+    [
+     "اینجا نزدیکه.",
+     "It's near here."
+    ],
+    [
+     "شما چیکار می‌کنید؟",
+     "And what do you do?",
+     "Persian says \"you\" first; English says it inside the question."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC06-S012",
+   "pieces": [
+    [
+     "چه جالب.",
+     "How interesting."
+    ],
+    [
+     "خب،",
+     "Well,"
+    ],
+    [
+     "خیلی خوشحالم که آشنا شدیم.",
+     "lovely to meet you.",
+     "Persian says \"I'm very happy that we met\"; only the whole phrase matches."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC06-S013",
+   "pieces": [
+    [
+     "یک.",
+     "1."
+    ],
+    [
+     "دو.",
+     "2."
+    ],
+    [
+     "سه.",
+     "3."
+    ],
+    [
+     "سفید.",
+     "White."
+    ],
+    [
+     "مشکی.",
+     "Black."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC07-S001",
+   "pieces": [
+    [
+     "سلام،",
+     "Hello,"
+    ],
+    [
+     "صبح‌بخیر.",
+     "good morning."
+    ],
+    [
+     "چی می‌تونم برات درست کنم؟",
+     "What can I get you?",
+     "Persian says \"make for you\" where English says \"get you\"; only the whole question matches."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC07-S002",
+   "pieces": [
+    [
+     "یه قهوه سیاه می‌خوام،",
+     "I'd like a black coffee,",
+     "Persian says \"I want\" last; English says \"I'd like\" first."
+    ],
+    [
+     "لطفاً.",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC07-S003",
+   "pieces": [
+    [
+     "سایز معمولی می‌خوای",
+     "Do you want regular",
+     "Persian says \"do you want\" last; English says it first."
+    ],
+    [
+     "یا بزرگ؟",
+     "or large?"
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC07-S004",
+   "pieces": [
+    [
+     "بزرگ می‌خوام،",
+     "I'd like large,"
+    ],
+    [
+     "لطفاً.",
+     "please."
+    ],
+    [
+     "با شیر جو دوسر",
+     "With oat milk"
+    ],
+    [
+     "اگه دارید.",
+     "if you have it."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC07-S007",
+   "pieces": [
+    [
+     "می‌تونم",
+     "Could I"
+    ],
+    [
+     "دو تا قهوه با شیر، دو تا قهوه سیاه، و یه دونه از اون‌ها داشته باشم،",
+     "have two white coffees and two black coffees and one of those,",
+     "Persian says \"have\" last; English says it first."
+    ],
+    [
+     "لطفاً؟",
+     "please?"
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC07-S008",
+   "pieces": [
+    [
+     "همین الان.",
+     "Right away."
+    ],
+    [
+     "چیز دیگه‌ای می‌خوای؟",
+     "Would you like anything else?",
+     "Persian says \"anything else\" before \"do you want\"; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC07-S009",
+   "pieces": [
+    [
+     "آره،",
+     "Yes,"
+    ],
+    [
+     "یه لیوان آب هم می‌تونم داشته باشم،",
+     "can I have a glass of water as well,",
+     "Persian says \"a glass of water as well\" before \"can I have\"; English says it after."
+    ],
+    [
+     "لطفاً.",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC07-S010",
+   "pieces": [
+    [
+     "جمعاً بیست هزار تومان می‌شه.",
+     "That's twenty thousand tomans altogether.",
+     "Persian says \"altogether\" first and \"that's\" last; English says them the other way round."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC07-S011",
+   "pieces": [
+    [
+     "می‌تونم",
+     "Could I"
+    ],
+    [
+     "با کارت پرداخت کنم؟",
+     "pay by card?",
+     "Persian says \"by card\" before \"pay\"; English says it last."
+    ],
+    [
+     "کارت قبول می‌کنید؟",
+     "Do you accept card?",
+     "Persian says \"card\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC07-S013",
+   "pieces": [
+    [
+     "سلام،",
+     "Hello,"
+    ],
+    [
+     "صبح‌بخیر.",
+     "good morning."
+    ],
+    [
+     "دو تا آمریکانو",
+     "Two Americanos"
+    ],
+    [
+     "و یه چای،",
+     "and a cup of tea,"
+    ],
+    [
+     "لطفاً.",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC07-S014",
+   "pieces": [
+    [
+     "می‌خوای",
+     "Would you like"
+    ],
+    [
+     "بشینی؟",
+     "to sit-in?"
+    ],
+    [
+     "میز",
+     "The table"
+    ],
+    [
+     "کنار پنجره",
+     "by the window"
+    ],
+    [
+     "خالیه.",
+     "is free."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC07-S015",
+   "pieces": [
+    [
+     "پنج.",
+     "Five."
+    ],
+    [
+     "ده.",
+     "Ten."
+    ],
+    [
+     "پانزده.",
+     "Fifteen."
+    ],
+    [
+     "قرمز.",
+     "Red."
+    ],
+    [
+     "سبز.",
+     "Green."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC08-S001",
+   "pieces": [
+    [
+     "سلام،",
+     "Hello,"
+    ],
+    [
+     "شب‌بخیر.",
+     "good evening."
+    ],
+    [
+     "چی می‌تونم برات درست کنم؟",
+     "What can I get you?",
+     "Persian says \"make for you\" where English says \"get you\"; only the whole question matches."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC08-S002",
+   "pieces": [
+    [
+     "یه لیوان بزرگ می‌خوام،",
+     "I'd like a large glass,",
+     "Persian says \"I want\" last; English says \"I'd like\" first."
+    ],
+    [
+     "لطفاً.",
+     "please."
+    ],
+    [
+     "چه نوشیدنی‌هایی",
+     "What drinks",
+     "The only cut would leave \"what\" alone as a clip."
+    ],
+    [
+     "دارید؟",
+     "do you have?"
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC08-S003",
+   "pieces": [
+    [
+     "یه نوشیدنی تلخ و یه نوشیدنی تیره داریم،",
+     "We've got a bitter and a dark drink,",
+     "Persian says \"we have\" last; English says \"we've got\" first."
+    ],
+    [
+     "هر دوتاشون محلیه.",
+     "and they're both local.",
+     "The \"are\" is joined to \"local\" in Persian; English says it before \"both\"."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC08-S004",
+   "pieces": [
+    [
+     "یه لیوان بزرگ از اون نوشیدنی تلخ می‌خوام،",
+     "I'd like a large glass of the bitter,",
+     "Persian says \"I want\" last; English says \"I'd like\" first."
+    ],
+    [
+     "لطفاً.",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC08-S005",
+   "pieces": [
+    [
+     "می‌تونم",
+     "Can I"
+    ],
+    [
+     "یه لیوان کوچیک نوشیدنی سیب داشته باشم؟",
+     "have a small glass of the apple drink?",
+     "Persian says \"have\" last; English says it first."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC08-S006",
+   "pieces": [
+    [
+     "می‌تونم",
+     "Could I"
+    ],
+    [
+     "لیست نوشیدنی‌ها رو ببینم؟",
+     "see the drinks list?",
+     "Persian says \"see\" last; English says it first."
+    ],
+    [
+     "می‌خوام یه لیوان نوشیدنی بخورم.",
+     "I want a glass of drink.",
+     "the Persian piece contains the verb \"drink\", so alone it is \"(to) drink a glass of drink\", not \"a glass of drink\"; the verb belongs with \"می‌خوام\""
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC08-S007",
+   "pieces": [
+    [
+     "یه نوشیدنی قرمز خانگی داریم،",
+     "We have a house red,",
+     "Persian says \"we have\" last; English says it first."
+    ],
+    [
+     "یه نوشیدنی سفید خانگی،",
+     "a house white,",
+     "Persian says \"white\" before \"house\"; English says \"house\" first."
+    ],
+    [
+     "یا می‌تونید",
+     "or you could"
+    ],
+    [
+     "از بطری‌های ما هم انتخاب کنید.",
+     "have one of our bottles.",
+     "Persian says \"choose\" last; English says \"have\" first."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC08-S008",
+   "pieces": [
+    [
+     "یه لیوان بزرگ نوشیدنی سفید می‌خوام،",
+     "I'd like a large glass of white drink,",
+     "Persian says \"I want\" last; English says \"I'd like\" first."
+    ],
+    [
+     "لطفاً.",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC08-S009",
+   "pieces": [
+    [
+     "می‌تونم",
+     "Can I"
+    ],
+    [
+     "یه لیوان کوچیک نوشیدنی قرمز داشته باشم؟",
+     "have a small glass of red drink?",
+     "Persian says \"have\" last; English says it first."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC08-S010",
+   "pieces": [
+    [
+     "دو تا لیوان دیگه نوشیدنی می‌خوام.",
+     "I'd like two more glasses of drink.",
+     "Persian says \"I want\" last; English says \"I'd like\" first."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC08-S011",
+   "pieces": [
+    [
+     "امشب غذا می‌خورید؟",
+     "Are you eating tonight?",
+     "Persian says \"tonight\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC08-S013",
+   "pieces": [
+    [
+     "بله، البته.",
+     "Yes, of course."
+    ],
+    [
+     "بفرمایید.",
+     "Here it is."
+    ],
+    [
+     "ماهی با سیب‌زمینی سرخ‌کرده",
+     "The fish and chips",
+     "The name of one dish."
+    ],
+    [
+     "خیلی خوبه.",
+     "are very good."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC08-S015",
+   "pieces": [
+    [
+     "ساندویچ دارید؟",
+     "Do you have any sandwiches?",
+     "Persian says \"do you have\" last; English says it first."
+    ],
+    [
+     "یه ساندویچ پنیر می‌خوام،",
+     "I'd like a cheese sandwich,",
+     "Persian says \"I want\" last; English says \"I'd like\" first."
+    ],
+    [
+     "لطفاً.",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC08-S016",
+   "pieces": [
+    [
+     "چهار.",
+     "Four."
+    ],
+    [
+     "شش.",
+     "Six."
+    ],
+    [
+     "هشت.",
+     "Eight."
+    ],
+    [
+     "آبی.",
+     "Blue."
+    ],
+    [
+     "زرد.",
+     "Yellow."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC09-S001",
+   "pieces": [
+    [
+     "شب‌بخیر.",
+     "Good evening."
+    ],
+    [
+     "ما برای دو نفر رزرو داریم،",
+     "We have a booking for two people,",
+     "Persian says \"for two people\" first and \"have\" last; English says them the other way round."
+    ],
+    [
+     "به اسم دیویز.",
+     "under the name Davies."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC09-S002",
+   "pieces": [
+    [
+     "خوش اومدید.",
+     "Welcome."
+    ],
+    [
+     "بفرمایید دنبالم.",
+     "Please come with me.",
+     "\"دنبالم\" alone means only \"behind me\"; the whole phrase matches \"please come with me\"."
+    ],
+    [
+     "اینم منوها.",
+     "Here are the menus."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC09-S003",
+   "pieces": [
+    [
+     "آب معدنی ساده می‌خواید یا گازدار؟",
+     "Would you like still or sparkling water?",
+     "Persian says \"water\" first and \"would you like\" after it; English says \"water\" last."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC09-S004",
+   "pieces": [
+    [
+     "یه بطری",
+     "One bottle"
+    ],
+    [
+     "آب گازدار",
+     "of sparkling water"
+    ],
+    [
+     "و یه بطری",
+     "and one bottle"
+    ],
+    [
+     "آب ساده،",
+     "of still water,"
+    ],
+    [
+     "لطفاً.",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC09-S005",
+   "pieces": [
+    [
+     "ببخشید —",
+     "Excuse me —"
+    ],
+    [
+     "چیزی بدون گلوتن دارید؟",
+     "do you have anything gluten-free?",
+     "Persian says \"do you have\" last; English says it first."
+    ],
+    [
+     "یا برای گیاه‌خوارا؟",
+     "Or for vegetarians?",
+     "The only cut would leave \"or\" alone as a clip."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC09-S006",
+   "pieces": [
+    [
+     "بله،",
+     "Yes,"
+    ],
+    [
+     "ماهی سالمون",
+     "the salmon"
+    ],
+    [
+     "و ریزوتو",
+     "and the risotto"
+    ],
+    [
+     "هر دو بدون گلوتن هستن.",
+     "are both gluten-free.",
+     "Persian says \"are\" last; English says it first."
+    ],
+    [
+     "چند تا سالاد هم داریم.",
+     "We also have some salads.",
+     "Persian says \"some salads\" before \"have\"; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC09-S007",
+   "pieces": [
+    [
+     "امشب چی رو پیشنهاد می‌دید؟",
+     "And what would you recommend tonight?",
+     "Persian says \"tonight\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC09-S008",
+   "pieces": [
+    [
+     "گوشت بره",
+     "The lamb"
+    ],
+    [
+     "عالیه.",
+     "is excellent."
+    ],
+    [
+     "با رزماری، آروم پخته شده.",
+     "It's been slow-cooked, with rosemary.",
+     "Persian says \"with rosemary\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC09-S009",
+   "pieces": [
+    [
+     "من گوشت بره می‌خوام،",
+     "I'll have the lamb,",
+     "Persian says \"want\" last; English says \"I'll have\" first."
+    ],
+    [
+     "لطفاً.",
+     "please."
+    ],
+    [
+     "با یه پرس سبزیجات.",
+     "With a side of greens.",
+     "\"سبزیجات\" alone means \"vegetables\"; only the whole order matches \"a side of greens\"."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC09-S011",
+   "pieces": [
+    [
+     "البته.",
+     "Of course."
+    ],
+    [
+     "چی می‌خواید",
+     "And what would you like"
+    ],
+    [
+     "بنوشید؟",
+     "to drink?"
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC09-S012",
+   "pieces": [
+    [
+     "می‌تونیم",
+     "Could we"
+    ],
+    [
+     "لیست شراب رو ببینیم؟",
+     "see the wine list?",
+     "Persian says \"see\" last; English says it first."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC09-S014",
+   "pieces": [
+    [
+     "انتخاب عالیه.",
+     "Excellent choice."
+    ],
+    [
+     "الان میارم.",
+     "I'll bring it right over."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC09-S015",
+   "pieces": [
+    [
+     "همه‌چیز خوبه؟",
+     "Is everything alright?",
+     "One short set question."
+    ],
+    [
+     "دسر هم میل دارید؟",
+     "Would you like some dessert?",
+     "Persian says \"dessert\" first; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC09-S016",
+   "pieces": [
+    [
+     "فقط دو تا قهوه،",
+     "Just two coffees,"
+    ],
+    [
+     "لطفاً.",
+     "please."
+    ],
+    [
+     "مال من بدون کافئین.",
+     "Decaf for me.",
+     "Persian says \"mine\" before \"decaf\"; English says \"decaf\" first."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC09-S017",
+   "pieces": [
+    [
+     "صورت‌حساب هم بیارید،",
+     "And the bill",
+     "Persian needs the verb \"bring\", which English leaves out."
+    ],
+    [
+     "هر وقت آماده شدید.",
+     "when you're ready.",
+     "One phrase; the only cut would leave \"whenever\" alone."
+    ],
+    [
+     "می‌تونیم",
+     "Could we"
+    ],
+    [
+     "جداگانه حساب کنیم؟",
+     "split it?",
+     "Persian needs the whole phrase \"pay separately\" for \"split it\"."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC09-S018",
+   "pieces": [
+    [
+     "هفت.",
+     "Seven."
+    ],
+    [
+     "نه.",
+     "Nine."
+    ],
+    [
+     "یازده.",
+     "Eleven."
+    ],
+    [
+     "نارنجی.",
+     "Orange."
+    ],
+    [
+     "بنفش.",
+     "Purple."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC10-S001",
+   "pieces": [
+    [
+     "ببخشید.",
+     "Excuse me."
+    ],
+    [
+     "شما مسکن دارید؟",
+     "Do you have any painkillers?",
+     "Persian says \"painkillers\" before \"have\"; English says it last."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC10-S002",
+   "pieces": [
+    [
+     "بله،",
+     "Yes,"
+    ],
+    [
+     "تو اون راهرو هستن،",
+     "they're down that aisle,",
+     "Persian says \"they are\" last; English says it first."
+    ],
+    [
+     "سمت چپ.",
+     "on the left."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC10-S003",
+   "pieces": [
+    [
+     "ممنون.",
+     "Thank you."
+    ],
+    [
+     "مسکن مخصوص بچه‌ها هم دارید؟",
+     "And do you have any painkillers for children?",
+     "Persian says \"do you have\" last; English says it first."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC10-S004",
+   "pieces": [
+    [
+     "فکر کنم داریم،",
+     "I think so,",
+     "Persian says \"I think we have some\" for \"I think so\"; \"فکر کنم\" alone is only \"I think\"."
+    ],
+    [
+     "ولی باید",
+     "but you'll have to"
+    ],
+    [
+     "نگاه کنید",
+     "look"
+    ],
+    [
+     "تا مطمئن بشید.",
+     "to make sure."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC10-S005",
+   "pieces": [
+    [
+     "به ضد آفتاب و خمیر دندان هم نیاز دارم.",
+     "I also need to get some sunscreen and some toothpaste.",
+     "Persian says \"I need\" last; English says it first."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC10-S007",
+   "pieces": [
+    [
+     "ممنون،",
+     "Thank you,"
+    ],
+    [
+     "خیلی کمک کردید.",
+     "you've been very helpful.",
+     "Persian says \"you helped a lot\", with \"a lot\" first; only the whole phrase matches."
+    ],
+    [
+     "خیلی ممنونم.",
+     "I'm very grateful."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC10-S008",
+   "pieces": [
+    [
+     "خواهش می‌کنم.",
+     "You're welcome."
+    ],
+    [
+     "تعطیلات اینجایید؟",
+     "Are you here on holiday?",
+     "Persian says \"on holiday\" first; English says it last."
+    ],
+    [
+     "فارسی‌تون خیلی خوبه.",
+     "You speak very good Persian.",
+     "Persian says \"your Persian is very good\"; only the whole sentence matches."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC10-S009",
+   "pieces": [
+    [
+     "خیلی لطف دارید!",
+     "That's very kind of you!",
+     "One set phrase for \"that's very kind of you\"."
+    ],
+    [
+     "بله،",
+     "Yes,"
+    ],
+    [
+     "تعطیلات اینجام،",
+     "I'm on holiday,",
+     "Persian says \"on holiday\" before \"I'm here\"; English says \"I'm\" first."
+    ],
+    [
+     "و باید",
+     "and I need to"
+    ],
+    [
+     "بیشتر تمرین کنم",
+     "practice more",
+     "Persian says \"more\" before \"practice\"; English says it last."
+    ],
+    [
+     "تا فارسی‌ام بهتر بشه.",
+     "to speak Persian better.",
+     "Persian says \"so that my Persian gets better\"; only the whole phrase matches."
+    ],
+    [
+     "خیلی ممنون،",
+     "Thank you very much,"
+    ],
+    [
+     "خداحافظ.",
+     "and goodbye."
+    ]
+   ]
+  },
+  {
+   "course": "fas_for_eng",
+   "id": "SC10-S010",
+   "pieces": [
+    [
+     "دوازده.",
+     "Twelve."
+    ],
+    [
+     "سیزده.",
+     "Thirteen."
+    ],
+    [
+     "چهارده.",
+     "Fourteen."
+    ],
+    [
+     "صورتی.",
+     "Pink."
+    ],
+    [
+     "خاکستری.",
+     "Grey."
+    ]
+   ]
+  }
+ ],
+ "whole": {
+  "SC09-S013": "the two sides do not say the same thing, and no cut cures it: plays whole",
+  "SC07-S005": "the two sides do not say the same thing, and no cut cures it: plays whole",
+  "SC07-S006": "the two sides do not say the same thing, and no cut cures it: plays whole",
+  "SC07-S012": "the two sides do not say the same thing, and no cut cures it: plays whole",
+  "SC08-S014": "the two sides do not say the same thing, and no cut cures it: plays whole",
+  "SC06-S011": "the course text has a mistake to correct first: plays whole until then",
+  "SC08-S012": "the course text has a mistake to correct first: plays whole until then",
+  "SC09-S010": "the course text has a mistake to correct first: plays whole until then",
+  "SC10-S006": "the course text has a mistake to correct first: plays whole until then"
+ }
+}

@@ -1,0 +1,1872 @@
+{
+ "note": "cs #963 roll-out, Tom 2026-12-29: small matched pieces, same sense and same order in both languages. A piece is [target, known] or [target, known, why it cannot be shorter].",
+ "turns": [
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC01-S002",
+   "pieces": [
+    [
+     "Bonjour.",
+     "Good morning."
+    ],
+    [
+     "Comment tu vas?",
+     "How are you?"
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC01-S003",
+   "pieces": [
+    [
+     "Je vais très bien,",
+     "I'm very well,"
+    ],
+    [
+     "merci.",
+     "thank you."
+    ],
+    [
+     "Tu t'en vas",
+     "Are you going"
+    ],
+    [
+     "travailler?",
+     "to work?"
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC01-S004",
+   "pieces": [
+    [
+     "Oui, j'ai",
+     "Yes, I've got"
+    ],
+    [
+     "une grosse journée",
+     "a busy day"
+    ],
+    [
+     "aujourd'hui.",
+     "today."
+    ],
+    [
+     "J'espère que",
+     "I hope"
+    ],
+    [
+     "tu passes une bonne journée.",
+     "you have a good day.",
+     "\"Tu passes\" only means \"you have\" together with \"a good day\"."
+    ],
+    [
+     "À tantôt.",
+     "See you later."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC02-S001",
+   "pieces": [
+    [
+     "Excuse-moi,",
+     "Excuse me,"
+    ],
+    [
+     "est-ce que cette place est prise?",
+     "is this seat taken?",
+     "\"Est-ce que\" only turns the sentence into a question; no English words match it alone."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC02-S002",
+   "pieces": [
+    [
+     "Non,",
+     "No,"
+    ],
+    [
+     "c'est libre.",
+     "it's free."
+    ],
+    [
+     "Allez-y, je vous en prie.",
+     "Please, go ahead.",
+     "French says \"go ahead\" first; English says \"please\" first."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC02-S004",
+   "pieces": [
+    [
+     "Pouvez-vous me dire",
+     "Can you tell me"
+    ],
+    [
+     "c'est loin comment",
+     "how far it is"
+    ],
+    [
+     "jusqu'au centre-ville?",
+     "into town?"
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC02-S005",
+   "pieces": [
+    [
+     "C'est pas",
+     "It's not"
+    ],
+    [
+     "ben loin.",
+     "very far."
+    ],
+    [
+     "Peut-être",
+     "Maybe"
+    ],
+    [
+     "trois ou quatre milles.",
+     "three or four miles."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC03-S001",
+   "pieces": [
+    [
+     "Bonjour!",
+     "Good afternoon."
+    ],
+    [
+     "Qu'est-ce que je peux",
+     "What can I"
+    ],
+    [
+     "te servir?",
+     "get you?"
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC03-S002",
+   "pieces": [
+    [
+     "Bonjour.",
+     "Good afternoon."
+    ],
+    [
+     "Je voudrais",
+     "I'd like"
+    ],
+    [
+     "un café,",
+     "a coffee,"
+    ],
+    [
+     "s'il te plaît.",
+     "please."
+    ],
+    [
+     "Du lait mais pas de sucre.",
+     "With milk but with no sugar.",
+     "French leaves \"with\" out, so \"with milk\" would not match alone."
+    ],
+    [
+     "Pour emporter.",
+     "To take away."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC03-S003",
+   "pieces": [
+    [
+     "Avez-vous",
+     "Do you have"
+    ],
+    [
+     "du manger?",
+     "any food?"
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC03-S004",
+   "pieces": [
+    [
+     "Avez-vous",
+     "Do you have"
+    ],
+    [
+     "des grignotines?",
+     "any snacks?"
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC03-S005",
+   "pieces": [
+    [
+     "Avez-vous",
+     "Do you have"
+    ],
+    [
+     "des chips,",
+     "crisps,"
+    ],
+    [
+     "ou des noix,",
+     "or nuts,"
+    ],
+    [
+     "ou de quoi de même?",
+     "or anything?"
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC03-S006",
+   "pieces": [
+    [
+     "Non,",
+     "No,"
+    ],
+    [
+     "on a juste",
+     "we've only got"
+    ],
+    [
+     "des boissons.",
+     "drinks."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC03-S007",
+   "pieces": [
+    [
+     "Oui,",
+     "Yes,"
+    ],
+    [
+     "voulez-vous",
+     "would you like"
+    ],
+    [
+     "le menu?",
+     "the menu?"
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC03-S009",
+   "pieces": [
+    [
+     "Voici",
+     "Here's"
+    ],
+    [
+     "votre café.",
+     "your coffee."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC03-S010",
+   "pieces": [
+    [
+     "Merci beaucoup.",
+     "Thank you very much."
+    ],
+    [
+     "Au revoir.",
+     "Goodbye."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC05-S001",
+   "pieces": [
+    [
+     "Bonsoir, Sarah.",
+     "Good evening, Sarah."
+    ],
+    [
+     "T'as eu",
+     "Did you have"
+    ],
+    [
+     "une longue journée?",
+     "a long day?"
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC06-S001",
+   "pieces": [
+    [
+     "Excuse-moi.",
+     "Excuse me."
+    ],
+    [
+     "Bonjour.",
+     "Hello."
+    ],
+    [
+     "Comment tu t'appelles?",
+     "What's your name?",
+     "One set question: French asks \"how do you call yourself\", so no part of it matches a part of \"What's your name?\"."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC06-S002",
+   "pieces": [
+    [
+     "Je m'appelle Anna.",
+     "My name is Anna."
+    ],
+    [
+     "Et toi?",
+     "And you?"
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC06-S003",
+   "pieces": [
+    [
+     "Moi, c'est James.",
+     "I'm James."
+    ],
+    [
+     "Enchanté.",
+     "Pleased to meet you."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC06-S004",
+   "pieces": [
+    [
+     "Enchantée moi aussi.",
+     "Pleased to meet you too."
+    ],
+    [
+     "T'es d'où?",
+     "Where are you from?"
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC06-S005",
+   "pieces": [
+    [
+     "Je suis de Manchester,",
+     "I'm from Manchester,"
+    ],
+    [
+     "mais j'habite",
+     "but I live"
+    ],
+    [
+     "à Londres",
+     "in London"
+    ],
+    [
+     "maintenant.",
+     "now."
+    ],
+    [
+     "Et toi?",
+     "And you?"
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC06-S006",
+   "pieces": [
+    [
+     "Je suis de France.",
+     "I'm from France."
+    ],
+    [
+     "Ça fait deux ans que je suis ici.",
+     "I've been here for two years.",
+     "French says \"two years\" before \"here\"; English says \"here\" first."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC06-S007",
+   "pieces": [
+    [
+     "C'est",
+     "This is"
+    ],
+    [
+     "une belle ville.",
+     "a lovely city."
+    ],
+    [
+     "Tu fais quoi dans la vie?",
+     "What do you do?"
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC06-S008",
+   "pieces": [
+    [
+     "Je suis infirmière,",
+     "I'm a nurse,"
+    ],
+    [
+     "à l'hôpital",
+     "at the hospital"
+    ],
+    [
+     "juste au coin.",
+     "just round the corner."
+    ],
+    [
+     "Et toi?",
+     "And you?"
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC06-S010",
+   "pieces": [
+    [
+     "Oui, bien sûr.",
+     "Yes, of course."
+    ],
+    [
+     "Je suis infirmière.",
+     "I'm a nurse."
+    ],
+    [
+     "Je travaille",
+     "I work"
+    ],
+    [
+     "à l'hôpital.",
+     "at the hospital."
+    ],
+    [
+     "C'est proche d'ici.",
+     "It's near here."
+    ],
+    [
+     "Et toi, tu fais quoi?",
+     "And what do you do?"
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC06-S011",
+   "pieces": [
+    [
+     "J'enseigne",
+     "I teach"
+    ],
+    [
+     "l'anglais,",
+     "English,"
+    ],
+    [
+     "mais pas",
+     "but not"
+    ],
+    [
+     "dans une école.",
+     "in a school."
+    ],
+    [
+     "Je travaille",
+     "I work"
+    ],
+    [
+     "avec des adultes.",
+     "with adults."
+    ],
+    [
+     "Je suis en vacances",
+     "I'm on holiday"
+    ],
+    [
+     "ici",
+     "here"
+    ],
+    [
+     "avec ma femme et mes enfants.",
+     "with my wife and children.",
+     "French says \"my\" twice, English once, so \"and children\" would not match alone."
+    ],
+    [
+     "On passe un excellent moment.",
+     "We're having a lovely time.",
+     "\"On passe\" only means \"we're having\" together with \"a lovely time\"."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC06-S012",
+   "pieces": [
+    [
+     "Comme c'est intéressant.",
+     "How interesting.",
+     "One set exclamation: \"comme c'est\" and \"how\" mean little on their own."
+    ],
+    [
+     "Bon,",
+     "Well,"
+    ],
+    [
+     "c'était un plaisir de te rencontrer.",
+     "lovely to meet you.",
+     "French says \"it was a pleasure\"; only the whole phrase matches \"lovely to meet you\"."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC06-S013",
+   "pieces": [
+    [
+     "Un.",
+     "1."
+    ],
+    [
+     "Deux.",
+     "2."
+    ],
+    [
+     "Trois.",
+     "3."
+    ],
+    [
+     "Blanc.",
+     "White."
+    ],
+    [
+     "Noir.",
+     "Black."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC07-S001",
+   "pieces": [
+    [
+     "Bonjour!",
+     "Good morning."
+    ],
+    [
+     "Qu'est-ce que je peux",
+     "What can I"
+    ],
+    [
+     "te servir?",
+     "get you?"
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC07-S002",
+   "pieces": [
+    [
+     "Je voudrais",
+     "I'd like"
+    ],
+    [
+     "un café noir,",
+     "a black coffee,"
+    ],
+    [
+     "s'il te plaît.",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC07-S003",
+   "pieces": [
+    [
+     "Tu veux",
+     "Do you want"
+    ],
+    [
+     "un régulier",
+     "regular"
+    ],
+    [
+     "ou un grand?",
+     "or large?"
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC07-S004",
+   "pieces": [
+    [
+     "J'aimerais",
+     "I'd like"
+    ],
+    [
+     "un grand,",
+     "large,"
+    ],
+    [
+     "s'il vous plaît.",
+     "please."
+    ],
+    [
+     "Avec du lait d'avoine",
+     "With oat milk",
+     "The only cut would leave \"with\" alone as a clip."
+    ],
+    [
+     "si vous en avez.",
+     "if you have it."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC07-S005",
+   "pieces": [
+    [
+     "Bien sûr.",
+     "Of course."
+    ],
+    [
+     "C'est pour manger ici",
+     "Would you like to sit-in",
+     "French asks \"is it to eat here\"; only the whole phrase matches \"would you like to sit-in\"."
+    ],
+    [
+     "ou pour emporter?",
+     "or takeaway?"
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC07-S006",
+   "pieces": [
+    [
+     "Je voudrais",
+     "I'd like"
+    ],
+    [
+     "pour emporter,",
+     "takeaway,"
+    ],
+    [
+     "s'il te plaît.",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC07-S007",
+   "pieces": [
+    [
+     "Est-ce que je pourrais avoir",
+     "Could I have",
+     "\"Est-ce que\" only turns the sentence into a question; no English words match it alone."
+    ],
+    [
+     "deux cafés au lait",
+     "two white coffees"
+    ],
+    [
+     "et deux cafés noirs",
+     "and two black coffees"
+    ],
+    [
+     "et un de ceux-là,",
+     "and one of those,"
+    ],
+    [
+     "s'il te plaît?",
+     "please?"
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC07-S008",
+   "pieces": [
+    [
+     "Tout de suite.",
+     "Right away."
+    ],
+    [
+     "Tu veux",
+     "Would you like"
+    ],
+    [
+     "autre chose?",
+     "anything else?"
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC07-S009",
+   "pieces": [
+    [
+     "Oui,",
+     "Yes,"
+    ],
+    [
+     "est-ce que je pourrais avoir",
+     "can I have",
+     "\"Est-ce que\" only turns the sentence into a question; no English words match it alone."
+    ],
+    [
+     "un verre d'eau",
+     "a glass of water"
+    ],
+    [
+     "aussi,",
+     "as well,"
+    ],
+    [
+     "s'il te plaît.",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC07-S010",
+   "pieces": [
+    [
+     "Ça fait",
+     "That's"
+    ],
+    [
+     "huit livres quarante",
+     "eight pound forty"
+    ],
+    [
+     "en tout.",
+     "altogether."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC07-S011",
+   "pieces": [
+    [
+     "Je pourrais payer",
+     "Could I pay"
+    ],
+    [
+     "avec ma carte?",
+     "by card?"
+    ],
+    [
+     "T'as",
+     "Do you have"
+    ],
+    [
+     "du sans contact?",
+     "contactless?"
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC07-S012",
+   "pieces": [
+    [
+     "Bien sûr.",
+     "Of course."
+    ],
+    [
+     "V'là",
+     "There's"
+    ],
+    [
+     "la machine.",
+     "the machine."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC07-S013",
+   "pieces": [
+    [
+     "Bonjour.",
+     "Good morning."
+    ],
+    [
+     "Deux americanos",
+     "Two Americanos"
+    ],
+    [
+     "et un thé,",
+     "and a cup of tea,"
+    ],
+    [
+     "s'il te plaît.",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC07-S014",
+   "pieces": [
+    [
+     "Aimeriez-vous",
+     "Would you like"
+    ],
+    [
+     "manger ici?",
+     "to sit-in?"
+    ],
+    [
+     "La table",
+     "The table"
+    ],
+    [
+     "près de la fenêtre",
+     "by the window"
+    ],
+    [
+     "est libre.",
+     "is free."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC07-S015",
+   "pieces": [
+    [
+     "Cinq.",
+     "5."
+    ],
+    [
+     "Dix.",
+     "10."
+    ],
+    [
+     "Quinze.",
+     "15."
+    ],
+    [
+     "Rouge.",
+     "Red."
+    ],
+    [
+     "Vert.",
+     "Green."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC08-S001",
+   "pieces": [
+    [
+     "Bonsoir.",
+     "Good evening."
+    ],
+    [
+     "Qu'est-ce que je peux",
+     "What can I"
+    ],
+    [
+     "te servir?",
+     "get you?"
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC08-S002",
+   "pieces": [
+    [
+     "Je voudrais",
+     "I'd like"
+    ],
+    [
+     "une pinte,",
+     "a pint,"
+    ],
+    [
+     "s'il te plaît.",
+     "please."
+    ],
+    [
+     "T'as quelles ales en fût?",
+     "What ales do you have on?",
+     "French says \"you have\" before \"what ales\"; English says it after."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC08-S003",
+   "pieces": [
+    [
+     "On a",
+     "We've got"
+    ],
+    [
+     "une bitter",
+     "a bitter"
+    ],
+    [
+     "et une stout,",
+     "and a stout,"
+    ],
+    [
+     "puis elles sont",
+     "and they're"
+    ],
+    [
+     "toutes les deux",
+     "both"
+    ],
+    [
+     "locales.",
+     "local."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC08-S004",
+   "pieces": [
+    [
+     "Je voudrais",
+     "I'd like"
+    ],
+    [
+     "une pinte",
+     "a pint"
+    ],
+    [
+     "de la bitter,",
+     "of the bitter,"
+    ],
+    [
+     "s'il te plaît.",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC08-S005",
+   "pieces": [
+    [
+     "Je pourrais avoir",
+     "Can I have"
+    ],
+    [
+     "une demi-pinte",
+     "a half"
+    ],
+    [
+     "de cidre?",
+     "of cider?"
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC08-S006",
+   "pieces": [
+    [
+     "Je pourrais voir",
+     "Could I see"
+    ],
+    [
+     "la carte des vins?",
+     "the wine list?"
+    ],
+    [
+     "Je veux",
+     "I want"
+    ],
+    [
+     "un verre",
+     "a glass"
+    ],
+    [
+     "de vin.",
+     "of wine."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC08-S007",
+   "pieces": [
+    [
+     "On a",
+     "We have"
+    ],
+    [
+     "un rouge maison,",
+     "a house red,"
+    ],
+    [
+     "un blanc maison,",
+     "a house white,"
+    ],
+    [
+     "ou tu pourrais prendre",
+     "or you could have"
+    ],
+    [
+     "une de nos bouteilles.",
+     "one of our bottles."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC08-S008",
+   "pieces": [
+    [
+     "Je voudrais",
+     "I'd like"
+    ],
+    [
+     "un grand verre",
+     "a large glass"
+    ],
+    [
+     "de vin blanc,",
+     "of white wine,"
+    ],
+    [
+     "s'il te plaît.",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC08-S009",
+   "pieces": [
+    [
+     "Je pourrais avoir",
+     "Can I have"
+    ],
+    [
+     "un petit verre",
+     "a small glass"
+    ],
+    [
+     "de vin rouge?",
+     "of red wine?"
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC08-S010",
+   "pieces": [
+    [
+     "Je voudrais",
+     "I'd like"
+    ],
+    [
+     "deux autres verres",
+     "two more glasses"
+    ],
+    [
+     "de bière.",
+     "of beer."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC08-S011",
+   "pieces": [
+    [
+     "Vous mangez",
+     "Are you eating"
+    ],
+    [
+     "ce soir?",
+     "tonight?"
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC08-S012",
+   "pieces": [
+    [
+     "Je suis pas sûr",
+     "I'm not sure"
+    ],
+    [
+     "si j'ai faim.",
+     "if I'm hungry."
+    ],
+    [
+     "T'as",
+     "Do you have"
+    ],
+    [
+     "un menu?",
+     "a menu?"
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC08-S013",
+   "pieces": [
+    [
+     "Oui, certain.",
+     "Yes, of course."
+    ],
+    [
+     "Le voici.",
+     "Here it is."
+    ],
+    [
+     "Le fish and chips",
+     "The fish and chips"
+    ],
+    [
+     "est ben bon.",
+     "are very good."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC08-S014",
+   "pieces": [
+    [
+     "On peut avoir",
+     "Can we have"
+    ],
+    [
+     "du pain?",
+     "some bread?"
+    ],
+    [
+     "Pis un bol de frites",
+     "And a bowl of chips"
+    ],
+    [
+     "pour la table.",
+     "for the table."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC08-S015",
+   "pieces": [
+    [
+     "T'as",
+     "Do you have"
+    ],
+    [
+     "des sandwichs?",
+     "any sandwiches?"
+    ],
+    [
+     "Je voudrais",
+     "I'd like"
+    ],
+    [
+     "un sandwich au fromage,",
+     "a cheese sandwich,"
+    ],
+    [
+     "s'il te plaît.",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC08-S016",
+   "pieces": [
+    [
+     "Quatre.",
+     "4."
+    ],
+    [
+     "Six.",
+     "6."
+    ],
+    [
+     "Huit.",
+     "8."
+    ],
+    [
+     "Bleu.",
+     "Blue."
+    ],
+    [
+     "Jaune.",
+     "Yellow."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC09-S001",
+   "pieces": [
+    [
+     "Bonsoir.",
+     "Good evening."
+    ],
+    [
+     "On a",
+     "We have"
+    ],
+    [
+     "une réservation",
+     "a booking"
+    ],
+    [
+     "pour deux,",
+     "for two,"
+    ],
+    [
+     "au nom de Davies.",
+     "under the name Davies."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC09-S002",
+   "pieces": [
+    [
+     "Bienvenue.",
+     "Welcome."
+    ],
+    [
+     "Suivez-moi, s'il vous plaît.",
+     "Please follow me.",
+     "French says \"please\" last; English says it first."
+    ],
+    [
+     "Voici",
+     "Here are"
+    ],
+    [
+     "les menus.",
+     "the menus."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC09-S003",
+   "pieces": [
+    [
+     "Aimeriez-vous",
+     "Would you like"
+    ],
+    [
+     "de l'eau plate ou pétillante",
+     "still or sparkling water",
+     "French says \"water\" first; English says it last."
+    ],
+    [
+     "pour commencer?",
+     "to start?"
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC09-S004",
+   "pieces": [
+    [
+     "On voudrait",
+     "We'd like"
+    ],
+    [
+     "une bouteille",
+     "one bottle"
+    ],
+    [
+     "d'eau pétillante",
+     "of sparkling water"
+    ],
+    [
+     "et une bouteille",
+     "and one bottle"
+    ],
+    [
+     "d'eau plate,",
+     "of still water,"
+    ],
+    [
+     "s'il vous plaît.",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC09-S005",
+   "pieces": [
+    [
+     "Excusez-moi —",
+     "Excuse me -"
+    ],
+    [
+     "est-ce que vous avez",
+     "do you have"
+    ],
+    [
+     "des plats sans gluten?",
+     "anything gluten-free?"
+    ],
+    [
+     "Ou pour les végétariens?",
+     "Or for vegetarians?",
+     "The only cut would leave \"or\" alone as a clip."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC09-S006",
+   "pieces": [
+    [
+     "Oui,",
+     "Yes,"
+    ],
+    [
+     "le saumon",
+     "the salmon"
+    ],
+    [
+     "et le risotto",
+     "and the risotto"
+    ],
+    [
+     "sont tous les deux",
+     "are both"
+    ],
+    [
+     "sans gluten.",
+     "gluten-free."
+    ],
+    [
+     "On a aussi",
+     "We also have"
+    ],
+    [
+     "quelques salades.",
+     "some salads."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC09-S007",
+   "pieces": [
+    [
+     "Et qu'est-ce que vous nous recommandez",
+     "And what would you recommend",
+     "French adds \"us\" before \"recommend\" and has no word for \"would\", so the parts do not match alone."
+    ],
+    [
+     "ce soir?",
+     "tonight?"
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC09-S008",
+   "pieces": [
+    [
+     "L'agneau",
+     "The lamb"
+    ],
+    [
+     "est excellent.",
+     "is excellent."
+    ],
+    [
+     "Il a été",
+     "It's been"
+    ],
+    [
+     "cuit lentement,",
+     "slow-cooked,"
+    ],
+    [
+     "avec du romarin.",
+     "with rosemary."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC09-S009",
+   "pieces": [
+    [
+     "Je vais prendre",
+     "I'll have"
+    ],
+    [
+     "l'agneau,",
+     "the lamb,"
+    ],
+    [
+     "s'il vous plaît.",
+     "please."
+    ],
+    [
+     "Avec des légumes verts en accompagnement.",
+     "With a side of greens.",
+     "French says the greens before \"as a side\"; English says \"a side\" before the greens."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC09-S010",
+   "pieces": [
+    [
+     "Et le risotto",
+     "And the risotto"
+    ],
+    [
+     "pour moi.",
+     "for me."
+    ],
+    [
+     "Avec une petite salade verte",
+     "With a small green salad",
+     "The only cuts would leave \"with a small\" without its noun."
+    ],
+    [
+     "pour commencer.",
+     "to start."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC09-S011",
+   "pieces": [
+    [
+     "Bien sûr.",
+     "Of course."
+    ],
+    [
+     "Et qu'est-ce que",
+     "And what"
+    ],
+    [
+     "vous voulez",
+     "would you like"
+    ],
+    [
+     "boire?",
+     "to drink?"
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC09-S012",
+   "pieces": [
+    [
+     "Est-ce qu'on pourrait",
+     "Could we"
+    ],
+    [
+     "voir la carte des vins?",
+     "see the wine list?"
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC09-S013",
+   "pieces": [
+    [
+     "Une bouteille",
+     "A bottle"
+    ],
+    [
+     "du rouge de la maison,",
+     "of the house red"
+    ],
+    [
+     "ce serait parfait.",
+     "would be lovely."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC09-S014",
+   "pieces": [
+    [
+     "Excellent choix.",
+     "Excellent choice."
+    ],
+    [
+     "Je vous l'apporte",
+     "I'll bring it"
+    ],
+    [
+     "tout de suite.",
+     "right over."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC09-S015",
+   "pieces": [
+    [
+     "Est-ce que tout se passe bien?",
+     "Is everything alright?",
+     "One set question: French asks \"is everything going well\", so its words do not pair one for one with the English."
+    ],
+    [
+     "Est-ce que vous avez",
+     "Do you have"
+    ],
+    [
+     "de la place",
+     "any room"
+    ],
+    [
+     "pour le dessert?",
+     "for dessert?"
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC09-S016",
+   "pieces": [
+    [
+     "Juste deux cafés,",
+     "Just two coffees,"
+    ],
+    [
+     "s'il vous plaît.",
+     "please."
+    ],
+    [
+     "Décaf pour moi.",
+     "Decaf for me."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC09-S017",
+   "pieces": [
+    [
+     "Et l'addition,",
+     "And the bill,"
+    ],
+    [
+     "quand vous êtes prêt.",
+     "when you're ready."
+    ],
+    [
+     "Est-ce qu'on peut",
+     "Could we"
+    ],
+    [
+     "séparer ça?",
+     "split it?"
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC09-S018",
+   "pieces": [
+    [
+     "Sept.",
+     "7."
+    ],
+    [
+     "Neuf.",
+     "9."
+    ],
+    [
+     "Onze.",
+     "11."
+    ],
+    [
+     "Orange.",
+     "Orange."
+    ],
+    [
+     "Violet.",
+     "Purple."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC10-S001",
+   "pieces": [
+    [
+     "Excuse-moi.",
+     "Excuse me."
+    ],
+    [
+     "T'as-tu",
+     "Do you have"
+    ],
+    [
+     "des analgésiques?",
+     "any painkillers?"
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC10-S002",
+   "pieces": [
+    [
+     "Oui, ils sont",
+     "Yes, they're"
+    ],
+    [
+     "dans cette allée-là,",
+     "down that aisle,"
+    ],
+    [
+     "à gauche.",
+     "on the left."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC10-S003",
+   "pieces": [
+    [
+     "Merci.",
+     "Thank you."
+    ],
+    [
+     "Pis t'as-tu",
+     "And do you have"
+    ],
+    [
+     "des analgésiques",
+     "any painkillers"
+    ],
+    [
+     "pour les enfants?",
+     "for children?"
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC10-S004",
+   "pieces": [
+    [
+     "Je pense que oui,",
+     "I think so,"
+    ],
+    [
+     "mais tu vas devoir",
+     "but you'll have to"
+    ],
+    [
+     "vérifier pour être sûr.",
+     "look to make sure."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC10-S005",
+   "pieces": [
+    [
+     "J'ai aussi besoin de crème solaire",
+     "I also need to get some sunscreen",
+     "French has no words for \"to get\", so neither \"I also need to get\" nor \"to get some sunscreen\" would match alone."
+    ],
+    [
+     "et de dentifrice.",
+     "and some toothpaste."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC10-S006",
+   "pieces": [
+    [
+     "La crème solaire,",
+     "Sunscreen"
+    ],
+    [
+     "c'est là-bas",
+     "is down there"
+    ],
+    [
+     "à ta droite,",
+     "on your right,"
+    ],
+    [
+     "et tu vas trouver",
+     "and you'll find"
+    ],
+    [
+     "le dentifrice",
+     "toothpaste"
+    ],
+    [
+     "juste au coin.",
+     "just round the corner."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC10-S007",
+   "pieces": [
+    [
+     "Merci,",
+     "Thank you,"
+    ],
+    [
+     "t'as été",
+     "you've been"
+    ],
+    [
+     "vraiment utile.",
+     "very helpful."
+    ],
+    [
+     "Je t'en suis très reconnaissant.",
+     "I'm very grateful.",
+     "\"Je t'en suis\" does not mean \"I'm\" alone; it needs \"reconnaissant\"."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC10-S008",
+   "pieces": [
+    [
+     "De rien.",
+     "You're welcome."
+    ],
+    [
+     "T'es ici",
+     "Are you here"
+    ],
+    [
+     "en vacances?",
+     "on holiday?"
+    ],
+    [
+     "Tu parles très bien le français québécois.",
+     "You speak very good Canadian French.",
+     "French says \"you speak very well\"; only the whole sentence matches."
+    ]
+   ]
+  },
+  {
+   "course": "fra_ca_for_eng",
+   "id": "SC10-S010",
+   "pieces": [
+    [
+     "Douze.",
+     "12."
+    ],
+    [
+     "Treize.",
+     "13."
+    ],
+    [
+     "Quatorze.",
+     "14."
+    ],
+    [
+     "Rose.",
+     "Pink."
+    ],
+    [
+     "Gris.",
+     "Grey."
+    ]
+   ]
+  }
+ ],
+ "whole": {
+  "SC02-S003": "the two sides do not say the same thing, and no cut cures it: plays whole",
+  "SC05-S002": "the two sides do not say the same thing, and no cut cures it: plays whole",
+  "SC04-S002": "the two sides do not say the same thing, and no cut cures it: plays whole",
+  "SC04-S003": "the two sides do not say the same thing, and no cut cures it: plays whole",
+  "SC06-S009": "the two sides do not say the same thing, and no cut cures it: plays whole",
+  "SC10-S009": "the two sides do not say the same thing, and no cut cures it: plays whole"
+ }
+}

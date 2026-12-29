@@ -1,0 +1,1786 @@
+{
+ "note": "cs #963 roll-out, Tom 2026-12-29: small matched pieces, same sense and same order in both languages. A piece is [target, known] or [target, known, why it cannot be shorter].",
+ "turns": [
+  {
+   "course": "ara_for_eng",
+   "id": "SC01-S001",
+   "pieces": [
+    [
+     "صباح الخير،",
+     "Good morning,"
+    ],
+    [
+     "سارة!",
+     "Sarah!"
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC01-S002",
+   "pieces": [
+    [
+     "صباح الخير.",
+     "Good morning."
+    ],
+    [
+     "إزيك؟",
+     "How are you?"
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC02-S001",
+   "pieces": [
+    [
+     "لو سمحت،",
+     "Excuse me,"
+    ],
+    [
+     "الكرسي ده",
+     "is this seat"
+    ],
+    [
+     "محجوز؟",
+     "taken?"
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC02-S002",
+   "pieces": [
+    [
+     "لا،",
+     "No,"
+    ],
+    [
+     "هُوَ فارِغٌ.",
+     "it's free."
+    ],
+    [
+     "تَفَضَّلْ.",
+     "Please, go ahead."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC02-S003",
+   "pieces": [
+    [
+     "كَمْ تَبْعُدُ المَدينَةُ مِنْ هُنا؟",
+     "How far is it into town?",
+     "Arabic asks \"how far is the town from here\"; only the whole question matches."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC02-S004",
+   "pieces": [
+    [
+     "هَلْ يُمْكِنُكَ",
+     "Can you"
+    ],
+    [
+     "أَنْ تُخْبِرَني",
+     "tell me"
+    ],
+    [
+     "كَمْ تَبْعُدُ المَدينَةُ؟",
+     "how far it is into town?",
+     "Arabic says \"how far the town is\"; \"the town\" alone does not match \"into town\"."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC02-S005",
+   "pieces": [
+    [
+     "لَيْسَتْ",
+     "It's not"
+    ],
+    [
+     "بَعيدَةً جِدًّا.",
+     "very far."
+    ],
+    [
+     "رُبَّما",
+     "Maybe"
+    ],
+    [
+     "ثَلاثَةُ أَوْ أَرْبَعَةُ أَمْيالٍ.",
+     "three or four miles.",
+     "One amount; the cuts would leave \"three\" or \"or\" hanging."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC03-S001",
+   "pieces": [
+    [
+     "طابَ يَوْمُكَ.",
+     "Good afternoon."
+    ],
+    [
+     "ماذا أُحْضِرُ لَكَ؟",
+     "What can I get you?"
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC03-S002",
+   "pieces": [
+    [
+     "مساء الخير.",
+     "Good afternoon."
+    ],
+    [
+     "عايزة",
+     "I'd like"
+    ],
+    [
+     "قهوة",
+     "a coffee,"
+    ],
+    [
+     "من فضلك.",
+     "please."
+    ],
+    [
+     "بحليب",
+     "With milk"
+    ],
+    [
+     "بس من غير سكر.",
+     "but with no sugar."
+    ],
+    [
+     "واخداها بره.",
+     "To take away."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC03-S003",
+   "pieces": [
+    [
+     "هَلْ لَدَيْكَ",
+     "Do you have"
+    ],
+    [
+     "طَعامٌ؟",
+     "any food?"
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC03-S004",
+   "pieces": [
+    [
+     "هَلْ لَدَيْكَ",
+     "Do you have"
+    ],
+    [
+     "وَجَباتٌ خَفيفَةٌ؟",
+     "any snacks?"
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC03-S005",
+   "pieces": [
+    [
+     "هَلْ لَدَيْكَ",
+     "Do you have"
+    ],
+    [
+     "رَقائِقُ بَطاطا،",
+     "crisps,"
+    ],
+    [
+     "أَوْ مُكَسَّراتٌ،",
+     "or nuts,"
+    ],
+    [
+     "أَوْ أَيُّ شَيْءٍ؟",
+     "or anything?"
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC03-S006",
+   "pieces": [
+    [
+     "لا،",
+     "No,"
+    ],
+    [
+     "لَدَيْنا مَشْروباتٌ فَقَطْ.",
+     "we've only got drinks.",
+     "Arabic says \"only\" last; English says it before \"got\"."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC03-S007",
+   "pieces": [
+    [
+     "نَعَمْ،",
+     "Yes,"
+    ],
+    [
+     "هَلْ تُريدُ",
+     "would you like"
+    ],
+    [
+     "قائِمَةَ الطَّعامِ؟",
+     "the menu?"
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC03-S008",
+   "pieces": [
+    [
+     "نَعَمْ،",
+     "Yes,"
+    ],
+    [
+     "مِنْ فَضْلِكَ.",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC03-S009",
+   "pieces": [
+    [
+     "تَفَضَّلْ قَهْوَتَكَ.",
+     "Here's your coffee."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC03-S010",
+   "pieces": [
+    [
+     "شكراً كتير.",
+     "Thank you very much."
+    ],
+    [
+     "مع السلامة.",
+     "Goodbye."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC04-S001",
+   "pieces": [
+    [
+     "أهلاً،",
+     "Hello,"
+    ],
+    [
+     "مساء الخير!",
+     "good evening!"
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC04-S002",
+   "pieces": [
+    [
+     "أهلاً!",
+     "Hello!"
+    ],
+    [
+     "آسفة",
+     "I'm sorry"
+    ],
+    [
+     "بس مش قادرة",
+     "but I can't"
+    ],
+    [
+     "أتكلم",
+     "talk"
+    ],
+    [
+     "دلوقتي.",
+     "at the moment."
+    ],
+    [
+     "محتاجة",
+     "I need to"
+    ],
+    [
+     "أروح البيت",
+     "go home"
+    ],
+    [
+     "دلوقتي.",
+     "now."
+    ],
+    [
+     "ممكن نروح نشرب قهوة",
+     "Shall we go for a coffee",
+     "\"ممكن\" alone means \"can / is it possible\"; the \"we\" of \"shall we\" sits in \"نروح\""
+    ],
+    [
+     "بكرة؟",
+     "tomorrow?"
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC05-S001",
+   "pieces": [
+    [
+     "مساء الخير،",
+     "Good evening,"
+    ],
+    [
+     "سارة.",
+     "Sarah."
+    ],
+    [
+     "كان يومك طويل؟",
+     "Did you have a long day?"
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC06-S001",
+   "pieces": [
+    [
+     "معلش.",
+     "Excuse me."
+    ],
+    [
+     "أهلاً.",
+     "Hello."
+    ],
+    [
+     "اسمك إيه؟",
+     "What's your name?"
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC06-S002",
+   "pieces": [
+    [
+     "اسمي آنا.",
+     "My name is Anna."
+    ],
+    [
+     "وأنت؟",
+     "And you?"
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC06-S003",
+   "pieces": [
+    [
+     "أنا جيمس.",
+     "I'm James."
+    ],
+    [
+     "تشرفت",
+     "Pleased"
+    ],
+    [
+     "بمعرفتك.",
+     "to meet you."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC06-S004",
+   "pieces": [
+    [
+     "أنا كمان تشرفت.",
+     "Pleased to meet you too.",
+     "Arabic says \"me too\" first; English says \"too\" last."
+    ],
+    [
+     "إنت من فين؟",
+     "Where are you from?"
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC06-S005",
+   "pieces": [
+    [
+     "أنا من مانتشستر،",
+     "I'm from Manchester,",
+     "The only cut would leave \"I'm from\" without its place."
+    ],
+    [
+     "بس أنا ساكن",
+     "but I live"
+    ],
+    [
+     "في لندن",
+     "in London"
+    ],
+    [
+     "دلوقتي.",
+     "now."
+    ],
+    [
+     "وأنتِ؟",
+     "And you?"
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC06-S006",
+   "pieces": [
+    [
+     "أنا من فرنسا.",
+     "I'm from France."
+    ],
+    [
+     "أنا هنا من سنتين.",
+     "I've been here for two years.",
+     "\"أنا هنا\" alone means \"I'm here\", not \"I've been here\"."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC06-S007",
+   "pieces": [
+    [
+     "المدينة دي جميلة جداً.",
+     "This is a lovely city.",
+     "Arabic says \"city\" first; English says it last."
+    ],
+    [
+     "بتشتغلي إيه؟",
+     "What do you do?"
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC06-S008",
+   "pieces": [
+    [
+     "أنا ممرضة،",
+     "I'm a nurse,"
+    ],
+    [
+     "في المستشفى",
+     "at the hospital"
+    ],
+    [
+     "اللي على الناصية.",
+     "just round the corner.",
+     "One phrase of place; the only cuts would leave \"which is\" or \"on\" hanging."
+    ],
+    [
+     "وأنت؟",
+     "And you?"
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC06-S009",
+   "pieces": [
+    [
+     "آسف،",
+     "I'm sorry,"
+    ],
+    [
+     "أنا مفهمتش.",
+     "I didn't understand you.",
+     "One verb in Arabic, with \"not\" and \"understand\" inside it."
+    ],
+    [
+     "أنا بتعلم",
+     "I'm learning"
+    ],
+    [
+     "عربي.",
+     "Arabic."
+    ],
+    [
+     "ممكن تعيدي الكلام تاني مرة بس أبطأ شوية؟",
+     "Could you say that again more slowly?",
+     "\"ممكن\" alone means \"can / is it possible\"; the \"you\" of \"could you\" sits in \"تعيدي\". Piece 7 also opens with \"بس\" (\"but / just\"), which the English piece does not say"
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC06-S010",
+   "pieces": [
+    [
+     "أيوه، بالطبع.",
+     "Yes, of course."
+    ],
+    [
+     "أنا ممرضة.",
+     "I'm a nurse."
+    ],
+    [
+     "بشتغل",
+     "I work"
+    ],
+    [
+     "في المستشفى.",
+     "at the hospital."
+    ],
+    [
+     "هي قريبة من هنا.",
+     "It's near here.",
+     "\"من هنا\" alone means \"from here\"; it belongs with \"near\"."
+    ],
+    [
+     "وأنت بتشتغل إيه؟",
+     "And what do you do?",
+     "Arabic says \"you\" first and \"what\" last; English says \"what\" first."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC06-S011",
+   "pieces": [
+    [
+     "أنا بدرّس",
+     "I teach"
+    ],
+    [
+     "إنجليزي،",
+     "English,"
+    ],
+    [
+     "بس مش",
+     "but not"
+    ],
+    [
+     "في مدرسة.",
+     "in a school."
+    ],
+    [
+     "بشتغل",
+     "I work"
+    ],
+    [
+     "مع ناس كبار.",
+     "with adults."
+    ],
+    [
+     "أنا في إجازة هنا",
+     "I'm on holiday here",
+     "\"أنا\" alone is only \"I\", and \"I'm\" is a stranded fragment"
+    ],
+    [
+     "مع مراتي وأولادي.",
+     "with my wife and children.",
+     "Arabic says \"my\" twice, English once, so \"and children\" would not match alone."
+    ],
+    [
+     "إحنا بنقضي",
+     "We're having"
+    ],
+    [
+     "وقت حلو جداً.",
+     "a lovely time."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC06-S012",
+   "pieces": [
+    [
+     "يا سلام، ده مثير للاهتمام.",
+     "How interesting.",
+     "Arabic says \"wow, that's interesting\"; only the whole remark matches."
+    ],
+    [
+     "يلا، تشرفت بمعرفتك.",
+     "Well, lovely to meet you.",
+     "\"يلا\" alone means \"come on / let's go\", not \"well\"; it only works as \"well\" leading into the goodbye"
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC06-S013",
+   "pieces": [
+    [
+     "واحد.",
+     "1."
+    ],
+    [
+     "اتنين.",
+     "2."
+    ],
+    [
+     "تلاتة.",
+     "3."
+    ],
+    [
+     "أبيض.",
+     "White."
+    ],
+    [
+     "أسود.",
+     "Black."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC07-S001",
+   "pieces": [
+    [
+     "صَباحَ الخَيْرِ.",
+     "Good morning."
+    ],
+    [
+     "ماذا أُحْضِرُ لَكَ؟",
+     "What can I get you?"
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC07-S003",
+   "pieces": [
+    [
+     "عايز",
+     "Do you want"
+    ],
+    [
+     "عادي",
+     "regular"
+    ],
+    [
+     "ولا كبير؟",
+     "or large?"
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC07-S004",
+   "pieces": [
+    [
+     "عايز",
+     "I'd like"
+    ],
+    [
+     "كبير،",
+     "large,"
+    ],
+    [
+     "لو سمحت.",
+     "please."
+    ],
+    [
+     "بحليب الشوفان",
+     "With oat milk",
+     "Arabic says \"milk\" before \"oat\"; English says \"oat\" first."
+    ],
+    [
+     "لو عندكم.",
+     "if you have it."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC07-S005",
+   "pieces": [
+    [
+     "بالطبع.",
+     "Of course."
+    ],
+    [
+     "عايز",
+     "Would you like"
+    ],
+    [
+     "تشرب هنا",
+     "to sit-in"
+    ],
+    [
+     "ولا تاخده معاك؟",
+     "or takeaway?",
+     "Arabic needs the whole phrase \"or take it with you\" for \"or takeaway\"."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC07-S006",
+   "pieces": [
+    [
+     "عايز",
+     "I'd like"
+    ],
+    [
+     "آخده معايا،",
+     "takeaway,"
+    ],
+    [
+     "لو سمحت.",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC07-S008",
+   "pieces": [
+    [
+     "حاضر.",
+     "Right away."
+    ],
+    [
+     "عايز",
+     "Would you like"
+    ],
+    [
+     "حاجة تانية؟",
+     "anything else?"
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC07-S009",
+   "pieces": [
+    [
+     "أيوه،",
+     "Yes,"
+    ],
+    [
+     "ممكن كمان كوباية مية،",
+     "can I have a glass of water as well,",
+     "Arabic says \"as well\" before \"a glass of water\"; English says it after."
+    ],
+    [
+     "لو سمحت.",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC07-S010",
+   "pieces": [
+    [
+     "هذا يُساوي",
+     "That's"
+    ],
+    [
+     "ثَمانِيَةَ جُنَيْهاتٍ وَأَرْبَعينَ بِنْسًا",
+     "eight pound forty",
+     "The price is one phrase; its second half alone means \"and forty pence\"."
+    ],
+    [
+     "في المَجْموعِ.",
+     "altogether."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC07-S012",
+   "pieces": [
+    [
+     "بالطبع.",
+     "Of course."
+    ],
+    [
+     "اتفضل الماكينة.",
+     "There's the machine.",
+     "The first Arabic word alone means \"here you are\", not \"there's\"."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC07-S013",
+   "pieces": [
+    [
+     "صباح الخير.",
+     "Good morning."
+    ],
+    [
+     "اتنين أمريكانو",
+     "Two Americanos",
+     "The only cut would leave \"two\" alone as a clip."
+    ],
+    [
+     "وكوباية شاي،",
+     "and a cup of tea,"
+    ],
+    [
+     "لو سمحت.",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC07-S014",
+   "pieces": [
+    [
+     "عايز",
+     "Would you like"
+    ],
+    [
+     "تقعد جوه؟",
+     "to sit-in?"
+    ],
+    [
+     "الترابيزة",
+     "The table"
+    ],
+    [
+     "جنب الشباك",
+     "by the window"
+    ],
+    [
+     "فاضية.",
+     "is free."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC07-S015",
+   "pieces": [
+    [
+     "خمسة.",
+     "5."
+    ],
+    [
+     "عشرة.",
+     "10."
+    ],
+    [
+     "خمستاشر.",
+     "15."
+    ],
+    [
+     "أحمر.",
+     "Red."
+    ],
+    [
+     "أخضر.",
+     "Green."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC08-S001",
+   "pieces": [
+    [
+     "مَساءَ الخَيْرِ.",
+     "Good evening."
+    ],
+    [
+     "ماذا أُحْضِرُ لَكَ؟",
+     "What can I get you?"
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC08-S002",
+   "pieces": [
+    [
+     "أُريدُ",
+     "I'd like"
+    ],
+    [
+     "باينْتًا مِنَ الجَعَةِ،",
+     "a pint,",
+     "Arabic adds \"of beer\", which English leaves out."
+    ],
+    [
+     "مِنْ فَضْلِكَ.",
+     "please."
+    ],
+    [
+     "أَيَّ أَنْواعِ الجَعَةِ",
+     "What ales",
+     "Arabic needs the whole phrase \"what kinds of beer\" for \"what ales\"."
+    ],
+    [
+     "لَدَيْكُمْ عَلى الصُّنْبورِ؟",
+     "do you have on?",
+     "The only cut would leave \"on\" alone as a clip."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC08-S003",
+   "pieces": [
+    [
+     "لَدَيْنا",
+     "We've got"
+    ],
+    [
+     "بِتَر",
+     "a bitter"
+    ],
+    [
+     "وَسْتاوْت،",
+     "and a stout,"
+    ],
+    [
+     "وَكِلاهُما",
+     "and they're both"
+    ],
+    [
+     "مَحَلِّيٌّ.",
+     "local."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC08-S004",
+   "pieces": [
+    [
+     "أُريدُ",
+     "I'd like"
+    ],
+    [
+     "باينْتًا",
+     "a pint"
+    ],
+    [
+     "مِنَ البِتَر،",
+     "of the bitter,"
+    ],
+    [
+     "مِنْ فَضْلِكَ.",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC08-S005",
+   "pieces": [
+    [
+     "هَلْ يُمْكِنُني",
+     "Can I"
+    ],
+    [
+     "الحُصولُ عَلى نِصْفِ باينْتٍ",
+     "have a half",
+     "\"Have\" is two words in Arabic, and the second cannot stand without what is had."
+    ],
+    [
+     "مِنَ السّايْدَرِ؟",
+     "of cider?"
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC08-S006",
+   "pieces": [
+    [
+     "ممكن أشوف",
+     "Could I see"
+    ],
+    [
+     "قايمة النبيذ؟",
+     "the wine list?"
+    ],
+    [
+     "أنا عايز",
+     "I want"
+    ],
+    [
+     "كوباية نبيذ.",
+     "a glass of wine."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC08-S007",
+   "pieces": [
+    [
+     "لَدَيْنا",
+     "We have"
+    ],
+    [
+     "نَبيذٌ أَحْمَرُ خاصٌّ بِالمَطْعَمِ،",
+     "a house red,",
+     "Arabic says \"red\" before \"house\"; English says \"house\" first."
+    ],
+    [
+     "وَنَبيذٌ أَبْيَضُ خاصٌّ بِالمَطْعَمِ،",
+     "a house white,",
+     "Arabic says \"white\" before \"house\"; English says \"house\" first."
+    ],
+    [
+     "أَوْ يُمْكِنُكَ",
+     "or you could"
+    ],
+    [
+     "اخْتيارُ إِحْدى زُجاجاتِنا.",
+     "have one of our bottles.",
+     "Arabic says \"choosing one of our bottles\"; \"choosing\" alone does not match \"have\"."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC08-S008",
+   "pieces": [
+    [
+     "عايزة",
+     "I'd like"
+    ],
+    [
+     "كوباية كبيرة",
+     "a large glass"
+    ],
+    [
+     "نبيذ أبيض،",
+     "of white wine,"
+    ],
+    [
+     "من فضلك.",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC08-S009",
+   "pieces": [
+    [
+     "ممكن",
+     "Can I have"
+    ],
+    [
+     "كوباية صغيرة",
+     "a small glass"
+    ],
+    [
+     "نبيذ أحمر؟",
+     "of red wine?"
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC08-S012",
+   "pieces": [
+    [
+     "مش عارف",
+     "I'm not sure"
+    ],
+    [
+     "إذا كنت جعان.",
+     "if I'm hungry."
+    ],
+    [
+     "عندكم",
+     "Do you have"
+    ],
+    [
+     "منيو؟",
+     "a menu?"
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC08-S013",
+   "pieces": [
+    [
+     "أيوه، بالطبع.",
+     "Yes, of course."
+    ],
+    [
+     "اتفضل.",
+     "Here it is."
+    ],
+    [
+     "السمك مع البطاطس",
+     "The fish and chips",
+     "The name of one dish."
+    ],
+    [
+     "كويس جداً.",
+     "are very good."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC08-S015",
+   "pieces": [
+    [
+     "عندكم",
+     "Do you have"
+    ],
+    [
+     "سندوتشات؟",
+     "any sandwiches?"
+    ],
+    [
+     "عايز",
+     "I'd like"
+    ],
+    [
+     "سندوتش جبنة،",
+     "a cheese sandwich,"
+    ],
+    [
+     "من فضلك.",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC08-S016",
+   "pieces": [
+    [
+     "أربعة.",
+     "4."
+    ],
+    [
+     "ستة.",
+     "6."
+    ],
+    [
+     "تمانية.",
+     "8."
+    ],
+    [
+     "أزرق.",
+     "Blue."
+    ],
+    [
+     "أصفر.",
+     "Yellow."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC09-S001",
+   "pieces": [
+    [
+     "مساء الخير.",
+     "Good evening."
+    ],
+    [
+     "عندنا",
+     "We have"
+    ],
+    [
+     "حجز",
+     "a booking"
+    ],
+    [
+     "لاتنين،",
+     "for two,"
+    ],
+    [
+     "باسم ديفيز.",
+     "under the name Davies."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC09-S002",
+   "pieces": [
+    [
+     "أهلاً وسهلاً.",
+     "Welcome."
+    ],
+    [
+     "تفضلوا معايا.",
+     "Please follow me."
+    ],
+    [
+     "اتفضلوا، دي المنيو.",
+     "Here are the menus.",
+     "Arabic says \"here you are, this is the menu\"; only the whole phrase matches."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC09-S003",
+   "pieces": [
+    [
+     "حضرتكم عايزين",
+     "Would you like"
+    ],
+    [
+     "مياه عادية ولا مياه فوّارة",
+     "still or sparkling water",
+     "Arabic says \"water\" before \"still\"; English says it last."
+    ],
+    [
+     "في الأول؟",
+     "to start?"
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC09-S004",
+   "pieces": [
+    [
+     "عايزين",
+     "We'd like"
+    ],
+    [
+     "زجاجة",
+     "one bottle"
+    ],
+    [
+     "مياه فوّارة",
+     "of sparkling water"
+    ],
+    [
+     "وزجاجة",
+     "and one bottle"
+    ],
+    [
+     "مياه عادية،",
+     "of still water,"
+    ],
+    [
+     "لو سمحت.",
+     "please."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC09-S005",
+   "pieces": [
+    [
+     "لو سمحت —",
+     "Excuse me -"
+    ],
+    [
+     "عندكم",
+     "do you have"
+    ],
+    [
+     "حاجة",
+     "anything"
+    ],
+    [
+     "خالية من الجلوتين؟",
+     "gluten-free?",
+     "Arabic says \"free\" before \"gluten\"; English says \"gluten\" first."
+    ],
+    [
+     "ولا للنباتيين؟",
+     "Or for vegetarians?",
+     "The only cut would leave \"or\" alone as a clip."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC09-S006",
+   "pieces": [
+    [
+     "أيوه،",
+     "Yes,"
+    ],
+    [
+     "السلمون",
+     "the salmon"
+    ],
+    [
+     "والريزوتو",
+     "and the risotto"
+    ],
+    [
+     "الاتنين",
+     "are both"
+    ],
+    [
+     "خاليين من الجلوتين.",
+     "gluten-free.",
+     "Arabic says \"free\" before \"gluten\"; English says \"gluten\" first."
+    ],
+    [
+     "وعندنا كمان",
+     "We also have"
+    ],
+    [
+     "بعض السلطات.",
+     "some salads."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC09-S007",
+   "pieces": [
+    [
+     "وإيه اللي حضرتك بتنصح بيه",
+     "And what would you recommend",
+     "Arabic says \"what is it that you recommend\"; the cuts would leave \"that\" hanging."
+    ],
+    [
+     "الليلة؟",
+     "tonight?"
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC09-S008",
+   "pieces": [
+    [
+     "الخروف",
+     "The lamb"
+    ],
+    [
+     "ممتاز.",
+     "is excellent."
+    ],
+    [
+     "اتطبخ على نار هادية،",
+     "It's been slow-cooked,",
+     "Arabic says \"cooked\" before \"on a low heat\"; English says \"slow\" first."
+    ],
+    [
+     "مع روزماري.",
+     "with rosemary."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC09-S009",
+   "pieces": [
+    [
+     "أنا هاخد",
+     "I'll have"
+    ],
+    [
+     "الخروف،",
+     "the lamb,"
+    ],
+    [
+     "لو سمحت.",
+     "please."
+    ],
+    [
+     "مع طبق خضار.",
+     "With a side of greens."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC09-S010",
+   "pieces": [
+    [
+     "وأنا هاخد الريزوتو.",
+     "And the risotto for me.",
+     "Arabic says \"I\" before the risotto; English says \"for me\" after it."
+    ],
+    [
+     "مع سلطة خضراء صغيرة",
+     "With a small green salad",
+     "Arabic says \"salad, green, small\"; English says the same words in reverse."
+    ],
+    [
+     "في الأول.",
+     "to start."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC09-S011",
+   "pieces": [
+    [
+     "بالطبع.",
+     "Of course."
+    ],
+    [
+     "وحضرتكم عايزين تشربوا إيه؟",
+     "And what would you like to drink?",
+     "Arabic says \"what\" last; English says it first."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC09-S012",
+   "pieces": [
+    [
+     "ممكن نشوف",
+     "Could we see"
+    ],
+    [
+     "قائمة النبيذ؟",
+     "the wine list?"
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC09-S013",
+   "pieces": [
+    [
+     "زجاجة",
+     "A bottle"
+    ],
+    [
+     "من النبيذ الأحمر بتاع البيت",
+     "of the house red",
+     "Arabic says \"red\" before \"house\"; English says \"house\" first."
+    ],
+    [
+     "هتبقى حلوة.",
+     "would be lovely."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC09-S014",
+   "pieces": [
+    [
+     "اختيار ممتاز.",
+     "Excellent choice."
+    ],
+    [
+     "هاجيبهالكم دلوقتي.",
+     "I'll bring it right over.",
+     "The last Arabic word alone means \"now\", not \"right over\"."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC09-S015",
+   "pieces": [
+    [
+     "كل حاجة تمام؟",
+     "Is everything alright?",
+     "One short set question."
+    ],
+    [
+     "عندكم مكان",
+     "Do you have any room"
+    ],
+    [
+     "للحلو؟",
+     "for dessert?"
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC09-S016",
+   "pieces": [
+    [
+     "بس قهوتين،",
+     "Just two coffees,"
+    ],
+    [
+     "لو سمحت.",
+     "please."
+    ],
+    [
+     "أنا عايز قهوة بدون كافيين.",
+     "Decaf for me.",
+     "Arabic says \"I want\" first; English says \"for me\" last."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC10-S001",
+   "pieces": [
+    [
+     "لو سمحت.",
+     "Excuse me."
+    ],
+    [
+     "عندك",
+     "Do you have"
+    ],
+    [
+     "مسكنات للألم؟",
+     "any painkillers?"
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC10-S002",
+   "pieces": [
+    [
+     "نَعَمْ،",
+     "Yes,"
+    ],
+    [
+     "هِيَ في ذلِكَ المَمَرِّ،",
+     "they're down that aisle,",
+     "\"Yes, they're\" is a stranded fragment, and \"هي\" alone means \"she / it\"; it belongs with the place"
+    ],
+    [
+     "عَلى اليَسارِ.",
+     "on the left."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC10-S003",
+   "pieces": [
+    [
+     "شكراً.",
+     "Thank you."
+    ],
+    [
+     "وعندك",
+     "And do you have"
+    ],
+    [
+     "مسكنات للألم",
+     "any painkillers"
+    ],
+    [
+     "للأطفال؟",
+     "for children?"
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC10-S004",
+   "pieces": [
+    [
+     "أظن أيوه،",
+     "I think so,"
+    ],
+    [
+     "بس لازم",
+     "but you'll have to"
+    ],
+    [
+     "تشوف كويس",
+     "look"
+    ],
+    [
+     "عشان تتأكد.",
+     "to make sure."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC10-S005",
+   "pieces": [
+    [
+     "أنا كمان محتاج",
+     "I also need to get",
+     "\"أنا كمان\" alone means \"me too\", not \"I also\"."
+    ],
+    [
+     "واقي شمس",
+     "some sunscreen"
+    ],
+    [
+     "وكريم أسنان.",
+     "and some toothpaste."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC10-S006",
+   "pieces": [
+    [
+     "واقي الشمس",
+     "Sunscreen"
+    ],
+    [
+     "هناك",
+     "is down there"
+    ],
+    [
+     "على يمينك،",
+     "on your right,"
+    ],
+    [
+     "ومعجون الأسنان هتلاقيه",
+     "and you'll find toothpaste",
+     "Arabic says \"toothpaste\" before \"you'll find it\"; English says it after."
+    ],
+    [
+     "بعد الزاوية بشوية.",
+     "just round the corner.",
+     "Arabic says \"a little\" last; English says \"just\" first."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC10-S008",
+   "pieces": [
+    [
+     "العفو.",
+     "You're welcome."
+    ],
+    [
+     "حضرتك هنا",
+     "Are you here"
+    ],
+    [
+     "في إجازة؟",
+     "on holiday?"
+    ],
+    [
+     "أنت بتتكلم",
+     "You speak"
+    ],
+    [
+     "عربي كويس قوي.",
+     "very good Arabic."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC10-S009",
+   "pieces": [
+    [
+     "ده كلام حلو منك!",
+     "That's very kind of you!",
+     "Arabic says \"those are sweet words from you\"; only the whole remark matches."
+    ],
+    [
+     "أيوه،",
+     "Yes,"
+    ],
+    [
+     "أنا في إجازة،",
+     "I'm on holiday,"
+    ],
+    [
+     "ومحتاج",
+     "and I need to"
+    ],
+    [
+     "أتدرب أكتر",
+     "practice more"
+    ],
+    [
+     "عشان أتكلم عربي",
+     "to speak Arabic",
+     "The only cut would leave \"Arabic\" on its own, apart from \"to speak\"."
+    ],
+    [
+     "أحسن.",
+     "better."
+    ],
+    [
+     "شكراً كتير،",
+     "Thank you very much,"
+    ],
+    [
+     "ومع السلامة.",
+     "and goodbye."
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC10-S010",
+   "pieces": [
+    [
+     "اتناشر.",
+     "12."
+    ],
+    [
+     "تلاتاشر.",
+     "13."
+    ],
+    [
+     "أربعتاشر.",
+     "14."
+    ],
+    [
+     "بمبي.",
+     "Pink."
+    ],
+    [
+     "رمادي.",
+     "Grey."
+    ]
+   ]
+  }
+ ],
+ "whole": {
+  "SC01-S004": "the two sides do not say the same thing, and no cut cures it: plays whole",
+  "SC08-S011": "the two sides do not say the same thing, and no cut cures it: plays whole",
+  "SC09-S017": "the two sides do not say the same thing, and no cut cures it: plays whole",
+  "SC10-S007": "the two sides do not say the same thing, and no cut cures it: plays whole",
+  "SC04-S003": "the two sides do not say the same thing, and no cut cures it: plays whole",
+  "SC07-S002": "the two sides do not say the same thing, and no cut cures it: plays whole",
+  "SC07-S007": "the two sides do not say the same thing, and no cut cures it: plays whole",
+  "SC08-S014": "the two sides do not say the same thing, and no cut cures it: plays whole",
+  "SC01-S003": "the course text has a mistake to correct first: plays whole until then",
+  "SC05-S002": "the course text has a mistake to correct first: plays whole until then",
+  "SC07-S011": "the course text has a mistake to correct first: plays whole until then",
+  "SC08-S010": "the course text has a mistake to correct first: plays whole until then",
+  "SC09-S018": "the course text has a mistake to correct first: plays whole until then"
+ }
+}
