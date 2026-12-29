@@ -1,0 +1,416 @@
+{
+ "note": "cs #963 pilot, Tom 2026-12-29: small matched pieces, same sense and same order in both languages. A piece is [target, known] or [target, known, why it cannot be shorter]; the why is required over MAX_SYLLABLES (size.cjs).",
+ "turns": [
+  {
+   "course": "hye_for_eng",
+   "id": "SC04-S002",
+   "pieces": [
+    [
+     "Բարև!",
+     "Hello!"
+    ],
+    [
+     "Ներողություն,",
+     "I'm sorry,"
+    ],
+    [
+     "բայց ես հիմա չեմ կարող խոսել։",
+     "but I can't talk at the moment.",
+     "Armenian says \"now\" before \"can't talk\"; English says \"at the moment\" after it."
+    ],
+    [
+     "Ես պետք է",
+     "I need to"
+    ],
+    [
+     "հիմա տուն գնամ։",
+     "go home now."
+    ],
+    [
+     "Կարո՞ղ ենք",
+     "Can we"
+    ],
+    [
+     "վաղը խոսել։",
+     "talk tomorrow?"
+    ]
+   ]
+  },
+  {
+   "course": "deu_for_eng",
+   "id": "SC02-S001",
+   "pieces": [
+    [
+     "Entschuldigung,",
+     "Excuse me,"
+    ],
+    [
+     "ist dieser Platz besetzt?",
+     "is this seat taken?"
+    ]
+   ]
+  },
+  {
+   "course": "spa_for_eng",
+   "id": "SC04-S002",
+   "pieces": [
+    [
+     "¡Hola!",
+     "Hello!"
+    ],
+    [
+     "Lo siento,",
+     "I'm sorry"
+    ],
+    [
+     "pero no puedo",
+     "but I can't"
+    ],
+    [
+     "hablar",
+     "talk"
+    ],
+    [
+     "ahora mismo.",
+     "at the moment."
+    ],
+    [
+     "Tengo que",
+     "I need to"
+    ],
+    [
+     "ir a casa",
+     "go home"
+    ],
+    [
+     "ahora.",
+     "now."
+    ],
+    [
+     "¿Vamos a tomar",
+     "Shall we go for"
+    ],
+    [
+     "un café",
+     "a coffee"
+    ],
+    [
+     "mañana?",
+     "tomorrow?"
+    ]
+   ]
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "SC05-S002",
+   "pieces": [
+    [
+     "はい、とても。",
+     "Yes, very."
+    ],
+    [
+     "今はとても疲れています。",
+     "I'm very tired now.",
+     "Japanese says \"now\" first; English says it last."
+    ],
+    [
+     "おやすみなさい。",
+     "Good night.",
+     "In Japanese this is one set phrase."
+    ],
+    [
+     "また明日。",
+     "See you tomorrow."
+    ]
+   ]
+  },
+  {
+   "course": "eng_for_spa",
+   "id": "SC03-S002",
+   "pieces": [
+    [
+     "Good afternoon.",
+     "Buenas tardes."
+    ],
+    [
+     "I'd like",
+     "Me gustaría"
+    ],
+    [
+     "a coffee,",
+     "un café,"
+    ],
+    [
+     "please.",
+     "por favor."
+    ],
+    [
+     "With milk",
+     "Con leche"
+    ],
+    [
+     "but with no sugar.",
+     "pero sin azúcar."
+    ],
+    [
+     "To take away.",
+     "Para llevar."
+    ]
+   ]
+  },
+  {
+   "course": "swa_for_eng",
+   "id": "SC04-S002",
+   "pieces": [
+    [
+     "Habari!",
+     "Hello!"
+    ],
+    [
+     "Samahani,",
+     "I'm sorry,"
+    ],
+    [
+     "siwezi",
+     "I can't"
+    ],
+    [
+     "kuzungumza",
+     "talk"
+    ],
+    [
+     "sasa hivi.",
+     "at the moment."
+    ],
+    [
+     "Ninahitaji",
+     "I need to"
+    ],
+    [
+     "kwenda nyumbani",
+     "go home"
+    ],
+    [
+     "sasa.",
+     "now."
+    ],
+    [
+     "Tunaweza",
+     "Can we"
+    ],
+    [
+     "kuzungumza",
+     "talk"
+    ],
+    [
+     "kesho?",
+     "tomorrow?"
+    ]
+   ]
+  },
+  {
+   "course": "ita_for_jpn",
+   "id": "SC03-S002",
+   "pieces": [
+    [
+     "Buonasera.",
+     "こんにちは。"
+    ],
+    [
+     "Vorrei un caffè, per favore.",
+     "コーヒーをください。",
+     "Italian starts with \"I'd like\"; Japanese ends with the asking word."
+    ],
+    [
+     "Con latte",
+     "ミルクありで、"
+    ],
+    [
+     "ma senza zucchero.",
+     "砂糖なしで。"
+    ],
+    [
+     "Per asporto.",
+     "お持ち帰りで。"
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "SC03-S002",
+   "pieces": [
+    [
+     "下午好。",
+     "Good afternoon."
+    ],
+    [
+     "我想要",
+     "I'd like"
+    ],
+    [
+     "一杯咖啡，",
+     "a coffee,"
+    ],
+    [
+     "谢谢。",
+     "please."
+    ],
+    [
+     "加牛奶",
+     "With milk"
+    ],
+    [
+     "但不加糖。",
+     "but with no sugar."
+    ],
+    [
+     "外带。",
+     "To take away."
+    ]
+   ]
+  },
+  {
+   "course": "ell_for_eng",
+   "id": "SC04-S002",
+   "pieces": [
+    [
+     "Γεια σου!",
+     "Hello!"
+    ],
+    [
+     "Συγγνώμη,",
+     "I'm sorry,"
+    ],
+    [
+     "αλλά δεν μπορώ",
+     "but I can't"
+    ],
+    [
+     "να μιλήσω τώρα.",
+     "talk now."
+    ],
+    [
+     "Πρέπει να",
+     "I need to"
+    ],
+    [
+     "πάω σπίτι τώρα.",
+     "go home now."
+    ],
+    [
+     "Πάμε",
+     "Shall we go"
+    ],
+    [
+     "για καφέ",
+     "for a coffee"
+    ],
+    [
+     "αύριο;",
+     "tomorrow?"
+    ]
+   ]
+  },
+  {
+   "course": "kor_for_eng",
+   "id": "SC04-S002",
+   "pieces": [
+    [
+     "안녕하세요!",
+     "Hello!"
+    ],
+    [
+     "죄송하지만",
+     "I'm sorry but"
+    ],
+    [
+     "지금은 얘기할 수가 없어요.",
+     "I can't talk at the moment.",
+     "Korean says \"now\" first and \"can't\" last; English is the other way round."
+    ],
+    [
+     "지금 집에 가야 해요.",
+     "I need to go home now.",
+     "Korean says \"now\" first and \"need to\" last; English is the other way round."
+    ],
+    [
+     "내일 커피 마시러 갈까요?",
+     "Shall we go for a coffee tomorrow?",
+     "Korean says \"tomorrow\" first and \"shall we go\" last; English is the other way round."
+    ]
+   ]
+  },
+  {
+   "course": "eng_for_fra",
+   "id": "SC04-S002",
+   "pieces": [
+    [
+     "Hello!",
+     "Bonjour !"
+    ],
+    [
+     "I'm sorry",
+     "Je suis désolée"
+    ],
+    [
+     "but I can't",
+     "mais je ne peux pas"
+    ],
+    [
+     "talk",
+     "parler"
+    ],
+    [
+     "at the moment.",
+     "en ce moment."
+    ],
+    [
+     "I need to",
+     "Je dois"
+    ],
+    [
+     "go home",
+     "rentrer chez moi"
+    ],
+    [
+     "now.",
+     "maintenant."
+    ],
+    [
+     "Shall we go for",
+     "On va prendre"
+    ],
+    [
+     "a coffee",
+     "un café"
+    ],
+    [
+     "tomorrow?",
+     "demain ?"
+    ]
+   ]
+  },
+  {
+   "course": "ara_for_eng",
+   "id": "SC01-S003",
+   "pieces": [
+    [
+     "أنا كويس كتير،",
+     "I'm very well,"
+    ],
+    [
+     "شكراً.",
+     "thank you."
+    ],
+    [
+     "إنتِ رايحة",
+     "Are you going"
+    ],
+    [
+     "الشغل؟",
+     "to work?"
+    ]
+   ]
+  }
+ ]
+}

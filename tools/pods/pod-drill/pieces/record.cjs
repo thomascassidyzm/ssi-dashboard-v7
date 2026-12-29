@@ -3,6 +3,7 @@
 //   node tools/pods/pod-drill/pieces/record.cjs --dry course [course ...]    count only, spends nothing, writes nothing
 //   node tools/pods/pod-drill/pieces/record.cjs --dry --route course [...]   the same, asking the route itself (dryRun:true) per new clip
 //   node tools/pods/pod-drill/pieces/record.cjs course [course ...]          record; resumes from ops/pod-drill/recorded.json
+//   node tools/pods/pod-drill/pieces/record.cjs --plan=<file> [--dry [--route]]   chosen turns only, in their own voices (below)
 //   node tools/pods/pod-drill/pieces/record.cjs '--rerecord=<voice>|<text>' course   record that key again (repeatable)
 // Re-recording is SAVE-THEN-REPLACE: never hand-delete a ledger entry to force a fresh take (job #671 did, for
 // "I also need to get some sunscreen"). With --rerecord the old entry stays in the ledger, and the new take replaces
@@ -18,6 +19,7 @@
 // those pieces is skipped: never recorded twice. A turn replanned to the master (job #577) is recorded like any other.
 // Stops at the first refusal, which is the answer, after 10 hangs of the route, and at MAX_CHARS, which keeps the run inside the plan.
 const fs = require('fs'), path = require('path');
+const { sizeFaults } = require('./size.cjs');
 const { DATA: dir, planDir } = require('./paths.cjs'), STORE = path.join(dir, 'recorded.json'), MAX_CHARS = Number(process.env.MAX_CHARS || 69000), JOB = process.env.JOB || '#577';
 // RUN_MAX_CHARS: this run's own ceiling (job #577: about 27,000 approved by Tom). The run stops at that line and says what is left.
 const RUN_MAX = Number(process.env.RUN_MAX_CHARS || 27000), PURPOSE = process.env.PURPOSE || 'pod-1 drill pieces to the one cut master, Tom 2026-11-07 (job #577)';
@@ -39,7 +41,39 @@ const already = (course, plan) => {
   const ct = new Map(JSON.parse(fs.readFileSync(path.join(dir, 'ita/clips.json'), 'utf8')).turns.map((t) => [t.id, t]));
   return new Set(plan.turns.filter((t) => sameItaPieces(ct.get(t.id), t)).map((t) => t.id));
 };
+// --plan=<file> (cs #963): a plan of chosen turns across courses, {turns:[{course,id,pieces:[[target,known,why?]]}]}, each piece
+// in the turn's OWN two voices, whichever provider they are (two exceptions, both in wantsOfPlan). Its sides are kept in the ledger under planUses[<file name>], so a
+// course's own plan and uses are untouched. Refused before anything is rendered if a piece is too big (size.cjs) or does not join back.
+const PLAN = (process.argv.find((a) => a.startsWith('--plan=')) || '').slice('--plan='.length) || null;
+const planned = PLAN ? JSON.parse(fs.readFileSync(PLAN, 'utf8')).turns : null;
+const squash = (s) => String(s).replace(/\s+/g, '');
+const pods = new Map(); // every pod asked for at once: the route takes seconds each when the box is busy
+const podOf = (course) => {
+  if (!pods.size) for (const c of new Set(planned.map((t) => t.course))) pods.set(c, fetch(`http://localhost:3470/api/pod-scripts/${c}`).then((r) => r.json()));
+  return pods.get(course);
+};
+async function wantsOfPlan(course) {
+  const d = await podOf(course);
+  const lines = new Map(d.scenes.flatMap((s) => s.lines).map((l) => [l.id.split(':').pop(), l])), out = [], red = [];
+  for (const t of planned.filter((x) => x.course === course)) {
+    const l = lines.get(t.id);
+    if (!l) { red.push(`${course} ${t.id}: no such turn`); continue; }
+    for (const [side, i, text] of [['target', 0, l.target_text], ['known', 1, l.known_text]]) if (squash(t.pieces.map((p) => p[i]).join('')) !== squash(text)) red.push(`${course} ${t.id}: ${side} does not join back to "${text}"`);
+    red.push(...sizeFaults(course, t.pieces, t.pieces.map((p) => p[2])).map((f) => `${course} ${t.id}: ${f}`));
+    // An English known side in a pod is Charlotte or Tom-006, whatever the turn was first recorded in (r-2026-11-08-the-female-english-pod-voice-is).
+    // xAI is retired: a line last recorded there takes the course's cast voice, and with no cast voice the route's refusal stands.
+    const slot = (l.voice || {}).gender === 'm' ? 'target2' : 'target1', was = l.audio?.target?.voice_id;
+    const xai = was && (was.startsWith('xai_') || (l.voice || {}).provider === 'xai');
+    const tv = xai ? (cast[course] || {})[slot] || `xai_${was.replace(/^xai_/, '')}` : was, own = l.audio?.known?.voice_id;
+    const kv = own && course.endsWith('_for_eng') && ![FEMALE_EN, MALE_EN].includes(own) ? ((l.voice || {}).gender === 'm' ? MALE_EN : FEMALE_EN) : own;
+    if (!tv || !kv) { red.push(`${course} ${t.id}: the turn has no recording to take a voice from`); continue; }
+    for (const [tg, kn] of t.pieces) out.push({ course, turn: t.id, side: 'target', role: slot, voice: tv, text: tg }, { course, turn: t.id, side: 'known', role: 'known', voice: kv, text: kn });
+  }
+  if (red.length) throw new Error(`REFUSED, nothing rendered:\n${red.join('\n')}`);
+  return out;
+}
 async function wants(course) {
+  if (planned) return wantsOfPlan(course);
   const plan = JSON.parse(fs.readFileSync(path.join(dir, planDir(course), 'plan.json'), 'utf8')), done = already(course, plan);
   const d = await (await fetch(`http://localhost:3470/api/pod-scripts/${course}`)).json();
   if (d.slug !== 'pod-1') throw new Error(`${course}: slug ${d.slug}`);
@@ -55,13 +89,14 @@ async function wants(course) {
 // One render request: trial + podSide files the clip as a pod row. speed:1 on Cartesia keeps old cut pieces out of the library.
 const bodyOf = (w, dryRun) => ({ courseCode: w.course, role: w.role, text: w.text, voiceId: w.voice, purpose: PURPOSE, trial: true, podSide: w.side, job: JOB, ...(w.voice.startsWith('cartesia_') ? { speed: 1 } : {}), ...(dryRun ? { dryRun: true } : {}) });
 (async () => {
-  const args = process.argv.slice(2), dry = args.includes('--dry'), route = args.includes('--route'), courses = args.filter((a) => !a.startsWith('--'));
+  const args = process.argv.slice(2), dry = args.includes('--dry'), route = args.includes('--route'), courses = planned ? [...new Set(planned.map((t) => t.course))] : args.filter((a) => !a.startsWith('--'));
   const rerecord = new Set(args.filter((a) => a.startsWith('--rerecord=')).map((a) => a.slice('--rerecord='.length)));
   const store = fs.existsSync(STORE) ? JSON.parse(fs.readFileSync(STORE, 'utf8')) : { note: 'pod piece clips: audioId is the pod-only course_audio row (older entries: a trial_ id, mapped by ops/pod-audio-rows/trial-to-row.json)', clips: {}, uses: {} };
   let spent = Object.values(store.clips).reduce((n, c) => n + (c.charsSpent || 0), 0), would = 0, made = 0, hangs = 0, runSpent = 0, adopted = 0;
   for (const course of courses) {
     const ws = await wants(course);
-    store.uses[course] = ws.map((w) => ({ turn: w.turn, side: w.side, key: `${w.voice}|${w.text}` }));
+    const uses = planned ? ((store.planUses = store.planUses || {})[path.basename(PLAN)] = store.planUses[path.basename(PLAN)] || {}) : store.uses;
+    uses[course] = ws.map((w) => ({ turn: w.turn, side: w.side, key: `${w.voice}|${w.text}` }));
     let fresh = 0, shared = 0, chars = 0, other = 0;
     for (const w of ws) {
       const key = `${w.voice}|${w.text}`;

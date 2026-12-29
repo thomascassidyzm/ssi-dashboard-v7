@@ -5,12 +5,14 @@
 // RED: a turn missing or unknown; pieces that do not join back to the turn's own text on either side
 //      (whitespace aside, so spaceless scripts work); an empty piece; a parenthesis in any piece.
 // plan.approvedExceptions: turn ids Tom approved by ear that do not join back; reported as warn, never edited here.
-// RED (job #577): English pieces that are not exactly the master's (_eng-shared/split.txt) or listed joins of
-//      neighbouring master pieces: master.cjs, the same rule wire-staging.cjs refuses on.
+// RED (job #577): English pieces that reword the master (_eng-shared/split.txt) or cross one of its cuts with no reason:
+//      master.cjs, the same rule wire-staging.cjs refuses on.
+// COUNTED (cs #963): pieces too big with no reason (size.cjs). wire-staging.cjs refuses any that are new.
 // WARN: a lone word beside a sibling four times its length, for a human to re-read. Not a failure.
 const fs = require('fs'), path = require('path');
 const { DATA: dir } = require('./paths.cjs');
 const master = require('./master.cjs');
+const { sizeFaults, MAX_SYLLABLES } = require('./size.cjs');
 const squash = (s) => String(s).replace(/\s+/g, '');
 const lone = (s) => !/\s/.test(s.trim()) && squash(s).length <= 8;
 async function check(course) {
@@ -19,7 +21,7 @@ async function check(course) {
   const lines = new Map();
   for (const s of d.scenes) for (const l of s.lines) if (l.scene_number <= (plan.throughScene || 10)) lines.set(l.id.split(':').pop(), l);
   const red = [], warn = [], seen = new Set();
-  let pieces = 0, whole = 0;
+  let pieces = 0, whole = 0, big = 0;
   for (const t of plan.turns) {
     const l = lines.get(t.id);
     if (!l) { red.push(`${t.id}: not a turn of scenes 1-10`); continue; }
@@ -30,6 +32,7 @@ async function check(course) {
     if (t.whole) { whole++; continue; }
     if (!Array.isArray(t.pieces) || t.pieces.length < 2) { red.push(`${t.id}: needs "whole" or at least two pieces`); continue; }
     pieces += t.pieces.length;
+    big += sizeFaults(plan.course, t.pieces, t.pieces.map((p) => p[2])).length;
     for (const [side, i, text] of [['target', 0, l.target_text], ['known', 1, l.known_text]]) {
       const got = t.pieces.map((p) => p[i]);
       if (got.some((p) => !p || !p.trim())) red.push(`${t.id}: empty ${side} piece`);
@@ -41,7 +44,7 @@ async function check(course) {
   }
   for (const id of lines.keys()) if (!seen.has(id)) red.push(`${id}: no entry in the plan`);
   for (const id of Object.keys(plan.joins || {})) if (!seen.has(id)) red.push(`${id}: listed in plan.joins but not a turn of the plan`);
-  return { course: plan.course, red, warn, pieces, whole, turns: plan.turns.length, of: lines.size };
+  return { course: plan.course, red, warn, pieces, big, whole, turns: plan.turns.length, of: lines.size };
 }
 (async () => {
   const args = process.argv.slice(2);
@@ -49,7 +52,7 @@ async function check(course) {
   let bad = 0;
   for (const c of courses) {
     const r = await check(c);
-    console.log(`${r.red.length ? 'RED ' : 'ok  '} ${r.course}: ${r.turns}/${r.of} turns, ${r.whole} whole, ${r.pieces} pieces, ${r.red.length} red, ${r.warn.length} warn`);
+    console.log(`${r.red.length ? 'RED ' : 'ok  '} ${r.course}: ${r.turns}/${r.of} turns, ${r.whole} whole, ${r.pieces} pieces, ${r.big} over ${MAX_SYLLABLES} syllables with no reason, ${r.red.length} red, ${r.warn.length} warn`);
     for (const m of r.red) console.log('  RED  ' + m);
     for (const m of r.warn) console.log('  warn ' + m);
     bad += r.red.length;

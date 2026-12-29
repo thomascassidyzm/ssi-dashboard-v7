@@ -1,3 +1,14 @@
+## 2026-12-29 — A Pod 1 piece is a few syllables, matched in both languages, and the builder holds it (cs #963)
+Tom, on the Armenian line "this one is completely nuts": each clip is "a manageable cognitive 'chunk' - approximately only a few syllables in each clip, whatever the language pairing"; longer only where the sense and the order in both languages need it.
+- Why the cuts ignored his October sizes: nothing measured size. `known-cuts.cjs` followed the pauses already in the recording, and `master.cjs` refused any cut finer than the English master, which holds whole sentences as one piece.
+- `pieces/size.cjs` holds the one number, 6 syllables on either side. Over it a piece needs its own stated reason, and no piece runs past a sentence end on both sides. `record.cjs --plan`, `known-cuts.cjs` and `wire-staging.cjs` refuse otherwise.
+- `master.cjs` now allows finer cuts. It still refuses reworded English and a join with no reason.
+- Turns the app already plays are let through and counted as waiting for a smaller cut, so other courses can still be wired.
+- The 118 remaining known cuts are deleted here, as they already were in the app. Way back: git.
+- `small-pieces/pilot.json` is 12 turns recorded for Tom to hear. It is wired nowhere. Nothing else is recorded until he has.
+- xAI voices are retired: a course whose Pod 1 was recorded there and has no cast voice cannot have pieces recorded until one is chosen.
+- `measure.cjs` counts syllables per piece for every turn in every course. Scripts that do not write their vowels are approximate.
+
 ## 2026-12-29 — 12 of the known cuts come out again and play whole (cs #963)
 Tom, after listening: each phrase must be isolated and matched in both languages. The turns were read piece by piece and the sound just after every cut was measured.
 - Out, meaning not matched: fra_for_jpn SC03-S005, SC09-S005, SC09-S015, SC13-S008; deu_for_jpn SC08-S007, SC12-S004.

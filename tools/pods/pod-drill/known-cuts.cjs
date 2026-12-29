@@ -5,7 +5,9 @@
 // Reads  ops/pod-drill/spans/known-cuts/<course>.plan.json
 //   { "<SCnn-Snnn>": { target: [..], known: [..], tClip, kClip, tAt: [seconds], kAt: [seconds] } }
 //   or, where each target piece already has a recording of its own (the turn's target_splits), tClips: [ids] in place of tAt;
-//   the pieces in order on both sides, and roughly where the pause between each pair sits in each recording.
+//   and why: { "<piece index>": "reason" } for a piece over size.cjs's limit that cannot be shorter. A cut that only follows
+//   the pauses already in the recording leaves pieces far too big (cs #963): such a turn is refused here, not cut.
+//   The pieces come in order on both sides, with roughly where the pause between each pair sits in each recording.
 // Writes ops/pod-drill/spans/known-cuts/<course>.json  { "<row id>": [[target, known, tClip, kClip, tSpan, kSpan, {kFor}], ..] }
 //   which pieces/wire-staging.cjs wires for any turn that has no recorded pieces.
 // It renders nothing and touches no database: the clips are read from the app's audio route. Every cut is placed inside a
@@ -15,6 +17,7 @@ const fs = require('fs'), os = require('os'), path = require('path');
 const { execFileSync, spawnSync } = require('child_process');
 const { piecesJson } = require('./pieces/pieces-format.cjs');
 const { turnFaults } = require('./pieces/splits-match.cjs');
+const { sizeFaults } = require('./pieces/size.cjs');
 const DIR = path.join(__dirname, '../../../ops/pod-drill/spans/known-cuts');
 const NEAR = 0.15;
 const CLEAR = 90, LEAD = 10; // the app stops a piece 80 ms before the next one starts, so the next starts at least that far into the silence
@@ -58,7 +61,7 @@ for (const [sid, p] of Object.entries(plan).sort(([a], [b]) => (a < b ? -1 : 1))
   const t = p.tClips ? { spans: p.tClips.map(() => null) } : spans(p.tClip, p.tAt), k = spans(p.kClip, p.kAt);
   if (t.why || k.why) { red.push(`${sid}: ${t.why || k.why}`); continue; }
   const pieces = p.target.map((x, i) => [x, p.known[i], p.tClips ? p.tClips[i] : p.tClip, p.kClip, t.spans[i], k.spans[i], { kFor: p.kClip }]);
-  red.push(...turnFaults(pieces).map((f) => `${sid} ${f}`));
+  red.push(...turnFaults(pieces).map((f) => `${sid} ${f}`), ...sizeFaults(course, pieces, pieces.map((_, i) => (p.why || {})[i])).map((f) => `${sid} ${f}`));
   turns[`${course}:pod-1:${sid}`] = pieces;
 }
 fs.rmSync(tmp, { recursive: true, force: true });
