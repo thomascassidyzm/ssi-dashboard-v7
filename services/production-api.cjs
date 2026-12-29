@@ -5512,6 +5512,15 @@ app.patch('/api/admin/pod-sentences/:id', async (req, res) => {
   if (Object.keys(patch).length === 0) return res.status(400).json({ error: 'target_text or known_text required' })
   try {
     const sb = supabaseClient.getClient()
+    // The three word maps cut up the TARGET line's own words, so they go when those words really change (cs #149): app
+    // versions of about July to November 2026 build Drill's small chunks from them and would show the old words. With
+    // empty maps those versions play the whole sentence. The same words handed back, or a known-only edit, leaves them.
+    if ('target_text' in patch) {
+      const { data: before, error: readErr } = await sb.from('listening_pod_sentences').select('target_text').eq('id', id).maybeSingle()
+      if (readErr) throw readErr
+      if (!before) return res.status(404).json({ error: `sentence not found: ${id}` })
+      if (patch.target_text !== (before.target_text || '').trim()) { patch.atom_map = null; patch.atom_map_fine = null; patch.window_known_map = null }
+    }
     const { data, error } = await sb.from('listening_pod_sentences').update(patch).eq('id', id).select('id, target_text, known_text').maybeSingle()
     if (error) throw error
     if (!data) return res.status(404).json({ error: `sentence not found: ${id}` })
