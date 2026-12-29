@@ -1,5 +1,5 @@
 {
- "status": "PLANNED, not applied",
+ "status": "nld:phrase:f:0 APPLIED 2026-12-29T13:21:00Z; the other six NOT applied (stopped: write took 3519 ms, limit 3000)",
  "readFrom": "GET /api/voicelab/languages",
  "registryBuiltAt": "2026-12-29T12:16:31.401Z",
  "limits": "restore puts back the voice and the exact old note, so the row reads as draft again. It cannot put back assigned_by (the route stamps the signer) or updated_at. created_at and updated_at are not exposed by the registry and were not read.",
