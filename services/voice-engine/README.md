@@ -100,6 +100,18 @@ services/voice-engine/
 
 Run tests: `npx vitest run services/voice-engine` (no env, no network — local tone fixtures).
 
+## Clip facts: switching it off, and repairs made with the change log off
+
+`clip-facts.cjs` remembers which voice each clip has, and learns of changes only from `content_audit_log`.
+
+- **Off switch:** take out the one `enableClipFacts(getDb)` line in `recordist-router.cjs`, or set
+  `POPTY_CLIP_FACTS=off` for Popty, then one agreed restart when nobody is mid-take. Lists then read live.
+- **Whoever switches the change log off for a repair must also clear the saved memory.** Afterwards, delete
+  `clip-facts-<port>.json` in `/home/tomcassidy/.local/state/popty-work` immediately before an agreed restart. If the
+  start-up log then has a `[ClipFacts] … loaded` line, Popty wrote the file back as it stopped: delete it and restart
+  again. Skipped, lists can go on showing a clip's old voice.
+- Restarts are never by hand: `node tools/deploy/restart-hold.cjs request --why "…"`.
+
 ## Hard rules honoured / safety notes
 
 - No DDL, no migrations; writes are `course_audio` upserts + S3 puts at runtime only.
