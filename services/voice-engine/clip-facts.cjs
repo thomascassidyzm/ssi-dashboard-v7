@@ -1,9 +1,12 @@
 /**
  * clip-facts.cjs — WHICH VOICE (words, origin) EACH KNOWN CLIP HAS, remembered between booth list builds.
  *
- * WHY (cs #450, 30 Dec 2026). A booth's list asks the voice of every clip its slots hold, 100 ids a read. Every cast
- * voice is rebuilt each hour and after every restart (about 11 a day), so the same unchanged facts were read again
- * and again: the largest single recording look-up on the live database (28-29 Dec logs).
+ * WHY (cs #450, 30 Dec 2026). A booth's list asks the voice of every clip its slots hold, 100 ids a read, each time it
+ * is built, so the same unchanged facts were read again and again: the largest single recording look-up on the live
+ * database (28-29 Dec logs).
+ *
+ * NOTHING HERE RUNS ON A CLOCK, AND NO FACT EXPIRES (Tom, 30 Dec 2026: "Even daily is way too much"). A fact is held
+ * until the change log names its clip; the log is looked at only while a list is being built.
  *
  * FOR BUILDING LISTS ONLY. Anything that attaches, replaces or pays for a clip reads the live row itself
  * (recordist-queue.cjs keeps the plain audioVoicesById / clipVoicesById on its linking paths).
@@ -15,13 +18,16 @@
  *     voice_id, text and origin are NOT NULL, so no change to them can miss that log.
  *   - lookAgain() makes the next answer wait for a new look, however recent the last one. Every booth list build calls
  *     it as it starts, and so does every write that drops a language's lines, so no list is made from facts older than
- *     its own start or the take just saved: what reading live would have given.
- *   - changed_at is the START of the writing transaction, so each look goes back OVERLAP_MS, and every
- *     DEEP_EVERY_MS goes back DEEP_OVERLAP_MS for a long transaction that committed late.
+ *     its own start or the take just saved. (The phrase plan and the held booth copies still reuse earlier builds, as
+ *     they did before this file.)
+ *   - changed_at is the START of the writing transaction, so a change can appear in the log later than its own time.
+ *     Every look therefore goes back OVERLAP_MS; only a transaction held open longer than that could be missed.
  *   - A clip the database did not return is never remembered: "not found" is always asked live.
- *   - THE ONE GAP: a clip changed by hand with triggers off writes no log row, so lists can show its old voice until
- *     the fact expires (18 to 30 hours). Takes are unaffected: they read the live row before replacing a clip.
- *   - A log read that fails, or more changes than MAX_PAGES holds: nothing remembered is used, the read is live.
+ *   - THE ONE GAP: a clip changed by hand with triggers off writes no log row, so lists show its old voice until the
+ *     memory is emptied: whoever does that deletes the saved file and restarts Popty. Takes are unaffected: they read
+ *     the live row before replacing a clip.
+ *   - A log read that fails, more changes than MAX_PAGES holds, or a last look further back than the log is kept
+ *     (LOG_REACH_MS): nothing remembered is used, the read is live.
  *
  * Off until enable(getDb) is called, and then only for that one client. The Popty server's call is one line of its own
  * in recordist-router.cjs, added once tools/recording/booth-list-compare.cjs has passed from main; until it is there
@@ -32,11 +38,11 @@ const fs = require('fs')
 const path = require('path')
 
 const SYNC_MS = 15_000
-const OVERLAP_MS = 60_000
-const DEEP_EVERY_MS = 10 * 60_000
-const DEEP_OVERLAP_MS = 20 * 60_000
+const OVERLAP_MS = 20 * 60_000
+const KEEP_MS = 3 * OVERLAP_MS
 const RETRY_MS = 60_000
-const MAX_AGE_MS = 24 * 3600_000
+// tools/archive-audit-log.cjs may delete log rows older than 14 days, so an older last look proves nothing.
+const LOG_REACH_MS = 7 * 24 * 3600_000
 const PAGE = 1000
 const MAX_PAGES = 5
 const SAVE_EVERY_MS = 5 * 60_000
@@ -47,7 +53,6 @@ function createClipFacts({ now = () => Date.now(), logger = console, file = null
   let store = fresh()
   let liveDb = null // () => the one live client; a tool's or the nightly copy's client is never answered from here
   let syncedTo = 0 // every change that began before this is accounted for
-  let deepAt = 0
   let failedAt = -Infinity
   let syncing = null // { want, done } while a look is running
   let looksAsked = 0 // moves at each lookAgain()
@@ -89,21 +94,17 @@ function createClipFacts({ now = () => Date.now(), logger = console, file = null
   async function look(db) {
     const at = now()
     n.looks += 1
-    if (!syncedTo) { clear(); syncedTo = at; deepAt = at; return } // nothing remembered yet, so nothing to catch up on
-    const deep = at - deepAt >= DEEP_EVERY_MS
-    const rows = await readChanges(db, syncedTo - (deep ? DEEP_OVERLAP_MS : OVERLAP_MS))
+    // Nothing remembered yet, or the log no longer reaches back to the last look: start empty.
+    if (syncedTo < at - LOG_REACH_MS) { clear(); syncedTo = at; return }
+    const rows = await readChanges(db, syncedTo - OVERLAP_MS)
     if (rows === null) { clear(); seen = new Map() } else {
       const news = rows.filter((r) => !seen.has(r.id))
       for (const r of news) seen.set(r.id, at)
       forget(news.map((r) => String(r.primary_key)))
     }
     syncedTo = at
-    if (deep) {
-      deepAt = at
-      const old = at - 2 * (DEEP_OVERLAP_MS + DEEP_EVERY_MS)
-      for (const [id, t] of seen) if (t < old) seen.delete(id)
-      for (const [id, f] of forgotten) if (f.at < old) forgotten.delete(id)
-    }
+    for (const [id, t] of seen) if (t < at - KEEP_MS) seen.delete(id)
+    for (const [id, f] of forgotten) if (f.at < at - KEEP_MS) forgotten.delete(id)
   }
 
   /** True when what is remembered may be used now. */
@@ -126,8 +127,6 @@ function createClipFacts({ now = () => Date.now(), logger = console, file = null
     }
   }
 
-  const expired = (fact, id) => now() - fact.at > MAX_AGE_MS * (0.75 + (parseInt(String(id).slice(0, 2), 16) || 0) / 512)
-
   /**
    * `readLive(db, ids)` answers a Map(id -> value); the same Map comes back, with only the ids not
    * remembered asked of the database. Whatever readLive throws is the caller's, as before.
@@ -142,18 +141,16 @@ function createClipFacts({ now = () => Date.now(), logger = console, file = null
     const out = new Map()
     const missing = []
     for (const id of wanted) {
-      const fact = held.get(id)
-      if (fact && !expired(fact, id)) out.set(id, fact.value)
+      if (held.has(id)) out.set(id, held.get(id))
       else missing.push(id)
     }
     if (missing.length) {
       const got = await readLive(db, missing)
-      const at = now()
       for (const [id, value] of got) {
         out.set(id, value)
         const f = forgotten.get(id)
         if (clearedSeq > began || (f && f.seq > began)) continue
-        store[kind].set(id, { value, at })
+        store[kind].set(id, value)
         dirty = true
       }
     }
@@ -175,7 +172,7 @@ function createClipFacts({ now = () => Date.now(), logger = console, file = null
     if (!file || !dirty || now() - savedAt < SAVE_EVERY_MS) return
     savedAt = now(); dirty = false
     // syncedTo goes with the facts: a restart reads the change log from there, so nothing changed while down is missed.
-    const body = JSON.stringify({ v: 1, syncedTo, facts: Object.fromEntries(KINDS.map((k) => [k, [...store[k]].map(([id, f]) => [id, f.value, f.at])])) })
+    const body = JSON.stringify({ v: 1, syncedTo, facts: Object.fromEntries(KINDS.map((k) => [k, [...store[k]]])) })
     const tmp = `${file}.${process.pid}.tmp`
     fs.promises.mkdir(path.dirname(file), { recursive: true })
       .then(() => fs.promises.writeFile(tmp, body)).then(() => fs.promises.rename(tmp, file))
@@ -189,10 +186,9 @@ function createClipFacts({ now = () => Date.now(), logger = console, file = null
       if (err.code !== 'ENOENT') logger.warn(`[ClipFacts] saved copy unreadable, starting empty: ${err.message}`)
       return
     }
-    if (saved.v !== 1 || !(saved.syncedTo > now() - MAX_AGE_MS) || saved.syncedTo > now()) return
-    for (const k of KINDS) for (const [id, value, at] of (saved.facts && saved.facts[k]) || []) store[k].set(id, { value, at })
+    if (saved.v !== 1 || !(saved.syncedTo <= now())) return
+    for (const k of KINDS) for (const [id, value] of (saved.facts && saved.facts[k]) || []) store[k].set(id, value)
     syncedTo = saved.syncedTo
-    deepAt = 0 // the first look after a restart goes back the long way
     logger.info(`[ClipFacts] ${KINDS.map((k) => `${k}=${store[k].size}`).join(' ')} loaded, last checked ${new Date(syncedTo).toISOString()}`)
   }
 

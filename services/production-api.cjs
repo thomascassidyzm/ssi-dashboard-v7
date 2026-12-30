@@ -1462,6 +1462,7 @@ const ESTATE_MAP_TTL_MS = 5 * 60 * 1000
 async function loadEstateMapBase() {
   if (!supabaseClient.isInitialized()) throw new Error('Supabase not initialized')
   const supabase = supabaseClient.getClient()
+  await refreshEstateAudioIfDue() // a failure keeps the last totals
     // 1. The derived rows — one round trip, aggregated in SQL (~1.8s over ~2.5M audio rows).
     //    Returns { courses, pods_by_language }: pods are counted per LANGUAGE as well
     //    as per course, because per-language is the unit a render is actually costed in.
@@ -1507,9 +1508,9 @@ async function loadEstateMapBase() {
   return { courses, podsByLanguage }
 }
 // The audio totals estate_map() reads are precomputed per course (database/changes/20261030_estate_map_*),
-// refreshed here one course per rpc so no statement can reach the 8 s DB limit. Every 30 min,
-// only the courses whose content moved since their last count, and each at least daily (coursesDue).
-// POPTY_ESTATE_AUDIO_ALL=on recounts every course each time, as before cs #450.
+// refreshed here one course per rpc so no statement can reach the 8 s DB limit. Run when the estate map is
+// loaded (loadEstateMapBase), never on a clock, at most once in 30 min, and only for the courses whose content
+// moved since their last count (coursesDue). POPTY_ESTATE_AUDIO_ALL=on recounts every course each time.
 const ESTATE_AUDIO_REFRESH_MS = 30 * 60 * 1000
 function refreshEstateAudioSummaryNow() {
   const supabase = supabaseClient.getClient()
@@ -1530,12 +1531,11 @@ function refreshEstateAudioSummaryNow() {
     log: m => logger.info(m),
   })
 }
-if (!process.env.VITEST) {
-  require('./shared/estate-audio-summary.cjs').scheduleEstateAudioSummary({
-    run: () => supabaseClient.isInitialized() ? refreshEstateAudioSummaryNow() : Promise.resolve(),
-    intervalMs: ESTATE_AUDIO_REFRESH_MS,
-    onError: err => logger.error('estate audio summary refresh failed:', err.message),
-  })
+let estateAudioRefreshedAt = -Infinity
+async function refreshEstateAudioIfDue() {
+  if (process.env.VITEST || Date.now() - estateAudioRefreshedAt < ESTATE_AUDIO_REFRESH_MS) return
+  estateAudioRefreshedAt = Date.now()
+  await refreshEstateAudioSummaryNow().catch(err => logger.error('estate audio summary refresh failed:', err.message))
 }
 const estateMapCache = require('./shared/swr-cache.cjs').createSwrCache({
   load: loadEstateMapBase,

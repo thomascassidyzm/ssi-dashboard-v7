@@ -62,6 +62,7 @@ function watched(db, ids, rows) {
 async function build(which, voiceId, dir) {
   const startedAt = Date.now()
   const { buildQueue, resolveRecordist } = require('../../services/voice-engine/recordist-queue.cjs')
+  const { asBackgroundWarm } = require('../../services/voice-engine/recordist-queue-cache.cjs')
   const { enableClipFacts } = require('../../services/voice-engine/clip-facts.cjs')
   const copy = which === 'copy' ? await require('../lib/nightly-copy-client.cjs').openNightlyCopy({ app: 'booth-list-compare' }) : null
   const live = copy ? null : guardedLive(require('../../services/supabase-client.cjs').getClient())
@@ -72,7 +73,8 @@ async function build(which, voiceId, dir) {
   const recordist = await resolveRecordist(db, voiceId)
   if (!recordist) throw new Error(`no booth for voice ${voiceId}`)
   // Unmasked, so a line put back to be recorded again can be told from one never read. The mask only hides that mark.
-  const queue = await buildQueue(db, recordist, { includeRecorded: true, maskRejectedHistory: false })
+  // As a background build, so it is not taken for a booth in use (recordist-router's own warm does the same).
+  const queue = await asBackgroundWarm(() => buildQueue(db, recordist, { includeRecorded: true, maskRejectedHistory: false }))
   // Some booth code carries on after a failed read, so a list is only used when no read failed.
   if (live && live.state.stopped) throw new Error(live.state.stopped)
   if (copy && copy.failures.length) throw new Error(`the copy could not answer: ${copy.failures.join('; ')}`)
@@ -118,7 +120,7 @@ async function main() {
       })
       if (run.status !== 0) throw new Error(`NOT COMPARED: the ${which} build did not finish`)
       got[which] = JSON.parse(fs.readFileSync(path.join(dir, `${which}.json`), 'utf8'))
-      if (which === 'copy' && Date.now() - got.copy.at > 18 * 3600_000) throw new Error('NOT RUN: last night\'s copy is over 18 hours old, so the memory would drop its facts')
+      if (which === 'copy' && Date.now() - got.copy.at > 36 * 3600_000) throw new Error('NOT RUN: the nightly copy is over 36 hours old, so last night\'s is missing')
     }
     const [was, mem, now] = ['copy', 'memory', 'live'].map((w) => byKey(got[w].queue))
     const keys = [...new Set([...now.keys(), ...mem.keys()])]

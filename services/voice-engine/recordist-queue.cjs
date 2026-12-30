@@ -2658,7 +2658,7 @@ async function buildLanguageLines(db, language, { quarryMaxSeed = DEFAULT_MAX_SE
 //
 // The rules are in phrase-queue.cjs (pure); this is the read, the cache, the
 // serve and the link. Kept OUT of buildLanguageLines on purpose: that read is
-// kept warm every minute for every language, and ~32k phrase rows a minute is
+// at most a minute old whenever a booth asks, and ~32k phrase rows each time is
 // load nobody asked for. Phrase CONTENT changes rarely, and whether a line is
 // recorded is answered fresh on every request from the reader's own takes
 // (recordedTextKeys, by text), so the plan may be a few minutes old without a

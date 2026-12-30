@@ -596,8 +596,11 @@ module.exports = function createRecordistRouter({
   const takenLines = new Map() // voiceId -> Map(lineId -> savedAtMs)
   const TAKEN_MARGIN_MS = 60_000
   const TAKEN_KEEP_MS = 13 * 60 * 60 * 1000 // longer than any stale build is served (booth-queue-cache STALE_MS)
+  // When each voice last saved a take, on disk, so a restart knows which saved copies a take has overtaken (cs #450).
+  const takenVoices = warmPhrasePlan ? createRecentVoices({ logger, name: 'booth-taken-voices' }) : null
   function noteTaken(voiceId, lineId) {
     if (!voiceId || !lineId) return
+    if (takenVoices) takenVoices.note(voiceId)
     const t = Date.now()
     if (!takenLines.has(voiceId)) takenLines.set(voiceId, new Map())
     const m = takenLines.get(voiceId)
@@ -684,8 +687,8 @@ module.exports = function createRecordistRouter({
     return p
   }
   // WARM THE BOOTHS IN USE AT BOOT (cs #409·AO): the voices read in the last 12 h are remembered
-  // on disk (booth-recent-voices.cjs) and their queues, and re-record lists, are built one at a
-  // time shortly after boot, so the first read after a deploy restart is not a cold build.
+  // on disk (booth-recent-voices.cjs); one with no usable copy is built shortly after boot (below),
+  // so the first read after a deploy restart is not a cold build.
   // Production only (warmPhrasePlan); tests never touch the file.
   const recentBoothVoices = warmPhrasePlan ? createRecentVoices({ logger }) : null
   const noteBoothVoice = (voiceId) => { if (recentBoothVoices) recentBoothVoices.note(voiceId) }
@@ -711,59 +714,37 @@ module.exports = function createRecordistRouter({
     // would have made it.
     process.once('SIGTERM', () => {
       const t1 = Date.now()
+      takenVoices.flush()
       savedBoothQueues.flush({ withinMs: 3000 }).catch(() => 0).then((n) => {
         logger.info(`[Recordist] booth queue copies flushed on SIGTERM: ${n} in ${Date.now() - t1} ms`)
         process.exit(0)
       })
     })
   }
-  // EVERY CAST VOICE, KEPT WARM (cs #956·AO, Aran 2026-12-04: "Getting your lines" for 2-10 s now
-  // and then). The boot warm above covered only voices read in the last 12 h, so a cast voice nobody
-  // had opened lately (Kai's Welsh 2.5 s, Frisian 27.9 s, measured 2026-12-04) built cold on its
-  // first read. Now every active voice of language_recording_policy (the cast — retired slots are
-  // already dropped by loadPolicies; the zzz test language is left out unless recently used), plus
-  // the recently used ones, is (re)built one at a time, in the background:
-  //   - at boot (20 s in), skipping a voice whose saved copy is younger than WARM_REFRESH_MS, so a
-  //     deploy restart costs the database nothing for voices already current;
-  //   - then every WARM_TICK_MS, for any voice whose held copy is older than WARM_REFRESH_MS.
-  // Behind the database governor (a timer is never a person's request) and inside asBackgroundWarm,
-  // so it never renews the per-language keep-warm and never holds up a person's read: a person is
-  // served the held copy at once (STALE_MS in booth-queue-cache) or reads for themselves.
-  // Takes and text edits still mark a copy dirty and rebuild it behind the next read (#409·AO); this
-  // only decides that a copy exists, and how old it can get while nobody records.
-  const WARM_REFRESH_MS = 60 * 60_000
-  const WARM_TICK_MS = 5 * 60_000
-  async function warmVoiceIds() {
-    const ids = recentBoothVoices ? [...recentBoothVoices.list()] : []
-    for (const policy of await readPolicies()) {
-      if (!policy || !policy.language || policy.language === 'zzz') continue
-      for (const entry of Object.values(policy.voices || {})) {
-        if (entry && typeof entry.voiceId === 'string' && entry.voiceId && !ids.includes(entry.voiceId)) ids.push(entry.voiceId)
-      }
-    }
-    return ids
-  }
-  // Before EACH booth it checks the database's free memory, and stands down while it is low (cs #961·BD).
+  // NOTHING IS RE-READ ON A CLOCK (cs #450, Tom 2026-12-30: "Why would we ever have authorised that
+  // level of checking!!! Even daily is way too much"). From 2026-12-04 (cs #956·AO) every cast voice's
+  // list was rebuilt whenever its copy was an hour old, all day, opened or not: the largest recording
+  // look-up on the live database. Now a list is built when somebody opens it. The one exception is
+  // straight after a restart, for a voice in use in the last 12 h, and only where the copy on disk is
+  // missing or older than that voice's last saved take (takenLines, above, does not outlive a restart).
+  // What it costs: a booth nobody has opened for 12 h builds cold on its first opening (2-28 s).
   const boothWarmer = createBoothWarmer({
-    voiceIds: warmVoiceIds,
+    voiceIds: () => [...new Set([...takenVoices.list(), ...recentBoothVoices.list()])],
+    due: (voiceId, held) => !held || Date.now() - held.ageMs < takenVoices.lastAt(voiceId) + TAKEN_MARGIN_MS,
     ageOf: (voiceId) => boothQueue.ageOf(voiceId),
     lane: backgroundLane,
-    refreshMs: WARM_REFRESH_MS,
     logger,
     build: (voiceId) => asBackgroundWarm(async () => {
       const got = await homeQueueFor(voiceId)
       if (got && got.value) await rerecordListFor(got.value)
     }),
   })
-  const warmBooths = (reason) => boothWarmer.turn(reason)
   if (recentBoothVoices) {
     const w = setTimeout(() => {
-      if (savedLoad) savedLoad.then(() => warmBooths('boot'), () => warmBooths('boot'))
-      else warmBooths('boot')
+      if (savedLoad) savedLoad.then(boothWarmer.afterBoot, boothWarmer.afterBoot)
+      else boothWarmer.afterBoot()
     }, 20_000)
     if (typeof w.unref === 'function') w.unref()
-    const tick = setInterval(() => { warmBooths('keep-warm') }, WARM_TICK_MS)
-    if (typeof tick.unref === 'function') tick.unref()
   }
 
   // WHO CHANGED THE WORDS (job #261): each text-change row's content row, its last_edit_event_id,

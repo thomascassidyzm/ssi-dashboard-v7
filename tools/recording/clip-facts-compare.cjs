@@ -135,8 +135,8 @@ async function main() {
   try {
     const saved = savedFile ? JSON.parse(fs.readFileSync(savedFile, 'utf8')) : null
     const takenAt = saved ? saved.syncedTo : copy.at
-    if (Date.now() - new Date(takenAt).getTime() > 18 * 3600_000) { // the memory starts dropping facts at 18 hours
-      console.log(`NOT RUN: the facts were taken ${new Date(takenAt).toISOString()}, over 18 hours ago, so most would be asked live.`)
+    if (Date.now() - new Date(takenAt).getTime() > 36 * 3600_000) { // last night's copy is missing
+      console.log(`NOT RUN: the facts were taken ${new Date(takenAt).toISOString()}, over 36 hours ago; last night's copy is needed.`)
       process.exitCode = 2
       return
     }
