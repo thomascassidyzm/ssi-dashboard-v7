@@ -9,6 +9,8 @@
  * itself is always rebuilt from the database. (Since cs #455·AO the built queue is ALSO saved, as a
  * stale-only copy, by booth-queue-saved.cjs; this file still only names who to warm.)
  *
+ * The router keeps a second one, `booth-taken-voices`: when each voice last SAVED A TAKE (cs #450).
+ *
  * File: one small JSON object { voiceId: lastSeenMs }, written at most every WRITE_EVERY_MS.
  * A failed read or write is logged and ignored: the warm is a head start, never a gate.
  */
@@ -20,10 +22,10 @@ const RECENT_MS = 12 * 60 * 60_000
 const MAX_VOICES = 8
 const WRITE_EVERY_MS = 30_000
 
-function defaultFile() {
+function defaultFile(name) {
   const dir = process.env.POPTY_WORK_STAMP_DIR || '/home/tomcassidy/.local/state/popty-work'
   const port = process.env.PRODUCTION_API_PORT || process.env.PORT || 'default'
-  return path.join(dir, `booth-recent-voices-${port}.json`)
+  return path.join(dir, `${name}-${port}.json`)
 }
 
 /** The voices seen within `recentMs`, most recent first, at most `max`. Pure. */
@@ -35,7 +37,7 @@ function recentVoices(seen, { now = Date.now(), recentMs = RECENT_MS, max = MAX_
     .map(([id]) => id)
 }
 
-function createRecentVoices({ file = defaultFile(), logger = console, now = () => Date.now(), fsImpl = fs } = {}) {
+function createRecentVoices({ name = 'booth-recent-voices', file = defaultFile(name), logger = console, now = () => Date.now(), fsImpl = fs } = {}) {
   let seen = {}
   try { seen = JSON.parse(fsImpl.readFileSync(file, 'utf8')) || {} } catch { seen = {} }
   let timer = null
@@ -62,7 +64,7 @@ function createRecentVoices({ file = defaultFile(), logger = console, now = () =
     }
   }
 
-  return { note, list: () => recentVoices(seen, { now: now() }), flush }
+  return { note, list: () => recentVoices(seen, { now: now() }), lastAt: (voiceId) => seen[voiceId] || 0, flush }
 }
 
 module.exports = { createRecentVoices, recentVoices, RECENT_MS, MAX_VOICES }

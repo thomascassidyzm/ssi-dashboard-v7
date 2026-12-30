@@ -40,8 +40,8 @@ const FRESH_MS = 60_000
 // "Getting your lines…" (2-28 s measured 2026-12-04; Frisian 27.9 s). Every allowStale caller reads
 // again behind a stale answer (the batch with ?fresh=1 at once, the home screen and re-record card
 // 4 s later), so how old the copy is decides only what shows for those seconds, never a write: it is
-// now as long as a saved copy's, and the booth keep-warm (recordist-router) rebuilds every cast
-// voice's copy well inside it.
+// now as long as a saved copy's. Nothing rebuilds a copy on a clock (cs #450): past this, the first
+// reader waits for the build. recordist-router's TAKEN_KEEP_MS must stay longer than this.
 const STALE_MS = 12 * 60 * 60_000
 const MAX_ENTRIES = 64
 // A copy loaded from disk after a restart is served stale for longer than STALE_MS (cs #455·AO):
