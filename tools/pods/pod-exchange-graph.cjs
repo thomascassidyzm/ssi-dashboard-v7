@@ -23,6 +23,9 @@
 const NON_EXCHANGE = new Set([
   // Scene 7 (cafe) — C1 finishes their order ("takeaway please"), C2 opens one.
   '7:6->7:7',
+  // Scene 7 — the Barista offers a table, then the Narrator reads a word list ("Five. Ten. Fifteen. Red. Green.").
+  // Nobody is answered, so one voice on both is not a character answering themselves (cs #149, 2026-12-30).
+  '7:14->7:15',
   // Scene 8 (bar) — customers ordering in turn from the bartender.
   '8:4->8:5', '8:5->8:6', '8:8->8:9', '8:9->8:10', '8:14->8:15',
   // Scene 9 (restaurant) — 9:4 answers the waiter's water question, 9:5
