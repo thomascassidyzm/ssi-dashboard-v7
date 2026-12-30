@@ -17,7 +17,8 @@
  * is a line offered again that is already recorded. The awkward cases are counted and compared by name: lines put back
  * to be recorded again, 'Record these first', one recording filling several lines, lines whose state changed since last
  * night (a new take, a relinked clip), clips whose voice name changed, and any --lines asked for. A case that voice
- * does not have today is printed as NONE, never as passed.
+ * does not have today is printed as NONE, never as passed. Relinked slots are counted from the rows the list itself
+ * reads, for any voice's clip in them, so a relinked slot need not be one of this voice's own lines.
  *
  * LIVE COST: two full booth builds, one read at a time, up to about 1,000 reads each where the phrase plan is read.
  * That is what Popty itself reads after a restart. One voice a run, on cs #528's word, with nobody recording.
@@ -39,14 +40,19 @@ const arg = (name, fallback) => { const i = process.argv.indexOf(name); return i
 const FACTS_FILE = 'clip-facts-compare.json' // clip-facts names its file by the port, set to 'compare' below
 const WRITES = ['insert', 'update', 'upsert', 'delete']
 
-/** The client with writes refused, noting which clips are asked for by id and what came back. */
-function watched(db, ids, rows) {
+/** The client with writes refused, noting which clips are asked for by id, what came back, and which clip every slot
+ *  read (any *_audio_id column) holds. */
+function watched(db, ids, rows, slots) {
   const wrap = (q, table) => new Proxy(q, {
     get(t, k) {
       if (WRITES.includes(k)) throw new Error(`booth-list-compare is read-only: ${k} on ${table} refused`)
       if (k === 'then') {
         return (ok, bad) => t.then((r) => {
-          if (table === 'course_audio') for (const row of [].concat((r && r.data) || [])) if (row.id) rows.set(row.id, { ...rows.get(row.id), ...row })
+          for (const row of [].concat((r && r.data) || [])) {
+            if (!row.id) continue
+            if (table === 'course_audio') rows.set(row.id, { ...rows.get(row.id), ...row })
+            for (const col of Object.keys(row)) if (col.endsWith('_audio_id')) slots.set(`${table} ${row.id} ${col}`, row[col])
+          }
           return r
         }).then(ok, bad)
       }
@@ -71,7 +77,8 @@ async function build(which, voiceId, dir) {
   const live = copy ? null : guardedLive(require('../../services/supabase-client.cjs').getClient())
   const ids = new Set()
   const rows = new Map()
-  const db = watched(copy ? copy.db : live, ids, rows)
+  const slots = new Map()
+  const db = watched(copy ? copy.db : live, ids, rows, slots)
   if (which === 'memory') enableClipFacts(() => db)
   const recordist = await resolveRecordist(db, voiceId)
   if (!recordist) throw new Error(`no booth for voice ${voiceId}`)
@@ -82,7 +89,7 @@ async function build(which, voiceId, dir) {
   if (live && live.state.stopped) throw new Error(live.state.stopped)
   if (copy && copy.failures.length) throw new Error(`the copy could not answer: ${copy.failures.join('; ')}`)
   if (queue.encouragementsUnavailable || (queue.phrases && queue.phrases.unavailable)) throw new Error('the list came back with a part missing')
-  const out = { queue, ids: [...ids], rows: [...rows.values()], startedAt }
+  const out = { queue, ids: [...ids], rows: [...rows.values()], slots: [...slots], startedAt }
   if (copy) {
     const seed = [...(await clipsByIds(copy.db, [...ids])).values()]
     out.rows = seed
@@ -174,6 +181,11 @@ async function main() {
     const stale = got.live.rows.filter((r) => seed.has(r.id) && ['voice_id', 'text', 'origin'].some((c) => c in r && !same(r[c], seed.get(r.id)[c])))
     const renamed = stale.filter((r) => 'voice_id' in r && r.voice_id !== seed.get(r.id).voice_id)
     console.log(`Clips asked for by id: ${got.live.ids.length} without the memory, ${got.memory.ids.length} with it. Of last night's facts, ${stale.length} had gone out of date${stale.length ? '' : ' (so forgetting was not tested here)'}; clips whose voice name changed: ${renamed.length || 'NONE, so not tested'}.`)
+    // A slot that held one clip last night and holds another now. An empty slot newly filled, or one emptied, is not one.
+    const held = new Map(got.copy.slots)
+    const relinked = got.live.slots.filter(([slot, clip]) => clip && held.get(slot) && held.get(slot) !== clip)
+    console.log(`Slots relinked from one clip to another since last night: ${relinked.length || 'NONE, so not tested'} (of ${got.live.slots.length} slots this list read live).`)
+    for (const [slot, clip] of relinked.slice(0, 20)) console.log(`    ${slot}: ${held.get(slot)} -> ${clip}`)
     console.log(`Live reads: ${got.memory.reads.count} with the memory, ${got.live.reads.count} without; slowest ${Math.max(got.memory.reads.slowestMs, got.live.reads.slowestMs)} ms. Clips changed by anyone while this ran: ${got.live.changedDuring}.`)
     if (bad.length || rest.length || order) {
       console.log('NOT THE SAME. If somebody was recording in between, run it again when nobody is; it is not a pass.')
