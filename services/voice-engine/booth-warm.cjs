@@ -16,7 +16,7 @@ const { dbFreeMemory, FLOOR_MB } = require('../shared/db-memory-floor.cjs')
 
 /**
  * @param voiceIds  () => the voices to look at
- * @param ageOf     (voiceId) => {ageMs, building} | null, the held copy
+ * @param ageOf     (voiceId) => {ageMs, sinceMs, building} | null, the held copy
  * @param due       (voiceId, held) => must this list be built?
  * @param build     async (voiceId) => void, one booth's copy
  * @param lane      the one line background reads wait in (db-load-gate backgroundLane)

@@ -38,7 +38,7 @@ function defaultDir() {
 const fileOf = (dir, key) => path.join(dir, `${encodeURIComponent(key)}.json.gz`)
 
 /** Pure: the cached value (and its re-record list, if built) as plain JSON. */
-function toSaved(key, value, at, list) {
+function toSaved(key, value, at, list, from = at) {
   const q = value.queue || {}
   const phraseOpen = []
   if (typeof q.openPhraseBatch === 'function' && Array.isArray(q.phraseBatches)) {
@@ -48,7 +48,7 @@ function toSaved(key, value, at, list) {
     }
   }
   return {
-    v: VERSION, key, at,
+    v: VERSION, key, at, from,
     recordist: value.recordist, setupRow: value.setupRow || null, queue: q,
     allPhraseLines: typeof q.allPhraseLines === 'function' ? q.allPhraseLines() : null,
     phraseOpen,
@@ -56,7 +56,7 @@ function toSaved(key, value, at, list) {
   }
 }
 
-/** Pure: back to {key, at, value, list}; null when it is not a copy this code wrote. */
+/** Pure: back to {key, at, from, value, list}; null when it is not a copy this code wrote. */
 function fromSaved(s) {
   if (!s || s.v !== VERSION || typeof s.key !== 'string' || !Number.isFinite(s.at) || !s.recordist || !s.queue) return null
   const queue = s.queue
@@ -72,11 +72,12 @@ function fromSaved(s) {
     })
   }
   const list = s.rerecord ? { items: s.rerecord.items, pool: new Map(s.rerecord.pool), firstIndex: new Map(s.rerecord.firstIndex) } : null
-  return { key: s.key, at: s.at, value: { recordist: s.recordist, queue, setupRow: s.setupRow }, list }
+  // A copy saved before `from` was kept (cs #450) has only the time its build ended.
+  return { key: s.key, at: s.at, from: Number.isFinite(s.from) ? s.from : s.at, value: { recordist: s.recordist, queue, setupRow: s.setupRow }, list }
 }
 
 function createSavedQueues({ dir = defaultDir(), logger = console, now = () => Date.now(), saveEveryMs = SAVE_EVERY_MS } = {}) {
-  const pending = new Map() // key -> { value, at, list: () => Promise|null }
+  const pending = new Map() // key -> { value, at, from, list: () => Promise|null }
   const timers = new Map()
 
   async function write(key) {
@@ -86,7 +87,7 @@ function createSavedQueues({ dir = defaultDir(), logger = console, now = () => D
     if (!p) return
     try {
       const list = p.list ? await p.list().catch(() => null) : null
-      const body = await gzip(Buffer.from(JSON.stringify(toSaved(key, p.value, p.at, list))))
+      const body = await gzip(Buffer.from(JSON.stringify(toSaved(key, p.value, p.at, list, p.from))))
       await fs.promises.mkdir(dir, { recursive: true })
       const file = fileOf(dir, key)
       const tmp = `${file}.${process.pid}.tmp`
@@ -97,10 +98,10 @@ function createSavedQueues({ dir = defaultDir(), logger = console, now = () => D
     }
   }
 
-  /** Save this build (debounced per voice). `list` is a thunk for its re-record list promise. */
-  function save(key, value, at, list = null) {
+  /** Save this build (debounced per voice). `from` is when it started, `at` when it ended. `list` is a thunk for its re-record list promise. */
+  function save(key, value, at, list = null, from = at) {
     if (!value || !value.queue || !value.recordist) return
-    pending.set(key, { value, at, list })
+    pending.set(key, { value, at, from, list })
     if (timers.has(key)) return
     const t = setTimeout(() => { write(key) }, saveEveryMs)
     if (typeof t.unref === 'function') t.unref()

@@ -31,6 +31,10 @@
  * A take made through ANOTHER process (production and staging share one database) is caught by
  * rule 1's age limit, and on the home screen by the client asking again when told `fresh: false`.
  *
+ * TWO TIMES ARE KEPT for each value (cs #450): `at`, when its build ENDED, decides how long it is served;
+ * `from`, when that build STARTED, is returned as `sinceMs` and decides which takes it may have missed. A
+ * build can run for longer than the router's margin, so a line saved early in it is only caught by `from`.
+ *
  * Pure apart from the clock, which is injectable for the test.
  */
 'use strict'
@@ -50,29 +54,30 @@ const MAX_ENTRIES = 64
 const SAVED_STALE_MS = 12 * 60 * 60_000
 
 function createBoothQueueCache({ freshMs = FRESH_MS, staleMs = STALE_MS, savedStaleMs = SAVED_STALE_MS, maxEntries = MAX_ENTRIES, now = () => Date.now(), inHuman = () => false, onStored = null } = {}) {
-  const entries = new Map() // key -> { promise, value, at, language, voiceIds, generation }
+  const entries = new Map() // key -> { promise, value, at, from, language, voiceIds, generation }
   let generation = 0
 
   function start(key, build) {
     const gen = ++generation
-    const entry = { promise: null, value: null, at: 0, language: null, voiceIds: [key], generation: gen, building: true, startedAt: now(), human: inHuman() }
+    const entry = { promise: null, value: null, at: 0, from: 0, language: null, voiceIds: [key], generation: gen, building: true, startedAt: now(), human: inHuman() }
     const prev = entries.get(key)
     // Keep serving the previous value (if any) to allowStale callers while this one builds.
     // ...marked dirty, so a failed rebuild never turns the old value back into a fresh one.
-    if (prev && prev.value) { entry.value = prev.value; entry.at = prev.at; entry.language = prev.language; entry.voiceIds = prev.voiceIds; entry.dirty = true; entry.saved = !!prev.saved }
+    if (prev && prev.value) { entry.value = prev.value; entry.at = prev.at; entry.from = prev.from; entry.language = prev.language; entry.voiceIds = prev.voiceIds; entry.dirty = true; entry.saved = !!prev.saved }
     entry.promise = Promise.resolve().then(build).then((value) => {
       // An invalidation that landed mid-build replaced or removed this entry: the value is
       // handed to its own caller, never stored.
       if (entries.get(key) === entry) {
         entry.value = value
         entry.at = now()
+        entry.from = entry.startedAt
         entry.building = false
         entry.dirty = !!entry.dirtyOnArrival // a write landed mid-build: stored, but never fresh
         entry.dirtyOnArrival = false
         entry.saved = false
         entry.language = (value && value.recordist && value.recordist.language) || null
         entry.voiceIds = [key, ...((value && value.recordist && value.recordist.spellings) || []), value && value.recordist && value.recordist.voiceId].filter(Boolean)
-        if (value && onStored) { try { onStored(key, value, entry.at) } catch { /* a copy not saved costs nothing now */ } }
+        if (value && onStored) { try { onStored(key, value, entry.at, entry.from) } catch { /* a copy not saved costs nothing now */ } }
       }
       return value
     }, (err) => {
@@ -89,7 +94,7 @@ function createBoothQueueCache({ freshMs = FRESH_MS, staleMs = STALE_MS, savedSt
   }
 
   /**
-   * @returns {Promise<{value, fresh: boolean, ageMs: number}>}
+   * @returns {Promise<{value, fresh: boolean, ageMs: number, sinceMs: number}>} sinceMs: since the value's build started
    */
   async function get(key, build, { allowStale = false } = {}) {
     const hit = entries.get(key)
@@ -97,10 +102,10 @@ function createBoothQueueCache({ freshMs = FRESH_MS, staleMs = STALE_MS, savedSt
     // `how` says which of the paths below answered (cs #956·AO, the booth lines log): fresh, stale
     // (served at once, rebuild behind it), joined (waited on a build already running) or built
     // (waited on a build this call started — the cold read a reader sees as "Getting your lines").
-    if (hit && hit.value && !hit.building && !hit.dirty && t - hit.at < freshMs) return { value: hit.value, fresh: true, ageMs: t - hit.at, how: 'fresh' }
+    if (hit && hit.value && !hit.building && !hit.dirty && t - hit.at < freshMs) return { value: hit.value, fresh: true, ageMs: t - hit.at, sinceMs: t - hit.from, how: 'fresh' }
     if (hit && hit.value && allowStale && t - hit.at < (hit.saved ? savedStaleMs : staleMs)) {
       if (!hit.building) start(key, build).promise.catch(() => {})
-      return { value: hit.value, fresh: false, ageMs: t - hit.at, saved: !!hit.saved, how: hit.saved ? 'stale-saved' : 'stale' }
+      return { value: hit.value, fresh: false, ageMs: t - hit.at, sinceMs: t - hit.from, saved: !!hit.saved, how: hit.saved ? 'stale-saved' : 'stale' }
     }
     // A fresh caller never joins a build that a write has overtaken (dirtyOnArrival): it would be
     // handed counts missing the take it just made. It starts its own; the old one is not stored.
@@ -118,8 +123,9 @@ function createBoothQueueCache({ freshMs = FRESH_MS, staleMs = STALE_MS, savedSt
     const missed = !hit || !hit.value ? 'none' : (allowStale ? `too-old:${t - hit.at}` : 'fresh-only')
     const entry = joined ? hit : start(key, build)
     const value = await entry.promise
-    if (joined && overtaken) return { value, fresh: false, ageMs: now() - hit.startedAt, how: 'joined-overtaken', missed }
-    return { value, fresh: true, ageMs: 0, how: joined ? 'joined' : 'built', missed }
+    const sinceMs = now() - entry.startedAt
+    if (joined && overtaken) return { value, fresh: false, ageMs: sinceMs, sinceMs, how: 'joined-overtaken', missed }
+    return { value, fresh: true, ageMs: 0, sinceMs, how: joined ? 'joined' : 'built', missed }
   }
 
   /**
@@ -131,7 +137,7 @@ function createBoothQueueCache({ freshMs = FRESH_MS, staleMs = STALE_MS, savedSt
   function peekFresh(key) {
     const hit = entries.get(key)
     const t = now()
-    if (hit && hit.value && !hit.building && !hit.dirty && t - hit.at < freshMs) return { value: hit.value, fresh: true, ageMs: t - hit.at, how: 'fresh' }
+    if (hit && hit.value && !hit.building && !hit.dirty && t - hit.at < freshMs) return { value: hit.value, fresh: true, ageMs: t - hit.at, sinceMs: t - hit.from, how: 'fresh' }
     return null
   }
 
@@ -144,7 +150,7 @@ function createBoothQueueCache({ freshMs = FRESH_MS, staleMs = STALE_MS, savedSt
   function markDirty(key, e) {
     if (e.building) { e.dirtyOnArrival = true; if (e.value) e.dirty = true; return }
     if (!e.value) { entries.delete(key); return }
-    entries.set(key, { promise: null, value: e.value, at: e.at, language: e.language, voiceIds: e.voiceIds, generation: ++generation, building: false, dirty: true, saved: !!e.saved })
+    entries.set(key, { promise: null, value: e.value, at: e.at, from: e.from, language: e.language, voiceIds: e.voiceIds, generation: ++generation, building: false, dirty: true, saved: !!e.saved })
   }
 
   /**
@@ -153,10 +159,10 @@ function createBoothQueueCache({ freshMs = FRESH_MS, staleMs = STALE_MS, savedSt
    * from when it was built, so the first read after a restart is not a cold build. Never
    * replaces an entry this process already has.
    */
-  function seed(key, value, at) {
+  function seed(key, value, at, from = at) {
     if (!value || entries.has(key) || entries.size >= maxEntries) return false
     const voiceIds = [key, ...((value.recordist && value.recordist.spellings) || []), value.recordist && value.recordist.voiceId].filter(Boolean)
-    entries.set(key, { promise: null, value, at, language: (value.recordist && value.recordist.language) || null, voiceIds, generation: ++generation, building: false, dirty: true, saved: true })
+    entries.set(key, { promise: null, value, at, from, language: (value.recordist && value.recordist.language) || null, voiceIds, generation: ++generation, building: false, dirty: true, saved: true })
     return true
   }
 
@@ -170,11 +176,11 @@ function createBoothQueueCache({ freshMs = FRESH_MS, staleMs = STALE_MS, savedSt
     for (const [key, e] of [...entries]) if (!language || !e.language || e.language === language) markDirty(key, e)
   }
 
-  /** How old the held copy is (ms) and whether a build is running, or null — the after-boot pass's question. */
+  /** How old the held copy is (ms), how long since its build started, and whether a build is running, or null — the after-boot pass's question. */
   function ageOf(key) {
     const hit = entries.get(key)
-    if (!hit || !hit.value) return hit && hit.building ? { ageMs: Infinity, building: true } : null
-    return { ageMs: now() - hit.at, building: !!hit.building, dirty: !!hit.dirty }
+    if (!hit || !hit.value) return hit && hit.building ? { ageMs: Infinity, sinceMs: Infinity, building: true } : null
+    return { ageMs: now() - hit.at, sinceMs: now() - hit.from, building: !!hit.building, dirty: !!hit.dirty }
   }
 
   return { get, peekFresh, invalidateVoice, invalidateLanguage, seed, ageOf, size: () => entries.size }
