@@ -21,6 +21,7 @@
 const fs = require('fs')
 const path = require('path')
 const { normalizeForAudio, audioKeyCandidates } = require('../../services/shared/text-normalize.cjs')
+const { waitForEmail } = require('../../services/shared/db-memory-floor.cjs')
 const LANES_FILE = process.env.LANES_FILE || path.join(__dirname, '../../ops/arabic-el-fill-479/lanes.json')
 const POPTY = (process.env.POPTY_URL || 'http://localhost:3470').replace(/\/$/, '')
 const AGENT = 'kai-479'
@@ -83,6 +84,7 @@ let gate = null
 async function waitGate() {
   for (let i = 0; ; i++) {
     if (gate && Date.now() - gate < 5000) return
+    await waitForEmail()
     let h = null, why = 'red or unreadable'
     try { h = (await http('GET', '/health')).json } catch {}
     if (h && h.dbLoadGate && h.dbLoadGate.level !== 'red') { why = dbHold(h); if (!why) { gate = Date.now(); return } }

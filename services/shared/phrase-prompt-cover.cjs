@@ -18,7 +18,7 @@
  * Asked-already memory is in process: a restart only asks again.
  */
 const { ARAN_CLONE_STANDIN_COURSES, STANDIN_VOICE, isStandInVoice } = require('./aran-clone-standin.cjs')
-const { dbFreeMemory, FLOOR_MB } = require('./db-memory-floor.cjs')
+const { dbFreeMemory, emailSending, FLOOR_MB } = require('./db-memory-floor.cjs')
 const { foldTypography, normalizeForDb } = require('./text-normalize.cjs')
 
 /**
@@ -78,7 +78,7 @@ function poptyPost(base) {
 function createPhrasePromptCover({
   db = null, base = `http://localhost:${process.env.PORT || 3470}`, courses = ARAN_CLONE_STANDIN_COURSES,
   recording = CLONE_RECORDS_NEW_PHRASES, now = () => Date.now(), logger = console,
-  readPage = (course, from) => readEmptyPage(typeof db === 'function' ? db() : db, course, from), find = defaultFind, post = poptyPost(base), memory = dbFreeMemory,
+  readPage = (course, from) => readEmptyPage(typeof db === 'function' ? db() : db, course, from), find = defaultFind, post = poptyPost(base), memory = dbFreeMemory, sending = emailSending,
 } = {}) {
   const asked = new Map() // `${phraseId}|${text}` -> when it was last found to have no clip, or was refused
   // What /health shows (phraseCover): a phrase's id and clip, never its words. Counted since this process started.
@@ -102,7 +102,9 @@ function createPhrasePromptCover({
     const links = []
     const fresh = new Set() // clips recorded in this pass
     let mayRender = recording
-    for (const p of await due(course)) {
+    const batch = await due(course)
+    if (batch.length && await sending()) { logger.log(`[PhraseCover] ${course}: paused, a marketing email is sending`); return out }
+    for (const p of batch) {
       out.looked++
       const text = String(p.known_text).trim()
       const clip = chooseClip(await find({ text, courseCode: course }), { text, courseCode: course })

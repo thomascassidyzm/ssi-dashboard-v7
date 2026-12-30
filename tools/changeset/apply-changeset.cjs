@@ -12,6 +12,7 @@
  *   · --check: validates every op's shape with the edit door's own planner, offline. Zero DB. Any time.
  *   · QUIET HOURS: applies only 22:00-07:00 Europe/London (the estate's night). Outside it, says when the window
  *     opens and exits 75. --urgent "<why>" overrides; it is logged to ops_events, and the governor still applies.
+ *   · EMAILS: waits while a marketing email is sending (cs #528); --urgent skips the wait.
  *   · SMALL: ≤ --batch ops (default 25, max 100) per request to Popty's edit door
  *     (POST /api/admin/course-edit/<course>/edit-batch, signed as --agent). Each batch is ONE short transaction,
  *     with the door's before-state check, undo file and content-log event.
@@ -31,6 +32,7 @@ const fs = require('fs')
 const path = require('path')
 const { execFileSync } = require('child_process')
 const changeset = require('../../services/shared/changeset.cjs')
+const { waitForEmail } = require('../../services/shared/db-memory-floor.cjs')
 
 const ROOT = path.resolve(__dirname, '..', '..')
 const POPTY = process.env.POPTY_URL || 'http://localhost:3470'
@@ -136,6 +138,7 @@ async function main() {
 
   let batchNo = 0
   for (let b = 0; b < pendingAll.length; b += args.batch) {
+    if (!args.urgent) await waitForEmail()
     if (!args.urgent && !inQuietHours()) { console.error('apply-changeset: the quiet-hours window closed mid-run; stopping cleanly. Re-run tonight to resume.'); return 75 }
     batchNo += 1
     let pending = pendingAll.slice(b, b + args.batch)
