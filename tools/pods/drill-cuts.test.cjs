@@ -2,7 +2,7 @@
 import { describe, it, expect } from 'vitest'
 import { createRequire } from 'module'
 const require = createRequire(import.meta.url)
-const { planCuts, pieceWindows, interiorGaps, pieceTimings, settleWordGapCut } = require('./drill-cuts.cjs')
+const { planCuts, pieceWindows, interiorGaps, pieceTimings, settleWordGapCut, joinPauses } = require('./drill-cuts.cjs')
 
 // Real shape, from the approved Viktoria take of "Ja, ich hab heute einen langen Tag. Ich hoffe, du hast einen
 // schönen Tag. Bis später." (#173), with the silences made adversarial: the comma pause after "hoffe," is the
@@ -34,6 +34,15 @@ describe('drill-cuts planCuts (#181: anchored on word timings)', () => {
     const c = planCuts(text, timings, []).cuts[0]
     const frames = [{ t: 2.40, db: -60 }, { t: 2.55, db: -30 }, { t: 2.62, db: -48 }, { t: 2.70, db: -40 }, { t: 2.90, db: -70 }]
     expect(settleWordGapCut(c, timings, frames)).toMatchObject({ at: 2.62, db: -48 })
+  })
+  it('lists the pause at a join, and calls it clean only when the cut and its pads sit in one quiet run', () => {
+    const at = (t, source = 'silence') => [{ after: 0, at: t, source }]
+    expect(joinPauses(at(1.07), [[1.0, 1.14]])[0]).toMatchObject({ pause: 0.14, clean: true })
+    expect(joinPauses(at(1.05), [[1.0, 1.1]])[0]).toMatchObject({ pause: 0.1, clean: true })
+    // two quiet runs with a 60 ms consonant between them: interiorGaps merges them and the middle is the consonant
+    expect(joinPauses(at(1.15), [[1.0, 1.12], [1.18, 1.3]])[0]).toMatchObject({ pause: 0, clean: false })
+    expect(joinPauses(at(1.11), [[1.0, 1.12]])[0].clean).toBe(false)
+    expect(joinPauses(at(1.05, 'word-gap'), [])[0]).toMatchObject({ pause: 0, clean: false })
   })
   it('refuses when the timed words are not the turn\'s words', () => {
     expect(planCuts(text, { ...timings, words: timings.words.slice(1) }, gaps).ok).toBe(false)

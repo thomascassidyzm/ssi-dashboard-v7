@@ -289,7 +289,7 @@ async function cut () {
   const takes = readJ('takes.json'); const clips = await takeClips()
   const rowsById = new Map(readJ('rows-before.json').map((r) => [r.id, r]))
   fs.mkdirSync(st('takes'), { recursive: true }); fs.mkdirSync(st('pieces'), { recursive: true })
-  const out = {}; const refusals = []
+  const out = {}; const refusals = []; const joins = []
   for (const [rowId, t] of Object.entries(takes)) {
     if (!t.result.ok) continue
     const row = rowsById.get(rowId); const clip = clips.get(t.result.audioId)
@@ -308,6 +308,13 @@ async function cut () {
         const frames = await rmsFrames(src)
         plan.cuts = plan.cuts.map((c) => cuts.settleWordGapCut(c, clip.word_timings, frames))
       }
+      // A join with too little quiet round it would clip a consonant: the line stays whole, so no piece of it is cut or filed.
+      entry.joins = cuts.joinPauses(plan.cuts, healed)
+      const line = { g: t.g, rowId, voiceId: clip.voice_id, joins: entry.joins, whole: null }
+      joins.push(line)
+      const stayWhole = (reason) => { line.whole = reason; refusals.push({ g: t.g, reason }); out[rowId] = { ...entry, pieces: [], refused: reason } }
+      const tight = entry.joins.flatMap((j, i) => (j.clean ? [] : [`join ${i + 1} (${j.pause.toFixed(2)} s)`]))
+      if (tight.length) { stayWhole(`pause too short to cut cleanly: ${tight.join(', ')}`); continue }
       const windows = cuts.pieceWindows(plan.cuts.map((c) => c.at), dur, plan.cuts.map((c) => (c.source === 'word-gap' ? 0 : undefined)))
       for (let i = 0; i < plan.units.length; i++) {
         const file = st(`pieces/${t.g}_${i}.mp3`)
@@ -321,13 +328,18 @@ async function cut () {
         entry.pieces.push({ i, text: plan.units[i].text, file: path.basename(file), ...windows[i], dur: d, cutSource: [plan.cuts[i - 1], plan.cuts[i]].filter(Boolean).map((c) => c.source),
           cutDb: [plan.cuts[i - 1], plan.cuts[i]].filter(Boolean).map((c) => c.db ?? null), headDb: head, tailDb: tail, peakDb: peak, seamOk: loud.length === 0, timings: cuts.pieceTimings(clip.word_timings, plan.units[i], windows[i]) })
       }
+      const loud = entry.pieces.filter((p) => !p.seamOk).map((p) => p.i + 1)
+      if (loud.length) { stayWhole(`cut edge not quiet: sentence ${loud.join(', ')}`); continue }
     }
     out[rowId] = entry
   }
-  writeJ('cuts.json', out); writeJ('cut-refusals.json', refusals)
+  writeJ('cuts.json', out); writeJ('cut-refusals.json', refusals); writeJ('cut-joins.json', joins)
   const ps = Object.values(out).flatMap((e) => e.pieces)
   console.log(`cut ${Object.keys(out).length} takes → ${ps.length} sentence pieces; word-gap fallbacks ${ps.filter((p) => p.cutSource.includes('word-gap')).length}; seam flags ${ps.filter((p) => !p.seamOk).length}; refused ${refusals.length}`)
   for (const r of refusals) console.log(`  refused row ${r.g}: ${r.reason}`)
+  console.log(`pause at every sentence join, in seconds (${joins.reduce((n, l) => n + l.joins.length, 0)} joins on ${joins.length} lines; also in cut-joins.json):`)
+  for (const l of joins) console.log(`  row ${l.g}: ${l.joins.map((j) => j.pause.toFixed(2)).join(', ')}${l.whole ? `  STAYS WHOLE: ${l.whole}` : ''}`)
+  console.log(`lines not cut, to stay whole: ${refusals.length ? refusals.map((r) => r.g).join(', ') : 'none'}`)
 }
 
 /**

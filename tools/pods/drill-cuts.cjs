@@ -157,4 +157,20 @@ function pieceTimings (timings, unit, window) {
   return { source: timings.source || 'cartesia', cutFrom: 'take', words: idx.map((k) => timings.words[k]), starts: idx.map((k) => r(timings.starts[k])), ends: idx.map((k) => r(timings.ends[k])) }
 }
 
-module.exports = { settleWordGapCut, BOUNDARY, EDGE, MERGE_S, PAD, FADE, sentencesOf, interiorGaps, gapForBoundary, sentenceSpans, planCuts, pieceWindows, ffmpegPieceArgs, pieceTimings }
+/**
+ * Pure: the measured pause at every sentence join of a planned take (cs #149, #528's rule of 30 Dec 2026).
+ * `healed` = splice.py's unbroken quiet runs, NOT interiorGaps: that merges runs up to 70 ms of sound apart, and a cut
+ * at the middle of such a gap can sit on the consonant between them. A join is clean when the cut and the PAD kept
+ * either side of it lie inside one quiet run. `pause` is that run's length in seconds, 0 when the cut is in no run.
+ */
+function joinPauses (cuts, healed) {
+  const EPS = 0.001
+  return cuts.map((c) => {
+    const run = healed.find(([a, b]) => a - EPS <= c.at && c.at <= b + EPS)
+    const pause = run ? Math.round((run[1] - run[0]) * 1000) / 1000 : 0
+    const clean = c.source === 'silence' && !!run && c.at - PAD >= run[0] - EPS && c.at + PAD <= run[1] + EPS
+    return { after: c.after, at: Math.round(c.at * 1000) / 1000, pause, source: c.source, clean }
+  })
+}
+
+module.exports = { joinPauses, settleWordGapCut, BOUNDARY, EDGE, MERGE_S, PAD, FADE, sentencesOf, interiorGaps, gapForBoundary, sentenceSpans, planCuts, pieceWindows, ffmpegPieceArgs, pieceTimings }
