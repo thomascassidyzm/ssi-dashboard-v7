@@ -16,7 +16,8 @@
  *   - changed_at is the START of the writing transaction, so each look goes back OVERLAP_MS, and every
  *     DEEP_EVERY_MS goes back DEEP_OVERLAP_MS for a long transaction that committed late.
  *   - A clip the database did not return is never remembered: "not found" is always asked live.
- *   - Everything is asked again after about a day, in case a change was made with triggers off.
+ *   - THE ONE GAP: a clip changed by hand with triggers off writes no log row, so lists can show its old voice until
+ *     the fact expires (18 to 30 hours). Takes are unaffected: they read the live row before replacing a clip.
  *   - A log read that fails, or more changes than MAX_PAGES holds: nothing remembered is used, the read is live.
  *
  * Off until enable(getDb) is called (the Popty server does; scripts never do), and then only for that one client;
