@@ -13,3 +13,5 @@ Applied: `sv2_pod1` (8 rows), 2026-12-29 21:04:54Z, event 1f25cce2-a684-4ee0-90f
 Applied 2026-12-30: `nv2` (22 rows) 00:26:55Z, event a8b3c422-7911-4335-acd4-c690b304cd02; `sv2` (27 rows) 00:27:39Z, event
 cdc8b00d-017c-4d0c-bf94-aff2e2154200. Both read back exactly, undo dry runs pass. `yor` (15) stopped at the dry run, not
 applied: the door adds a 16th result, a `tiles.refresh` note for S0106L03, which the runner had counted as a row.
+Applied 2026-12-30: `yor` (15 rows) 00:28:57Z, event 546295a4-41e1-4960-945c-67260dbe6d6f; read back exactly, undo dry run
+passes, no tiles named S0106L03 so none were rewritten. All 76 rows are done.
