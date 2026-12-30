@@ -5,8 +5,8 @@
   "rateBatch": 200,
   "rateMax": 0.3,
   "db": {
-    "why": "#528·BC 29 Dec: one long run, 30 Dec 16:00Z, stopped by 01:30Z on 31 Dec (replaces every earlier window). Closes two minutes early so the last call is done in time. January hours come 3 Jan",
-    "hours": [["2026-12-30T16:00Z","2026-12-31T01:28Z"]],
+    "why": "#528·BC 30 Dec: 30 Dec 20:00Z, everything stopped by 01:28Z on 31 Dec (replaces every earlier window). Closes at 01:26Z so the last call is done in time. January hours come 3 Jan",
+    "hours": [["2026-12-30T20:00Z","2026-12-31T01:26Z"]],
     "rowsPerHour": 1000, "startMB": 1200, "pauseMB": 1000, "stopMB": 500,
     "memoryDir": "/home/tomcassidy/.local/state/ssi-db-memory"
   },
