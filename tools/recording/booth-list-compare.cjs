@@ -3,7 +3,10 @@
  * booth-list-compare.cjs — READ-ONLY. Does a booth list built with the clip memory (services/voice-engine/
  * clip-facts.cjs) say exactly what the same list says built by reading live? (cs #450, asked for by Kai's Watson)
  *
- *   node tools/recording/booth-list-compare.cjs --voice human_eleri_cym_s [--lines SC07-S003,SC07-S008]
+ *   node tools/recording/booth-list-compare.cjs --voice human_eleri_cym_s [--lines SC07-S003,SC07-S008] [--copy-only]
+ *
+ * --copy-only reads last night's copy and never live: it compares nothing, and only says which awkward cases this
+ * voice's list had last night, so the voices for the live runs can be chosen to cover every case.
  *
  * One voice's whole list is built three times by the booth's own rules (recordist-queue buildQueue), each in its own
  * process so nothing is shared between them:
@@ -106,15 +109,28 @@ function byKey(queue) {
 }
 const brief = (l) => (l ? `${l.kind}, ${l.recorded ? 'recorded' : 'to record'}${l.rerecordWanted ? ', wanted again' : ''}, "${l.text}"` : 'not on the list')
 
+/** The awkward cases a list of lines (byKey) holds, as { name: keys }. */
+function casesIn(lines, keys, named) {
+  const where = (f) => keys.filter((k) => lines.get(k) && f(lines.get(k)))
+  return {
+    'every line': keys,
+    'put back to be recorded again': where((l) => l.rerecordWanted && !l.recorded),
+    'Record these first': where((l) => l.kind === 'pinned'),
+    'one recording fills several lines': where((l) => l.alsoFills > 0),
+    ...Object.fromEntries(named.map((n) => [`asked for: ${n}`, keys.filter((k) => k.includes(n))])),
+  }
+}
+
 async function main() {
   const voiceId = arg('--voice')
   if (!voiceId) throw new Error('name one voice: --voice <voice id>')
   const named = String(arg('--lines', '')).split(',').filter(Boolean)
-  await roomToStart()
+  const copyOnly = process.argv.includes('--copy-only')
+  if (!copyOnly) await roomToStart()
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'booth-list-'))
   try {
     const got = {}
-    for (const which of ['copy', 'memory', 'live']) {
+    for (const which of copyOnly ? ['copy'] : ['copy', 'memory', 'live']) {
       const run = spawnSync(process.execPath, [__filename, '--build', which, voiceId, dir], {
         stdio: 'inherit', env: { ...process.env, POPTY_WORK_STAMP_DIR: dir, PRODUCTION_API_PORT: 'compare', POPTY_CLIP_FACTS: 'on' },
       })
@@ -122,16 +138,21 @@ async function main() {
       got[which] = JSON.parse(fs.readFileSync(path.join(dir, `${which}.json`), 'utf8'))
       if (which === 'copy' && Date.now() - got.copy.at > 36 * 3600_000) throw new Error('NOT RUN: the nightly copy is over 36 hours old, so last night\'s is missing')
     }
+    if (copyOnly) {
+      const lines = byKey(got.copy.queue)
+      console.log(`${voiceId} in the copy of ${new Date(got.copy.at).toISOString()}. NOTHING COMPARED, live not read.`)
+      for (const [name, list] of Object.entries(casesIn(lines, [...lines.keys()], named))) {
+        console.log(`  ${name}: ${list.length || 'NONE'}`)
+        if (name.startsWith('asked for')) for (const k of list) console.log(`    ${k}: ${brief(lines.get(k))}`)
+      }
+      return
+    }
     const [was, mem, now] = ['copy', 'memory', 'live'].map((w) => byKey(got[w].queue))
     const keys = [...new Set([...now.keys(), ...mem.keys()])]
     const differs = (k) => !same(mem.get(k), now.get(k))
     const cases = {
-      'every line': keys,
-      'put back to be recorded again': keys.filter((k) => now.get(k) && now.get(k).rerecordWanted && !now.get(k).recorded),
-      'Record these first': keys.filter((k) => now.get(k) && now.get(k).kind === 'pinned'),
-      'one recording fills several lines': keys.filter((k) => now.get(k) && now.get(k).alsoFills > 0),
+      ...casesIn(now, keys, named),
       'state changed since last night': keys.filter((k) => !same(was.get(k), now.get(k))),
-      ...Object.fromEntries(named.map((n) => [`asked for: ${n}`, keys.filter((k) => k.includes(n))])),
     }
     console.log(`${voiceId}: ${now.size} lines read live, ${mem.size} with the memory.`)
     for (const [name, list] of Object.entries(cases)) {
