@@ -268,6 +268,7 @@ module.exports = function createRecordistRouter({
     })
 
   if (warmPhrasePlan) {
+    require('./clip-facts.cjs').enableClipFacts(getDb) // the server process only, never a tool (cs #450)
     // Job #337: the language read was cold after every deploy and after every
     // take. Warm it at boot beside the plan, and re-warm it after a take.
     enableRewarmAfterInvalidate()
