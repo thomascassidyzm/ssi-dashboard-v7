@@ -112,6 +112,35 @@ function ensureTools() {
   return { PATH, vercel };
 }
 
+// Three failed ticks in a row are told once, with the last error, and once more on recovery (cs #468: 10 days of failures
+// told nobody). Told by PERSON through the surface's notice door, as tools/qa/daily-course-check.cjs does; command-surface's
+// room-notice.cjs looks rooms up in the box's own database, which on watson-1 is the idle fallback's. An undelivered line is
+// tried again next tick. error: this tick's failure, or null when popty.app is up to date.
+const NOTICE_STATE = path.join(STATE, "popty-prod-notice.json"), TELL_AFTER = 3;
+async function notice(error) {
+  let st = { fails: 0 };
+  try { st = JSON.parse(fs.readFileSync(NOTICE_STATE, "utf8")); } catch {}
+  if (error) st = { ...st, fails: st.fails + 1, since: st.fails ? st.since : new Date().toISOString().slice(0, 16) + "Z", error };
+  else if (!st.told) { fs.rmSync(NOTICE_STATE, { force: true }); return; }
+  const text = !error ? `Popty website deploy on watson-1 works again; it had been failing since ${st.since}.`
+    : st.fails >= TELL_AFTER && !st.told ? `Popty website deploy on watson-1 has failed ${TELL_AFTER} ticks in a row, since ${st.since}; popty.app keeps its last version. Last error: ${error.slice(0, 500)}. Said once; once more when it works again.` : "";
+  let sent = false;
+  if (text) try {
+    const surface = process.env.CS_SURFACE || "http://localhost:4317";
+    const cookie = fs.readFileSync(path.join(HOME, ".cs-cron-session"), "utf8").trim(); // the timers' own identity
+    const r = await fetch(`${surface}/api/surface-notice`, { method: "POST", signal: AbortSignal.timeout(20000),
+      headers: { "Content-Type": "application/json", Cookie: `cs_user=${cookie}`, Origin: surface },
+      body: JSON.stringify({ toPerson: process.env.POPTY_DEPLOY_NOTICE_PERSON || "kai", relay: "popty-prod-deploy", text }) });
+    const j = await r.json();
+    sent = r.ok && !!(j.delivered || j.queued || j.duplicate);
+    log(sent ? "notice sent" : `notice NOT delivered: HTTP ${r.status}`);
+  } catch (e) { log(`notice NOT delivered: ${e.message}`); }
+  if (!error && sent) fs.rmSync(NOTICE_STATE, { force: true });
+  else fs.writeFileSync(NOTICE_STATE, JSON.stringify(error && sent ? { ...st, told: true } : st));
+}
+const lastError = () => { try { return JSON.parse(fs.readFileSync(NOTICE_STATE, "utf8")).error; } catch { return ""; } };
+
+// Returns the failure still standing, null when popty.app is up to date, undefined when this run proves neither.
 async function main() {
   fs.mkdirSync(STATE, { recursive: true });
   if (!fs.existsSync(path.join(CLONE, ".git"))) sh("git", ["clone", "-q", "--branch", "main", REMOTE, CLONE]);
@@ -130,7 +159,9 @@ async function main() {
   const failedSha = fs.existsSync(FAILED) ? fs.readFileSync(FAILED, "utf8").trim() : "";
   const v = decide({ live, head, changed, marked, failedSha, nowMs: Date.now(), now: NOW, force: FORCE });
   log(v.why + (v.ship ? "" : " — no build"));
-  if (!v.ship || DRY) return;
+  if (DRY) return;
+  // a failed build is not retried until main moves, so these quiet ticks are the same failure, still standing
+  if (!v.ship) return live && live.sha === head ? null : head === failedSha ? lastError() || v.why : changed === 1 ? null : undefined;
 
   const { PATH, vercel } = ensureTools();
   fs.mkdirSync(path.join(CLONE, ".vercel"), { recursive: true });
@@ -160,7 +191,13 @@ async function main() {
   const now = await liveDeployment();
   const ok = now && now.state === "READY" && now.sha === head;
   log(`${head.slice(0, 9)} built in ${built} s (${files} files), uploaded in ${Math.round((Date.now() - t1) / 1000)} s; ${DOMAIN} → ${now && now.id} ${now && now.state} ${String(now && now.sha || "").slice(0, 9)}${ok ? "" : " — NOT this build"}`);
-  if (!ok) process.exit(1);
+  if (!ok) throw new Error(`uploaded ${head.slice(0, 9)}, but ${DOMAIN} does not serve it`);
+  return null;
 }
-module.exports = { decide, ensureTools, MARKER, HOUR_FLOOR_MS };
-if (require.main === module) main().catch((e) => { console.error(`popty-prod-deploy: FAILED ${String(e && e.message || e).split("\n")[0]}`); process.exit(1); });
+module.exports = { decide, ensureTools, notice, MARKER, HOUR_FLOOR_MS };
+if (require.main === module) main().then((standing) => standing === undefined ? null : notice(standing), async (e) => {
+  const why = String(e && e.message || e).split("\n")[0];
+  console.error(`popty-prod-deploy: FAILED ${why}`);
+  if (!DRY && !BUILD_ONLY) await notice(why);
+  process.exitCode = 1;
+}).catch((e) => { console.error(`popty-prod-deploy: notice FAILED ${e.message}`); process.exitCode = 1; });
