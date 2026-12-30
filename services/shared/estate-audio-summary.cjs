@@ -31,10 +31,17 @@ function coursesDue({ courses, summaries }) {
   }).map((c) => c.course_code)
 }
 
-async function refreshEstateAudioSummary({ rpc, listCourses, log = () => {} }) {
+async function refreshEstateAudioSummary({ rpc, listCourses, log = () => {}, hasRoom = () => true }) {
   const courses = await listCourses()
   const out = { ok: 0, failed: [], changed: [], deadStubs: null }
-  for (const course of courses) {
+  for (const [i, course] of courses.entries()) {
+    // One course at a time, and none while the live database is short of memory (cs #528): the rest keep
+    // their last totals, are still due, and are counted the next time the estate map asks.
+    if (!hasRoom()) {
+      out.leftForLater = courses.length - i
+      log(`estate audio summary: stopped, database memory low or unknown; ${i} of ${courses.length} courses done, ${out.leftForLater} left for next time`)
+      return out
+    }
     const { data, error } = await rpc('refresh_estate_audio_course', { p_course: course })
     if (error) { out.failed.push({ course, error: error.message }); continue }
     out.ok++
