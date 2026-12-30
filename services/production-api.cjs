@@ -1529,6 +1529,11 @@ function refreshEstateAudioSummaryNow() {
       return require('./shared/estate-audio-summary.cjs').coursesDue({ courses: data, summaries: last.data })
     },
     log: m => logger.info(m),
+    // Reads the box's own memory log, never the database. An unread log is "unknown", never "fine".
+    hasRoom: () => {
+      const { freeMB, low } = require('./shared/db-memory-floor.cjs').dbFreeMemory()
+      return freeMB != null && !low
+    },
   })
 }
 let estateAudioRefreshedAt = -Infinity
