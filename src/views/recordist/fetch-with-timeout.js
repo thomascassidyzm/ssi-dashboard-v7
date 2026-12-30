@@ -1,7 +1,9 @@
 // The booth's lines fetch must never leave a reader on "Getting your lines…"
 // forever (job #676 saw a 134s load while the prod API restarted after a
-// deploy). Each attempt is aborted after `timeoutMs`; a timed-out attempt is
-// retried once, and a second timeout throws a LoadTimeoutError so the page can
+// deploy). The first attempt is aborted after `timeoutMs`; a timed-out attempt is
+// retried once and given TWICE as long (cs #450: the server kept building, the retry
+// joins that build, and the slowest list measured took 28 s, so 20 + 40 s outlasts it).
+// A second timeout throws a LoadTimeoutError so the page can
 // say "This is taking longer than usual" with a Try again button. A dropped
 // connection or 502/503/504 (a restart) is retried too, below; any other HTTP
 // answer (404, 403, 500) is returned as-is.
@@ -28,7 +30,7 @@ export async function fetchWithTimeoutRetry(url, init, read, { timeoutMs = LOAD_
   let restarts = 0
   for (;;) {
     const ctrl = new AbortController()
-    const timer = setTimeout(() => ctrl.abort(), timeoutMs)
+    const timer = setTimeout(() => ctrl.abort(), timeouts ? timeoutMs * 2 : timeoutMs)
     let res
     try {
       res = await fetchImpl(url, { ...init, signal: ctrl.signal })
