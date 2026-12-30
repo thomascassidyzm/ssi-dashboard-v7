@@ -32,21 +32,11 @@ const LANGUAGE_LINES_TTL_MS = 60_000
 // against a 0.95s warm one, through a Vercel edge rewrite that adds its own
 // 1.4-18.8s on top and gives up with a 502 rather than a slow answer).
 //
-// So the entry is REFRESHED just before it expires, for as long as somebody is
-// actually using that language, and not one moment longer. Bounded three ways,
-// because a timer that reads a whole language forever is a worse bug than the
-// one it closes:
-//
-//   1. Only a language a REAL request asked for is kept warm — a refresh is
-//      not itself a request, so the warmer can never keep itself alive.
-//   2. It stops on its own KEEP_WARM_IDLE_MS after the last real request.
-//   3. It is unref'd, so it never holds the process open.
-//
-// Freshness is unchanged or better: the refresh replaces the entry with a
-// newer read than the one it displaces, and explicit invalidation still wins
-// outright — an invalidated key is deleted, and the next refresh re-reads it.
-const KEEP_WARM_LEAD_MS = 10_000          // refresh this long before expiry
-const KEEP_WARM_IDLE_MS = 20 * 60_000     // stop after this long with no real request
+// From September to December 2026 the answer was to re-read a language every 50 s for 20 minutes after each
+// request. That is gone (cs #450, Tom 2026-12-30: nothing is re-read on a clock). An arrival is now answered at
+// once from the booth's held copy (booth-queue-cache.cjs) while the list is built behind it, and a language is
+// re-read only when somebody asks for it or, once, after a take changed it (scheduleRewarm below).
+const REWARM_WINDOW_MS = 20 * 60_000 // re-read after a change only what a real request asked for this recently
 
 // The last db a language was invalidated or read against, so a bare
 // `invalidateLanguageQueueCache(language)` call — from a writer that only
@@ -54,44 +44,11 @@ const KEEP_WARM_IDLE_MS = 20 * 60_000     // stop after this long with no real r
 // without every writer having to thread `db` through as well.
 const LAST_DB_FOR_LANGUAGE = new Map() // language -> db
 
-// Warm-keeping state, per (db-keyed cache) key: the thunk that re-reads it, the
-// timer doing so, and when a REAL request last wanted it.
-const WARM = new Map() // `${language}::${quarryMaxSeed}` -> { db, timer, read, lastAskedAt }
+// Per (db-keyed cache) key: the thunk that re-reads it after a take, and when a REAL request last wanted it.
+const WARM = new Map() // `${language}::${quarryMaxSeed}` -> { db, read, lastAskedAt }
 
-function stopWarming(key) {
-  const w = WARM.get(key)
-  if (!w) return
-  clearTimeout(w.timer)
-  WARM.delete(key)
-}
-
-/** Stop every warmer. Tests and shutdown; never a request path. */
-function stopAllWarming() {
-  for (const key of [...WARM.keys()]) stopWarming(key)
-}
-
-function scheduleWarm(key) {
-  const w = WARM.get(key)
-  if (!w) return
-  clearTimeout(w.timer)
-  w.timer = setTimeout(() => {
-    const live = WARM.get(key)
-    if (!live) return
-    if (Date.now() - live.lastAskedAt > KEEP_WARM_IDLE_MS) { stopWarming(key); return }
-    const forDb = BY_DB.get(live.db)
-    if (!forDb) { stopWarming(key); return }
-    // A REFRESH IS NOT A REQUEST: it writes the entry directly rather than
-    // going through cachedLanguageLines, so it can never renew lastAskedAt.
-    let promise
-    try { promise = live.read() } catch { stopWarming(key); return }
-    forDb.set(key, backgroundEntry(promise))
-    // A refresh that FAILS leaves nothing behind pretending to be fresh: the
-    // entry is dropped and the next real request pays an honest cold read.
-    promise.catch(() => { if (forDb.get(key)?.promise === promise) forDb.delete(key) })
-    scheduleWarm(key)
-  }, Math.max(1000, LANGUAGE_LINES_TTL_MS - KEEP_WARM_LEAD_MS))
-  if (typeof w.timer.unref === 'function') w.timer.unref()
-}
+/** Forget who asked for what. Tests and shutdown; never a request path. */
+function stopAllWarming() { WARM.clear() }
 
 // Whether this call is serving a person (the booth routes, behind interactiveHumans) — the db
 // load gate's own reading of its request context. Tests and tools without the gate: never.
@@ -108,7 +65,7 @@ function backgroundEntry(promise) {
   return entry
 }
 
-// THE BOOTH KEEP-WARM IS NOT A REQUEST EITHER (cs #956·AO). recordist-router rebuilds every cast
+// THE AFTER-BOOT PASS IS NOT A REQUEST (cs #956·AO). recordist-router once rebuilt every cast
 // voice's booth copy in the background, and each build reads its language through
 // cachedLanguageLines below. Counted as a request, that would renew lastAskedAt forever and keep the
 // once-a-minute language re-read above running around the clock for every language — the cost rule 1
@@ -162,16 +119,14 @@ function cachedLanguageLines(db, language, quarryMaxSeed, read) {
   if (!forDb) { forDb = new Map(); BY_DB.set(db, forDb) }
   const key = languageLinesCacheKey(language, quarryMaxSeed)
   const now = Date.now()
-  // A REAL request: this, and only this, keeps the language warm. A script's read is not one (cs #857·BD):
-  // renewing a warmer a recorder started would keep that recorder's free pass running on the script's behalf.
+  // A REAL request: this, and only this, has the language re-read after a take. A script's read is not one (cs #857·BD):
+  // marking the language asked for would keep that recorder's free pass running on the script's behalf.
   if (!backgroundWarmCtx.getStore() && !inScriptRequest()) {
-    const warm = WARM.get(key)
-    if (warm) { warm.db = db; warm.read = read; warm.lastAskedAt = now }
-    else { WARM.set(key, { db, read, lastAskedAt: now, timer: null }); scheduleWarm(key) }
+    WARM.set(key, { db, read, lastAskedAt: now })
   }
   const hit = forDb.get(key)
   const human = inHumanRequest()
-  // A PERSON NEVER WAITS BEHIND A HELD-BACK READ (cs #409·AO, 2026-12-03): the keep-warm and
+  // A PERSON NEVER WAITS BEHIND A HELD-BACK READ (cs #409·AO, 2026-12-03): the after-boot pass and
   // after-take re-reads run from timers, so the database governor holds them back as background
   // work (410 s of holding in one minute while Catrin recorded); a booth request that joined one
   // waited with it — Aran's re-record batch took 108 s. A request finds a background read still
@@ -195,7 +150,7 @@ function storeRead(forDb, key, read, now, background) {
 // default so a test that counts reads sees none it did not ask for; production
 // switches it on (recordist-router, `warmPhrasePlan`). Debounced: a run of takes
 // is one re-read, started once they stop, and only for a read someone asked for
-// inside the keep-warm window.
+// inside REWARM_WINDOW_MS.
 const REWARM_DEBOUNCE_MS = 2_000
 let rewarmEnabled = false
 const REWARM_TIMERS = new Map() // language -> timer
@@ -208,7 +163,8 @@ function scheduleRewarm(language) {
   const timer = setTimeout(() => {
     REWARM_TIMERS.delete(language)
     for (const [key, w] of WARM) {
-      if (!key.startsWith(`${language}::`) || Date.now() - w.lastAskedAt > KEEP_WARM_IDLE_MS) continue
+      if (Date.now() - w.lastAskedAt > REWARM_WINDOW_MS) { WARM.delete(key); continue }
+      if (!key.startsWith(`${language}::`)) continue
       const forDb = BY_DB.get(w.db) || new Map()
       BY_DB.set(w.db, forDb)
       const hit = forDb.get(key)
@@ -217,11 +173,10 @@ function scheduleRewarm(language) {
       try { promise = w.read() } catch { continue }
       forDb.set(key, backgroundEntry(promise))
       promise.catch(() => { if (forDb.get(key)?.promise === promise) forDb.delete(key) })
-      scheduleWarm(key)
     }
   }, REWARM_DEBOUNCE_MS)
   if (typeof timer.unref === 'function') timer.unref()
   REWARM_TIMERS.set(language, timer)
 }
 
-module.exports = { asBackgroundWarm, inHumanRequest, onLanguageQueueInvalidated, enableRewarmAfterInvalidate, invalidateLanguageQueueCache, cachedLanguageLines, stopAllWarming, LANGUAGE_LINES_TTL_MS, KEEP_WARM_LEAD_MS, KEEP_WARM_IDLE_MS }
+module.exports = { asBackgroundWarm, inHumanRequest, onLanguageQueueInvalidated, enableRewarmAfterInvalidate, invalidateLanguageQueueCache, cachedLanguageLines, stopAllWarming, LANGUAGE_LINES_TTL_MS }
