@@ -136,7 +136,7 @@ const encouragementLines = require('./encouragement-lines.cjs')
 const { primaryPhraseCourse, phraseTrackKey } = require('./booth-home.cjs')
 const langService = require('../language-code-service.cjs')
 // List building only: a path that links or replaces a clip calls the plain reader and gets the live row (cs #450).
-const { clipFactsById, clipFactsLookAgain } = require('./clip-facts.cjs')
+const { clipFactsById, clipFactsThroughTake, clipFactsLookAgain } = require('./clip-facts.cjs')
 
 /**
  * THE QUEUE'S OWN CACHE — one in-process read of `buildLanguageLines` per
@@ -3112,7 +3112,7 @@ async function standInsStillLive(db, copies, role, logger) {
   const held = copies.filter((c) => c.standIn)
   if (!held.length) return new Set()
   try {
-    const voiceOf = await clipVoicesById(db, [...new Set(held.map((c) => c.standIn))])
+    const voiceOf = await clipFactsThroughTake(db, [...new Set(held.map((c) => c.standIn))], clipVoicesById)
     return new Set(held.filter((c) => isReplaceableStandIn({ courseCode: c.courseCode, role, voiceId: voiceOf.get(c.standIn) })).map((c) => c.standIn))
   } catch (e) {
     logger.error(`[Recordist] stand-in voices unread, so none is replaced: ${e.message}`)
@@ -3260,7 +3260,7 @@ async function sameWordsGaps({ db, recordist }) {
     const codes = castTo(role)
     const seeds = await fetchSeeds(db, codes)
     // Filled seed slots that hold a STAND-IN (job #557) are still back-fill work: read their clips' voices.
-    const heldVoice = role === 'known' ? await audioVoicesById(db, seeds.map((s) => s.known_audio_id)) : new Map()
+    const heldVoice = role === 'known' ? await clipFactsThroughTake(db, seeds.map((s) => s.known_audio_id), audioVoicesById) : new Map()
     for (const s of seeds) {
       const held = s[`${role}_audio_id`]
       const standIn = held && isReplaceableStandIn({ courseCode: s.course_code, role, voiceId: heldVoice.get(held) }) ? held : null
@@ -3273,7 +3273,7 @@ async function sameWordsGaps({ db, recordist }) {
       const codes = englishLegos.standInLegoCoursesFor(recordist)
       if (codes.length) {
         const legos = await fetchLegoKnownRows(db, codes)
-        const lv = await audioVoicesById(db, legos.map((l) => l.known_audio_id))
+        const lv = await clipFactsThroughTake(db, legos.map((l) => l.known_audio_id), audioVoicesById)
         for (const l of legos) {
           if (!l.lego_id) continue
           const held = l.known_audio_id
@@ -4834,7 +4834,7 @@ async function linkSeedSlotsByWords({ db, recordist, role, text, audioId, fillOn
   })
   const held = candidates.map((row) => row[`${role}_audio_id`]).filter(Boolean)
   if (held.length) {
-    const voices = await audioVoicesById(db, held)
+    const voices = await clipFactsThroughTake(db, held, audioVoicesById)
     for (const [id, voice] of voices.entries()) owners.set(id, voice)
   }
   // A slot whose clip carries a re-queue grant for THIS reader asked for his new take (cs #896·AK).
@@ -4931,7 +4931,7 @@ async function linkLegoKnownStandIns({ db, recordist, text, audioId, logger = co
   if (!audioId || !key || !codes.length) return out
   const same = (await fetchLegoKnownRows(db, codes)).filter((r) => r.known_audio_id !== audioId && spokenWordsKey(String(r.known_text || '').trim()) === key)
   if (!same.length) return out
-  const heldVoice = await audioVoicesById(db, same.map((r) => r.known_audio_id))
+  const heldVoice = await clipFactsThroughTake(db, same.map((r) => r.known_audio_id), audioVoicesById)
   for (const row of same) {
     const held = row.known_audio_id
     if (held && !isReplaceableStandIn({ courseCode: row.course_code, role: 'known', voiceId: heldVoice.get(held) })) continue
@@ -4969,7 +4969,7 @@ async function linkLegoSlotsByWords({ db, recordist, role, text, audioId, inCour
   // the new take and leave the slot on the old one, so Again would change nothing
   // the learner hears. A slot held by anybody else's clip is still never moved,
   // and the update is conditional on the slot still holding what was read.
-  const heldVoice = fillOnly ? new Map() : await audioVoicesById(db, sameText.map((r) => r[col]))
+  const heldVoice = fillOnly ? new Map() : await clipFactsThroughTake(db, sameText.map((r) => r[col]), audioVoicesById)
   // ...and a slot whose clip carries a re-queue grant for this reader, fill-only or not (cs #896·AK).
   const granted = await clipsGrantedTo(db, sameText.map((r) => r[col]), recordist)
   const copies = sameText.filter((r) => !r[col] || granted.has(r[col]) || (!fillOnly && recordist.spellings.includes(heldVoice.get(r[col]))))
