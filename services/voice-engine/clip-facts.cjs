@@ -21,7 +21,8 @@
  *     its own start or the take just saved. (The phrase plan and the held booth copies still reuse earlier builds, as
  *     they did before this file.)
  *   - changed_at is the START of the writing transaction, so a change can appear in the log later than its own time.
- *     Every look therefore goes back OVERLAP_MS; only a transaction held open longer than that could be missed.
+ *     Every look therefore goes back OVERLAP_MS; only a transaction held open longer than that could be missed. One
+ *     held open over HELD_OPEN_MS is logged when it is seen, so a change nearing that limit is known about.
  *   - A clip the database did not return is never remembered: "not found" is always asked live.
  *   - THE ONE GAP: a clip changed by hand with triggers off writes no log row, so lists show its old voice until the
  *     memory is emptied: whoever does that deletes the saved file and restarts Popty. Takes are unaffected: they read
@@ -38,7 +39,8 @@ const fs = require('fs')
 const path = require('path')
 
 const SYNC_MS = 15_000
-const OVERLAP_MS = 20 * 60_000
+const OVERLAP_MS = 40 * 60_000
+const HELD_OPEN_MS = 20 * 60_000 // a change that reached the log this long after it began is reported
 const KEEP_MS = 3 * OVERLAP_MS
 const RETRY_MS = 60_000
 // tools/archive-audit-log.cjs may delete log rows older than 14 days, so an older last look proves nothing.
@@ -58,6 +60,7 @@ function createClipFacts({ now = () => Date.now(), logger = console, file = null
   let looksAsked = 0 // moves at each lookAgain()
   let lookedFor = 0 // the newest lookAgain() a finished look has answered
   let seen = new Map() // audit row id -> when seen
+  let lookedBefore = false // this process has a finished look to compare the next one with
   let seq = 0 // moves at each forgetting; a read that began before it must not store what it forgot
   let clearedSeq = 0
   const forgotten = new Map() // clip id -> { seq, at }
@@ -80,7 +83,7 @@ function createClipFacts({ now = () => Date.now(), logger = console, file = null
   async function readChanges(db, since) {
     const rows = []
     for (let page = 0; page < maxPages; page += 1) {
-      const { data, error } = await db.from('content_audit_log').select('id, primary_key')
+      const { data, error } = await db.from('content_audit_log').select('id, primary_key, changed_at')
         .eq('table_name', 'course_audio').gte('changed_at', new Date(since).toISOString())
         .order('changed_at', { ascending: true }).order('id', { ascending: true })
         .range(page * PAGE, page * PAGE + PAGE - 1)
@@ -95,10 +98,14 @@ function createClipFacts({ now = () => Date.now(), logger = console, file = null
     const at = now()
     n.looks += 1
     // Nothing remembered yet, or the log no longer reaches back to the last look: start empty.
-    if (syncedTo < at - LOG_REACH_MS) { clear(); syncedTo = at; return }
+    if (syncedTo < at - LOG_REACH_MS) { clear(); syncedTo = at; lookedBefore = false; return }
     const rows = await readChanges(db, syncedTo - OVERLAP_MS)
-    if (rows === null) { clear(); seen = new Map() } else {
+    if (rows === null) { clear(); seen = new Map(); lookedBefore = false } else {
       const news = rows.filter((r) => !seen.has(r.id))
+      // The last look read past this change's time and it was not there yet: it was still uncommitted then.
+      const late = lookedBefore ? news.filter((r) => Date.parse(r.changed_at) < syncedTo - HELD_OPEN_MS) : []
+      if (late.length) logger.warn(`[ClipFacts] ${late.length} clip change(s) held open over ${HELD_OPEN_MS / 60_000} minutes before reaching the change log, the oldest begun ${late[0].changed_at}`)
+      lookedBefore = true
       for (const r of news) seen.set(r.id, at)
       forget(news.map((r) => String(r.primary_key)))
     }

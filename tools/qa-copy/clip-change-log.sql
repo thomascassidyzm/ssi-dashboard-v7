@@ -1,6 +1,6 @@
 -- What the booth's clip memory (services/voice-engine/clip-facts.cjs, cs #450) costs and rests on, asked of the copy.
 -- READ-ONLY, and for the NIGHTLY QA COPY only. EXPLAIN ANALYZE runs the same change-log read the memory makes: the
--- last 20 minutes (every look, up to four times a minute), and the time Popty was down (a restart). The last minute is
+-- last 20 minutes (every look; each list build asks for its own, and nothing looks otherwise), and the time Popty was down (a restart). The last minute is
 -- kept only to compare.
 -- Run: set -a; . /home/tomcassidy/ssi-restore/qa-copy.env; set +a
 --      psql "$DATABASE_URL" -X -f tools/qa-copy/clip-change-log.sql

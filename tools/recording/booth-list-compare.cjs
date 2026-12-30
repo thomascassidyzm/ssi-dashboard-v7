@@ -23,7 +23,8 @@
  * LIVE COST: two full booth builds, one read at a time, up to about 1,000 reads each where the phrase plan is read.
  * That is what Popty itself reads after a restart. One voice a run, on cs #528's word, with nobody recording.
  *
- * Phrase batches not being served now are compared by their counts of lines and of lines recorded, not line by line.
+ * Phrase lines are compared one by one in every batch, not only the one being served. A phrase put back to be recorded
+ * again carries no mark of its own on the list, so name it with --lines (S1063L02U05).
  * The stops are clip-facts-compare.cjs's own (free memory, first failed read, a slow read).
  * Exit 0 the lists agree and the memory was really used; 1 they differ; 2 stopped or never started; 3 proved little.
  */
@@ -89,7 +90,9 @@ async function build(which, voiceId, dir) {
   if (live && live.state.stopped) throw new Error(live.state.stopped)
   if (copy && copy.failures.length) throw new Error(`the copy could not answer: ${copy.failures.join('; ')}`)
   if (queue.encouragementsUnavailable || (queue.phrases && queue.phrases.unavailable)) throw new Error('the list came back with a part missing')
-  const out = { queue, ids: [...ids], rows: [...rows.values()], slots: [...slots], startedAt }
+  // Every phrase line of this reader, whichever batch it is in: the queue itself holds only the batch being served.
+  const phraseLines = typeof queue.allPhraseLines === 'function' ? queue.allPhraseLines() : []
+  const out = { queue, phraseLines, ids: [...ids], rows: [...rows.values()], slots: [...slots], startedAt }
   if (copy) {
     const seed = [...(await clipsByIds(copy.db, [...ids])).values()]
     out.rows = seed
@@ -104,14 +107,16 @@ async function build(which, voiceId, dir) {
   fs.writeFileSync(path.join(dir, `${which}.json`), JSON.stringify(out))
 }
 
-/** Every line under its id and card; two lines alike in both are kept apart by their place. */
-function byKey(queue) {
+/** Every line under its id, with the phrase lines outside the served batch after them; two lines alike are kept apart
+ *  by their place. */
+function byKey({ queue, phraseLines }) {
   const out = new Map()
   for (const l of queue.lines) {
     let key = l.id
     for (let i = 2; out.has(key); i += 1) key = `${l.id} #${i}`
     out.set(key, l)
   }
+  for (const l of phraseLines) if (!out.has(l.id)) out.set(l.id, l)
   return out
 }
 const brief = (l) => (l ? `${l.kind}, ${l.recorded ? 'recorded' : 'to record'}${l.rerecordWanted ? ', wanted again' : ''}, "${l.text}"` : 'not on the list')
@@ -146,7 +151,7 @@ async function main() {
       if (which === 'copy' && Date.now() - got.copy.at > 36 * 3600_000) throw new Error('NOT RUN: the nightly copy is over 36 hours old, so last night\'s is missing')
     }
     if (copyOnly) {
-      const lines = byKey(got.copy.queue)
+      const lines = byKey(got.copy)
       console.log(`${voiceId} in the copy of ${new Date(got.copy.at).toISOString()}. NOTHING COMPARED, live not read.`)
       for (const [name, list] of Object.entries(casesIn(lines, [...lines.keys()], named))) {
         console.log(`  ${name}: ${list.length || 'NONE'}`)
@@ -154,7 +159,7 @@ async function main() {
       }
       return
     }
-    const [was, mem, now] = ['copy', 'memory', 'live'].map((w) => byKey(got[w].queue))
+    const [was, mem, now] = ['copy', 'memory', 'live'].map((w) => byKey(got[w]))
     const keys = [...new Set([...now.keys(), ...mem.keys()])]
     const differs = (k) => !same(mem.get(k), now.get(k))
     const cases = {
