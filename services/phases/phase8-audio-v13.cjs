@@ -6122,9 +6122,9 @@ function buildRenderDeps({ verifiedApproval = null } = {}) {
         return { audioId, s3Key, durationMs, playPath: `/api/audio/trial/${audioId}`, wordTimings: timings }
       },
       // A POD CLIP (job #628, shared/pod-audio.cjs): the trial take just stored, filed as a pod-only course_audio row.
-      filePodClip: async ({ courseCode, trialId, text, voiceId, side }) => {
+      filePodClip: async ({ courseCode, trialId, text, voiceId, side, piece }) => {
         const podAudio = require('../shared/pod-audio.cjs')
-        const out = await podAudio.fileTrialClips({ courseCode, clips: [{ trialId, text, voiceId, side }], dryRun: false }, podAudio.liveDeps({ sb: supabase, s3, bucket: S3_BUCKET }))
+        const out = await podAudio.fileTrialClips({ courseCode, clips: [{ trialId, text, voiceId, side, piece }], dryRun: false }, podAudio.liveDeps({ sb: supabase, s3, bucket: S3_BUCKET }))
         const r = out.results[0]
         if (r.status === 'refused') throw new RenderRequestError(`rendered and stored as ${trialId}, but not filed: ${r.error}`, 409, r.code)
         return r

@@ -85,4 +85,33 @@ function withoutRetiredSlots(canonical, listId) {
   });
 }
 
-module.exports = { fetchCanonicalSeeds, assignedListId, poolNumberResolver, withoutRetiredSlots, RETIRED_CANONICAL };
+/** The slot numbers retired canonical ids sit at (C0194 → 194). */
+const RETIRED_SEED_NUMBERS = Object.keys(RETIRED_CANONICAL).map((id) => parseInt(id.slice(1), 10));
+
+/**
+ * Retired slots up to `target` that THIS course was laid without. A build target is a seed NUMBER (300, 668) while
+ * progress is a COUNT of rows, so a course with an empty slot finishes one row short: subtract these from the target.
+ * Read from the course's own rows, never from its age: a course that has the row (every one built before 16 Dec,
+ * and Welsh lists) gets [] and counts as before. So does a course with no rows yet, or when the read fails.
+ */
+async function emptyRetiredSlots(supabase, courseCode, target) {
+  const slots = RETIRED_SEED_NUMBERS.filter((n) => n <= target);
+  if (slots.length === 0) return [];
+  try {
+    const { data, error } = await supabase
+      .from('course_seeds')
+      .select('seed_number')
+      .eq('course_code', courseCode)
+      .in('seed_number', [1, ...slots]);
+    if (error) return [];
+    const present = new Set((data || []).map((r) => r.seed_number));
+    return present.has(1) ? slots.filter((n) => !present.has(n)) : [];
+  } catch {
+    return [];
+  }
+}
+
+module.exports = {
+  fetchCanonicalSeeds, assignedListId, poolNumberResolver, withoutRetiredSlots, emptyRetiredSlots,
+  RETIRED_CANONICAL, RETIRED_SEED_NUMBERS,
+};

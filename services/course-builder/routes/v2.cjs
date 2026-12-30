@@ -22,6 +22,7 @@ const { loadTranslationVocab, invalidateVocabCache } = require('../lib/vocab-cac
 const { withExplicitRoman } = require('../../shared/roman-sync.cjs'); // #272: an upsert never keeps a stale romanisation
 const { checkTiling, checkVocabViolations, formatDecompositionPatterns, loadGenderVariantLicence, isLicensedGenderVariant } = require('../lib/validation.cjs');
 const { getBuildProgress, startBuildManager } = require('../lib/build-manager.cjs');
+const { emptyRetiredSlots } = require('../lib/canonical-source.cjs');
 const { fetchGoldenSeedExamples } = require('../lib/agent-spawner.cjs');
 const { emitProgress } = require('../../shared/emit-progress.cjs');
 const { decoratePhrasesWithDecomposition } = require('../../phrase-decomposition-writer.cjs');
@@ -1419,8 +1420,9 @@ module.exports = function(ctx) {
 
       // Check build progress — skip if resuming from a specific stage
       const progress = await getBuildProgress(ctx, courseCode);
-      if (!fromStage && progress.completed >= effectiveTarget) {
-        return res.json({ ok: false, error: `Target reached (${progress.completed}/${effectiveTarget} seeds). Use ?from_stage=phrases to resume phrase generation.` });
+      const seedsToReach = effectiveTarget - (await emptyRetiredSlots(ctx.supabase, courseCode, effectiveTarget)).length;
+      if (!fromStage && progress.completed >= seedsToReach) {
+        return res.json({ ok: false, error: `Target reached (${progress.completed}/${seedsToReach} seeds). Use ?from_stage=phrases to resume phrase generation.` });
       }
 
       // Check for existing running build
@@ -1575,7 +1577,8 @@ module.exports = function(ctx) {
       const goldenCount = getGoldenSeedCount(course);
       const totalSeeds = course.seed_count || 300;
       const seedRange = { from: goldenCount + 1, to: totalSeeds };
-      const totalInRange = seedRange.to - seedRange.from + 1;
+      const emptyInRange = (await emptyRetiredSlots(ctx.supabase, courseCode, seedRange.to)).filter((n) => n >= seedRange.from);
+      const totalInRange = seedRange.to - seedRange.from + 1 - emptyInRange.length;
 
       // Decompose progress: drafts with status 'valid'
       const { count: draftCount } = await ctx.supabase

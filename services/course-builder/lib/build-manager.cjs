@@ -3,6 +3,8 @@
  * No auto-advancing, no auto-spawning. Human controls everything.
  */
 
+const { emptyRetiredSlots } = require('./canonical-source.cjs');
+
 let buildManagerInterval = null;
 
 /**
@@ -50,7 +52,8 @@ async function getBuildProgress(ctx, courseCode) {
     .eq('course_code', courseCode)
     .single();
 
-  const totalSeeds = courseData?.seed_count || 300;
+  const seedCount = courseData?.seed_count || 300;
+  const totalSeeds = seedCount - (await emptyRetiredSlots(ctx.supabase, courseCode, seedCount)).length;
 
   const { count: completedSeeds } = await ctx.supabase
     .from('course_seeds')
@@ -156,6 +159,11 @@ async function checkBuilds(ctx) {
       } else if (job.pass === 'backfill-phrases') {
         // Progress tracked via activity log in metadata — use seeds_completed
         currentProgress = job.seeds_completed || 0;
+      }
+
+      // The target is a seed number; a course laid without a retired slot finishes that many rows short.
+      if (job.pass === 'translate' || job.pass === 'build-team' || job.pass === 'decompose') {
+        target -= (await emptyRetiredSlots(ctx.supabase, courseCode, target)).length;
       }
 
       // --- Step 2: Update heartbeat + progress in DB ---

@@ -6,6 +6,7 @@
  */
 
 const { getSupabase, getLanguageName, getGoldenSeedCount } = require('./shared.cjs');
+const { emptyRetiredSlots } = require('../course-builder/lib/canonical-source.cjs');
 
 async function generateBuildTeamOrchestratorBrief(courseCode, query = {}) {
   const supabase = getSupabase();
@@ -46,9 +47,12 @@ async function generateBuildTeamOrchestratorBrief(courseCode, query = {}) {
   const allGoldenDone = goldenRemaining.length === 0;
 
   // Seeds for the builder
+  // A retired slot this course was laid without has no row: never ask the builder for it, and never count it as owed.
+  const emptySlots = await emptyRetiredSlots(supabase, courseCode, targetSeeds);
+  const seedsToBuild = targetSeeds - emptySlots.length;
   const autonomousSeeds = [];
   for (let i = goldenSeedCount + 1; i <= targetSeeds; i++) {
-    if (!decomposedSet.has(i)) autonomousSeeds.push(i);
+    if (!decomposedSet.has(i) && !emptySlots.includes(i)) autonomousSeeds.push(i);
   }
 
   const builderSeeds = allGoldenDone ? autonomousSeeds : goldenRemaining.concat(autonomousSeeds);
@@ -66,7 +70,7 @@ You DO NOT build seeds yourself.
 
 - **Golden seeds (1-${goldenSeedCount})**: ${goldenDone.length}/${goldenSeedCount} done${goldenRemaining.length > 0 ? ` — remaining: ${goldenRemaining.join(', ')}` : ' — ALL DONE'}
 - **Autonomous seeds (${goldenSeedCount + 1}-${targetSeeds})**: ${autonomousSeeds.length} remaining (highest decomposed: ${highestDecomposed})
-- **Target**: ${targetSeeds} seeds total
+- **Target**: ${seedsToBuild} seeds total${emptySlots.length > 0 ? ` (numbers 1-${targetSeeds}; seed ${emptySlots.join(', ')} is left out of this course on purpose — do not build it; ${seedsToBuild} built is finished)` : ''}
 
 ## Architecture
 
@@ -105,7 +109,7 @@ After spawning, post to chat:
 \`\`\`bash
 curl -X POST "http://localhost:3471/api/orchestrator/chat/${courseCode}" \\
   -H "Content-Type: application/json" \\
-  -d '{"role":"agent","message":"Build team active — Opus builder running, targeting ${targetSeeds} seeds"}'
+  -d '{"role":"agent","message":"Build team active — Opus builder running, targeting ${seedsToBuild} seeds"}'
 \`\`\`
 
 ## Step 2: Monitor Progress AND Quality
@@ -152,7 +156,7 @@ Every ~15 min, post a brief status update:
 \`\`\`bash
 curl -X POST "http://localhost:3471/api/orchestrator/chat/${courseCode}" \\
   -H "Content-Type: application/json" \\
-  -d '{"role":"agent","message":"Progress: X/${targetSeeds} seeds done, ratio Y. No issues."}'
+  -d '{"role":"agent","message":"Progress: X/${seedsToBuild} seeds done, ratio Y. No issues."}'
 \`\`\`
 
 ## Repair Toolkit — Fixing Seeds Without Rebuilding
@@ -189,7 +193,7 @@ curl -s "http://localhost:3470/api/production/${courseCode}/seed/10/baskets"
 2. **One builder at a time.** Seeds must be sequential (vocab is incremental).
 3. **Human approval happens in the dashboard**, not through you.
 4. **If spot-checks show quality issues**, fix them directly with PATCH endpoints.
-5. **When all ${targetSeeds} seeds are done**, report completion.
+5. **When all ${seedsToBuild} seeds are done**, report completion.
 6. **NEVER call /api/build/rebuild to fix individual seeds.** Use PATCH endpoints.
 
 ## START NOW

@@ -18,6 +18,11 @@
  *     - link-clip refuses a pod-only clip for a seed, LEGO or phrase slot (POD_ONLY_CLIP).
  *   Each of those decision points calls isPodOnlyClip from here, so the rule has one spelling.
  *
+ *   PIECES (cs #963). A clip sent with piece:true is one small matched piece of a pod turn. The app holds each piece's two
+ *   clip ids in its pieces data and plays them by id, so its known side needs no by-words lookup: it is filed pod_atom like
+ *   its target side, and stays out of the pod_fine_known list the app loads for a whole course. The row's language column
+ *   says which side it is: it is always the course's own language for that side, never the role.
+ *
  *   FILING. fileTrialClip copies an existing trial object's bytes, unchanged, to mastered/<the same UUID>.mp3 (through
  *   the dual-store client: R2 and S3), carries trial/<UUID>.timings.json onto the row's word_timings when it exists, and
  *   inserts the row. The trial original is left exactly where it is (make-before-break; deleting it is Tom's call). The
@@ -59,8 +64,9 @@ function keysForTrial(trialId) {
 function validateClip(c, course) {
   const missing = ['trialId', 'text', 'voiceId', 'side'].filter((k) => !c || c[k] == null || String(c[k]).trim() === '')
   if (missing.length) throw new PodAudioRefusal('MISSING', `missing ${missing.join(', ')} — a pod clip names its trial id, words, voice and side`)
-  const role = POD_ROLE_FOR_SIDE[c.side]
-  if (!role) throw new PodAudioRefusal('BAD_SIDE', `side must be target or known, not ${c.side}`)
+  const sideRole = POD_ROLE_FOR_SIDE[c.side]
+  if (!sideRole) throw new PodAudioRefusal('BAD_SIDE', `side must be target or known, not ${c.side}`)
+  const role = c.piece === true ? 'pod_atom' : sideRole
   // An audition of Aran's English clone has its usual pace baked in; the app adds that pace to pod clips itself (cs #869).
   if (c.side === 'known' && standIn.isStandInVoice(c.voiceId) && new RegExp(`_x${Math.round(standIn.ARAN_PRO_USUAL_PACE * 100)}$`).test(c.trialId)) {
     throw new PodAudioRefusal('PACED_AUDITION', `${c.trialId} is a paced audition — the app would speed it up twice; render the pod clip with podSide`)
