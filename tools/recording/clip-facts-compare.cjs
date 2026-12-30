@@ -17,7 +17,8 @@
  *
  * STOPS ITSELF (cs #528): starts only on two readings of 1,200 MB free memory a minute apart, and stops for good under
  * 1,000 MB, when the memory log is missing or stale, at the first failed read, and at any read over 3 seconds.
- * Exit 1 on any difference that a change made during the run does not explain; 2 when it stopped or never started.
+ * Exit 1 on any difference that a change made during the run does not explain; 2 when it stopped or never started;
+ * 3 when nothing differed but the run proved little.
  */
 'use strict'
 require('dotenv').config({ quiet: true })
@@ -127,6 +128,11 @@ async function main() {
   try {
     const saved = savedFile ? JSON.parse(fs.readFileSync(savedFile, 'utf8')) : null
     const takenAt = saved ? saved.syncedTo : copy.at
+    if (Date.now() - new Date(takenAt).getTime() > 18 * 3600_000) { // the memory starts dropping facts at 18 hours
+      console.log(`NOT RUN: the facts were taken ${new Date(takenAt).toISOString()}, over 18 hours ago, so most would be asked live.`)
+      process.exitCode = 2
+      return
+    }
     const before = await changesSince(live, takenAt)
     const changed = [...new Set(before.map((r) => String(r.primary_key)))]
     const deleted = new Set(before.filter((r) => r.change_type === 'DELETE').map((r) => String(r.primary_key)))
@@ -195,7 +201,18 @@ async function main() {
     console.log(`${ids.length} clips compared, ${wrong} unexplained differences.`)
     console.log(`${live.state.reads} live reads, slowest ${live.state.slowestMs} ms.`)
     if (copy.failures.length) console.log(`Copy reads that failed, so the sample is short: ${copy.failures.join('; ')}`)
-    process.exitCode = wrong ? 1 : 0
+    // A pass must have tested something: facts too old for the memory are asked live, and live against live always agrees.
+    const outOfDate = Object.values(tally).reduce((n, t) => n + t.oldFactWasOutOfDate, 0)
+    let steady = 0
+    let remembered = 0
+    for (const id of ids) {
+      if (changed.includes(id) || during.has(id)) continue
+      for (const k of KINDS) if (start[k].has(id)) { steady += 1; if (!askedLive[k].has(id)) remembered += 1 }
+    }
+    console.log(`${remembered} of ${steady} unchanged facts were answered from memory; ${outOfDate} clips' old facts had gone out of date and had to be forgotten.`)
+    const proved = remembered > steady / 2 && outOfDate > 0
+    if (!wrong && !proved) console.log('PROVES LITTLE: the memory was barely used, or nothing it held had changed. Not a pass.')
+    process.exitCode = wrong ? 1 : proved ? 0 : 3
   } finally {
     fs.rmSync(dir, { recursive: true, force: true })
     await copy.close()
