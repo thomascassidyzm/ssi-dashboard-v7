@@ -3104,6 +3104,23 @@ function fillOrReplaceStandIn(update, col, copy) {
 }
 
 /**
+ * Which of these copies' stand-ins are STILL the clone, asked of the live rows just before the write: the plan's
+ * voices may be remembered (clip-facts.cjs), and a take must never replace a clip that has since become a real voice
+ * under the same id (cs #450). Unread means not replaced: the slot keeps its clip and the back-fill covers it.
+ */
+async function standInsStillLive(db, copies, role, logger) {
+  const held = copies.filter((c) => c.standIn)
+  if (!held.length) return new Set()
+  try {
+    const voiceOf = await clipVoicesById(db, [...new Set(held.map((c) => c.standIn))])
+    return new Set(held.filter((c) => isReplaceableStandIn({ courseCode: c.courseCode, role, voiceId: voiceOf.get(c.standIn) })).map((c) => c.standIn))
+  } catch (e) {
+    logger.error(`[Recordist] stand-in voices unread, so none is replaced: ${e.message}`)
+    return new Set()
+  }
+}
+
+/**
  * Point every EMPTY slot of this phrase line's copies at a new take. FILL-EMPTY
  * ONLY, by a conditional update (`slot IS NULL`), so a slot that gained a clip
  * since the plan was read — anybody's — is never overwritten. Nothing is deleted.
@@ -3128,9 +3145,11 @@ async function linkPhraseTake({ db, recordist, phraseId, role, audioId, logger =
   // 16 of Auke's lines, re-read up to 7 times. Make-before-break holds: the take is filed before this runs.
   let granted = new Set()
   try { granted = await clipsGrantedTo(db, copies.map((c) => c.clipId).filter((id) => id && id !== audioId), recordist) } catch (e) { logger.error(`[Recordist] phrase grant read failed (fill-empty only): ${e.message}`) }
+  const standIns = await standInsStillLive(db, copies, role, logger)
   for (const c of copies) {
     if (c.clipId && c.clipId === audioId) continue
     const asked = !!c.clipId && granted.has(c.clipId)
+    if (c.standIn && !asked && !standIns.has(c.standIn)) continue
     const update = db.from('course_practice_phrases').update({ [col]: audioId }).eq('id', c.phraseId)
     const { data, error } = await (asked ? update.eq(col, c.clipId) : fillOrReplaceStandIn(update, col, c))
       .select('id, course_code')
@@ -3161,8 +3180,10 @@ async function linkPhraseSlotsByWords({ db, recordist, role, text, audioId, logg
     .filter((l) => side(l.role) === side(role) && spokenWordsKey(l.text) === key)
   for (const line of lines) {
     const col = `${line.role}_audio_id`
+    const standIns = await standInsStillLive(db, line.copies, line.role, logger)
     for (const c of line.copies) {
       if (c.holder || c.pendingSwap) continue
+      if (c.standIn && !standIns.has(c.standIn)) continue
       const { data, error } = await fillOrReplaceStandIn(db.from('course_practice_phrases').update({ [col]: audioId }).eq('id', c.phraseId), col, c)
         .select('id, course_code')
       if (error) { logger.error(`[Recordist] phrase link failed for ${c.phraseId}: ${error.message}`); continue }
@@ -3273,9 +3294,13 @@ async function sameWordsGaps({ db, recordist }) {
   const langs = await phraseQueueLanguages(db)
   if (langs.has(recordist.language)) {
     const plan = await getPhrasePlan(db)
-    for (const line of recordist.spellings.flatMap((sp) => plan.byVoice.get(sp) || [])) {
+    const phraseLines = recordist.spellings.flatMap((sp) => plan.byVoice.get(sp) || [])
+    // Only the known side has stand-ins; one read per 100 clips, not one per line.
+    const standIns = await standInsStillLive(db, phraseLines.filter((l) => l.role === 'known').flatMap((l) => l.copies), 'known', console)
+    for (const line of phraseLines) {
       for (const c of line.copies) {
         if (c.holder || c.pendingSwap) continue
+        if (c.standIn && !standIns.has(c.standIn)) continue
         // The copy's OWN words: copies merged across courses may differ in punctuation (job #198).
         op(c.courseCode, 'phrase', line.role, c.text || line.text, { target: 'phrase', phrase_id: c.phraseId }, c.standIn || null)
       }
