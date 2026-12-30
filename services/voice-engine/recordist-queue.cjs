@@ -136,7 +136,7 @@ const encouragementLines = require('./encouragement-lines.cjs')
 const { primaryPhraseCourse, phraseTrackKey } = require('./booth-home.cjs')
 const langService = require('../language-code-service.cjs')
 // List building only: a path that links or replaces a clip calls the plain reader and gets the live row (cs #450).
-const { clipFactsById } = require('./clip-facts.cjs')
+const { clipFactsById, clipFactsLookAgain } = require('./clip-facts.cjs')
 
 /**
  * THE QUEUE'S OWN CACHE — one in-process read of `buildLanguageLines` per
@@ -3918,6 +3918,7 @@ async function podTextSwapReport(db, { apply = false, switched = null, logger = 
  * @returns {Promise<{lines: Array, total, recorded, remaining, uncast, duplicatesCollapsed}>}
  */
 async function buildQueue(db, recordist, { includeRecorded = false, quarryMaxSeed, maskRejectedHistory = true } = {}) {
+  clipFactsLookAgain() // this list uses no clip fact older than this moment (cs #450)
   const language = await cachedLanguageLines(db, recordist.language, { quarryMaxSeed, cache: new Map() })
   // By VOICE ID, for a policy voice and a cast-only voice alike (linesForVoice). A voice whose own takes make a
   // course's LEGO intros also reads that course's once-recorded intro pieces first (job #210, intro-piece-lines.cjs).

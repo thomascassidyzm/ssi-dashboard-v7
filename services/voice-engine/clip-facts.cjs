@@ -13,6 +13,9 @@
  *     transaction (trigger course_audio_audit), whoever made it: Popty, a tool, or direct SQL. Before answering, the
  *     log is read for rows newer than the last look (at most every SYNC_MS) and each clip named there is forgotten.
  *     voice_id, text and origin are NOT NULL, so no change to them can miss that log.
+ *   - lookAgain() makes the next answer wait for a new look, however recent the last one. Every booth list build calls
+ *     it as it starts, and so does every write that drops a language's lines, so no list is made from facts older than
+ *     its own start or the take just saved: what reading live would have given.
  *   - changed_at is the START of the writing transaction, so each look goes back OVERLAP_MS, and every
  *     DEEP_EVERY_MS goes back DEEP_OVERLAP_MS for a long transaction that committed late.
  *   - A clip the database did not return is never remembered: "not found" is always asked live.
@@ -20,8 +23,9 @@
  *     the fact expires (18 to 30 hours). Takes are unaffected: they read the live row before replacing a clip.
  *   - A log read that fails, or more changes than MAX_PAGES holds: nothing remembered is used, the read is live.
  *
- * Off until enable(getDb) is called (the Popty server does; scripts never do), and then only for that one client;
- * POPTY_CLIP_FACTS=off returns to a live read every time.
+ * Off until enable(getDb) is called, and then only for that one client. The Popty server's call is one line of its own
+ * in recordist-router.cjs, added once tools/recording/booth-list-compare.cjs has passed from main; until it is there
+ * every list reads live. Taking that line out, or POPTY_CLIP_FACTS=off and a restart, goes back to reading live.
  */
 'use strict'
 const fs = require('fs')
@@ -45,7 +49,9 @@ function createClipFacts({ now = () => Date.now(), logger = console, file = null
   let syncedTo = 0 // every change that began before this is accounted for
   let deepAt = 0
   let failedAt = -Infinity
-  let syncing = null
+  let syncing = null // { want, done } while a look is running
+  let looksAsked = 0 // moves at each lookAgain()
+  let lookedFor = 0 // the newest lookAgain() a finished look has answered
   let seen = new Map() // audit row id -> when seen
   let seq = 0 // moves at each forgetting; a read that began before it must not store what it forgot
   let clearedSeq = 0
@@ -102,16 +108,22 @@ function createClipFacts({ now = () => Date.now(), logger = console, file = null
 
   /** True when what is remembered may be used now. */
   async function current(db) {
-    if (now() - syncedTo < SYNC_MS) return true
-    if (now() - failedAt < RETRY_MS) return false
-    if (!syncing) {
-      syncing = look(db).then(() => true, (err) => {
-        failedAt = now(); n.failed += 1
-        logger.warn(`[ClipFacts] change log unread, reading clips live for a minute: ${err.message}`)
-        return false
-      }).finally(() => { syncing = null })
+    const need = looksAsked
+    for (;;) {
+      if (lookedFor >= need && now() - syncedTo < SYNC_MS) return true
+      if (now() - failedAt < RETRY_MS) return false
+      if (syncing && syncing.want < need) { await syncing.done; continue } // it began before the write we must see
+      if (!syncing) {
+        const mine = { want: looksAsked }
+        mine.done = look(db).then(() => { lookedFor = mine.want; return true }, (err) => {
+          failedAt = now(); n.failed += 1
+          logger.warn(`[ClipFacts] change log unread, reading clips live for a minute: ${err.message}`)
+          return false
+        }).finally(() => { syncing = null })
+        syncing = mine
+      }
+      return syncing.done
     }
-    return syncing
   }
 
   const expired = (fact, id) => now() - fact.at > MAX_AGE_MS * (0.75 + (parseInt(String(id).slice(0, 2), 16) || 0) / 512)
@@ -184,7 +196,7 @@ function createClipFacts({ now = () => Date.now(), logger = console, file = null
     logger.info(`[ClipFacts] ${KINDS.map((k) => `${k}=${store[k].size}`).join(' ')} loaded, last checked ${new Date(syncedTo).toISOString()}`)
   }
 
-  return { byId, enable(getDb) { if (!liveDb) { liveDb = getDb; load() } } }
+  return { byId, lookAgain() { looksAsked += 1 }, enable(getDb) { if (!liveDb) { liveDb = getDb; load() } } }
 }
 
 const shared = createClipFacts({
@@ -193,4 +205,4 @@ const shared = createClipFacts({
     `clip-facts-${process.env.PRODUCTION_API_PORT || process.env.PORT || 'default'}.json`),
 })
 
-module.exports = { KINDS, createClipFacts, clipFactsById: shared.byId, enableClipFacts: shared.enable }
+module.exports = { KINDS, createClipFacts, clipFactsById: shared.byId, enableClipFacts: shared.enable, clipFactsLookAgain: shared.lookAgain }

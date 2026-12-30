@@ -54,11 +54,18 @@ async function roomToStart() {
  */
 function guardedLive(client) {
   const state = { reads: 0, slowestMs: 0, stopped: null }
+  let last = Promise.resolve()
   const stop = (why) => {
     state.stopped ||= `STOPPED after ${state.reads} live reads: ${why}`
     throw new Error(state.stopped)
   }
-  async function send(query) {
+  /** One read at a time, however many the caller starts together. */
+  function send(query) {
+    const turn = last.then(() => sendNow(query))
+    last = turn.catch(() => {})
+    return turn
+  }
+  async function sendNow(query) {
     if (state.stopped) throw new Error(state.stopped)
     const { freeMB } = dbFreeMemory()
     if (freeMB == null || freeMB < FLOOR_MB) stop(`database free memory ${freeMB ?? 'unknown'} MB, floor ${FLOOR_MB}`)
@@ -219,4 +226,5 @@ async function main() {
   }
 }
 
-main().catch((e) => { console.error(e.message); process.exitCode = 2 })
+module.exports = { roomToStart, guardedLive, clipsByIds, changesSince, valueOf, same }
+if (require.main === module) main().catch((e) => { console.error(e.message); process.exitCode = 2 })

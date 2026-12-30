@@ -114,6 +114,7 @@ function backgroundEntry(promise) {
 // once-a-minute language re-read above running around the clock for every language — the cost rule 1
 // exists to stop. Work run inside asBackgroundWarm() reads through the cache but never renews it.
 const { AsyncLocalStorage } = require('async_hooks')
+const { clipFactsLookAgain } = require('./clip-facts.cjs')
 const backgroundWarmCtx = new AsyncLocalStorage()
 function asBackgroundWarm(fn) { return backgroundWarmCtx.run(true, fn) }
 
@@ -132,6 +133,7 @@ function onLanguageQueueInvalidated(fn) { INVALIDATE_LISTENERS.add(fn); return (
  * write path that can change what a language's queue looks like.
  */
 function invalidateLanguageQueueCache(language) {
+  clipFactsLookAgain() // the write that called this may have changed a clip in place (cs #450)
   scheduleRewarm(language)
   for (const fn of INVALIDATE_LISTENERS) { try { fn(language) } catch { /* a listener never blocks a write */ } }
   if (!language) {
