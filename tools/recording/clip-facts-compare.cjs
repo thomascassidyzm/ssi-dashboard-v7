@@ -14,7 +14,10 @@
  *
  * LIVE COST, all by index: up to 10 pages of the change log (twice), one read of ids made since, and two reads per 100
  * clips at most (2,000 clips: about 40 small reads), one at a time.
- * Exit 1 on any difference that a change made during the run does not explain.
+ *
+ * STOPS ITSELF (cs #528): starts only on two readings of 1,200 MB free memory a minute apart, and stops for good under
+ * 1,000 MB, when the memory log is missing or stale, at the first failed read, and at any read over 3 seconds.
+ * Exit 1 on any difference that a change made during the run does not explain; 2 when it stopped or never started.
  */
 'use strict'
 require('dotenv').config({ quiet: true })
@@ -22,6 +25,7 @@ const fs = require('fs')
 const os = require('os')
 const path = require('path')
 const { createClipFacts, KINDS } = require('../../services/voice-engine/clip-facts.cjs')
+const { dbFreeMemory, FLOOR_MB } = require('../../services/shared/db-memory-floor.cjs')
 const { openNightlyCopy } = require('../lib/nightly-copy-client.cjs')
 
 const arg = (name, fallback) => { const i = process.argv.indexOf(name); return i > 0 ? process.argv[i + 1] : fallback }
@@ -31,6 +35,50 @@ const COLS = 'id, voice_id, text, origin'
 const valueOf = { voice: (r) => r.voice_id, voiceText: (r) => ({ voice: r.voice_id, text: r.text }), origin: (r) => r.origin || null }
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b)
 const quiet = { info() {}, warn: (m) => console.warn(m) }
+const START_MB = 1200
+const SLOWEST_READ_MS = 3000
+
+/** Two readings over a minute apart (the log gains a line a minute), both at START_MB or more, or no run. */
+async function roomToStart() {
+  for (let i = 0; i < 2; i += 1) {
+    if (i) await new Promise((done) => setTimeout(done, 70_000))
+    const { freeMB } = dbFreeMemory()
+    if (freeMB == null || freeMB < START_MB) throw new Error(`NOT STARTED: database free memory ${freeMB ?? 'unknown'} MB, needs ${START_MB} twice`)
+  }
+}
+
+/**
+ * The live client with the stops on every read, clip-facts' own included. The first stop is final: clip-facts answers a
+ * failed log read by reading clips live instead, and here that must not happen.
+ */
+function guardedLive(client) {
+  const state = { reads: 0, slowestMs: 0, stopped: null }
+  const stop = (why) => {
+    state.stopped ||= `STOPPED after ${state.reads} live reads: ${why}`
+    throw new Error(state.stopped)
+  }
+  async function send(query) {
+    if (state.stopped) throw new Error(state.stopped)
+    const { freeMB } = dbFreeMemory()
+    if (freeMB == null || freeMB < FLOOR_MB) stop(`database free memory ${freeMB ?? 'unknown'} MB, floor ${FLOOR_MB}`)
+    state.reads += 1
+    const began = Date.now()
+    const result = await query.abortSignal(AbortSignal.timeout(SLOWEST_READ_MS))
+    const ms = Date.now() - began
+    state.slowestMs = Math.max(state.slowestMs, ms)
+    if (ms >= SLOWEST_READ_MS) stop(`a read took ${ms} ms, limit ${SLOWEST_READ_MS}`)
+    if (result.error) stop(result.error.message)
+    return result
+  }
+  const wrap = (query) => new Proxy(query, {
+    get(t, k) {
+      if (k === 'then') return (ok, bad) => send(t).then(ok, bad)
+      const v = t[k]
+      return typeof v === 'function' ? (...a) => wrap(v.apply(t, a)) : v
+    },
+  })
+  return { state, from: (table) => wrap(client.from(table)) }
+}
 
 async function rowsOf(read, what) {
   const { data, error } = await read
@@ -70,7 +118,8 @@ async function sampleFromCopy(copy) {
 }
 
 async function main() {
-  const live = require('../../services/supabase-client.cjs').getClient()
+  await roomToStart()
+  const live = guardedLive(require('../../services/supabase-client.cjs').getClient())
   const savedFile = arg('--saved')
   const copy = await openNightlyCopy({ app: 'clip-facts-compare' })
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'clip-facts-'))
@@ -144,6 +193,7 @@ async function main() {
     console.log(`Facts taken ${new Date(takenAt).toISOString()}; ${changed.length} clips changed since, ${deleted.size} of them deleted.`)
     console.table(tally)
     console.log(`${ids.length} clips compared, ${wrong} unexplained differences.`)
+    console.log(`${live.state.reads} live reads, slowest ${live.state.slowestMs} ms.`)
     if (copy.failures.length) console.log(`Copy reads that failed, so the sample is short: ${copy.failures.join('; ')}`)
     process.exitCode = wrong ? 1 : 0
   } finally {
