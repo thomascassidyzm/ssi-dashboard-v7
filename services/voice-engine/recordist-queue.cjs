@@ -135,6 +135,8 @@ const introSentences = require('./intro-sentence-lines.cjs')
 const encouragementLines = require('./encouragement-lines.cjs')
 const { primaryPhraseCourse, phraseTrackKey } = require('./booth-home.cjs')
 const langService = require('../language-code-service.cjs')
+// List building only: a path that links or replaces a clip calls the plain reader and gets the live row (cs #450).
+const { clipFactsById } = require('./clip-facts.cjs')
 
 /**
  * THE QUEUE'S OWN CACHE — one in-process read of `buildLanguageLines` per
@@ -1737,10 +1739,10 @@ async function buildLanguageLines(db, language, { quarryMaxSeed = DEFAULT_MAX_SE
   // TAKE G CLIPS ARE READ HERE TOO, in the same one call. A Take G line is
   // scored by its own slot alone and a second round trip for them would be
   // pure latency on a page that has already been tuned twice for it.
-  const slotVoiceById = await fetchClipVoices(db, [
+  const slotVoiceById = await clipFactsById('voice', db, [
     ...sentences.map((s) => s.target_audio_id),
     ...sentences.flatMap((s) => (Array.isArray(s.takeg_audio_ids) ? s.takeg_audio_ids : [])),
-  ])
+  ], fetchClipVoices)
 
   const byBucket = new Map()
   // The minimal set's own arithmetic, so the screen can say how big the job is
@@ -2278,7 +2280,7 @@ async function buildLanguageLines(db, language, { quarryMaxSeed = DEFAULT_MAX_SE
     for (const seed of seeds) {
       linkedIds.push(seed.known_audio_id, seed.target1_audio_id, seed.target2_audio_id)
     }
-    const clipVoice = await audioVoicesById(db, linkedIds)
+    const clipVoice = await clipFactsById('voice', db, linkedIds, audioVoicesById)
     // The ORIGIN of every clip a castOn-with-`synthetic` slot holds, so a slot
     // held only by synthetic speech can be told from one holding a human take.
     // Read only for those (course, role) slots: one live course's prompts today.
@@ -2293,7 +2295,7 @@ async function buildLanguageLines(db, language, { quarryMaxSeed = DEFAULT_MAX_SE
           if (cast[role] && cast[role].synthetic && seed[`${role}_audio_id`]) wantOrigin.push(seed[`${role}_audio_id`])
         }
       }
-      for (const [id, origin] of (await audioOriginsById(db, wantOrigin)).entries()) {
+      for (const [id, origin] of (await clipFactsById('origin', db, wantOrigin, audioOriginsById)).entries()) {
         if (origin && origin !== 'human') syntheticIds.add(id)
       }
     }
@@ -2467,7 +2469,7 @@ async function buildLanguageLines(db, language, { quarryMaxSeed = DEFAULT_MAX_SE
       servedLegos.push({ lego, seed, at: seedPosition(seed, runningOrder) * 100 + lego.lego_index })
     }
     servedLegos.sort((a, b) => a.at - b.at)
-    const legoClips = await audioVoiceTextById(db, servedLegos.flatMap(({ lego }) => SEED_TARGET_ROLES.map((r) => lego[`${r}_audio_id`])))
+    const legoClips = await clipFactsById('voiceText', db, servedLegos.flatMap(({ lego }) => SEED_TARGET_ROLES.map((r) => lego[`${r}_audio_id`])), audioVoiceTextById)
     const legoSeen = new Map()
     const legoFills = new Map() // line -> { fills: [voice], empty: copies with a silent slot }
     for (const { lego, at } of servedLegos) {
@@ -2585,7 +2587,7 @@ async function buildLanguageLines(db, language, { quarryMaxSeed = DEFAULT_MAX_SE
       // estate's own statement that this piece is done, and by whom. Resolved
       // to a voice rather than left as "has audio", because a slot filled by
       // somebody else is not this recordist's take (#378, 2026-09-03).
-      const pieceVoice = await audioVoicesById(db, quarry.pieces.map((p) => p.audioId))
+      const pieceVoice = await clipFactsById('voice', db, quarry.pieces.map((p) => p.audioId), audioVoicesById)
 
       quarry.pieces.forEach((piece, i) => {
         byBucket.get(bucket).push({
@@ -2828,7 +2830,7 @@ async function buildPhrasePlan(db, memo = new Map()) {
     const phrases = (maxSeed ? await stage(`phrases:${code}`, () => readCoursePhrases(db, code, maxSeed)) : []).map(phraseTextSwaps.overlay)
     const slotIds = new Set()
     for (const p of phrases) for (const col of ['known_audio_id', 'target1_audio_id', 'target2_audio_id']) if (p[col]) slotIds.add(p[col])
-    const voiceOf = await stage(`clips:${code}`, () => clipVoicesById(db, [...slotIds]))
+    const voiceOf = await stage(`clips:${code}`, () => clipFactsById('voice', db, [...slotIds], clipVoicesById))
     const ownClips = new Map()
     for (const [id, voice] of voiceOf) if (allSpellings.has(voice)) ownClips.set(id, voice)
     const planRoles = {}
@@ -3392,10 +3394,10 @@ async function fetchEnglishLegoInputs(db, recordist) {
       const maxSeed = Math.max(0, ...seeds.filter((s) => s.course_code === c).map((s) => s.seed_number))
       if (maxSeed) phrases.push(...await readCoursePhrases(db, c, maxSeed))
     }
-    const introVoices = await audioVoiceTextById(db, legos.map((l) => l.presentation_audio_id))
+    const introVoices = await clipFactsById('voiceText', db, legos.map((l) => l.presentation_audio_id), audioVoiceTextById)
     // Which LEGO known slots hold the clone stand-in (cs #622): those are owed a real take.
     const standInCourses = new Set(englishLegos.standInLegoCoursesFor(recordist))
-    const knownVoices = await audioVoicesById(db, legos.filter((l) => standInCourses.has(l.course_code)).map((l) => l.known_audio_id))
+    const knownVoices = await clipFactsById('voice', db, legos.filter((l) => standInCourses.has(l.course_code)).map((l) => l.known_audio_id), audioVoicesById)
     const value = {
       cloneHeldIds: new Set(legos.filter((l) => standInCourses.has(l.course_code) && l.known_audio_id &&
         isReplaceableStandIn({ courseCode: l.course_code, role: 'known', voiceId: knownVoices.get(l.known_audio_id) })).map((l) => String(l.known_audio_id))),
@@ -3446,7 +3448,7 @@ async function fetchPodEnglishInputs(db, recordist) {
     const sentences = await pagedRead((from, to) => db.from('listening_pod_sentences')
       .select('id, pod_id, scene_number, global_order, speaker, target_text, known_text, known_audio_id')
       .in('pod_id', podIds).order('id').range(from, to))
-    const slotVoiceById = await fetchClipVoices(db, sentences.map((s) => s.known_audio_id))
+    const slotVoiceById = await clipFactsById('voice', db, sentences.map((s) => s.known_audio_id), fetchClipVoices)
     const podCastByCourse = await fetchPodCastByCourse(db, (pods || []).map((p) => p.course_code))
     const value = { podIds, pods: pods || [], sentences, slotVoiceById, podCastByCourse }
     podEnglishInputCache.set(key, { at: Date.now(), value })
