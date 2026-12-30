@@ -38,6 +38,8 @@ const PAD = 0.05       // pause kept either side of a cut
 const FADE = 0.015     // fade in/out on every piece
 // How far either side of the word gap a silence may sit and still count as overlapping it.
 const SLACK_S = 0.05
+// How far outside the gap between the two timed words a cut may sit and still count as between them.
+const WORD_TOL = 0.02
 
 const sentencesOf = (text) => String(text || '').split(BOUNDARY).map((s) => s.trim()).filter(Boolean)
 const tokens = (s) => String(s || '').split(/\s+/).filter(Boolean)
@@ -161,16 +163,35 @@ function pieceTimings (timings, unit, window) {
  * Pure: the measured pause at every sentence join of a planned take (cs #149, #528's rule of 30 Dec 2026).
  * `healed` = splice.py's unbroken quiet runs, NOT interiorGaps: that merges runs up to 70 ms of sound apart, and a cut
  * at the middle of such a gap can sit on the consonant between them. A join is clean when the cut and the PAD kept
- * either side of it lie inside one quiet run. `pause` is that run's length in seconds, 0 when the cut is in no run.
+ * either side of it lie inside one quiet run AND the cut falls between the two words: the hush before a final k, t or p
+ * is quiet too, and a cut there leaves the consonant on the wrong side (review #376). `pause` is that run's length in
+ * seconds, 0 when the cut is in no run. `why` (null = clean) is 'word-gap', 'tight' or 'inside-word'.
  */
-function joinPauses (cuts, healed) {
+function joinPauses (cuts, healed, timings) {
   const EPS = 0.001
   return cuts.map((c) => {
     const run = healed.find(([a, b]) => a - EPS <= c.at && c.at <= b + EPS)
     const pause = run ? Math.round((run[1] - run[0]) * 1000) / 1000 : 0
-    const clean = c.source === 'silence' && !!run && c.at - PAD >= run[0] - EPS && c.at + PAD <= run[1] + EPS
-    return { after: c.after, at: Math.round(c.at * 1000) / 1000, pause, source: c.source, clean }
+    const words = [timings.ends[c.after], timings.starts[c.after + 1]]
+    const padded = !!run && c.at - PAD >= run[0] - EPS && c.at + PAD <= run[1] + EPS
+    const between = c.at >= words[0] - WORD_TOL && c.at <= words[1] + WORD_TOL
+    const why = c.source !== 'silence' ? 'word-gap' : !padded ? 'tight' : !between ? 'inside-word' : null
+    return { after: c.after, at: Math.round(c.at * 1000) / 1000, pause, source: c.source, words, why, clean: why === null }
   })
 }
 
-module.exports = { joinPauses, settleWordGapCut, BOUNDARY, EDGE, MERGE_S, PAD, FADE, sentencesOf, interiorGaps, gapForBoundary, sentenceSpans, planCuts, pieceWindows, ffmpegPieceArgs, pieceTimings }
+/**
+ * Pure: why a line of cuts.json may not be filed or used (null = fine). cut() never writes such a line, so this only
+ * catches a file from before the pause check, or one changed since.
+ */
+function uncleanCut (e) {
+  if (e.refused) return e.pieces.length ? 'refused, but has pieces' : null
+  const n = e.sentences.length
+  if (n < 2) return null
+  if (!Array.isArray(e.joins) || e.joins.length !== n - 1) return 'pauses never measured'
+  if (!e.joins.every((j) => j.clean === true)) return 'a join is not clean'
+  if (e.pieces.length !== n) return `${e.pieces.length} pieces for ${n} sentences`
+  return e.pieces.every((p) => p.seamOk === true) ? null : 'a cut edge is not quiet'
+}
+
+module.exports = { joinPauses, uncleanCut, settleWordGapCut, BOUNDARY, EDGE, MERGE_S, PAD, FADE, sentencesOf, interiorGaps, gapForBoundary, sentenceSpans, planCuts, pieceWindows, ffmpegPieceArgs, pieceTimings }

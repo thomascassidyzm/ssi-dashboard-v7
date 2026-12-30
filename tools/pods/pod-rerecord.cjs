@@ -286,6 +286,8 @@ async function rmsFrames (file) {
 const probe = async (f) => parseFloat((await execFileP('ffprobe', ['-v', 'quiet', '-show_entries', 'format=duration', '-of', 'csv=p=0', f])).stdout)
 
 async function cut () {
+  // A stopped run must leave no earlier cuts for publish or plan to pick up.
+  for (const f of ['cuts.json', 'cut-refusals.json', 'cut-joins.json']) fs.rmSync(st(f), { force: true })
   const takes = readJ('takes.json'); const clips = await takeClips()
   const rowsById = new Map(readJ('rows-before.json').map((r) => [r.id, r]))
   fs.mkdirSync(st('takes'), { recursive: true }); fs.mkdirSync(st('pieces'), { recursive: true })
@@ -309,12 +311,12 @@ async function cut () {
         plan.cuts = plan.cuts.map((c) => cuts.settleWordGapCut(c, clip.word_timings, frames))
       }
       // A join with too little quiet round it would clip a consonant: the line stays whole, so no piece of it is cut or filed.
-      entry.joins = cuts.joinPauses(plan.cuts, healed)
+      entry.joins = cuts.joinPauses(plan.cuts, healed, clip.word_timings)
       const line = { g: t.g, rowId, voiceId: clip.voice_id, joins: entry.joins, whole: null }
       joins.push(line)
-      const stayWhole = (reason) => { line.whole = reason; refusals.push({ g: t.g, reason }); out[rowId] = { ...entry, pieces: [], refused: reason } }
-      const tight = entry.joins.flatMap((j, i) => (j.clean ? [] : [`join ${i + 1} (${j.pause.toFixed(2)} s)`]))
-      if (tight.length) { stayWhole(`pause too short to cut cleanly: ${tight.join(', ')}`); continue }
+      const stayWhole = (reason, kinds) => { line.whole = reason; refusals.push({ g: t.g, reason, kinds }); out[rowId] = { ...entry, pieces: [], refused: reason } }
+      const unclean = entry.joins.flatMap((j, i) => (j.clean ? [] : [`join ${i + 1} ${j.why} (${j.pause.toFixed(2)} s)`]))
+      if (unclean.length) { stayWhole(`no clean cut: ${unclean.join(', ')}`, [...new Set(entry.joins.filter((j) => !j.clean).map((j) => j.why))]); continue }
       const windows = cuts.pieceWindows(plan.cuts.map((c) => c.at), dur, plan.cuts.map((c) => (c.source === 'word-gap' ? 0 : undefined)))
       for (let i = 0; i < plan.units.length; i++) {
         const file = st(`pieces/${t.g}_${i}.mp3`)
@@ -329,7 +331,7 @@ async function cut () {
           cutDb: [plan.cuts[i - 1], plan.cuts[i]].filter(Boolean).map((c) => c.db ?? null), headDb: head, tailDb: tail, peakDb: peak, seamOk: loud.length === 0, timings: cuts.pieceTimings(clip.word_timings, plan.units[i], windows[i]) })
       }
       const loud = entry.pieces.filter((p) => !p.seamOk).map((p) => p.i + 1)
-      if (loud.length) { stayWhole(`cut edge not quiet: sentence ${loud.join(', ')}`); continue }
+      if (loud.length) { stayWhole(`cut edge not quiet: sentence ${loud.join(', ')}`, ['loud-edge']); continue }
     }
     out[rowId] = entry
   }
@@ -339,7 +341,11 @@ async function cut () {
   for (const r of refusals) console.log(`  refused row ${r.g}: ${r.reason}`)
   console.log(`pause at every sentence join, in seconds (${joins.reduce((n, l) => n + l.joins.length, 0)} joins on ${joins.length} lines; also in cut-joins.json):`)
   for (const l of joins) console.log(`  row ${l.g}: ${l.joins.map((j) => j.pause.toFixed(2)).join(', ')}${l.whole ? `  STAYS WHOLE: ${l.whole}` : ''}`)
-  console.log(`lines not cut, to stay whole: ${refusals.length ? refusals.map((r) => r.g).join(', ') : 'none'}`)
+  // By reason, for the person who decides what happens to them. A line with two reasons is under both, counted once.
+  const byKind = {}
+  for (const r of refusals) for (const k of r.kinds || ['other']) (byKind[k] = byKind[k] || []).push(r.g)
+  console.log(`lines not cut: ${refusals.length} (plan --whole-if-unmatched plays them whole, except a line whose take is missing)`)
+  for (const [k, gs] of Object.entries(byKind)) console.log(`  ${k}: ${gs.join(', ')}`)
 }
 
 /**
@@ -375,8 +381,15 @@ async function refuseFiledId (sb, id) {
   if (error) throw error
   if (data) throw new Error(`clip ${id} is already filed, so its sound may not be replaced`)
 }
-async function publish () {
+/** cuts.json for the stages that file or use its pieces: stops on any line the pause check did not pass. */
+function cleanCuts () {
   const out = readJ('cuts.json'); if (!out) throw new Error('run cut first')
+  const bad = Object.values(out).flatMap((e) => { const why = cuts.uncleanCut(e); return why ? [`row ${e.g}: ${why}`] : [] })
+  if (bad.length) throw new Error(`cuts.json has ${bad.length} lines not cut cleanly, run cut again: ${bad.join('; ')}`)
+  return out
+}
+async function publish () {
+  const out = cleanCuts()
   const pub = readJ('published.json', {})
   // Ids are chosen and saved before their upload: a run stopped between the upload and the row reuses the same id and
   // file name next time, so no file is left over and none is made twice.
@@ -463,7 +476,7 @@ function takeProblem (r, t, e, voiceNow) {
 
 function plan () {
   const rows = readJ('rows-before.json'); const speakers = readJ('speakers-before.json'); const picks = readJ('picks.json')
-  const takes = readJ('takes.json'); const out = readJ('cuts.json'); const pub = readJ('published.json', {})
+  const takes = readJ('takes.json'); const out = cleanCuts(); const pub = readJ('published.json', {})
   const switchPlan = { podId: POD_ID, jobLabel: JOB, rows: [], speakers: { before: speakers, after: recastSpeakers(speakers, picks, LANG) } }
   const left = []
   const voiceNow = new Map(castedRows().map((c) => [c.row.id, c.voiceId]))
