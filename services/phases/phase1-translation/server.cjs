@@ -80,7 +80,7 @@ const supabase = supabaseUrl && supabaseKey
   : null;
 
 // Queue polling configuration
-const QUEUE_POLL_INTERVAL = parseInt(process.env.QUEUE_POLL_INTERVAL) || 3000; // 3 seconds
+const QUEUE_POLL_INTERVAL = parseInt(process.env.QUEUE_POLL_INTERVAL) || 5 * 60 * 1000; // 5 minutes (was 3 s): each check is a read of the live database (cs #450)
 let queuePollerActive = false;
 
 // Validate config
