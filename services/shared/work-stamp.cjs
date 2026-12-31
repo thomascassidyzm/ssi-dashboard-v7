@@ -64,7 +64,8 @@ const WORK_ROUTE = [
 // reader mid-session would watch their takes fail for minutes. Instead a take that finished within TAKE_QUIET_MS
 // holds the restart even after the gate shuts (the reader is mid-session; one every ~10 s), for at most
 // TAKE_HOLD_MAX_MS from drain start, after which only an upload actually in flight holds it.
-function TAKE_ROUTE_RE () { return /^\/api\/recording\/voice\/[^/]+\/take$/; }
+// Two doors save a take: the booth, and the older course recording page (cs #282), which posts to its own course route.
+function TAKE_ROUTE_RE () { return /^\/api\/(recording\/voice\/[^/]+\/take|production\/[^/]+\/recording\/upload)$/; }
 const TAKE_ROUTE = TAKE_ROUTE_RE();
 const TAKE_QUIET_MS = 90 * 1000;
 const TAKE_HOLD_MAX_MS = 10 * 60 * 1000;
