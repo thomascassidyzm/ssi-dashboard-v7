@@ -1,8 +1,8 @@
 -- What the booth's clip memory (services/voice-engine/clip-facts.cjs, cs #450) rests on, asked of the nightly copy:
 -- the trigger that writes the change log, the columns that must refuse NULL, and the index its log read needs.
 -- READ-ONLY. DEFINITIONS ONLY: the nightly backup leaves out the rows of content_audit_log, so the copy cannot show
--- what a log read costs or how many clips change in an hour (cs #454, 31 Dec 2026). The time of the real log reads
--- comes from tools/recording/clip-facts-compare.cjs, which stops itself at any read over 3 seconds.
+-- what a log read costs or how many clips change in an hour (cs #454, 31 Dec 2026). clip-facts-compare.cjs gives only
+-- an upper limit for a log read: the slowest of all its live reads.
 -- Run: set -a; . /home/tomcassidy/ssi-restore/qa-copy.env; set +a
 --      psql "$DATABASE_URL" -X -f tools/qa-copy/clip-change-log.sql
 SET default_transaction_read_only = on;
