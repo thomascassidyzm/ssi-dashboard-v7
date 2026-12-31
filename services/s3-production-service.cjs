@@ -230,6 +230,7 @@ async function uploadRawTake({ key, buffer, contentType = 'application/octet-str
 // That is a real, permanent absence — resolveRawKey returns null for it, and
 // callers MUST say "no original was kept" rather than showing a dead player.
 const RAW_KEY_SHAPE = /^raw\/[^\s]+$/
+const PARKED_KEY_SHAPE = /^booth-parked\/[A-Za-z0-9_-]+\/\d{4}-\d{2}-\d{2}\/[A-Za-z0-9-]+\.(webm|ogg|m4a|wav|mp3|bin)$/
 
 /**
  * The raw original's S3 key for a mastered object, or null if none was kept.
@@ -355,6 +356,17 @@ async function getJsonObject(key) {
 // it must never become a general way to read any object in the bucket.
 async function getRawTakeBuffer(rawKey) {
   if (!RAW_KEY_SHAPE.test(String(rawKey || ''))) return null
+  return readTakeBytes(rawKey)
+}
+
+// The bytes of one take the booth set aside (booth-parked/<voice>/<day>/<id>.<ext>, booth-parked-takes.cjs), or null.
+// Audio only, and only that prefix, for the same reason (cs #948).
+async function getParkedTakeBuffer(parkedKey) {
+  if (!PARKED_KEY_SHAPE.test(String(parkedKey || ''))) return null
+  return readTakeBytes(parkedKey)
+}
+
+async function readTakeBytes(rawKey) {
   try {
     const response = await s3Client.send(new GetObjectCommand({ Bucket: BUCKET, Key: rawKey }))
     const chunks = []
@@ -385,6 +397,7 @@ module.exports = {
   resolveRawKey,
   getRawSignedUrl,
   getRawTakeBuffer,
+  getParkedTakeBuffer,
   audioFileExists,
   uploadRecording,
   uploadRawTake,

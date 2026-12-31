@@ -163,6 +163,7 @@ const boothUploadConcurrency = require('./booth-upload-concurrency.cjs')
 // booth-take-upload.cjs, which the sample gate's recorder hash covers (job #575).
 const { parseMultipartTake, DEFAULT_TAKE_MIME, MAX_TAKE_BYTES } = require('./booth-take-upload.cjs')
 const boothParkedTakes = require('./booth-parked-takes.cjs')
+const boothRefile = require('./booth-refile.cjs')
 
 /**
  * Run the production upload handler and capture what it would have sent,
@@ -2194,7 +2195,9 @@ module.exports = function createRecordistRouter({
         audioData: audioBase64,
         mimeType,
         metadata: { mode: 'script', cadence: 'natural', role, kind: metaKind, text: resolved.text, voiceId: recordist.voiceId, ...(spokenText ? { spokenText } : {}), ...(resolved.legoId ? { legoId: resolved.legoId } : {}) },
-        provenance: { recorded_by: recordist.email || recordist.displayName, mode: 'recordist', recording_device: device || null },
+        // refileProvenance: set in-process by the /parked/refile route alone (the original date, who accepted it).
+        provenance: { recorded_by: recordist.email || recordist.displayName, mode: 'recordist', recording_device: device || null,
+          ...(req.refileProvenance || {}) },
       },
     }, innerRes)
     if (captured.status >= 400 || !captured.body || !captured.body.success) {
@@ -2231,17 +2234,22 @@ module.exports = function createRecordistRouter({
     return knownWordsClipResponse(req, res, recordist, resolved.text)
   }
 
-  async function knownWordsClipResponse(req, res, recordist, words) {
+  /** This voice's newest filed clip of these words, or null. */
+  async function newestClipOfWords(recordist, words) {
     const { data, error } = await db()
       .from('course_audio')
-      .select('id, s3_key')
+      .select('id, s3_key, created_at')
       .eq('language', recordist.language)
       .in('voice_id', recordist.spellings)
       .in('text_normalized', audioKeyCandidates(words))
       .order('created_at', { ascending: false })
       .limit(1)
     if (error) throw new Error(`known take clip lookup failed: ${error.message}`)
-    const row = data && data[0]
+    return (data && data[0]) || null
+  }
+
+  async function knownWordsClipResponse(req, res, recordist, words) {
+    const row = await newestClipOfWords(recordist, words)
     if (!row) return res.status(404).json({ error: 'No stored take for this line yet', reason: 'no_take' })
     const url = await s3.getAudioSignedUrl(row.id, 3600, { s3Key: row.s3_key })
     if (req.query.json === '1') return res.json({ audioId: row.id, s3Key: row.s3_key, url, variant: 'processed' })
@@ -3093,6 +3101,63 @@ module.exports = function createRecordistRouter({
       res.status(err.status || 500).json({ error: err.message })
     } finally {
       takesInFlight -= 1
+      if (releaseLine) releaseLine()
+    }
+  })
+
+  // ── 2b. a set-aside take, put back through (booth-refile.cjs, cs #948) ─────────────────────────────
+  // One take of one voiceover line per call; { parkedId, okBy, okBasis, dryRun }. DRY unless dryRun is exactly false.
+  // Never a booth key: an admin or an agent whose key may change takes. A refusal files nothing and parks nothing new.
+  const parkedReader = boothRefile.createParkedReader({ s3 })
+  let refiling = false
+  router.post('/voice/:voiceId/parked/refile', async (req, res) => {
+    if (!(await requireAdminOrAgent(req, res, 'takes:write'))) return
+    // Somebody recording comes first, and one of these at a time.
+    if (refiling || takesInFlight > 0) return res.status(429).json({ error: 'a take is being saved; try again shortly', reason: 'booth_busy' })
+    refiling = true
+    let releaseLine = null
+    try {
+      const { parkedId, okBy, okBasis, dryRun } = req.body || {}
+      const { voiceId } = req.params
+      const recordist = await recordistOr404(req, res)
+      if (!recordist) return
+      const check = await loadSetupRow(recordist.voiceId)
+      if (setupCheck.locksScript(check)) return res.status(423).json({ error: 'this voice has not passed its setup check', reason: 'setup_check_required' })
+      const manifestKey = boothRefile.manifestKeyFor(voiceId, parkedId)
+      const manifest = manifestKey ? await parkedReader.manifest(manifestKey) : null
+      const parsed = manifest ? videoVoiceovers.parseVoiceoverLineId(manifest.lineId) : null
+      const resolved = parsed ? videoVoiceovers.resolveVoiceoverLine(parsed, recordist) : null
+      if (resolved) releaseLine = await lineLock.acquire(boothUploadConcurrency.lineLockKey({ voiceId, lineId: manifest.lineId, text: resolved.text }))
+      const clip = resolved ? await newestClipOfWords(recordist, resolved.text) : null
+      const refusal = boothRefile.refusalFor({
+        manifest, voiceId, resolved, okBy, okBasis,
+        existing: clip ? { audioId: clip.id, filedAt: clip.created_at } : null,
+        newerParked: resolved ? await parkedReader.newerThan(manifest) : null,
+      })
+      if (refusal) { const { status, ...body } = refusal; return res.status(status).json(body) }
+      const bytes = await s3.getParkedTakeBuffer(manifest.audioKey)
+      if (!bytes || bytes.buffer.length !== manifest.bytes) return res.status(409).json({ error: 'the kept original is missing or not the size it was stored at', reason: 'bytes_differ' })
+      const about = { parkedId: manifest.id, lineId: manifest.lineId, text: resolved.text, recordedAt: manifest.parkedAt }
+      if (dryRun !== false) {
+        return res.json({ ok: true, dryRun: true, ...about, courseCode: resolved.courseCode, role: resolved.role, check: await boothRefile.checkCopy({ buffer: bytes.buffer, manifest, resolved, logger }) })
+      }
+      req.refileProvenance = boothRefile.provenanceFor({ manifest, okBy, okBasis })
+      const { res: innerRes, captured } = captureResponse()
+      await recordVoiceoverTake({
+        req, res: innerRes, recordist, parsed: { ...parsed, raw: manifest.lineId }, text: manifest.text,
+        audioBase64: bytes.buffer.toString('base64'), mimeType: manifest.mimeType || DEFAULT_TAKE_MIME, device: manifest.device,
+      })
+      const body = captured.body || {}
+      const filed = captured.status < 300 && !!body.audioId
+      if (filed) noteTaken(voiceId, manifest.lineId)
+      logger.log(`[BoothRefile]${new Date().toISOString()} voice=${voiceId} line=${manifest.lineId} parked=${manifest.id} filed=${filed} status=${captured.status} clip=${body.audioId || '-'} reason=${body.reason || '-'}`)
+      if (!filed) return res.status(captured.status >= 400 ? captured.status : 409).json({ ...body, ok: false, ...about })
+      res.json({ ok: true, dryRun: false, ...about, audioId: body.audioId, rawKey: body.rawKey })
+    } catch (err) {
+      logger.error(`[BoothRefile] ${req.params.voiceId}: ${err.message}`)
+      res.status(err.status || 500).json({ error: err.message })
+    } finally {
+      refiling = false
       if (releaseLine) releaseLine()
     }
   })
