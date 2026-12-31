@@ -35,7 +35,7 @@ test('ids: each once and lower-cased; none, a bad one and more than the limit ar
   assert.match(parseIds(many(MAX_IDS + 1)).error, /at most 200/)
 })
 
-test('open flags of any course and either case are shown, all of them; closed and lapsed ones are not', async () => {
+test('open flags of any course and either case are shown, all of them; lapsed ones are listed apart with both versions; closed ones are not', async () => {
   const db = mockDb({
     course_audio: [clip(A, { audio_revision: 2 })],
     audio_flags: [
@@ -51,6 +51,7 @@ test('open flags of any course and either case are shown, all of them; closed an
   })
   const { clips } = await clipMarks(db, [A])
   assert.deepEqual(clips[0].openFlags.map((f) => f.reason), ['clipped', 'noisy', 'wrong word'])
+  assert.deepEqual(clips[0].lapsedFlags.map((f) => [f.reason, f.flagVersion, f.clipVersion]), [['earlier sound', 1, 2]])
 })
 
 test('wanted for re-recording and other spoken words are shown; an older revision\'s words are not', async () => {

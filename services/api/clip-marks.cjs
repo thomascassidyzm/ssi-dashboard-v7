@@ -12,6 +12,9 @@
  * said differently (#528, 2026-12-31; this route only, saysOtherWords is unchanged). Nothing here is a verdict: a person judges.
  *
  * "Open" is decided by recut-english's own openFlagsOf, one flag at a time, so the list and the tool cannot disagree.
+ * A clip-queue flag nobody resolved, raised on an older version of the clip than the one it has now, is not open there. It
+ * is listed apart, in lapsedFlags, with both version numbers: the new sound may have the same fault, or the flag may have
+ * been saved with no version of its own (#528, 2026-12-31).
  * Any read that fails, or that may have been cut short, is an error for the whole request: an unread flag must never
  * look like no flag. An id with no clip is named in notFound.
  */
@@ -64,15 +67,16 @@ async function clipMarks (supabase, ids) {
   const clips = new Map((await withSpokenText(supabase, rows)).map((c) => [c.id, c])) // throws on a failed read
   const revisions = new Map(rows.map((c) => [c.id, c.audio_revision]))
   const open = new Map(ids.map((id) => [id, []]))
+  const lapsed = new Map(ids.map((id) => [id, []]))
   for (const f of flags) {
     if (openFlagsOf({ flags: [f] }).size) {
       open.get(f.audio_uuid.toLowerCase()).push({ from: 'audio_flags', course: f.course_code, status: f.status, reason: f.reason, by: f.flagged_by, at: f.created_at })
     }
   }
   for (const f of queue) {
-    if (openFlagsOf({ queue: [f], revisions }).size) {
-      open.get(f.audio_id).push({ from: 'audio_clip_flags', course: f.course_code, status: f.severity, reason: f.reason, by: f.source, at: f.raised_at })
-    }
+    const shown = { from: 'audio_clip_flags', course: f.course_code, status: f.severity, reason: f.reason, by: f.source, at: f.raised_at }
+    if (openFlagsOf({ queue: [f], revisions }).size) open.get(f.audio_id).push(shown)
+    else lapsed.get(f.audio_id).push({ ...shown, flagVersion: f.audio_revision, clipVersion: revisions.get(f.audio_id) })
   }
   return {
     asked: ids.length,
@@ -82,6 +86,7 @@ async function clipMarks (supabase, ids) {
         id, words: c.text, role: c.role, course: c.course_code, language: c.language, voiceId: c.voice_id,
         hasAudio: !!c.s3_key && !String(c.s3_key).startsWith('pending/'),
         openFlags: open.get(id),
+        lapsedFlags: lapsed.get(id),
         rerecordWanted: c.rerecord_wanted,
         recordedAsSaying: recordedAsSaying(c),
       }
