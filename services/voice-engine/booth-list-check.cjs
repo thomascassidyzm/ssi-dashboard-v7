@@ -111,9 +111,9 @@ if (require.main === module) {
   if (process.send) {
     // Started by Popty. If Popty restarts, this must not read on alone, and nobody else is left to clear the folder.
     process.on('disconnect', () => { fs.rmSync(dir, { recursive: true, force: true }); process.exit(2) })
-    // Popty comes first: this one yields the processor, and is the one to go if the machine runs out of memory.
+    // Popty comes first: this one yields the processor. Its out-of-memory score stays Popty's own: systemd stops all of
+    // Popty if any process in its unit is killed for memory (OOMPolicy=stop), so it must not be made likelier to go.
     try { os.setPriority(10) } catch { /* not vital */ }
-    try { fs.writeFileSync('/proc/self/oom_score_adj', '800') } catch { /* not vital */ }
   }
   // It leaves at once: the booth code keeps timers and the copy keeps a connection.
   build(which, voiceId, dir).then(() => process.exit(0), (e) => {
