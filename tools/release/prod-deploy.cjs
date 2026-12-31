@@ -35,7 +35,7 @@ const CLONE = process.env.POPTY_DEPLOY_CLONE || path.join(HOME, ".cs-builds", "p
 // 20 Dec clean-out of watson-1 removed it and nothing shipped until 30 Dec). Vercel CLI = the SSi staging route's version.
 const CACHE = path.join(HOME, ".cache", "cs-prebuilt");
 const NODE = "v22.23.3", NODE_SHA256 = "df450af89261115ef9f9e3830c3eeb2cc9213b63c720b1af623cb5dcbe2e02de"; // linux-x64 .tar.xz
-const VERCEL_CLI = "65.15.0";
+const VERCEL_CLI = "65.15.0", CLI_BEFORE = "2026-12-30"; // its hundreds of dependencies are open ranges: nothing published later is taken
 const STATE = path.join(HOME, ".local", "state", "watson-builds");
 const FAILED = path.join(STATE, "popty-prod-failed.sha");
 const HOUR_FLOOR_MS = 55 * 60e3; // "hourly": a 10-min tick, and at most one ship per ~hour
@@ -74,6 +74,7 @@ function ensureTools() {
   const nodeDir = path.join(CACHE, "node22"), cliDir = path.join(CACHE, "vercel-cli");
   const findNode = () => fs.existsSync(nodeDir) && fs.readdirSync(nodeDir).find((d) => d.startsWith("node-v22") && fs.existsSync(path.join(nodeDir, d, "bin", "node")));
   const vercel = path.join(cliDir, "node_modules", ".bin", "vercel");
+  const { VERCEL_TOKEN: _never, ...bare } = process.env; // downloaded code never sees the token
   const fetchInto = (dest, what, fill) => {
     log(`${what} missing; fetching it`);
     fs.mkdirSync(CACHE, { recursive: true });
@@ -91,10 +92,10 @@ function ensureTools() {
     const name = `node-${NODE}-linux-x64`;
     fetchInto(path.join(nodeDir, name), `node ${NODE}`, (tmp) => {
       const tar = path.join(tmp, "node.tar.xz");
-      sh("curl", ["-fsSL", "--retry", "3", "--max-time", "300", "-o", tar, `https://nodejs.org/dist/${NODE}/${name}.tar.xz`]);
+      sh("curl", ["-fsSL", "--retry", "3", "--max-time", "300", "-o", tar, `https://nodejs.org/dist/${NODE}/${name}.tar.xz`], { env: bare });
       const got = crypto.createHash("sha256").update(fs.readFileSync(tar)).digest("hex");
       if (got !== NODE_SHA256) throw new Error(`checksum ${got} is not the published one`);
-      sh("tar", ["-xJf", tar, "-C", tmp]);
+      sh("tar", ["-xJf", tar, "-C", tmp], { env: bare });
       return path.join(tmp, name);
     });
   }
@@ -103,8 +104,8 @@ function ensureTools() {
     fetchInto(cliDir, `vercel CLI ${VERCEL_CLI}`, (tmp) => {
       const dir = path.join(tmp, "cli");
       fs.mkdirSync(dir);
-      sh("npm", ["install", "--prefix", dir, "--ignore-scripts", "--no-audit", "--no-fund", "--silent", `vercel@${VERCEL_CLI}`], { env: { ...process.env, PATH } });
-      sh(path.join(dir, "node_modules", ".bin", "vercel"), ["--version"], { env: { ...process.env, PATH } });
+      sh("npm", ["install", "--prefix", dir, "--ignore-scripts", "--no-audit", "--no-fund", "--loglevel=error", `--before=${CLI_BEFORE}`, `vercel@${VERCEL_CLI}`], { env: { ...bare, PATH }, timeout: 600000 });
+      sh(path.join(dir, "node_modules", ".bin", "vercel"), ["--version"], { env: { ...bare, PATH } });
       return dir;
     });
   }
