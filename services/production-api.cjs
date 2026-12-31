@@ -2626,6 +2626,14 @@ app.get('/api/mission-control/jobs', async (req, res) => {
 })
 
 /**
+ * GET /api/mission-control/builds-now
+ * The light build list: queue length, scheduled restarts, running builds. Two statements at most.
+ * Same access as GET /api/mission-control/jobs above: if a gate goes on one, put it on both.
+ */
+app.get('/api/mission-control/builds-now',
+  require('./mission-control-builds-now.cjs').buildsNowHandler({ supabaseClient, logger }))
+
+/**
  * POST /api/mission-control/jobs/:jobId/stop
  * Stop a job - proxies to course-builder for build jobs, Phase 8 for audio jobs
  */
