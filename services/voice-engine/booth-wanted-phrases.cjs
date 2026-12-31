@@ -712,7 +712,13 @@ const FREE_SECTION = require('./booth-pins-nv2-free-section.json')
 // cs #877 goes ahead of the free section: its ranks are negative, and it is first in the list so a line on both shows once, here.
 const NO_PRACTICE_FIRST = LINES_877.map(({ id, ...pin }, i) => Object.freeze({
   ...pin, lineId: `${id.startsWith('lego:') ? id : `phrase:${id}`}:${pin.role}`, rank: i - LINES_877.length }))
-const FIRST_ON_CARD = Object.freeze(NO_PRACTICE_FIRST.concat(FREE_SECTION.lines.flatMap(([id, text, roles], rank) =>
+// cs #948: voiceover lines whose take the room check set aside and still refuses go ahead of everything, so the reader
+// says those few again first. A pinned voiceover line keeps its id, so its take files as it always did; once recorded
+// it goes back to its own card. `lines` = [voiceover line id, words].
+const VOICEOVER_AGAIN = require('./booth-pins-voiceover.json')
+const VOICEOVER_FIRST = VOICEOVER_AGAIN.lines.map(([lineId, text], i) => Object.freeze({
+  lineId, voiceId: VOICEOVER_AGAIN.voiceId, text, rank: i - VOICEOVER_AGAIN.lines.length - LINES_877.length, pinReason: VOICEOVER_AGAIN.reason, pinnedAt: VOICEOVER_AGAIN.pinnedAt }))
+const FIRST_ON_CARD = Object.freeze(VOICEOVER_FIRST.concat(NO_PRACTICE_FIRST, FREE_SECTION.lines.flatMap(([id, text, roles], rank) =>
   Object.entries(FREE_SECTION.voices).filter(([role]) => !roles || roles.includes(role)).map(([role, voiceId]) => Object.freeze({
     lineId: `${id}:${role}`, role, voiceId, text, rank, pinReason: FREE_SECTION.reason, pinnedAt: FREE_SECTION.pinnedAt })))))
 
@@ -722,9 +728,9 @@ function firstOnCardFor(line, spellings, pins = FIRST_ON_CARD) {
   return pins.find((p) => (spellings || []).includes(p.voiceId) && line.id === p.lineId && spokenWordsKey(line.text) === spokenWordsKey(p.text)) || null
 }
 
-/** The pin entry for this seed-sentence line, or null. */
+/** The pin entry for this seed-sentence line, or this voiceover line (cs #948), or null. */
 function pinnedSeedFor(line, spellings, pins = FIRST_ON_CARD) {
-  return line && line.kind === 'seed' ? firstOnCardFor(line, spellings, pins) : null
+  return line && (line.kind === 'seed' || line.kind === 'voiceover') ? firstOnCardFor(line, spellings, pins) : null
 }
 
 /** Put the FIRST_ON_CARD lines ahead of the other pinned lines, by rank. Every other line keeps its place and order. */

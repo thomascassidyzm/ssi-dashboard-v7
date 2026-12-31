@@ -3957,7 +3957,7 @@ function pinIntroLines(lines, recordist, recordedKeys) {
       wantedPhrases.pinnedSeedFor(l, recordist.spellings) // a seed sentence, the same way (cs #850)
     if (!pin) return l
     if (isLineRecorded(l, { recordedKeys, spellings: recordist.spellings })) return l
-    if (l.kind !== 'lego' && l.kind !== 'seed') pinnedWords.add(spokenWordsKey(l.text))
+    if (l.kind !== 'lego' && l.kind !== 'seed' && l.kind !== 'voiceover') pinnedWords.add(spokenWordsKey(l.text))
     // A pin's own reason and date, drawn under the line (cs #633·AQ); none = the booth says nothing (cs #572·AT).
     return { ...l, kind: PINNED_KIND, ...(pin.pinReason ? { pinReason: pin.pinReason, pinnedAt: pin.pinnedAt || null } : {}) }
   })
