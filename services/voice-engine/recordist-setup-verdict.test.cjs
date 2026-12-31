@@ -62,6 +62,45 @@ describe('analyseSamples', () => {
   })
 })
 
+describe('short words are judged on their voice, not the silence round it (cs #948)', () => {
+  const tone = (seconds, db) => {
+    const x = new Float32Array(16000 * 2)
+    const amp = 10 ** (db / 20) * Math.SQRT2
+    for (let i = 0; i < x.length; i++) {
+      const voiced = i >= 8000 && i < 8000 + seconds * 16000
+      x[i] = voiced ? amp * Math.sin(2 * Math.PI * 200 * i / 16000) : 1e-4 * Math.sin(2 * Math.PI * 90 * i / 16000)
+    }
+    return analyseSamples(x)
+  }
+  const flags = (m) => judgeSetupCheck([{ id: 'w', ...m }]).perTake[0].flags
+  it('a quarter-second word at a good level is not far', () => {
+    const m = tone(0.24, -30)
+    expect(m.speechDb).toBeLessThan(-32)
+    expect(flags(m)).not.toContain('far')
+  })
+  it('the same word from too far away is still far, and so is a click', () => {
+    expect(flags(tone(0.24, -36))).toContain('far')
+    expect(flags(tone(0.02, -24))).toContain('far')
+  })
+  it('a longer take reads exactly as before', () => {
+    const m = tone(1, -31)
+    expect(m.voicedDb).toBe(m.speechDb)
+  })
+})
+
+describe('only a mic whose name proves it is external gets the -35 distance line (cs #948)', () => {
+  const { verdictThresholdsFor, SETUP_VERDICT, RAW_SETUP_VERDICT } = require('./recordist-setup-check.cjs')
+  const raw = (label, cls = 'plugged_in') => verdictThresholdsFor(`${label} · capture:pro · got:ec0ns1agc0@48k · class:${cls} · Mozilla/5.0`)
+  it('names seen in the booth', () => {
+    for (const l of ['Blue Snowball: USB Audio:1,0: Mic', 'Default - Blue Snowball: USB Audio:0,0: Mic', 'NEOM USB (0d8c:0014)']) expect(raw(l).SPEECH_MIN_DB).toBe(-35)
+  })
+  it('built-in, phone and unknown mics keep -32, and an unknown raw mic keeps its raw noise lines', () => {
+    for (const l of ['Internal Mic', 'MacBook Air Microphone (Built-in)', 'Default', 'default mic', 'Microphone', 'Microphone (Realtek USB Audio)', 'USB2.0 HD UVC WebCam']) expect(raw(l).SPEECH_MIN_DB).toBe(SETUP_VERDICT.SPEECH_MIN_DB)
+    expect(raw('Blue Snowball USB', 'phone')).toBe(SETUP_VERDICT)
+    expect(raw('Default').NOISE_FLOOR_MAX_DB).toBe(RAW_SETUP_VERDICT.NOISE_FLOOR_MAX_DB)
+  })
+})
+
 describe('job #444 guards', () => {
   it('measure version is bumped past the rounded-clipFracPct take shape', () => {
     expect(MEASURE_VERSION).toBeGreaterThanOrEqual(3)
