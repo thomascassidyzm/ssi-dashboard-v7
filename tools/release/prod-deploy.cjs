@@ -19,6 +19,7 @@
 //   --dry-run     decide and say, build nothing         --build-only  build, upload nothing
 // Exit 0 shipped or nothing to do · 1 failed (a failed build is not retried until main moves)
 "use strict";
+const crypto = require("crypto");
 const fs = require("fs");
 const os = require("os");
 const path = require("path");
@@ -30,7 +31,11 @@ const DOMAIN = "popty.app";
 const REMOTE = "https://github.com/thomascassidyzm/ssi-dashboard-v7.git";
 const HOME = os.homedir();
 const CLONE = process.env.POPTY_DEPLOY_CLONE || path.join(HOME, ".cs-builds", "popty-prod-prebuilt");
-const CACHE = path.join(HOME, ".cache", "cs-prebuilt"); // shared with the Zenjin/SSi prebuilt routes: node + vercel CLI
+// The build's node and vercel CLI. A cache: any clean-up may delete it, and ensureTools() puts it back (cs #468: the
+// 20 Dec clean-out of watson-1 removed it and nothing shipped until 30 Dec). Vercel CLI = the SSi staging route's version.
+const CACHE = path.join(HOME, ".cache", "cs-prebuilt");
+const NODE = "v22.23.3", NODE_SHA256 = "df450af89261115ef9f9e3830c3eeb2cc9213b63c720b1af623cb5dcbe2e02de"; // linux-x64 .tar.xz
+const VERCEL_CLI = "65.15.0";
 const STATE = path.join(HOME, ".local", "state", "watson-builds");
 const FAILED = path.join(STATE, "popty-prod-failed.sha");
 const HOUR_FLOOR_MS = 55 * 60e3; // "hourly": a 10-min tick, and at most one ship per ~hour
@@ -64,11 +69,46 @@ async function liveDeployment() {
   return { id: d.id, sha: d.meta && d.meta.githubCommitSha, createdMs: d.createdAt || d.created, state: d.readyState };
 }
 
-function nodeBin() {
-  const dir = path.join(CACHE, "node22");
-  const found = fs.existsSync(dir) && fs.readdirSync(dir).find((d) => d.startsWith("node-v22") && !d.endsWith(".xz"));
-  if (!found) throw new Error(`no node 22 in ${dir} (the Zenjin/SSi prebuilt routes fetch it; run one, or add it)`);
-  return path.join(dir, found, "bin");
+// Each tool is built in a side folder and renamed into place, so a half-finished fetch is never used.
+function ensureTools() {
+  const nodeDir = path.join(CACHE, "node22"), cliDir = path.join(CACHE, "vercel-cli");
+  const findNode = () => fs.existsSync(nodeDir) && fs.readdirSync(nodeDir).find((d) => d.startsWith("node-v22") && fs.existsSync(path.join(nodeDir, d, "bin", "node")));
+  const vercel = path.join(cliDir, "node_modules", ".bin", "vercel");
+  const fetchInto = (dest, what, fill) => {
+    log(`${what} missing; fetching it`);
+    fs.mkdirSync(CACHE, { recursive: true });
+    const tmp = fs.mkdtempSync(path.join(CACHE, ".fetch-"));
+    try {
+      const made = fill(tmp);
+      fs.mkdirSync(path.dirname(dest), { recursive: true });
+      if (fs.existsSync(dest)) fs.renameSync(dest, `${dest}.broken-${Date.now()}`);
+      fs.renameSync(made, dest);
+    } catch (e) {
+      throw new Error(`BUILD TOOLS MISSING, nothing ships until fixed: could not fetch ${what}: ${String(e.message || e).split("\n")[0]}`);
+    } finally { fs.rmSync(tmp, { recursive: true, force: true }); }
+  };
+  if (!findNode()) {
+    const name = `node-${NODE}-linux-x64`;
+    fetchInto(path.join(nodeDir, name), `node ${NODE}`, (tmp) => {
+      const tar = path.join(tmp, "node.tar.xz");
+      sh("curl", ["-fsSL", "--retry", "3", "--max-time", "300", "-o", tar, `https://nodejs.org/dist/${NODE}/${name}.tar.xz`]);
+      const got = crypto.createHash("sha256").update(fs.readFileSync(tar)).digest("hex");
+      if (got !== NODE_SHA256) throw new Error(`checksum ${got} is not the published one`);
+      sh("tar", ["-xJf", tar, "-C", tmp]);
+      return path.join(tmp, name);
+    });
+  }
+  const PATH = `${path.join(nodeDir, findNode(), "bin")}:${process.env.PATH}`;
+  if (!fs.existsSync(vercel)) {
+    fetchInto(cliDir, `vercel CLI ${VERCEL_CLI}`, (tmp) => {
+      const dir = path.join(tmp, "cli");
+      fs.mkdirSync(dir);
+      sh("npm", ["install", "--prefix", dir, "--ignore-scripts", "--no-audit", "--no-fund", "--silent", `vercel@${VERCEL_CLI}`], { env: { ...process.env, PATH } });
+      sh(path.join(dir, "node_modules", ".bin", "vercel"), ["--version"], { env: { ...process.env, PATH } });
+      return dir;
+    });
+  }
+  return { PATH, vercel };
 }
 
 async function main() {
@@ -91,9 +131,7 @@ async function main() {
   log(v.why + (v.ship ? "" : " — no build"));
   if (!v.ship || DRY) return;
 
-  const PATH = `${nodeBin()}:${process.env.PATH}`;
-  const vercel = path.join(CACHE, "vercel-cli", "node_modules", ".bin", "vercel");
-  if (!fs.existsSync(vercel)) throw new Error(`no vercel CLI at ${vercel}`);
+  const { PATH, vercel } = ensureTools();
   fs.mkdirSync(path.join(CLONE, ".vercel"), { recursive: true });
   fs.writeFileSync(path.join(CLONE, ".vercel", "project.json"), JSON.stringify({ orgId: TEAM, projectId: PROJECT }));
   const env = { ...process.env, PATH, VERCEL_TOKEN: TOKEN(), NODE_OPTIONS: "--max-old-space-size=6144" };
@@ -123,5 +161,5 @@ async function main() {
   log(`${head.slice(0, 9)} built in ${built} s (${files} files), uploaded in ${Math.round((Date.now() - t1) / 1000)} s; ${DOMAIN} → ${now && now.id} ${now && now.state} ${String(now && now.sha || "").slice(0, 9)}${ok ? "" : " — NOT this build"}`);
   if (!ok) process.exit(1);
 }
-module.exports = { decide, MARKER, HOUR_FLOOR_MS };
+module.exports = { decide, ensureTools, MARKER, HOUR_FLOOR_MS };
 if (require.main === module) main().catch((e) => { console.error(`popty-prod-deploy: FAILED ${String(e && e.message || e).split("\n")[0]}`); process.exit(1); });
