@@ -68,6 +68,19 @@ test('wanted for re-recording and other spoken words are shown; an older revisio
   assert.deepEqual(clips.map((x) => x.rerecordWanted), [{ reason: 'clipped' }, null, null])
 })
 
+test('a question mark in only one of recorded and filed words is shown, either way round; other end punctuation is not', async () => {
+  const cases = [
+    ['You are ready.', 'You are ready?', true], ['You are ready?', 'you are ready', true],
+    ['You are ready?', 'you are ready?', false], ['You are ready.', 'You are ready!', false],
+    ['你好。', '你好？', true], ['Είσαι έτοιμος.', 'Είσαι έτοιμος;', true],
+  ]
+  const { clips } = await clipMarks(mockDb({
+    course_audio: cases.map(([text], i) => clip(uuid(i), { text })),
+    clip_spoken_text: cases.map(([, spoken_text], i) => ({ audio_id: uuid(i), spoken_text, audio_revision: 1 })),
+  }), cases.map((_, i) => uuid(i)))
+  assert.deepEqual(clips.map((c) => c.recordedAsSaying), cases.map(([, said, shown]) => (shown ? said : null)))
+})
+
 test('an id with no clip is named; every clip of a full call is answered in the order asked', async () => {
   const ids = Array.from({ length: MAX_IDS }, (_, i) => uuid(i))
   const out = await clipMarks(mockDb({ course_audio: ids.slice(1).reverse().map((id) => clip(id)) }), ids)

@@ -8,7 +8,8 @@
  *
  * For each clip: its filed words, every OPEN flag from any course (audio_flags and the clip queue audio_clip_flags),
  * whether it is wanted for re-recording, and the words it is recorded as really saying when those differ from the filed
- * ones (case and end punctuation apart). Nothing here is a verdict: a person judges.
+ * ones. Case and end punctuation are ignored, except that a question mark in only one of the two is shown: a question is
+ * said differently (#528, 2026-12-31; this route only, saysOtherWords is unchanged). Nothing here is a verdict: a person judges.
  *
  * "Open" is decided by recut-english's own openFlagsOf, one flag at a time, so the list and the tool cannot disagree.
  * Any read that fails, or that may have been cut short, is an error for the whole request: an unread flag must never
@@ -21,6 +22,15 @@ const MAX_IDS = 200
 const CHUNK = 50 // keeps the database request's address short: audio_flags is asked for each id twice
 const ROW_CAP = 1000 // the database API returns at most this many rows and does not say when it stopped there
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/
+
+// Latin, full-width, Arabic and Armenian question marks; Greek's is a semicolon at the end.
+const asks = (text) => /[?？؟՞]|[;\u037e]\s*$/.test(String(text || ''))
+
+/** PURE. The recorded words when they differ from the filed ones, or when only one of the two is a question; else null. */
+function recordedAsSaying (clip) {
+  if (clip.spoken_text == null) return null
+  return saysOtherWords(clip, clip.text) || asks(clip.spoken_text) !== asks(clip.text) ? clip.spoken_text : null
+}
 
 /** PURE. { ids } lower-cased and each once, or { error } naming what is wrong. */
 function parseIds (raw) {
@@ -73,7 +83,7 @@ async function clipMarks (supabase, ids) {
         hasAudio: !!c.s3_key && !String(c.s3_key).startsWith('pending/'),
         openFlags: open.get(id),
         rerecordWanted: c.rerecord_wanted,
-        recordedAsSaying: saysOtherWords(c, c.text) ? c.spoken_text : null,
+        recordedAsSaying: recordedAsSaying(c),
       }
     }),
     notFound: ids.filter((id) => !clips.has(id)),
