@@ -5376,9 +5376,21 @@ kbd {
 /* A MINUTE-LONG MESSAGE (cs #873, isLongMessage): sized so the whole of it is on a phone screen at once, with the
    box above the line no taller than its label. Every ordinary line keeps the big size. */
 .recordist.fit .centre .line-target.long-message, .recordist.fit .centre .ready-line.long-message {
-  font-size: clamp(1rem, 4.4vw, 1.6rem); line-height: 1.38; letter-spacing: 0; max-width: 56ch;
+  font-size: clamp(0.95rem, 4vw, 1.6rem); line-height: 1.36; letter-spacing: 0; max-width: 56ch;
 }
 .recordist.fit .stage.has-long-message .centre-line > .line-above { flex: 0 0 auto; }
+/* While it is being read, the words get the room: what says nothing on a card of one line steps aside on a
+   phone. The "all uploaded" banner only: waiting and failed ones always show. */
+@media (max-width: 700px) {
+  .recordist.fit .stage.has-long-message .line-above { display: none; }
+  .recordist.fit:has(.stage.has-long-message) .safety-banner.done,
+  .recordist.fit:has(.stage.has-long-message) .where,
+  .recordist.fit:has(.stage.has-long-message) .ctl-jump { display: none; }
+}
+@media (max-width: 700px) and (max-height: 700px) {
+  .recordist.fit:has(.stage.has-long-message) .status,
+  .recordist.fit:has(.stage.has-long-message) .stage-auto { display: none; }
+}
 .recordist.fit .line-kind {
   margin: 0 0 0.6rem; font-size: 0.75rem; letter-spacing: 0.04em; text-transform: none; opacity: 1;
   color: var(--faint, #64748b); font-weight: 600;
