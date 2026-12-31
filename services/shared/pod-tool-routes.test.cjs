@@ -31,6 +31,7 @@ describe('arguments', () => {
   it('splice needs named lines', () => {
     expect(buildPodToolArgv('splice', C, { pod: POD }).error).toBeTruthy()
     expect(buildPodToolArgv('splice', C, { pod: POD, orders: '22,24' }).argv).toEqual([C, `--pod=${POD}`, '--orders=22,24', '--held-only'])
+    expect(buildPodToolArgv('splice', C, { pod: POD, orders: '22', recutEnglish: true }).argv).toEqual([C, `--pod=${POD}`, '--orders=22', '--recut-english', '--held-only'])
   })
   it('switch-clips takes no path', () => {
     expect(buildPodToolArgv('switch-clips', C, { pod: POD, plan: '/tmp/x.json' }).error).toBeTruthy()

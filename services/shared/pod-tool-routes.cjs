@@ -145,7 +145,7 @@ const POD_TOOLS = Object.freeze({
       orders: { flag: 'orders', re: /^\d{1,4}(,\d{1,4}){0,199}$/ }, // required: without it the tool walks the whole pod
     },
     required: ['pod', 'orders'],
-    bools: {},
+    bools: { recutEnglish: 'recut-english' }, // English pieces only: recut-english.cjs
     heldOnly: true,
     positional: (course) => [course],
   },

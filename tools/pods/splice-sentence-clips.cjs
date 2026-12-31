@@ -85,6 +85,8 @@
  *   node tools/pods/splice-sentence-clips.cjs <course> [--pod=pod-1]
  *        [--apply] [--conc=4] [--limit=N] [--margin=1.5]
  *
+ * --recut-english (with --held-only): cut the lines' English pieces again, and nothing else: recut-english.cjs.
+ *
  * --held-only (how Popty's route runs it, cs #149): a held copy only, one line at a time, the pod and the line checked
  * in the same transaction as the write, stopping at the first difference or error, and leaving an undo file the switch
  * tool runs: held-run.cjs. A line is refused unless its own recordings, both languages, are in the cast voices (wrongVoice).
@@ -144,6 +146,7 @@ const arg = (name, dflt) => {
 }
 const POD_SLUG = arg('pod', 'pod-1')
 const HELD_ONLY = process.argv.includes('--held-only')
+const RECUT_ENGLISH = process.argv.includes('--recut-english')
 const CONC = HELD_ONLY ? 1 : Number(arg('conc', 4))
 const LIMIT = Number(arg('limit', 0))
 const MARGIN_FLOOR = Number(arg('margin', 1.5))
@@ -282,6 +285,7 @@ if (!COURSE) {
 
 ;(async () => {
   const POD_ID = `${COURSE}:${POD_SLUG}`
+  if (RECUT_ENGLISH && !HELD_ONLY) throw new Error('--recut-english is for held copies only: it needs --held-only')
   const between = HELD_ONLY ? heldRun.startGuard('splice-sentence-clips') : async () => {}
   const mustBeHeld = async () => {
     if (!HELD_ONLY) return
@@ -309,6 +313,24 @@ if (!COURSE) {
   const joinsOf = HELD_ONLY ? loadJoins(runFile('joins.json'), POD_ID, sents || []) : new Map()
   const work = []
   const cueMapFailures = []
+  if (RECUT_ENGLISH) {
+    const scratch = fs.mkdtempSync(path.join(process.env.CS_SCRATCH || os.tmpdir(), 'recut-'))
+    let code = 1
+    try {
+      code = await require('./recut-english.cjs').run({
+        course: COURSE, podId: POD_ID, apply: APPLY, orders: ONLY_ORDERS, pod, sents: sents || [],
+        splitKnown: (row) => splitOn(row.known_text, hesitation ? SENTENCE_SPLIT_NO_ELLIPSIS : KNOWN_SPLIT),
+        cut: (src, n, outbase) => spliceAndGate(src, n, outbase, null),
+        download: async (id, file) => {
+          await execFileP('curl', ['-sL', '--fail', '--max-time', '60', '-o', file, `https://saysomethingin.app/api/audio/${id}`])
+          if (!fs.existsSync(file) || fs.statSync(file).size < 500) throw new Error('whole English clip download too small')
+        },
+        supabase, p8, heldRun, between, mustBeHeld, publishPiece, filedClip, keyOf: (t) => dbKey(normalizeForAudio(t)),
+        wrongVoice, sameWords, runFile, scratch, evidencePath,
+      })
+    } finally { fs.rmSync(scratch, { recursive: true, force: true }) }
+    process.exit(code)
+  }
   for (const s of sents || []) {
     let tSents, cue = null
     if (joinsOf.has(s.id)) {
