@@ -62,6 +62,32 @@ describe('analyseSamples', () => {
   })
 })
 
+describe('short words are judged on their voice, not the silence round it (cs #948)', () => {
+  const tone = (seconds, db) => {
+    const x = new Float32Array(16000 * 2)
+    const amp = 10 ** (db / 20) * Math.SQRT2
+    for (let i = 0; i < x.length; i++) {
+      const voiced = i >= 8000 && i < 8000 + seconds * 16000
+      x[i] = voiced ? amp * Math.sin(2 * Math.PI * 200 * i / 16000) : 1e-4 * Math.sin(2 * Math.PI * 90 * i / 16000)
+    }
+    return analyseSamples(x)
+  }
+  const flags = (m) => judgeSetupCheck([{ id: 'w', ...m }]).perTake[0].flags
+  it('a quarter-second word at a good level is not far', () => {
+    const m = tone(0.24, -30)
+    expect(m.speechDb).toBeLessThan(-32)
+    expect(flags(m)).not.toContain('far')
+  })
+  it('the same word from too far away is still far, and so is a click', () => {
+    expect(flags(tone(0.24, -36))).toContain('far')
+    expect(flags(tone(0.02, -24))).toContain('far')
+  })
+  it('a longer take reads exactly as before', () => {
+    const m = tone(1, -31)
+    expect(m.voicedDb).toBe(m.speechDb)
+  })
+})
+
 describe('job #444 guards', () => {
   it('measure version is bumped past the rounded-clipFracPct take shape', () => {
     expect(MEASURE_VERSION).toBeGreaterThanOrEqual(3)
