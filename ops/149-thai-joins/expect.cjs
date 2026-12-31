@@ -6,6 +6,7 @@ const {rowSwitch}=require(P+'pod-rerecord.cjs');const {sentencesOf}=require(P+'d
 const a=J(__dirname+'/joins-74.json'),t=J(B+'five/tha.json').lines,ch=J(B+'tha/final/changes.json')
 const live=new Map(J(__dirname+'/copy-read.json').lines.filter(x=>/^tha_for_eng:pod-1:/.test(x.id)).map(x=>[x.id.split(':').pop(),x]))
 const d={podId:'tha_for_eng:pod-1-new-voices',lines:Object.fromEntries(a.map(x=>[x.id,(x.corrected?x.proposed_pieces:x.old_pieces).map(s=>s.trim())]))}
+d.whole=Object.fromEntries(t.filter(x=>!d.lines[x.id]).map(x=>[x.id,x.target_text]))
 const m=readJoins(d,d.podId,t.map(x=>({id:x.id,target_text:x.target_text})))
 fs.writeFileSync(__dirname+'/joins.json',JSON.stringify(d,null,1)+'\n')
 console.log('live',live.size,'joins',m.size,'known_text in changes',Object.values(ch).filter(c=>c.known_text).length,Object.keys(Object.values(ch)[0]))

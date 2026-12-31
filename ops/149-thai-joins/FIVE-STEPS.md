@@ -7,8 +7,8 @@ Every step: run by a job that wrote none of the tools or files (never #149). Any
 ## Open points, with #528's rulings of 31 Dec. Do not start a course while one of its points is open
 1. **Step A (Turkish, Danish, Polish, Thai): yes in principle**, held copies only, if #816 passes it. #816 (31 Dec, reading only): sound once R3 and step 7 are corrected; both are corrected below. Turkish first, end to end, read back, before the other three. Stored name stays 'Scene N <name>'.
 2. **Label.** Learners do see it. The app must hide the leading 'Scene N ' on the label only. Lands after Friday's promotion, on #528's word. It must be LIVE before any of the four reaches learners.
-3. **Thai: OPEN until the joins change is reviewed and on Popty main** (1873d1bb8, on top of a6ae10b9b; not merged). No Thai copy, text save, recording or plan before that. #528: the Sunday 08:00Z slot stands only if all of this is done by Saturday 18:00Z.
-   - The joins for all 74 lines are written down: `five/tha-joins/joins.json` (sha256 starts 9f9f563eb57a), readable in `JOINS-74.md`, old clip ids in `joins-74.json`. 51 lines keep today's joins; 23 corrected lines have new ones: 3,7,9,13,14,38,56,57,67,68,73,77,79,83,85,117,119,121,132,133,135,137,141.
+3. **Thai: OPEN until the joins change is reviewed and on Popty main** (878bd624d, on top of a6ae10b9b; not merged). No Thai copy, text save, recording or plan before that. #528: the Sunday 08:00Z slot stands only if all of this is done by Saturday 18:00Z.
+   - The joins for all 74 lines are written down: `five/tha-joins/joins.json` (sha256 starts e58a2bad9ff9; it names all 142 lines once, 74 split and 68 whole, and the tools refuse a file that misses one), readable in `JOINS-74.md`, old clip ids in `joins-74.json`. 51 lines keep today's joins; 23 corrected lines have new ones: 3,7,9,13,14,38,56,57,67,68,73,77,79,83,85,117,119,121,132,133,135,137,141.
    - Checked on last night's copy (31 Dec 03:30Z): the old clip texts add up and the Thai and English counts match on 74 of 74.
    - The 23 were read against the new Thai and the English by a job that did not propose them (`READ-23.md`): 23 certain, 0 not certain. It was an AI reading text, not a native speaker.
    - Listen for two pauses in the takes: line 13 after สาราห์, line 14 before ตอนนี้.
@@ -18,7 +18,7 @@ Every step: run by a job that wrote none of the tools or files (never #149). Any
    - Each of the 74 needs its real sentence count in Thai's approved-cast.json.
 4. **English.** Linking approved clips that exist: yes, by 7b: dry run, two lines, then the rest, each on #528's word. Clips to record are all INSIDE the 400 / 28,854 already counted, none extra.
 5. **Swedish five (33, 94, 95, 221, 226; 590 characters):** recorded in the FIRST TURKISH night, never 31 Dec. Same stops, 14,000 characters a night in all. The whole Swedish switch waits for them.
-6. **Missing English sentence clips:** cut from the line's own approved recording, as in the Dutch splice. #816: no existing tool does this for lines that stay in pieces. The splice skips a line whose target pieces are complete and does not check the voice of old English pieces. Until it is solved the voice check rightly fails 4 Swedish, 35 Turkish, 40 Danish, 31 Polish and 33 Thai lines. Proposed: on held copies only, the splice recuts a line's English from its new whole recording when any English piece is not in the cast voice, and leaves the target clips alone; the whole clip is linked first. Build only on #528's word.
+6. **Missing or old-voice English sentence clips:** #528 said yes on 31 Dec. The splice now has `recutEnglish` (5a7b1afb5, on top of a6ae10b9b; not merged, not reviewed, never run on a real line). It cuts a line's English pieces from that line's own new whole English recording, on held copies only, and never writes a target clip. Used in 7c. It lands after Monday on #528's word. Until then the voice check rightly fails 4 Swedish, 35 Turkish, 40 Danish, 31 Polish and 33 Thai lines.
 7. **One version of the tools:** a run needs both a6ae10b9b (--gender) and `check-approved-cast.cjs` (on main). No course before a6ae10b9b is on Popty main, due Monday 4 January.
 8. **Danish, Polish and Thai have no held copy yet.** Copies and text saves need #528's word.
 
@@ -106,5 +106,13 @@ Route: `POST /api/production/<course>/link-clip`. **It WRITES unless the body sa
 4. Dry run all, with `"dryRun":true`. Any refusal = STOP and send it to #528. By the code a clip filed under another course is accepted; the dry run shows it. A call is NOT all-or-nothing: if one link is refused the good ones are still written, so after any refusal on apply read everything back before anything else.
 5. Apply two lines, read both back in both languages, then the rest on #528's word. Read all back: every English clip in the approved voice, no target clip changed.
 
+## 7c. English pieces from the new recording (writes on the held copy; #528's word)
+Only after the splice AND 7b: each line's whole English clip must already be the approved one.
+1. Dry run: `POST /api/admin/pods/<course>/splice` with `{"pod":"pod-1-new-voices","orders":"<every line in pieces>","recutEnglish":true}`, at most 200 lines a call. Each line is listed with its reason: already right, would recut, refused, or plays whole. It also says which pieces are cut and which are shared: the database keeps one clip per sentence and voice, so two lines that both say "Yes." use the same one.
+2. Any refused line = send the list to #528. A refused line is left exactly as it was.
+3. Apply two Turkish lines with `"apply":true`, read both back in both languages, then the rest on #528's word.
+4. Run it again without apply: every line must say already right, and nothing is written.
+5. Undo file: `splice.rollback-<time>.json` in the run's folder, put back through `POST /api/admin/pods/<course>/undo-clips`. It is newer than the splice's own undo files, so it goes first.
+
 ## Undo: last write first
-Splice (newest first), English links (the same calls with the two ids swapped), cast save, switch, then step A for the four courses.
+English pieces from 7c, splice (newest first), English links (the same calls with the two ids swapped), cast save, switch, then step A for the four courses.
