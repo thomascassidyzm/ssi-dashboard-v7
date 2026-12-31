@@ -23,6 +23,10 @@
  *
  *   node tools/pods/pod-rerecord.cjs <course> <stage> [--pod=pod-1] [--job=#216] [--go] [--gender=Staff:f] [--out=dir]
  *
+ * A language with no full stops (Thai) takes its sentences from joins.json in the evidence directory: sentence-joins.cjs.
+ * `plan --clips-today=<file>` (the live pod's lines, saved) lists every line that has several sentence clips today and
+ * would come out whole: a wording save empties them on the copy, so the copy alone cannot show the loss.
+ *
  * What it refuses: a drafted target line (never render unread text); a speaker it cannot place as m/f; a
  * language with no pod_voice_picks entry for either gender; a cut plan whose timed words are not the turn's
  * words. Refusals are listed, never skipped silently.
@@ -42,6 +46,7 @@ require('dotenv').config({ path: path.join(__dirname, '..', '..', '.env'), quiet
 require('dotenv').config({ path: path.join(__dirname, '..', '..', '.env.psql'), quiet: true })
 const { evidencePath } = require('../lib/evidence-path.cjs')
 const cuts = require('./drill-cuts.cjs')
+const { loadJoins, clipCounts, wentWhole } = require('./sentence-joins.cjs')
 const { startGuard, recordRun, report } = require('./held-run.cjs')
 const { normalizeForAudio, normalizeForDb } = require('../../services/shared/text-normalize.cjs')
 const { canonicalLanguage, canonicalVoiceId } = require('../../services/shared/clip-identity.cjs')
@@ -312,6 +317,7 @@ async function cut () {
   for (const f of ['cuts.json', 'cut-refusals.json', 'cut-joins.json']) fs.rmSync(st(f), { force: true })
   const takes = readJ('takes.json'); const clips = await takeClips()
   const rowsById = new Map(readJ('rows-before.json').map((r) => [r.id, r]))
+  const joinsOf = loadJoins(st('joins.json'), POD_ID, [...rowsById.values()])
   fs.mkdirSync(st('takes'), { recursive: true }); fs.mkdirSync(st('pieces'), { recursive: true })
   const out = {}; const refusals = []; const joins = []
   for (const [rowId, t] of Object.entries(takes)) {
@@ -321,19 +327,21 @@ async function cut () {
     const src = st(`takes/${t.g}.mp3`)
     if (!fs.existsSync(src)) await execFileP('curl', ['-sf', '--max-time', '60', '-o', src, s3Url(clip.s3_key)])
     const dur = await probe(src)
-    const sents = cuts.sentencesOf(row.target_text)
+    const sents = joinsOf.get(rowId) || cuts.sentencesOf(row.target_text)
     const entry = { g: t.g, rowId, takeId: clip.id, dur, role: t.role || 'target1', voiceId: clip.voice_id, sentences: sents, pieces: [] }
     if (sents.length > 1) {
       if (!clip.word_timings) { refusals.push({ g: t.g, reason: 'take has no word timings' }); out[rowId] = { ...entry, refused: 'no timings' }; continue }
       const healed = JSON.parse((await execFileP('python3', [SPLICER, src, '--silences'])).stdout).healed
-      const plan = cuts.planCuts(row.target_text, clip.word_timings, cuts.interiorGaps(healed, dur))
+      const timed = joinsOf.has(rowId) ? cuts.timingsByWord(row.target_text, clip.word_timings) : { ok: true, timings: clip.word_timings }
+      if (!timed.ok) { refusals.push({ g: t.g, reason: timed.reason }); out[rowId] = { ...entry, refused: timed.reason }; continue }
+      const plan = cuts.planCuts(row.target_text, timed.timings, cuts.interiorGaps(healed, dur), sents)
       if (!plan.ok) { refusals.push({ g: t.g, reason: plan.reason }); out[rowId] = { ...entry, refused: plan.reason }; continue }
       if (plan.cuts.some((c) => c.source === 'word-gap')) {
         const frames = await rmsFrames(src)
-        plan.cuts = plan.cuts.map((c) => cuts.settleWordGapCut(c, clip.word_timings, frames))
+        plan.cuts = plan.cuts.map((c) => cuts.settleWordGapCut(c, timed.timings, frames))
       }
       // A join with too little quiet round it would clip a consonant: the line stays whole, so no piece of it is cut or filed.
-      entry.joins = cuts.joinPauses(plan.cuts, healed, clip.word_timings)
+      entry.joins = cuts.joinPauses(plan.cuts, healed, timed.timings)
       const line = { g: t.g, rowId, voiceId: clip.voice_id, joins: entry.joins, whole: null }
       joins.push(line)
       const stayWhole = (reason, kinds) => { line.whole = reason; refusals.push({ g: t.g, reason, kinds }); out[rowId] = { ...entry, pieces: [], refused: reason } }
@@ -350,7 +358,7 @@ async function cut () {
         // splice-sentence-clips.cjs's seam gate: an internal seam edge is room tone — under -35 dB and 20 dB below the piece's own peak.
         const loud = [head, tail].filter((x) => x != null && (x > -35 || x > peak - 20))
         entry.pieces.push({ i, text: plan.units[i].text, file: path.basename(file), ...windows[i], dur: d, cutSource: [plan.cuts[i - 1], plan.cuts[i]].filter(Boolean).map((c) => c.source),
-          cutDb: [plan.cuts[i - 1], plan.cuts[i]].filter(Boolean).map((c) => c.db ?? null), headDb: head, tailDb: tail, peakDb: peak, seamOk: loud.length === 0, timings: cuts.pieceTimings(clip.word_timings, plan.units[i], windows[i]) })
+          cutDb: [plan.cuts[i - 1], plan.cuts[i]].filter(Boolean).map((c) => c.db ?? null), headDb: head, tailDb: tail, peakDb: peak, seamOk: loud.length === 0, timings: cuts.pieceTimings(timed.timings, plan.units[i], windows[i]) })
       }
       const loud = entry.pieces.filter((p) => !p.seamOk).map((p) => p.i + 1)
       if (loud.length) { stayWhole(`cut edge not quiet: sentence ${loud.join(', ')}`, ['loud-edge']); continue }
@@ -503,10 +511,19 @@ function plan () {
   const left = []
   const voiceNow = new Map(castedRows().map((c) => [c.row.id, c.voiceId]))
   const opts = { attachSplits: argv.includes('--attach-splits'), wholeIfUnmatched: argv.includes('--whole-if-unmatched'), emptyTakeg: argv.includes('--empty-takeg') }
+  const joinsOf = loadJoins(st('joins.json'), POD_ID, rows)
+  if (joinsOf.size && !opts.emptyTakeg) throw new Error('joins.json needs --empty-takeg: Take G is grouped by the full stops in the text') // newTakeg
+  const clipsTodayFile = flag('clips-today')
+  if (clipsTodayFile === true) throw new Error('--clips-today=<file>')
+  const clipsToday = clipsTodayFile ? clipCounts(JSON.parse(fs.readFileSync(clipsTodayFile, 'utf8'))) : new Map()
+  const uncounted = clipsTodayFile ? rows.filter((r) => !clipsToday.has(r.global_order)).map((r) => r.global_order) : []
+  if (uncounted.length) throw new Error(`--clips-today has no count for lines ${uncounted.join(', ')}`)
   for (const r of rows) {
     const t = takes[r.id]; const e = out[r.id]
     const why = takeProblem(r, t, e, voiceNow.get(r.id))
     if (why) { left.push({ g: r.global_order, why }); continue }
+    const now = joinsOf.get(r.id) || cuts.sentencesOf(r.target_text)
+    if (JSON.stringify(e.sentences) !== JSON.stringify(now)) throw new Error(`line ${r.global_order} was cut into other sentences than joins.json or its text gives now: run cut and publish again`)
     const sentences = e.refused ? null : e.sentences
     const sentenceClip = (i) => (sentences.length === 1 ? e.takeId : (pub[`${r.id}:${i}`] || {}).id || null)
     const sw = rowSwitch(r, sentences, e.takeId, sentenceClip, opts)
@@ -516,6 +533,15 @@ function plan () {
   writeJ('switch-plan.json', switchPlan); writeJ('switch-left.json', left)
   if (left.length) console.log(`WARNING: ${left.length} rows stay WHOLLY in the old voice; settle them (switch-left.json) before learners get this pod`)
   console.log(`switch plan: ${switchPlan.rows.length}/${rows.length} rows; not switchable: ${left.length}${left.length ? ' ' + JSON.stringify(left) : ''}`)
+  const lost = wentWhole(rows, switchPlan.rows, clipsToday, (r) => {
+    const e = out[r.id]
+    if (e.refused) return e.refused
+    if (e.sentences.length < 2) return 'one sentence, by its text or by joins.json'
+    return `${e.sentences.length} sentences, ${(r.sentence_known_audio_ids || []).filter(Boolean).length} English sentence clips`
+  })
+  writeJ('switch-went-whole.json', lost)
+  if (!clipsTodayFile) console.log('WARNING: no --clips-today, so a line whose wording was saved on this copy may lose its sentence clips WITHOUT being listed below')
+  console.log(`have several sentence clips today and would play WHOLE: ${lost.length}${lost.length ? ' (switch-went-whole.json) ' + lost.map((l) => `${l.g}: ${l.why}`).join('; ') : ''}`)
   const perVoice = {}; for (const r of switchPlan.rows) { const v = takes[r.id].voiceId; perVoice[v] = (perVoice[v] || 0) + 1 }
   console.log(`planned lines per voice: ${Object.entries(picks).map(([sex, p]) => `${p.name} (${sex}) ${perVoice[`cartesia_${p.voice_id}`] || 0}`).join(', ')}`)
   console.log(`dry run:  node tools/pods/switch-pod-clip-pointers.cjs ${st('switch-plan.json')}`)
@@ -559,6 +585,6 @@ module.exports = { dbKey, findExistingClip, voiceClips, refuseFiledId, speakerGe
 
 if (require.main === module) {
   const stages = { snapshot, render, cut, publish, plan, page }
-  if (!COURSE || !stages[STAGE]) { console.error(`usage: pod-rerecord.cjs <course> <${Object.keys(stages).join('|')}> [--pod=pod-1] [--job=#N] [--go] [--gender=Speaker:f,…] [--attach-splits] [--whole-if-unmatched] [--empty-takeg] [--held-only] [--out=dir]`); process.exit(1) }
+  if (!COURSE || !stages[STAGE]) { console.error(`usage: pod-rerecord.cjs <course> <${Object.keys(stages).join('|')}> [--pod=pod-1] [--job=#N] [--go] [--gender=Speaker:f,…] [--attach-splits] [--whole-if-unmatched] [--empty-takeg] [--clips-today=file] [--held-only] [--out=dir]`); process.exit(1) }
   Promise.resolve(stages[STAGE]()).catch((e) => { console.error('FATAL', e.message || e); process.exit(1) })
 }

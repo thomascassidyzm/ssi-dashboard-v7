@@ -89,6 +89,9 @@
  * in the same transaction as the write, stopping at the first difference or error, and leaving an undo file the switch
  * tool runs: held-run.cjs. A line is refused unless its own recordings, both languages, are in the cast voices (wrongVoice).
  *
+ * A held run takes a line's sentences from joins.json where the pod has one (Thai: sentence-joins.cjs). It never cuts
+ * such a line's target side here: the pieces must already be filed by pod-rerecord.cjs, which cuts on word timings.
+ *
  * Read-only without --apply — and a dry run still downloads, splices and runs
  * every gate, so the refusal list it prints is the real one, not an estimate.
  * Writes docs/pods/<course>-sentence-splice-<date>-{dryrun,applied}-log.json in the
@@ -104,6 +107,7 @@ const { randomUUID } = require('crypto')
 const { createClient } = require('@supabase/supabase-js')
 const { PutObjectCommand } = require('@aws-sdk/client-s3')
 const heldRun = require('./held-run.cjs')
+const { loadJoins } = require('./sentence-joins.cjs')
 const { voiceClips, dbKey, refuseFiledId } = require('./pod-rerecord.cjs')
 const { canonicalLanguage, canonicalVoiceId } = require('../../services/shared/clip-identity.cjs')
 const p8 = require('../../services/phases/phase8-audio-v13.cjs')
@@ -178,6 +182,15 @@ function idFor (key) {
 }
 
 const clips = new Map() // `${language}|${role}|${voiceId}` -> promise of voiceClips, read once and added to as clips are filed
+
+/** The clip the database would call the same words in this voice, or null. Its key ignores end punctuation: "Yes." is "Yes!". */
+async function filedClip ({ text, language, role, voiceId }) {
+  language = canonicalLanguage(language); voiceId = canonicalVoiceId(voiceId) // as the database files them
+  const vk = `${language}|${role}|${voiceId}`
+  if (!clips.has(vk)) clips.set(vk, voiceClips(supabase, COURSE, language, voiceId, role))
+  return (await clips.get(vk)).get(dbKey(normalizeForAudio(text))) || null
+}
+const hasAudio = (clip) => Boolean(clip && clip.s3_key && !String(clip.s3_key).startsWith('pending/'))
 
 /** Put one spliced piece in S3 and give it a course_audio row. Returns its id. */
 async function publishPiece (file, { text, language, role, voiceId, origin = 'tts' }) {
@@ -293,11 +306,14 @@ if (!COURSE) {
   // On a hesitation-ellipsis course the sentence rule changes AND the cut has
   // to be aimed by ordinal; everywhere else this is exactly as it was.
   const hesitation = ELLIPSIS_IS_HESITATION.has(COURSE)
+  const joinsOf = HELD_ONLY ? loadJoins(runFile('joins.json'), POD_ID, sents || []) : new Map()
   const work = []
   const cueMapFailures = []
   for (const s of sents || []) {
     let tSents, cue = null
-    if (hesitation) {
+    if (joinsOf.has(s.id)) {
+      tSents = joinsOf.get(s.id)
+    } else if (hesitation) {
       const m = cueMap(s.target_text)
       if (!m) { cueMapFailures.push({ id: s.id, order: s.global_order, text: s.target_text }); continue }
       tSents = m.sentences
@@ -409,9 +425,24 @@ if (!COURSE) {
       // for. Restored by tools/pods/restore-clobbered-clip-pointers.cjs.
       const existing = []
       for (const t of tSents) {
-        existing.push(await p8.findExistingAudio(COURSE, t, targetLang, voiceId))
+        let id = await p8.findExistingAudio(COURSE, t, targetLang, voiceId)
+        // A joined line is never cut here, so its piece must be found under the key publish filed it by: Thai line 13's
+        // "สวัสดีครับ สาราห์" is filed as line 1's "สวัสดีครับ สาราห์!".
+        if (!id && joinsOf.has(row.id)) {
+          // publish files a man's pieces as target2 and a woman's as target1.
+          const both = []
+          for (const role of ['target1', 'target2']) both.push(await filedClip({ text: t, language: targetLang, role, voiceId }))
+          const same = both.find(hasAudio)
+          if (same) { id = same.id; console.log(`  ${tag}: "${t}" uses the clip filed as "${same.text_normalized}": listen to it in this line`) }
+        }
+        existing.push(id)
       }
       const needSplice = existing.some((id) => !id)
+      // The cut below picks the longest pauses. Nothing in a text without full stops says those are the sentence ends.
+      if (needSplice && joinsOf.has(row.id)) {
+        refusals.push({ id: row.id, order: row.global_order, n, reason: 'joined_piece_not_filed', text: row.target_text, sentences: tSents.filter((_, i) => !existing[i]) })
+        stats.refused++; return
+      }
 
       let result = null
       if (needSplice) {

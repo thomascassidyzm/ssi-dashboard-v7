@@ -75,8 +75,7 @@ function gapForBoundary (timings, k, gaps) {
  * The words Cartesia timed must be the turn's own whitespace tokens, one for one;
  * anything else means the timings describe different words and a cut would be a guess.
  */
-function sentenceSpans (text, timings) {
-  const sents = sentencesOf(text)
+function sentenceSpans (text, timings, sents = sentencesOf(text)) {
   const words = (timings && timings.words) || []
   const total = sents.reduce((n, s) => n + tokens(s).length, 0)
   if (words.length !== total) return { ok: false, reason: `timings have ${words.length} words, text has ${total}` }
@@ -91,11 +90,46 @@ function sentenceSpans (text, timings) {
 }
 
 /**
+ * Pure: a take's timings as the text's own whitespace words: { ok, timings } or { ok:false, reason }.
+ * Cartesia times Thai one LETTER at a time (24 of 24 saved Thai clips, 2026-12-31), so the letters are put back into
+ * words: first letter's start to last letter's end. Spaces and punctuation are ignored, whether timed or not. Every
+ * letter must match the text in order, and no timed unit may cover two words; otherwise the line is refused.
+ * Used where a person gave the sentences. Timings already per word come back untouched.
+ */
+function timingsByWord (text, timings) {
+  const bare = (w) => String(w || '').normalize('NFC').toLowerCase().replace(/[\p{P}\p{S}\s]/gu, '')
+  const units = (timings && timings.words) || []
+  const words = tokens(text)
+  if (units.length === words.length && words.every((w, i) => bare(w) === bare(units[i]))) return { ok: true, timings }
+  const out = { ...timings, words: [], starts: [], ends: [] }
+  let u = 0
+  const skip = () => { while (u < units.length && !bare(units[u])) u++ }
+  for (const [i, word] of words.entries()) {
+    const want = bare(word)
+    if (!want) return { ok: false, reason: `word ${i + 1} "${word}" has no letters to time` }
+    let got = ''; let first = -1; let last = -1
+    while (got.length < want.length) {
+      skip()
+      if (u >= units.length) break
+      if (first < 0) first = u
+      last = u; got += bare(units[u++])
+    }
+    if (got !== want) return { ok: false, reason: `timed letters for word ${i + 1} are "${got}", the text has "${word}"` }
+    if (![timings.starts[first], timings.ends[last]].every(Number.isFinite)) return { ok: false, reason: `word ${i + 1} "${word}" has no time` }
+    out.words.push(word); out.starts.push(timings.starts[first]); out.ends.push(timings.ends[last])
+  }
+  skip()
+  if (u < units.length) return { ok: false, reason: `timings go on after the text ends, at "${units[u]}"` }
+  return { ok: true, timings: out }
+}
+
+/**
  * Pure: the cut plan for one take. `gaps` = interiorGaps(...) of the take.
+ * `sents` = the turn's sentences where its text cannot show them (Thai): sentence-joins.cjs, already checked.
  * Returns { ok, units:[{text,w0,w1}], cuts:[{after:k, at, gap|null, source}] } or { ok:false, reason }.
  */
-function planCuts (text, timings, gaps) {
-  const sp = sentenceSpans(text, timings)
+function planCuts (text, timings, gaps, sents = sentencesOf(text)) {
+  const sp = sentenceSpans(text, timings, sents)
   if (!sp.ok) return sp
   const cuts = []
   for (let i = 0; i < sp.spans.length - 1; i++) {
@@ -194,4 +228,4 @@ function uncleanCut (e) {
   return e.pieces.every((p) => p.seamOk === true) ? null : 'a cut edge is not quiet'
 }
 
-module.exports = { joinPauses, uncleanCut, settleWordGapCut, BOUNDARY, EDGE, MERGE_S, PAD, FADE, sentencesOf, interiorGaps, gapForBoundary, sentenceSpans, planCuts, pieceWindows, ffmpegPieceArgs, pieceTimings }
+module.exports = { joinPauses, uncleanCut, settleWordGapCut, BOUNDARY, EDGE, MERGE_S, PAD, FADE, sentencesOf, interiorGaps, gapForBoundary, sentenceSpans, timingsByWord, planCuts, pieceWindows, ffmpegPieceArgs, pieceTimings }
