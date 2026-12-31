@@ -522,8 +522,16 @@ const SV2_235_PINS = [['target1', 'human_dan_cym_s'], ['target2', 'human_eleri_c
 const PINS_585 = require('./booth-pins-585.json')
 const PHRASE_585_PINS = PINS_585.phrases.map(([phraseId, role, voiceId, text]) => Object.freeze({
   phraseId, role, voiceId, text, pinReason: 'unrhyw le: not recorded yet, so learners never meet it', pinnedAt: '2026-12-28' }))
+// cs #877 (Aran 2026-12-31): the 46 North rounds whose practice phrases have no Welsh voice at all, so the app introduces
+// the LEGO and has nothing to practise it with. Four phrases a round per voice, a different four where the round has
+// them (one voice is enough for the app). Array order = card order (FIRST_ON_CARD): two per round, then two more.
+const PINS_877 = require('./booth-pins-nv2-877.json')
+// The one `lego:` entry ('unrhyw le') is already pinned as a LEGO: it gets only its place here, just before its own phrases.
+const LINES_877 = Object.entries(PINS_877.voices).flatMap(([voiceId, { role, lines }]) => lines.map(([id, text]) => Object.freeze({
+  id, role, voiceId, text, pinReason: PINS_877.reason, pinnedAt: PINS_877.pinnedAt })))
+const NV2_877_PINS = LINES_877.filter((l) => !l.id.startsWith('lego:')).map(({ id, ...pin }) => Object.freeze({ phraseId: id, ...pin }))
 // cs #42 (Aran 2026-12-29): the 41 South phrases changing sgrifennu -> sgwennu, both voices (phrase-text-swaps.cjs).
-PINNED_PHRASE_LINES.push(...require('./phrase-text-swaps.cjs').SWAP_PINS, ...PHRASE_585_PINS, ...NV2_364_PINS, ...NV2_384_PINS, ...NV2_658_PINS, ...NV2_834_PINS, ...SV2_624_PINS, ...SV2_634_PINS, ...NV2_679_PINS, ...SV2_638_PINS, ...SV2_743_PINS, ...SV2_759_PINS, ...SV2_922_PINS, ...SV2_1274_PINS, ...SV2_941_PINS, ...SV2_949_PINS, ...SV2_175_PINS, ...SV2_235_PINS, ...SV2_FULLBUILD_PINS, ...NV2_FULLBUILD_PINS)
+PINNED_PHRASE_LINES.push(...require('./phrase-text-swaps.cjs').SWAP_PINS, ...NV2_877_PINS, ...PHRASE_585_PINS, ...NV2_364_PINS, ...NV2_384_PINS, ...NV2_658_PINS, ...NV2_834_PINS, ...SV2_624_PINS, ...SV2_634_PINS, ...NV2_679_PINS, ...SV2_638_PINS, ...SV2_743_PINS, ...SV2_759_PINS, ...SV2_922_PINS, ...SV2_1274_PINS, ...SV2_941_PINS, ...SV2_949_PINS, ...SV2_175_PINS, ...SV2_235_PINS, ...SV2_FULLBUILD_PINS, ...NV2_FULLBUILD_PINS)
 Object.freeze(PINNED_PHRASE_LINES)
 
 /**
@@ -680,9 +688,12 @@ function pinnedLegoFor(line, spellings, pins = PINNED_LEGO_LINES) {
  * take fills the same words in both courses (linkSeedSlotsByWords). Unrecorded lines only; delete an entry to undo.
  */
 const FREE_SECTION = require('./booth-pins-nv2-free-section.json')
-const FIRST_ON_CARD = Object.freeze(FREE_SECTION.lines.flatMap(([id, text, roles], rank) =>
+// cs #877 goes ahead of the free section: its ranks are negative, and it is first in the list so a line on both shows once, here.
+const NO_PRACTICE_FIRST = LINES_877.map(({ id, ...pin }, i) => Object.freeze({
+  ...pin, lineId: `${id.startsWith('lego:') ? id : `phrase:${id}`}:${pin.role}`, rank: i - LINES_877.length }))
+const FIRST_ON_CARD = Object.freeze(NO_PRACTICE_FIRST.concat(FREE_SECTION.lines.flatMap(([id, text, roles], rank) =>
   Object.entries(FREE_SECTION.voices).filter(([role]) => !roles || roles.includes(role)).map(([role, voiceId]) => Object.freeze({
-    lineId: `${id}:${role}`, role, voiceId, text, rank, pinReason: FREE_SECTION.reason, pinnedAt: FREE_SECTION.pinnedAt }))))
+    lineId: `${id}:${role}`, role, voiceId, text, rank, pinReason: FREE_SECTION.reason, pinnedAt: FREE_SECTION.pinnedAt })))))
 
 /** The FIRST_ON_CARD entry for this line of this reader, while its words still match, or null. */
 function firstOnCardFor(line, spellings, pins = FIRST_ON_CARD) {
