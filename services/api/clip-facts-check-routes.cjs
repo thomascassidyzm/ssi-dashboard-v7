@@ -5,6 +5,8 @@
  *   POST /            { takenAt, copyAt }   waits for room, reads the change log  → 202 { runId }
  *   POST /:runId      { groups, facts }     compares                              → 202
  *   GET  /:runId                            { state, changed, made, exitCode, log }
+ *   POST /stop                              ends the check under way, cutting off its read
+ * It also ends itself if the tool stops asking after it (WATCHER_GONE_MS) or it runs past LONGEST_MS.
  * state: starting → needs-facts → comparing → done. One run at a time, in memory: a Popty restart ends it, unproved.
  */
 'use strict'
@@ -14,6 +16,8 @@ const check = require('../voice-engine/clip-facts-check.cjs')
 
 const MAX_CLIPS = 5000
 const FACTS_WAIT_MS = 2 * 60_000 // the tool sends them within seconds; a longer gap would excuse too many changes
+const WATCHER_GONE_MS = 10_000 // the tool asks every second or two, so killing the tool ends the live reads
+const LONGEST_MS = 10 * 60_000
 const OLDEST_MS = 7 * 24 * 3600_000
 const UUID = /^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/
 
@@ -35,13 +39,17 @@ function mount(app, { gate, getDb, logger }) {
   const URL = '/api/admin/clip-facts-check'
   let run = null
 
+  /** The first finish is final: whatever a stopped run was still doing cannot change its result. */
   const finish = (r, exitCode) => {
+    if (r.state === 'done') return
     clearTimeout(r.timer)
-    if (r.live) r.log.push(`${r.live.state.reads} live reads, slowest ${r.live.state.slowestMs} ms.`)
+    clearInterval(r.watch)
+    r.log.push(`${r.live.state.reads} live reads, slowest ${r.live.state.slowestMs} ms.`)
     Object.assign(r, { state: 'done', exitCode })
     logger.info(`[ClipFactsCheck] ${r.id} finished, exit ${exitCode}`)
   }
-  const stopped = (r) => (err) => { r.log.push(err.message); finish(r, 2) }
+  const stopped = (r) => (err) => { if (r.state !== 'done') r.log.push(err.message); finish(r, 2) }
+  const halt = (r, why) => { r.live.halt(why); stopped(r)(new Error(r.live.state.stopped)) }
 
   app.post(URL, gate, (req, res) => {
     const { takenAt, copyAt } = req.body || {}
@@ -50,18 +58,29 @@ function mount(app, { gate, getDb, logger }) {
     if (run && run.state !== 'done') return res.status(409).json({ error: 'a check is already running' })
     const client = getDb()
     if (!client) return res.status(503).json({ error: 'Popty has no live database login' })
-    const r = { id: crypto.randomUUID(), state: 'starting', takenAt, log: [], exitCode: null }
+    const r = { id: crypto.randomUUID(), state: 'starting', takenAt, log: [], exitCode: null, live: check.guardedLive(client), seenAt: Date.now() }
     run = r
+    const latest = Date.now() + LONGEST_MS
+    r.watch = setInterval(() => {
+      if (Date.now() - r.seenAt > WATCHER_GONE_MS) halt(r, 'the tool that started this is no longer asking after it')
+      else if (Date.now() > latest) halt(r, `still running after ${LONGEST_MS / 60_000} minutes`)
+    }, 2000)
     logger.info(`[ClipFactsCheck] ${r.id} started`)
     res.status(202).json({ runId: r.id })
     const begin = async () => {
-      await check.roomToStart()
-      r.live = check.guardedLive(client)
+      await check.roomToStart(r.live.state)
       Object.assign(r, await check.readChanged(r.live, takenAt, copyAt))
-      r.timer = setTimeout(() => stopped(r)(new Error('STOPPED: the old facts were not sent in time')), FACTS_WAIT_MS)
+      if (r.live.state.stopped) return
+      r.timer = setTimeout(() => halt(r, 'the old facts were not sent in time'), FACTS_WAIT_MS)
       r.state = 'needs-facts'
     }
     begin().catch(stopped(r))
+  })
+
+  app.post(`${URL}/stop`, gate, (req, res) => { // before /:runId, which would take "stop" for a run
+    const going = Boolean(run && run.state !== 'done')
+    if (going) halt(run, 'asked to stop')
+    res.json({ stopped: going })
   })
 
   app.post(`${URL}/:runId`, gate, (req, res) => {
@@ -83,6 +102,7 @@ function mount(app, { gate, getDb, logger }) {
   app.get(`${URL}/:runId`, gate, (req, res) => {
     const r = run
     if (!r || r.id !== req.params.runId) return res.status(404).json({ error: 'no such check: Popty may have restarted' })
+    r.seenAt = Date.now()
     res.json({ state: r.state, exitCode: r.exitCode, log: r.log, ...(r.state === 'needs-facts' ? { changed: r.changed, made: r.made } : {}) })
   })
 }

@@ -16,8 +16,9 @@
  *     transaction (trigger course_audio_audit), whoever made it: Popty, a tool, or direct SQL. Before answering, the
  *     log is read for rows newer than the last look (at most every SYNC_MS) and each clip named there is forgotten.
  *     voice_id, text and origin are NOT NULL, so no change to them can miss that log.
- *   - lookAgain() makes the next answer wait for a new look, however recent the last one. Every booth list build calls
- *     it as it starts, and so does every write that drops a language's lines, so no list is made from facts older than
+ *   - lookAgain() makes the next answer wait for a new look, however recent the last one. Before this is
+ *     switched on, every booth list build must call it as it starts, and so must every write that drops a language's
+ *     lines (neither does yet: nothing calls this file but its check), so that no list is made from facts older than
  *     its own start or the take just saved. (The phrase plan and the held booth copies still reuse earlier builds, as
  *     they did before this file.)
  *   - changed_at is the START of the writing transaction, so a change can appear in the log later than its own time.
@@ -30,7 +31,7 @@
  *     (LOG_REACH_MS): nothing remembered is used, the read is live.
  *
  * Off until enable(getDb) is called, and then only for that one client. The Popty server's call is one line of its own
- * in recordist-router.cjs, added once tools/recording/booth-list-compare.cjs has passed from main; until it is there
+ * in recordist-router.cjs, added once tools/recording/clip-facts-compare.cjs and the booth list comparison have passed from main; until it is there
  * every list reads live. Taking that line out, or POPTY_CLIP_FACTS=off and a restart, goes back to reading live.
  */
 'use strict'

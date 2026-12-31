@@ -6,7 +6,8 @@
  * login. So Popty does the live reads here and the tool brings the copy's facts.
  *
  * STOPS ITSELF (cs #528): starts only on two readings of 1,200 MB free memory over a minute apart, and stops for good
- * under 1,000 MB, when the memory log is missing or stale, at the first failed read, and at any read over 3 seconds.
+ * under 1,000 MB, when the memory log is missing or stale, at the first failed read, and at any read over 3 seconds
+ * (counting any wait in Popty's own queue). halt() is the same stop from outside, and cuts off the read under way.
  */
 'use strict'
 const fs = require('fs')
@@ -23,9 +24,10 @@ const START_MB = 1200
 const SLOWEST_READ_MS = 3000
 
 /** Two readings over a minute apart (the log gains a line a minute), both at START_MB or more, or no run. */
-async function roomToStart() {
+async function roomToStart(state) {
   for (let i = 0; i < 2; i += 1) {
-    if (i) await new Promise((done) => setTimeout(done, 70_000))
+    for (let s = 0; i && s < 70 && !state.stopped; s += 1) await new Promise((done) => setTimeout(done, 1000))
+    if (state.stopped) throw new Error(state.stopped)
     const { freeMB } = dbFreeMemory()
     if (freeMB == null || freeMB < START_MB) throw new Error(`NOT STARTED: database free memory ${freeMB ?? 'unknown'} MB, needs ${START_MB} twice`)
   }
@@ -37,11 +39,13 @@ async function roomToStart() {
  */
 function guardedLive(client) {
   const state = { reads: 0, slowestMs: 0, stopped: null }
+  const cutOff = new AbortController()
   let last = Promise.resolve()
-  const stop = (why) => {
+  const halt = (why) => {
     state.stopped ||= `STOPPED after ${state.reads} live reads: ${why}`
-    throw new Error(state.stopped)
+    cutOff.abort()
   }
+  const stop = (why) => { halt(why); throw new Error(state.stopped) }
   /** One read at a time, however many the caller starts together. */
   function send(query) {
     const turn = last.then(() => sendNow(query))
@@ -54,10 +58,13 @@ function guardedLive(client) {
     if (freeMB == null || freeMB < FLOOR_MB) stop(`database free memory ${freeMB ?? 'unknown'} MB, floor ${FLOOR_MB}`)
     state.reads += 1
     const began = Date.now()
-    const result = await query.abortSignal(AbortSignal.timeout(SLOWEST_READ_MS))
+    let result
+    try {
+      result = await query.abortSignal(AbortSignal.any([cutOff.signal, AbortSignal.timeout(SLOWEST_READ_MS)]))
+    } catch (err) { result = { error: err } }
     const ms = Date.now() - began
     state.slowestMs = Math.max(state.slowestMs, ms)
-    if (ms >= SLOWEST_READ_MS) stop(`a read took ${ms} ms, limit ${SLOWEST_READ_MS}`)
+    if (ms >= SLOWEST_READ_MS) stop(`a read took ${ms} ms including any wait in Popty's queue, limit ${SLOWEST_READ_MS}`)
     if (result.error) stop(result.error.message)
     return result
   }
@@ -68,7 +75,7 @@ function guardedLive(client) {
       return typeof v === 'function' ? (...a) => wrap(v.apply(t, a)) : v
     },
   })
-  return { state, from: (table) => wrap(client.from(table)) }
+  return { state, halt, from: (table) => wrap(client.from(table)) }
 }
 
 async function rowsOf(read, what) {
@@ -157,17 +164,20 @@ async function compare({ live, takenAt, changed, deleted, groups, facts: given, 
     log(`Facts taken ${new Date(takenAt).toISOString()}; ${changed.length} clips changed since, ${deleted} of them deleted.`)
     for (const [name, t] of Object.entries(tally)) log(`${name}: ${t.clips} clips, ${t.answeredFromMemory} answered from memory, ${t.oldFactWasOutOfDate} whose old fact was out of date, ${t.differences} differences`)
     log(`${ids.length} clips compared, ${wrong} unexplained differences.`)
-    // A pass must have tested something: live against live always agrees.
-    const outOfDate = Object.values(tally).reduce((n, t) => n + t.oldFactWasOutOfDate, 0)
+    // A pass must have tested something: live against live always agrees. An old fact counts as forgotten only when the
+    // clip changed BEFORE the run and all three answers now match live; a change made mid-run proves nothing.
+    const agrees = (id, value) => KINDS.every((k) => same(value(k), truth.get(id) && valueOf[k](truth.get(id))))
+    const forgotten = ids.filter((id) => known.has(id) && KINDS.every((k) => start[k].has(id))
+      && !agrees(id, (k) => start[k].get(id)) && agrees(id, (k) => answers[k].get(id))).length
     let steady = 0
     let remembered = 0
     for (const id of ids) {
       if (known.has(id) || during.has(id)) continue
       for (const k of KINDS) if (start[k].has(id)) { steady += 1; if (!askedLive[k].has(id)) remembered += 1 }
     }
-    log(`${remembered} of ${steady} unchanged facts were answered from memory; ${outOfDate} clips' old facts had gone out of date and had to be forgotten.`)
-    const proved = remembered > steady / 2 && outOfDate > 0
-    if (!wrong && !proved) log('PROVES LITTLE: the memory was barely used, or nothing it held had changed. Not a pass.')
+    log(`${remembered} of ${steady} unchanged facts were answered from memory; ${forgotten} clips' old facts had gone out of date before the run and were correctly forgotten.`)
+    const proved = remembered > steady / 2 && forgotten > 0
+    if (!wrong && !proved) log('PROVES LITTLE: the memory was barely used, or nothing it held was shown to be forgotten. Not a pass.')
     return wrong ? 1 : proved ? 0 : 3
   } finally {
     fs.rmSync(dir, { recursive: true, force: true })

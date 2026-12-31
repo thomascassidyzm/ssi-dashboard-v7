@@ -5,6 +5,9 @@
  *
  *   node tools/recording/clip-facts-compare.cjs [--clips 2000]          the memory filled from LAST NIGHT'S COPY
  *   node tools/recording/clip-facts-compare.cjs --saved <file> [...]    the memory a running Popty saved to disk
+ *   node tools/recording/clip-facts-compare.cjs --stop                  end the check under way, whoever started it
+ *
+ * TO STOP IT: --stop at once, or Ctrl-C / kill this tool, and Popty stops within about 12 seconds.
  *
  * A memory is loaded with facts that are hours old, through its own saved-file route, and must bring itself up to date
  * from the live change log exactly as Popty does after a restart. Each sampled clip is then asked of the memory and of
@@ -63,13 +66,19 @@ async function sampleFromCopy(copy) {
 }
 
 async function main() {
+  if (process.argv.includes('--stop')) {
+    console.log((await popty(`${POPTY}/stop`, {})).stopped ? 'Stopped.' : 'No check was running.')
+    return
+  }
   const savedFile = arg('--saved')
   const saved = savedFile ? JSON.parse(fs.readFileSync(savedFile, 'utf8')) : null
   const copy = await openNightlyCopy({ app: 'clip-facts-compare' }) // refuses a copy over 36 hours old
+  let alive
   try {
     const fromCopy = await sampleFromCopy(copy.db) // before the live half, so Popty is not kept waiting
     const { runId } = await popty(POPTY, { takenAt: saved ? saved.syncedTo : copy.at, copyAt: copy.at })
     const url = `${POPTY}/${runId}`
+    alive = setInterval(() => popty(url).catch(() => {}), 2000) // Popty stops the check when nobody asks after it
     let got = await after(url, 'starting')
     if (got.state === 'needs-facts') {
       const all = { 'changed or deleted since': got.changed, 'made since': got.made, ...fromCopy }
@@ -96,6 +105,7 @@ async function main() {
     if (copy.failures.length) console.log(`Copy reads that failed, so the sample is short: ${copy.failures.join('; ')}`)
     process.exitCode = got.exitCode ?? 2
   } finally {
+    clearInterval(alive)
     await copy.close()
   }
 }
