@@ -4,12 +4,16 @@
  * clip-facts.cjs) say exactly what the same list says built by reading live? (cs #450, asked for by Kai's Watson)
  *
  *   node tools/recording/booth-list-compare.cjs --voice human_eleri_cym_s [--lines SC07-S003,SC07-S008] [--copy-only]
+ *   node tools/recording/booth-list-compare.cjs --stop        end the check under way, whoever started it
  *
  * --copy-only reads last night's copy and never live: it compares nothing, and only says which awkward cases this
  * voice's list had last night, so the voices for the live runs can be chosen to cover every case.
  *
+ * TO STOP IT: --stop at once if anyone starts recording, or Ctrl-C / kill this tool, and Popty stops within about 12
+ * seconds. Popty also stops it by itself when anyone saves a take, and will not start within 10 minutes of one.
+ *
  * One voice's whole list is built three times by the booth's own rules (recordist-queue buildQueue), each in its own
- * process so nothing is shared between them:
+ * process so nothing is shared between them, nor with Popty's own lists (services/voice-engine/booth-list-check.cjs):
  *   1. from LAST NIGHT'S COPY, which also fills the memory with last night's facts;
  *   2. from live WITH that memory, which must bring itself up to date from the change log, as after a Popty restart;
  *   3. from live WITHOUT it, as Popty does today.
@@ -26,7 +30,8 @@
  * Phrase lines are compared one by one in every batch, not only the one being served. A phrase put back to be recorded
  * again carries no mark of its own on the list, so name it with --lines (S1063L02U05).
  * The stops are services/voice-engine/clip-facts-check.cjs's own (free memory, first failed read, a slow read).
- * NOT RUNNABLE AGAINST LIVE YET: builds 2 and 3 need the live login, which only Popty holds. --copy-only works.
+ * THIS TOOL NEVER TOUCHES LIVE. It builds 1 from the copy and asks Popty (/api/admin/booth-list-check) for 2 and 3,
+ * because only Popty holds the live login and Popty's user cannot open the copy. Run it from the code Popty is serving.
  * Exit 0 the lists agree and the memory was really used; 1 they differ; 2 stopped or never started; 3 proved little.
  */
 'use strict'
@@ -35,77 +40,38 @@ const fs = require('fs')
 const os = require('os')
 const path = require('path')
 const { spawnSync } = require('child_process')
-const { KINDS } = require('../../services/voice-engine/clip-facts.cjs')
-const { roomToStart, guardedLive, clipsByIds, changesSince, valueOf, same } = require('../../services/voice-engine/clip-facts-check.cjs')
+const { same } = require('../../services/voice-engine/clip-facts-check.cjs')
+const { FACTS_FILE, buildEnv } = require('../../services/voice-engine/booth-list-check.cjs')
 
 const arg = (name, fallback) => { const i = process.argv.indexOf(name); return i > 0 ? process.argv[i + 1] : fallback }
-const FACTS_FILE = 'clip-facts-compare.json' // clip-facts names its file by the port, set to 'compare' below
-const WRITES = ['insert', 'update', 'upsert', 'delete']
+const BUILDER = path.join(__dirname, '../../services/voice-engine/booth-list-check.cjs')
+const POPTY = 'http://localhost:3470/api/admin/booth-list-check'
+const GIVE_UP_MS = 20 * 60_000
 
-/** The client with writes refused, noting which clips are asked for by id, what came back, and which clip every slot
- *  read (any *_audio_id column) holds. */
-function watched(db, ids, rows, slots) {
-  const wrap = (q, table) => new Proxy(q, {
-    get(t, k) {
-      if (WRITES.includes(k)) throw new Error(`booth-list-compare is read-only: ${k} on ${table} refused`)
-      if (k === 'then') {
-        return (ok, bad) => t.then((r) => {
-          for (const row of [].concat((r && r.data) || [])) {
-            if (!row.id) continue
-            if (table === 'course_audio') rows.set(row.id, { ...rows.get(row.id), ...row })
-            for (const col of Object.keys(row)) if (col.endsWith('_audio_id')) slots.set(`${table} ${row.id} ${col}`, row[col])
-          }
-          return r
-        }).then(ok, bad)
-      }
-      const v = t[k]
-      if (typeof v !== 'function') return v
-      return (...a) => {
-        if (k === 'in' && table === 'course_audio' && a[0] === 'id') for (const id of a[1]) ids.add(id)
-        return wrap(v.apply(t, a), table)
-      }
-    },
-  })
-  return { from: (table) => wrap(db.from(table), table) }
+async function popty(url, init) {
+  const res = await fetch(url, init)
+  const out = await res.json().catch(() => null)
+  if (!res.ok || !out) throw new Error(`NOT COMPARED: Popty answered ${res.status}: ${(out && out.error) || 'no reason given'}`)
+  return out
 }
 
-/** One build in its own process: which = copy | memory | live. */
-async function build(which, voiceId, dir) {
-  const startedAt = Date.now()
-  const { buildQueue, resolveRecordist } = require('../../services/voice-engine/recordist-queue.cjs')
-  const { asBackgroundWarm } = require('../../services/voice-engine/recordist-queue-cache.cjs')
-  const { enableClipFacts } = require('../../services/voice-engine/clip-facts.cjs')
-  const copy = which === 'copy' ? await require('../lib/nightly-copy-client.cjs').openNightlyCopy({ app: 'booth-list-compare' }) : null
-  const live = copy ? null : guardedLive(require('../../services/supabase-client.cjs').getClient())
-  const ids = new Set()
-  const rows = new Map()
-  const slots = new Map()
-  const db = watched(copy ? copy.db : live, ids, rows, slots)
-  if (which === 'memory') enableClipFacts(() => db)
-  const recordist = await resolveRecordist(db, voiceId)
-  if (!recordist) throw new Error(`no booth for voice ${voiceId}`)
-  // Unmasked, so a line put back to be recorded again can be told from one never read. The mask only hides that mark.
-  // As a background build, so it is not taken for a booth in use (recordist-router's own warm does the same).
-  const queue = await asBackgroundWarm(() => buildQueue(db, recordist, { includeRecorded: true, maskRejectedHistory: false }))
-  // Some booth code carries on after a failed read, so a list is only used when no read failed.
-  if (live && live.state.stopped) throw new Error(live.state.stopped)
-  if (copy && copy.failures.length) throw new Error(`the copy could not answer: ${copy.failures.join('; ')}`)
-  if (queue.encouragementsUnavailable || (queue.phrases && queue.phrases.unavailable)) throw new Error('the list came back with a part missing')
-  // Every phrase line of this reader, whichever batch it is in: the queue itself holds only the batch being served.
-  const phraseLines = typeof queue.allPhraseLines === 'function' ? queue.allPhraseLines() : []
-  const out = { queue, phraseLines, ids: [...ids], rows: [...rows.values()], slots: [...slots], startedAt }
-  if (copy) {
-    const seed = [...(await clipsByIds(copy.db, [...ids])).values()]
-    out.rows = seed
-    out.at = copy.at
-    fs.writeFileSync(path.join(dir, FACTS_FILE), JSON.stringify({ v: 1, syncedTo: copy.at, facts: Object.fromEntries(KINDS.map((k) => [k, seed.map((r) => [r.id, valueOf[k](r), copy.at])])) }))
+/** The two live lists, built by Popty with last night's facts from `dir`. */
+async function fromPopty(voiceId, dir) {
+  const { runId } = await popty(`${POPTY}?voice=${encodeURIComponent(voiceId)}`, {
+    method: 'POST', headers: { 'Content-Type': 'application/octet-stream' }, body: fs.readFileSync(path.join(dir, FACTS_FILE)),
+  })
+  const until = Date.now() + GIVE_UP_MS
+  let state = ''
+  while (state !== 'done') {
+    const got = await popty(`${POPTY}/${runId}`)
+    if (got.state !== state) console.log(`Popty: ${got.state}`)
+    state = got.state
+    if (state === 'done' && !got.ok) throw new Error(`NOT COMPARED: ${got.log.join(' ')}`)
+    if (Date.now() > until) throw new Error(`NOT COMPARED: Popty was still ${state} after ${GIVE_UP_MS / 60_000} minutes`)
+    if (state !== 'done') await new Promise((next) => setTimeout(next, 1000)) // Popty stops when nobody asks after it
   }
-  if (which === 'live') {
-    const since = JSON.parse(fs.readFileSync(path.join(dir, 'memory.json'), 'utf8')).startedAt
-    out.changedDuring = (await changesSince(live, since)).length
-  }
-  if (live) out.reads = { count: live.state.reads, slowestMs: live.state.slowestMs }
-  fs.writeFileSync(path.join(dir, `${which}.json`), JSON.stringify(out))
+  const plain = { headers: { 'Accept-Encoding': 'identity' } } // spares Popty the work of compressing them
+  return { memory: await popty(`${POPTY}/${runId}/memory`, plain), live: await popty(`${POPTY}/${runId}/live`, plain) }
 }
 
 /** Every line under its id, with the phrase lines outside the served batch after them; two lines alike are kept apart
@@ -135,31 +101,31 @@ function casesIn(lines, keys, named) {
 }
 
 async function main() {
+  if (process.argv.includes('--stop')) {
+    console.log((await popty(`${POPTY}/stop`, { method: 'POST' })).stopped ? 'Stopped.' : 'No check was running.')
+    return
+  }
   const voiceId = arg('--voice')
   if (!voiceId) throw new Error('name one voice: --voice <voice id>')
   const named = String(arg('--lines', '')).split(',').filter(Boolean)
   const copyOnly = process.argv.includes('--copy-only')
-  if (!copyOnly) await roomToStart()
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'booth-list-'))
   try {
-    const got = {}
-    for (const which of copyOnly ? ['copy'] : ['copy', 'memory', 'live']) {
-      const run = spawnSync(process.execPath, [__filename, '--build', which, voiceId, dir], {
-        stdio: 'inherit', env: { ...process.env, POPTY_WORK_STAMP_DIR: dir, PRODUCTION_API_PORT: 'compare', POPTY_CLIP_FACTS: 'on' },
-      })
-      if (run.status !== 0) throw new Error(`NOT COMPARED: the ${which} build did not finish`)
-      got[which] = JSON.parse(fs.readFileSync(path.join(dir, `${which}.json`), 'utf8'))
-      if (which === 'copy' && Date.now() - got.copy.at > 36 * 3600_000) throw new Error('NOT RUN: the nightly copy is over 36 hours old, so last night\'s is missing')
-    }
+    const run = spawnSync(process.execPath, [BUILDER, '--build', 'copy', voiceId, dir], { stdio: 'inherit', env: buildEnv(dir) })
+    if (run.status !== 0) throw new Error('NOT COMPARED: the copy build did not finish')
+    const got = { copy: JSON.parse(fs.readFileSync(path.join(dir, 'copy.json'), 'utf8')) }
+    if (Date.now() - got.copy.at > 36 * 3600_000) throw new Error('NOT RUN: the nightly copy is over 36 hours old, so last night\'s is missing')
     if (copyOnly) {
       const lines = byKey(got.copy)
       console.log(`${voiceId} in the copy of ${new Date(got.copy.at).toISOString()}. NOTHING COMPARED, live not read.`)
+      console.log(`  This build: ${got.copy.asked} reads, ${Math.round(got.copy.ms / 1000)} s, ${got.copy.peakMB} MB at most, ${got.copy.ids.length} clips asked for by id; facts to send Popty ${(fs.statSync(path.join(dir, FACTS_FILE)).size / 1e6).toFixed(1)} MB.`)
       for (const [name, list] of Object.entries(casesIn(lines, [...lines.keys()], named))) {
         console.log(`  ${name}: ${list.length || 'NONE'}`)
         if (name.startsWith('asked for')) for (const k of list) console.log(`    ${k}: ${brief(lines.get(k))}`)
       }
       return
     }
+    Object.assign(got, await fromPopty(voiceId, dir))
     const [was, mem, now] = ['copy', 'memory', 'live'].map((w) => byKey(got[w]))
     const keys = [...new Set([...now.keys(), ...mem.keys()])]
     const differs = (k) => !same(mem.get(k), now.get(k))
@@ -193,6 +159,7 @@ async function main() {
     console.log(`Slots relinked from one clip to another since last night: ${relinked.length || 'NONE, so not tested'} (of ${got.live.slots.length} slots this list read live).`)
     for (const [slot, clip] of relinked.slice(0, 20)) console.log(`    ${slot}: ${held.get(slot)} -> ${clip}`)
     console.log(`Live reads: ${got.memory.reads.count} with the memory, ${got.live.reads.count} without; slowest ${Math.max(got.memory.reads.slowestMs, got.live.reads.slowestMs)} ms. Clips changed by anyone while this ran: ${got.live.changedDuring}.`)
+    console.log(`Time: ${Math.round(got.memory.ms / 1000)} s with the memory, ${Math.round(got.live.ms / 1000)} s without; most memory held by a build ${Math.max(got.memory.peakMB, got.live.peakMB)} MB, none of it in Popty's own process.`)
     if (bad.length || rest.length || order) {
       console.log('NOT THE SAME. If somebody was recording in between, run it again when nobody is; it is not a pass.')
       process.exitCode = 1
@@ -205,7 +172,4 @@ async function main() {
   }
 }
 
-const child = process.argv[2] === '--build'
-;(child ? build(...process.argv.slice(3, 6)) : main())
-  // A child leaves at once: the booth code keeps timers and the copy keeps a connection.
-  .then(() => { if (child) process.exit(0) }, (e) => { console.error(e.message); process.exit(2) })
+main().catch((e) => { console.error(e.message); process.exitCode = 2 })

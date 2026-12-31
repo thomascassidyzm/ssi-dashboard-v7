@@ -421,6 +421,8 @@ const requireSameHost = loopbackOnly(isLoopbackDirectRequest)
 app.get('/api/admin/voice-coverage', requireAdminOrLoopback, require('./api/voice-coverage.cjs').handler())
 // The live half of the clip memory check (cs #450): read-only, one run at a time, started only by hand.
 require('./api/clip-facts-check-routes.cjs').mount(app, { gate: requireAdminOrLoopback, getDb: () => supabaseClient.getClient(), logger })
+// The live half of the booth list check (cs #450): the same gate, read-only, its builds in processes of their own.
+require('./api/booth-list-check-routes.cjs').mount(app, { gate: requireAdminOrLoopback, getDb: () => supabaseClient.getClient(), logger })
 // COURSE COMPLETENESS (cs #115·AT, Tom 2026-12-09): per round, does a cloned course hand the learner every piece its
 // source does — known/target1/target2/intro clips that resolve, BUILD/USE phrases, live pods, bookends, parity tables?
 // Read-only, information not a gate; tools/course-copy/course-complete-fill.cjs fills the gaps through Popty's routes
