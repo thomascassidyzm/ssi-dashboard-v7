@@ -13,10 +13,13 @@
  * Welsh, so it must name its LEGO; a prompt with the course's stored Welsh lines, whole. NOT caught: Welsh respelt in the
  * known language's script (Hangul), and, in a Latin-letter language, Welsh from some other LEGO.
  *
+ * THE COURSE ROW HAS THE LAST WORD on which language is the learner's: if courses.known_lang is missing, Welsh, or not the
+ * language the course code names, the line is refused (Kai, 2026-12-31: anything unclear is treated as Welsh).
+ *
  * Courses for English speakers and non-Welsh courses are never judged here. A line stated to be ENGLISH on one of these
  * courses was already allowed by the English rule; only the Tom-clone bar applies to it.
  */
-const { welshCourseOtherKnownLang } = require('./human-voice-courses.cjs')
+const { welshCourseOtherKnownLang, sameLanguage } = require('./human-voice-courses.cjs')
 const { isTomCloneVoice, WELSH_TOM_MESSAGE } = require('./welsh-no-tom-clone.cjs')
 const { ARAN_ENGLISH_CLONE, ARAN_ENGLISH_PRO_CLONE } = require('./aran-clone-standin.cjs')
 
@@ -68,11 +71,13 @@ function pureRefusal({ courseCode, text, spokenText = null, voiceId, language = 
   return found.length ? welsh(courseCode, found.join(' ')) : null
 }
 
-/** The whole check, for the one-clip route: pureRefusal, then a Latin-letter language's line against the course's own Welsh. */
-async function refusalFor({ courseCode, role, text, spokenText = null, voiceId, language = null, legoId = null }, { supabase }) {
+/** The whole check, for the one-clip route: the course row's known language (`knownLang`) agrees, pureRefusal, then a Latin-letter language's line against the course's own Welsh. */
+async function refusalFor({ courseCode, knownLang, role, text, spokenText = null, voiceId, language = null, legoId = null }, { supabase }) {
   const early = pureRefusal({ courseCode, text, spokenText, voiceId, language })
   const known = welshCourseOtherKnownLang(courseCode)
-  if (early || !known || isEnglish(language) || !writtenInLatin(known)) return early
+  if (early || !known || isEnglish(language)) return early
+  if (!knownLang || !sameLanguage(knownLang, known)) return refuse('KNOWN_LANGUAGE_UNCLEAR', `${courseCode}: the course's own record gives its known language as "${knownLang || 'nothing'}", not ${known}. Unclear counts as Welsh, so no computer voice may speak it until the record is right`)
+  if (!writtenInLatin(known)) return null
   const pairs = async (table, col, value) => {
     const { data, error } = await supabase.from(table).select('known_text, target_text').eq('course_code', courseCode).eq(col, value).limit(1)
     if (error) throw new Error(`${table} unreadable: ${error.message}`)

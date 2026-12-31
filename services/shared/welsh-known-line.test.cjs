@@ -67,9 +67,9 @@ describe('the line', () => {
   })
 })
 
-const course = (code, known) => ({ course_code: code, known_lang: known, target_lang: 'cym', voice_config: { voices: { known: { voiceId: 'ko-KR-SunHiNeural', provider: 'azure' }, presentation: { voiceId: 'ko-KR-SunHiNeural', provider: 'azure' }, target1: { voiceId: 'ko-KR-SunHiNeural', provider: 'azure' } } } })
+const course = (code, known, target = 'cym') => ({ course_code: code, known_lang: known, target_lang: target, voice_config: { voices: { known: { voiceId: 'ko-KR-SunHiNeural', provider: 'azure' }, presentation: { voiceId: 'ko-KR-SunHiNeural', provider: 'azure' }, target1: { voiceId: 'ko-KR-SunHiNeural', provider: 'azure' } } } })
 const tables = () => ({
-  courses: [course(KOR, 'kor'), course('cym_for_spa', 'spa'), course('cym_n_for_eng', 'eng')],
+  courses: [course(KOR, 'kor'), course('cym_for_spa', 'spa'), course('cym_n_for_eng', 'eng'), course('ita_for_cym', 'cym', 'ita'), course('cym_for_jpn', null), course('cym_for_ara', 'cym')],
   course_legos: [
     { id: 'l1', course_code: KOR, lego_id: 'S0001L01', seed_number: 1, known_text: '하고 싶어', target_text: 'dw i isio' },
     { id: 'l2', course_code: 'cym_for_spa', lego_id: 'S0001L01', seed_number: 1, known_text: 'quiero', target_text: 'dw i isio' },
@@ -80,7 +80,7 @@ const tables = () => ({
 
 describe('a known language that shares the Latin alphabet', () => {
   const { supabase } = loadPhase8({ tables: tables() })
-  const ask = (o) => refusalFor({ courseCode: 'cym_for_spa', role: 'presentation', voiceId: 'azure_es-ES-ElviraNeural', language: 'spa', legoId: 'S0001L01', ...o }, { supabase })
+  const ask = (o) => refusalFor({ courseCode: 'cym_for_spa', knownLang: 'spa', role: 'presentation', voiceId: 'azure_es-ES-ElviraNeural', language: 'spa', legoId: 'S0001L01', ...o }, { supabase })
   it('an introduction passes without the Welsh and is refused with it', async () => {
     expect(await ask({ text: 'Ahora, cómo decir quiero, como en quiero hablar galés' })).toBeNull()
     expect(await ask({ text: 'En galés, quiero es: dw i isio' })).toMatchObject({ code: 'WELSH_IN_KNOWN_LINE' })
@@ -122,6 +122,10 @@ describe('through the one audio route', () => {
   })
   it.each([
     ['a Welsh target clip', { role: 'target1', text: 'dw i isio' }, 'HUMAN_VOICE_COURSE'],
+    ['a Welsh clip in the second Welsh voice', { role: 'target2', text: 'dw i isio' }, 'HUMAN_VOICE_COURSE'],
+    ['a Welsh clip labelled Korean', { role: 'target2', text: 'dw i isio', language: 'kor' }, 'HUMAN_VOICE_COURSE'],
+    ['a course whose record names no known language', { courseCode: 'cym_for_jpn', role: 'known', text: '話したい', language: 'jpn' }, 'KNOWN_LANGUAGE_UNCLEAR'],
+    ['a course whose record says its known side is Welsh', { courseCode: 'cym_for_ara', role: 'known', text: 'أريد', language: 'ara' }, 'KNOWN_LANGUAGE_UNCLEAR'],
     ['a prompt labelled Welsh', { role: 'known', text: 'dw i isio', language: 'cym' }, 'HUMAN_VOICE_COURSE'],
     ['an introduction quoting the Welsh', { role: 'presentation', text: '웨일스어로 dw i isio입니다', legoId: 'S0001L01' }, 'WELSH_IN_KNOWN_LINE'],
     ['Aran\'s clone reading Korean', { role: 'known', text: '하고 싶어', voiceId: ARAN_ENGLISH_PRO_CLONE }, 'VOICE_POLICY'],
@@ -130,5 +134,21 @@ describe('through the one audio route', () => {
     const out = await ask(body)
     expect(out).toMatchObject({ ok: false, code })
     expect(spoken).toEqual([])
+  })
+  it('an English prompt on a Welsh course for English speakers still gets as far as a price', async () => {
+    expect(await ask({ courseCode: 'cym_n_for_eng', role: 'known', text: 'I want to speak' })).toMatchObject({ status: 200, source: 'would-render' })
+    expect(spoken).toHaveLength(1)
+  })
+  it.each([[undefined], ['cym'], ['cy'], ['cy-GB'], ['ita']])('Italian for Welsh speakers: the Welsh side stays refused, language stated as %s', async (language) => {
+    for (const role of ['known', 'presentation']) {
+      const out = await ask({ courseCode: 'ita_for_cym', role, text: 'dw i isio', language })
+      expect(out).toMatchObject({ ok: false, code: 'HUMAN_VOICE_COURSE' })
+      expect(spoken).toEqual([])
+      expect(() => selectProvider({ courseCode: 'ita_for_cym', role, language: language || 'cym', voiceId: 'v1', explicitProvider: 'azure' })).toThrow(/403/)
+    }
+  })
+  it('Italian for Welsh speakers: the Italian side is not refused as Welsh', () => {
+    expect(isHumanVoiceSlotBlocked({ courseCode: 'ita_for_cym', role: 'target1', language: 'ita' })).toBe(false)
+    expect(isHumanVoiceSlotBlocked({ courseCode: 'ita_for_cym', role: 'target2', language: 'ita' })).toBe(false)
   })
 })

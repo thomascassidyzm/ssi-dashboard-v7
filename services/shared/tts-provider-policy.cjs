@@ -55,7 +55,7 @@ const {
   isHumanVoiceSlotBlocked,
   isWelshAranPresentationSlot,
   isWelshEnglishKnownSlot,
-  isWelshKnownLanguageSlot,
+  isWelshKnownLanguageSlot, isWelshSpeakersKnownSide,
   isHumanVoiceLang,
 } = require('./human-voice-courses.cjs');
 const aranCloneStandIn = require('./aran-clone-standin.cjs');
@@ -292,7 +292,7 @@ function selectProvider(input = {}, opts = {}) {
     && (aranCloneStandIn.isCloneStandInCourse(courseCode) ? (aranCloneStandIn.isStandInVoice(voiceId) || aranCloneStandIn.isCatrinCueSlot({ courseCode, role: input.role, language, voiceId })) : (isWelshEnglishKnownSlot({ courseCode, role: input.role, language }) || isWelshKnownLanguageSlot({ courseCode, role: input.role, language })))
   const aranIntro = isWelshAranPresentationSlot({ courseCode, role: input.role, language })
     && String(voiceId || '').replace(/^cartesia_/, '') === aranCloneStandIn.ARAN_ENGLISH_PRO_CLONE.replace(/^cartesia_/, '')
-  if ((isHumanVoiceCourse(courseCode) && !standIn && !aranIntro) || isHumanVoiceLang(language)) {
+  if ((isHumanVoiceCourse(courseCode) && !standIn && !aranIntro) || isHumanVoiceLang(language) || isWelshSpeakersKnownSide({ courseCode, role: input.role })) {
     throw new ProviderPolicyError(
       `Human-voice content (403): ${courseCode || language} is human-recorded only — ` +
       'no TTS provider may be selected for it, ever (Tom 2026-07-25, 2026-07-27, ' +

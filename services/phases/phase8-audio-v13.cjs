@@ -5958,7 +5958,7 @@ function buildRenderDeps({ verifiedApproval = null } = {}) {
         if (!held) throw new RenderRequestError(`No voice configured for role ${role} in ${courseCode} — name voiceId`, 400, 'NO_VOICE')
         // A Welsh course not for English speakers (cs #855): its known side may be voiced, but never Welsh words, a Tom clone or
         // Aran's English clone. Asked before the library, so a refused line is never linked either.
-        const welshLine = await welshKnownLine.refusalFor({ courseCode, role, text, spokenText, voiceId: held, language: lang, legoId }, { supabase })
+        const welshLine = await welshKnownLine.refusalFor({ courseCode, knownLang: course.known_lang, role, text, spokenText, voiceId: held, language: lang, legoId }, { supabase })
         if (welshLine) throw new RenderRequestError(welshLine.message, 409, welshLine.code)
         const provider = decideProvider({ ...settings, voiceId: held, ...(foreignCast ? { provider: foreignCast.provider } : {}), ...(voiceId ? { provider: named ? named[1] : undefined } : {}) }, { courseCode, role, language: lang, explicitProvider: named && named[1] === 'abair' ? 'abair' /* job #525: an abair_ voice is ABAIR, never laddered */ : courseVoice ? courseVoice.provider : (foreignCast ? undefined : providerForVoice(held, settings)) })
         const speed = courseVoiceConfig.renderSpeedFor(vc, role)

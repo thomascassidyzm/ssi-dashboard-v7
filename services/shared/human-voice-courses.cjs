@@ -124,6 +124,7 @@ function isHumanVoiceCourse(courseCode) {
  * @returns {boolean} true if no TTS may be rendered for this slot
  */
 function isHumanVoiceSlotBlocked({ courseCode, role, language } = {}) {
+  if (isWelshSpeakersKnownSide({ courseCode, role })) return true
   if (!isHumanVoiceCourse(courseCode)) return false
   if (isWelshAranPresentationSlot({ courseCode, role, language })) return false
   if (isWelshEnglishKnownSlot({ courseCode, role, language })) return false
@@ -152,6 +153,15 @@ function isWelshEnglishKnownSlot({ courseCode, role, language } = {}) {
   // Listening bookends are English known-side narration too; no other role is widened.
   if (require('./listening-bookend-roles.cjs').knownSlotForBookend(role) !== 'known') return false
   return ['eng', 'en'].includes(String(language || '').trim().toLowerCase().split(/[-_]/)[0])
+}
+
+/**
+ * The learner's side of a course FOR Welsh speakers (ita_for_cym) is Welsh, whatever language a caller states for it: before
+ * cs #855 'cy' or 'ita' stated on that side got past the check, which knew only the spelling 'cym'.
+ */
+function isWelshSpeakersKnownSide({ courseCode, role } = {}) {
+  return /_for_cym(?:_|$)/.test(String(courseCode || ''))
+    && (role === 'presentation' || require('./listening-bookend-roles.cjs').knownSlotForBookend(role) === 'known')
 }
 
 /** The known language (iso3) of a cym_* course for speakers of a language other than English; null for every other course. */
@@ -194,7 +204,7 @@ function hasRenderableSlot(courseCode) {
  */
 function isHumanVoiceLang(lang) {
   const code = String(lang || '');
-  return HUMAN_VOICE_TARGET_LANGS.has(code) || /^cym(_|$)/.test(code) || /^pdc(_|$)/.test(code);
+  return HUMAN_VOICE_TARGET_LANGS.has(code) || /^cym?([-_]|$)/i.test(code) || /^pdc(_|$)/.test(code);
 }
 
 /**
@@ -254,6 +264,8 @@ module.exports = {
   isWelshEnglishKnownSlot,
   isWelshKnownLanguageSlot,
   welshCourseOtherKnownLang,
+  isWelshSpeakersKnownSide,
+  sameLanguage,
   hasRenderableSlot,
   isHumanVoiceLang,
   renderableLangSql,
