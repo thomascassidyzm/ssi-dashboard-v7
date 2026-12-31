@@ -7417,14 +7417,16 @@ app.post('/api/audio/add-recording', async (req, res) => {
         if (error) throw new intake.IntakeError(`registering ${r.name} failed: ${error.message}`, 409, 'REGISTER_FAILED')
         return row
       },
-      homeCourse: async (clipLanguage, courseCode) => {
+      homeCourse: async (clipLanguage, courseCode, role) => {
         const base = tryCanonicalLanguage(String(clipLanguage).split('_')[0]) || clipLanguage
         if (courseCode) {
           // a named course must teach the artist's language (its target, e.g. the zzz test courses whose codes are not zzz_for_*)
           const { data, error } = await sb.from('courses').select('course_code, target_lang, known_lang').eq('course_code', courseCode).maybeSingle()
           if (error) throw new Error(`courses unreadable: ${error.message}`)
           const teaches = data && (tryCanonicalLanguage(data.target_lang) || data.target_lang) === base
-          if (!teaches) throw new intake.IntakeError(`${courseCode} is not a ${clipLanguage} course`, 409, 'NO_HOME_COURSE')
+          // ...or, for a take the caller says is a KNOWN line, prompt in it: the booth files Aran's English words under cym_n_for_eng (cs #948)
+          const promptsIn = data && role === 'known' && (tryCanonicalLanguage(data.known_lang) || data.known_lang) === base
+          if (!teaches && !promptsIn) throw new intake.IntakeError(`${courseCode} is not a ${clipLanguage} course`, 409, 'NO_HOME_COURSE')
           return data
         }
         const { data, error } = await sb.from('courses').select('course_code, target_lang, known_lang').ilike('course_code', `${clipLanguage}%`)
