@@ -2,7 +2,7 @@
 import { describe, it, expect } from 'vitest'
 import { createRequire } from 'module'
 const require = createRequire(import.meta.url)
-const { newTakeg, recastSpeakers } = require('./pod-rerecord.cjs')
+const { newTakeg, recastSpeakers, parseGenders } = require('./pod-rerecord.cjs')
 
 const u = (s) => ({ kind: 'atom', target_surface: s })
 const sent = (i) => `S${i}`
@@ -29,5 +29,19 @@ describe('pod-rerecord recastSpeakers', () => {
     const out = recastSpeakers(speakers, picks, 'deu')
     expect([out.Sarah.target.voice_id, out.Staff.target.voice_id, out.James.target.voice_id]).toEqual(['vik', 'nico', 'nico'])
     expect(out.Staff.gender).toBe('m')
+  })
+})
+
+describe('pod-rerecord --gender (a speaker saved on the wrong voice)', () => {
+  const picks = { m: { name: 'Stijn', provider: 'cartesia', voice_id: 'S' }, f: { name: 'Noa', provider: 'cartesia', voice_id: 'N' } }
+  const speakers = { Narrator: { gender: 'm', target: { voice_id: 'old-m' } }, Staff: { target: { voice_id: 'old-m' } }, Waiter: { target: { voice_id: 'old-m' } } }
+  it('moves only the named speaker and leaves the before-cast untouched', () => {
+    const was = JSON.stringify(speakers)
+    const out = recastSpeakers(speakers, picks, 'nld', parseGenders('Staff:f', speakers))
+    expect([out.Staff.target.voice_id, out.Narrator.target.voice_id, out.Waiter.target.voice_id]).toEqual(['N', 'S', 'S'])
+    expect(JSON.stringify(speakers)).toBe(was)
+  })
+  it('refuses an unknown speaker, a bad sex and a repeat', () => {
+    for (const bad of ['Nobody:f', 'Staff:x', 'Staff', 'Staff:f,Staff:m']) expect(() => parseGenders(bad, speakers)).toThrow()
   })
 })

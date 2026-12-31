@@ -21,7 +21,7 @@
  *              Drill fusion clips, speakers cast). Writes nothing to the pod: going live is that tool's --apply.
  *   page       a phone listen page (every turn's take, then its Drill cuts) into --out=<dir>
  *
- *   node tools/pods/pod-rerecord.cjs <course> <stage> [--pod=pod-1] [--job=#216] [--go] [--out=dir]
+ *   node tools/pods/pod-rerecord.cjs <course> <stage> [--pod=pod-1] [--job=#216] [--go] [--gender=Staff:f] [--out=dir]
  *
  * What it refuses: a drafted target line (never render unread text); a speaker it cannot place as m/f; a
  * language with no pod_voice_picks entry for either gender; a cut plan whose timed words are not the turn's
@@ -71,9 +71,31 @@ function speakerGenders (speakers) {
   return out
 }
 
+/**
+ * Pure: --gender=Interlocutor:f,Staff:f as {Interlocutor: 'f', Staff: 'f'}. For a speaker whose SAVED cast gives the
+ * wrong sex or none (Dutch and Swedish Interlocutor + Staff are heard as a woman but saved on the man's voice, cs #149).
+ * It is an input to render and plan, never an edit of speakers-before.json: the switch plan's `before` must stay what
+ * the database holds, or switch-pod-clip-pointers.cjs refuses it as drifted. Give render and plan the same value.
+ */
+function parseGenders (arg, speakers) {
+  if (arg === undefined) return {}
+  const out = {}
+  for (const part of String(arg).split(',')) {
+    const at = part.lastIndexOf(':'); const name = part.slice(0, at).trim(); const sex = part.slice(at + 1).trim()
+    if (at < 1 || !['m', 'f'].includes(sex)) throw new Error(`--gender: "${part}" is not Speaker:m or Speaker:f`)
+    if (!Object.hasOwn(speakers, name)) throw new Error(`--gender: no speaker "${name}" in this pod's cast`)
+    if (Object.hasOwn(out, name)) throw new Error(`--gender: "${name}" is named twice`)
+    out[name] = sex
+  }
+  return out
+}
+
+/** Pure: the cast's genders with the named ones replaced. Applied AFTER speakerGenders, so nobody else inherits them. */
+const gendersWith = (speakers, override = {}) => ({ ...speakerGenders(speakers), ...override })
+
 /** Pure: the speakers cast after the re-record — every target voice moved to the picked voice for its gender. */
-function recastSpeakers (speakers, picks, locale) {
-  const g = speakerGenders(speakers)
+function recastSpeakers (speakers, picks, locale, override = {}) {
+  const g = gendersWith(speakers, override)
   const out = JSON.parse(JSON.stringify(speakers))
   for (const [name, v] of Object.entries(out)) {
     const p = picks[g[name]]
@@ -192,7 +214,7 @@ async function snapshot () {
   if (!picks.m || !picks.f) throw new Error(`no pod_voice_picks for ${LANG} m+f — Tom picks pod voices first`)
   const drafts = rows.filter((r) => r.target_text_draft)
   if (drafts.length) throw new Error(`${drafts.length} drafted target lines — never render unread text`)
-  recastSpeakers(pod.speakers, picks, LANG) // throws on an unplaceable speaker
+  recastSpeakers(pod.speakers, picks, LANG, parseGenders(flag('gender'), pod.speakers)) // throws on an unplaceable speaker
   writeJ('rows-before.json', rows); writeJ('speakers-before.json', pod.speakers); writeJ('picks.json', picks)
   console.log(`${POD_ID}: ${rows.length} rows, ${rows.reduce((a, r) => a + r.target_text.length, 0)} target chars; picks m=${picks.m.name} f=${picks.f.name} → ${DIR}`)
 }
@@ -206,7 +228,7 @@ const roleFor = (gender) => (gender === 'm' ? 'target2' : 'target1')
 function castedRows () {
   const rows = readJ('rows-before.json'); const speakers = readJ('speakers-before.json'); const picks = readJ('picks.json')
   if (!rows) throw new Error('run snapshot first')
-  const g = speakerGenders(speakers)
+  const g = gendersWith(speakers, parseGenders(flag('gender'), speakers))
   return rows.filter((r) => String(r.target_text || '').trim()).map((r) => {
     const gender = g[cleanSpeaker(r.speaker)] || g[r.speaker]
     if (!picks[gender]) throw new Error(`row ${r.global_order}: speaker ${r.speaker} has no gender`)
@@ -398,7 +420,7 @@ function takeProblem (r, t, e, voiceNow) {
 function plan () {
   const rows = readJ('rows-before.json'); const speakers = readJ('speakers-before.json'); const picks = readJ('picks.json')
   const takes = readJ('takes.json'); const out = readJ('cuts.json'); const pub = readJ('published.json', {})
-  const switchPlan = { podId: POD_ID, jobLabel: JOB, rows: [], speakers: { before: speakers, after: recastSpeakers(speakers, picks, LANG) } }
+  const switchPlan = { podId: POD_ID, jobLabel: JOB, rows: [], speakers: { before: speakers, after: recastSpeakers(speakers, picks, LANG, parseGenders(flag('gender'), speakers)) } }
   const left = []
   const voiceNow = new Map(castedRows().map((c) => [c.row.id, c.voiceId]))
   const opts = { attachSplits: argv.includes('--attach-splits'), wholeIfUnmatched: argv.includes('--whole-if-unmatched'), emptyTakeg: argv.includes('--empty-takeg') }
@@ -415,6 +437,8 @@ function plan () {
   writeJ('switch-plan.json', switchPlan); writeJ('switch-left.json', left)
   if (left.length) console.log(`WARNING: ${left.length} rows stay WHOLLY in the old voice; settle them (switch-left.json) before learners get this pod`)
   console.log(`switch plan: ${switchPlan.rows.length}/${rows.length} rows; not switchable: ${left.length}${left.length ? ' ' + JSON.stringify(left) : ''}`)
+  const perVoice = {}; for (const r of switchPlan.rows) { const v = takes[r.id].voiceId; perVoice[v] = (perVoice[v] || 0) + 1 }
+  console.log(`planned lines per voice: ${Object.entries(picks).map(([sex, p]) => `${p.name} (${sex}) ${perVoice[`cartesia_${p.voice_id}`] || 0}`).join(', ')}`)
   console.log(`dry run:  node tools/pods/switch-pod-clip-pointers.cjs ${st('switch-plan.json')}`)
 }
 
@@ -452,10 +476,10 @@ function page () {
   console.log(`page: ${path.join(outDir, 'index.html')} (${nT} takes, ${nP} cuts, ${flags.length} flagged)`)
 }
 
-module.exports = { findExistingClip, speakerGenders, recastSpeakers, newTakeg, rowSwitch, takeProblem, partitionUnits, glueLeadingInterjection }
+module.exports = { findExistingClip, speakerGenders, parseGenders, recastSpeakers, newTakeg, rowSwitch, takeProblem, partitionUnits, glueLeadingInterjection }
 
 if (require.main === module) {
   const stages = { snapshot, render, cut, publish, plan, page }
-  if (!COURSE || !stages[STAGE]) { console.error(`usage: pod-rerecord.cjs <course> <${Object.keys(stages).join('|')}> [--pod=pod-1] [--job=#N] [--go] [--attach-splits] [--whole-if-unmatched] [--empty-takeg] [--out=dir]`); process.exit(1) }
+  if (!COURSE || !stages[STAGE]) { console.error(`usage: pod-rerecord.cjs <course> <${Object.keys(stages).join('|')}> [--pod=pod-1] [--job=#N] [--go] [--gender=Speaker:f,…] [--attach-splits] [--whole-if-unmatched] [--empty-takeg] [--out=dir]`); process.exit(1) }
   Promise.resolve(stages[STAGE]()).catch((e) => { console.error('FATAL', e.message || e); process.exit(1) })
 }
