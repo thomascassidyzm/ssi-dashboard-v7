@@ -10,11 +10,10 @@
  */
 import { describe, it, expect } from 'vitest'
 
-const { allActive, unitsToRestart, nextDeployedSha, restartDecision } = require('./auto-deploy-prod.cjs')
+const { allActive, unitsToRestart, nextDeployedSha, restartDecision, commitProblem, UNITS } = require('./auto-deploy-prod.cjs')
 
-const A = 'popty-production-api'
-const B = 'popty-course-builder-api'
-const C = 'popty-phase8-audio'
+// B is the builder's own unit: popty-course-builder-api-backend where that is installed.
+const [A, B, C] = UNITS
 
 describe('allActive', () => {
   it('is true only when every unit is up', () => {
@@ -194,5 +193,24 @@ describe('restartDecision with unit graphs — restart only the units a change t
     expect(unitsToRestart('s2', 's1', { [A]: true, [B]: true, [C]: true }, [B])).toEqual([B])
     expect(unitsToRestart('s2', 's1', { [A]: false, [B]: true, [C]: true }, [B])).toEqual([A, B])
     expect(unitsToRestart('s2', 's1', { [A]: true, [B]: true, [C]: true }, [])).toEqual([])
+  })
+})
+
+describe('commitProblem — active is not proof a unit runs the deployed code', () => {
+  const graphs = graphsOf(TREE)
+  const of = (unit, o) => commitProblem(unit, { commit: 'aaaaaaaa', head: 'bbbbbbbb', changed: ['services/course-builder-api.cjs'], graphs, ...o })
+  it('THE BUG: an active builder on older code is named, with both commits', () => {
+    expect(of(B)).toMatchObject({ stale: true, text: `${B} is running aaaaaaa, not the deployed bbbbbbb` })
+  })
+  it('a unit on the deployed commit, or spared by the change, is fine', () => {
+    expect(of(B, { commit: 'bbbbbbbb' })).toBe(null)
+    expect(of(A)).toBe(null)
+  })
+  it('a unit just restarted must report the deployed commit exactly; an unknown commit is stale', () => {
+    expect(of(A, { restarted: true }).stale).toBe(true)
+    expect(of(A, { changed: null }).stale).toBe(true)
+  })
+  it('no commit reported is a problem, but not a reason to restart', () => {
+    expect(of(A, { commit: null }).stale).toBe(false)
   })
 })

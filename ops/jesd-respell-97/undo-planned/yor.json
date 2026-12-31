@@ -1,0 +1,124 @@
+[
+ {
+  "op": "phrase.update",
+  "phrase_id": "cym_for_yor:S0106L03B01",
+  "set": {
+   "target_text": "dan ni jyst angen dechrau"
+  },
+  "restore": true
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "cym_for_yor:S0106L03C01",
+  "set": {
+   "target_text": "jyst"
+  },
+  "restore": true
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "cym_for_yor:S0106L04B01",
+  "set": {
+   "target_text": "dan ni jyst angen gweithio'n galed"
+  },
+  "restore": true
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "cym_for_yor:S0106L03U05",
+  "set": {
+   "target_text": "dan ni jyst angen dysgu chydig o eiriau bore 'ma"
+  },
+  "restore": true
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "cym_for_yor:S0106L03U04",
+  "set": {
+   "target_text": "dan ni jyst angen newid be dan ni'n wneud yn fuan"
+  },
+  "restore": true
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "cym_for_yor:S0106L03U03",
+  "set": {
+   "target_text": "dan ni jyst angen gwybod yr ateb heno"
+  },
+  "restore": true
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "cym_for_yor:S0106L03U02",
+  "set": {
+   "target_text": "dan ni jyst angen cofio sut i ddeud rhywbeth"
+  },
+  "restore": true
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "cym_for_yor:S0106L03U01",
+  "set": {
+   "target_text": "dan ni jyst angen clywed pobl yn siarad Cymraeg"
+  },
+  "restore": true
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "cym_for_yor:S0106L03B04",
+  "set": {
+   "target_text": "dan ni jyst angen darllen y stori"
+  },
+  "restore": true
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "cym_for_yor:S0106L03B03",
+  "set": {
+   "target_text": "dan ni jyst angen gorffen"
+  },
+  "restore": true
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "cym_for_yor:S0106L03B02",
+  "set": {
+   "target_text": "dan ni jyst angen cofio"
+  },
+  "restore": true
+ },
+ {
+  "op": "lego.update",
+  "id": "d04fc004-9aef-4499-89be-123b57e7a865",
+  "set": {
+   "target_text": "dan ni jyst angen",
+   "components": [
+    {
+     "known": "kàn",
+     "target": "jyst"
+    }
+   ]
+  }
+ },
+ {
+  "op": "seed.update",
+  "seed_number": 106,
+  "set": {
+   "target_text": "Dan ni ddim angen teimlo'n hapus, dan ni jyst angen gweithio'n galed."
+  }
+ },
+ {
+  "op": "seed.update",
+  "seed_number": 562,
+  "set": {
+   "target_text": "Dw i jyst isio cyrraedd yna'n saff."
+  }
+ },
+ {
+  "op": "seed.update",
+  "seed_number": 357,
+  "set": {
+   "target_text": "Nac oedd, roedd hi jyst isio anfon neges ati hi."
+  }
+ }
+]

@@ -70,16 +70,16 @@ async function all (db, table, select, apply = (q) => q) {
 function podSync () { return require('../../tools/pod-sync.cjs') }
 
 /**
- * One row per language, with the pod cast as it stands and the pick if there is
- * one. `db` is a Supabase client.
+ * One row per language, with the pod cast as it stands. `db` is a Supabase
+ * client. The picks are NOT in here: this value is held between loads, and
+ * withPicks() lays the live picks over it on every read.
  */
 async function build (db) {
   const { loadVoicePools, poolKeysForCourse } = podSync()
-  const [courses, pods, pools, picks] = await Promise.all([
+  const [courses, pods, pools] = await Promise.all([
     all(db, 'courses', 'course_code, target_lang, known_lang, voice_pool_key, display_name, status'),
     all(db, 'listening_pods', 'id, course_code, slug, pod_type, visibility, speakers'),
     loadVoicePools(),
-    picksStore.loadPicks(db),
   ])
 
   const courseByCode = new Map(courses.map((c) => [c.course_code, c]))
@@ -109,7 +109,7 @@ async function build (db) {
   // small waves. Sequentially this was ~7-10 s for the estate (Tom, 2026-10-12).
   const groups = [...byLang.values()]
   for (let i = 0; i < groups.length; i += DESCRIBE_CONCURRENCY) {
-    rows.push(...await Promise.all(groups.slice(i, i + DESCRIBE_CONCURRENCY).map((g) => describeLanguage(db, g, picks))))
+    rows.push(...await Promise.all(groups.slice(i, i + DESCRIBE_CONCURRENCY).map((g) => describeLanguage(db, g))))
   }
 
   rows.sort((a, b) =>
@@ -122,10 +122,34 @@ async function build (db) {
     unkeyed,
     summary: {
       languages: rows.length,
-      picked: rows.filter((r) => r.slots.length && r.slots.every((s) => s.pick)).length,
-      unpicked: rows.filter((r) => !r.human && r.slots.some((s) => !s.pick)).length,
       human: rows.filter((r) => r.human).length,
       held: rows.filter((r) => r.state === 'held').length,
+    },
+  }
+}
+
+/** The built list with the picks laid over it. Pure: the held value is never touched. */
+function withPicks (value, picks) {
+  const languages = value.languages.map((row) => ({
+    ...row,
+    slots: row.slots.map((slot) => {
+      const pick = picksStore.pickFor(picks, row.language, slot.gender)
+      return {
+        ...slot,
+        pick,
+        // The pick has drifted off the cast — the pod would render a voice Tom
+        // did not pick. The generate gate refuses this too; the row says it.
+        drifted: Boolean(pick && slot.cast.length && !slot.cast.some((c) => picksStore.voiceKey(c.voice) === picksStore.voiceKey(pick))),
+      }
+    }),
+  }))
+  return {
+    ...value,
+    languages,
+    summary: {
+      ...value.summary,
+      picked: languages.filter((r) => r.slots.length && r.slots.every((s) => s.pick)).length,
+      unpicked: languages.filter((r) => !r.human && r.slots.some((s) => !s.pick)).length,
     },
   }
 }
@@ -140,7 +164,7 @@ function representativePod (entries) {
   return (live[0] || entries[0])
 }
 
-async function describeLanguage (db, group, picks) {
+async function describeLanguage (db, group) {
   const { language, entries } = group
   const rep = representativePod(entries)
   const human = isHumanVoiceLang(language)
@@ -179,15 +203,7 @@ async function describeLanguage (db, group, picks) {
         // none and says so rather than being filled in by a render.
         clip: clipsByVoice.get(picksStore.voiceKey(c.voice)) || null,
       }))
-      const pick = picksStore.pickFor(picks, language, gender)
-      return {
-        gender,
-        cast,
-        pick,
-        // The pick has drifted off the cast — the pod would render a voice Tom
-        // did not pick. The generate gate refuses this too; the row says it.
-        drifted: Boolean(pick && cast.length && !cast.some((c) => picksStore.voiceKey(c.voice) === picksStore.voiceKey(pick))),
-      }
+      return { gender, cast }
     })
 
   const liveCourses = entries.filter((e) => e.course.status === 'released' || e.course.status === 'live').length
@@ -280,14 +296,20 @@ async function podLineAndClips (db, podId) {
 
 // ── HELD BETWEEN LOADS ──────────────────────────────────────────────────────
 // Same hold as registry.cjs (version stamp, stale-while-revalidate), same
-// escape: ?refresh=1, and a write invalidates it so a pick is never stale on
-// the screen that made it. The 60 s TTL this used to have meant most visits
-// paid the full build.
+// escape: ?refresh=1. The 60 s TTL this used to have meant most visits paid the
+// full build.
+//
+// A PICK DOES NOT DROP THE HOLD (cs #283, 2026-12-29). It used to, and the
+// person who had just picked then waited 28.8 s for a rebuild of every language
+// (two reads each, through the live-database brake) to see one changed voice.
+// A pick changes nothing the build reads, so the picks are one live row read on
+// every GET instead. If that row cannot be read the GET fails: showing an old
+// pick as the current one would be worse.
 const CACHE_TTL_MS = Number(process.env.VOICELAB_POD_VOICES_TTL_MS || 10 * 60 * 1000)
 let hold = null
 let latestDb = null
 
-async function cachedBuild (db, { refresh = false } = {}) {
+function heldList (db, { refresh = false } = {}) {
   latestDb = db
   if (!hold) {
     const { makeHold, readStamp } = require('./registry.cjs')
@@ -297,11 +319,17 @@ async function cachedBuild (db, { refresh = false } = {}) {
       ttlMs: CACHE_TTL_MS,
     })
   }
-  const h = await hold.get({ refresh })
-  return Object.assign({}, h.value, { builtAt: h.builtAt, etag: `"${h.builtAtMs}"` })
+  return hold.get({ refresh })
 }
 
-function invalidate () { if (hold) hold.invalidate() }
+async function cachedBuild (db, opts = {}) {
+  const h = await heldList(db, opts)
+  // Read AFTER the list, so a pick saved during a slow rebuild is still shown.
+  const picks = await picksStore.loadPicks(db)
+  // The picks are in the ETag, or a browser holding the old list gets a 304.
+  const mark = require('crypto').createHash('sha1').update(JSON.stringify(picks)).digest('hex').slice(0, 12)
+  return { ...withPicks(h.value, picks), builtAt: h.builtAt, etag: `"${h.builtAtMs}-${mark}"` }
+}
 
 /**
  * The audition line for one language — the SAME line the row shows, so a
@@ -309,13 +337,13 @@ function invalidate () { if (hold) hold.invalidate() }
  * has no pod.
  */
 async function lineFor (db, language) {
-  const { languages } = await cachedBuild(db)
+  const { languages } = (await heldList(db)).value
   const row = languages.find((l) => l.language === language)
   return row ? row.line : null
 }
 
 module.exports = {
-  build, cachedBuild, invalidate, lineFor,
+  build, withPicks, cachedBuild, lineFor,
   describeLanguage, podLineAndClips, representativePod, dialectLabel,
   SENTENCE_WINDOW, CACHE_TTL_MS,
 }

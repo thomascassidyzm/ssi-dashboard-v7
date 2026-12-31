@@ -1,0 +1,50 @@
+[
+ {
+  "op": "pod.line.respell",
+  "line_id": "cym_s_for_eng:pod-1:SC06-S008",
+  "from": "jyst",
+  "to": "jesd",
+  "expect": {
+   "target_text": "Nyrs dw i, yn yr ysbyty… jyst rownd y gornel. A chi?",
+   "target_audio_id": "5f99a458-bdcc-4403-b2b4-4d08109b8f4d",
+   "known_audio_id": "3ce5af7e-df15-42fb-9f65-cef01e60f6eb"
+  },
+  "canon": true
+ },
+ {
+  "op": "pod.line.respell",
+  "line_id": "cym_s_for_eng:pod-1:SC10-S006",
+  "from": "jyst",
+  "to": "jesd",
+  "expect": {
+   "target_text": "Ma'r eli haul lawr fan'na… ar y dde,… a gewch chi hyd… i'r past dannedd… jyst rownd y gornel.",
+   "target_audio_id": "4d004a55-1864-4527-bb7b-ad8d0c570398",
+   "known_audio_id": "96886101-2b21-4b9f-9dee-41595469525d"
+  },
+  "canon": true
+ },
+ {
+  "op": "pod.line.respell",
+  "line_id": "cym_s_for_eng:pod-1:SC13-S007",
+  "from": "jyst",
+  "to": "jesd",
+  "expect": {
+   "target_text": "Fe welwch chi'r archfarchnad… ar eich ochr chwith,… jyst gyferbyn â'r… safle bws.",
+   "target_audio_id": "7b594f38-e554-4c95-9f42-f6843062d669",
+   "known_audio_id": "21374226-3e10-49a3-8e10-90d181972bd8"
+  },
+  "canon": true
+ },
+ {
+  "op": "pod.line.respell",
+  "line_id": "cym_s_for_eng:pod-1:SC14-S009",
+  "from": "jyst",
+  "to": "jesd",
+  "expect": {
+   "target_text": "Gallwch, wrth gwrs. Ma'r peiriant… jyst fan hyn.",
+   "target_audio_id": "e73865f4-f3fe-4ffa-bf72-4fe061254ffb",
+   "known_audio_id": "9018bcfc-be25-4b32-809f-762b0ada97e5"
+  },
+  "canon": true
+ }
+]

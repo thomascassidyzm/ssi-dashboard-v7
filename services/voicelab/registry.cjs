@@ -1237,8 +1237,14 @@ function makeHold ({ build, stamp, ttlMs, checkEveryMs = STAMP_CHECK_EVERY_MS })
         const st = await stamp().catch(() => h.stamp)
         h.checkedAtMs = now // h, not held: invalidate() may have cleared held during the await
         if (st !== h.stamp || held !== h) {
-          const f = await rebuild()
-          return { ...f, cached: false, ageMs: 0 }
+          try {
+            const f = await rebuild()
+            return { ...f, cached: false, ageMs: 0 }
+          } catch (e) {
+            // A failed rebuild keeps the old list, unless a write has dropped it (cs #283).
+            if (held !== h) throw e
+            console.warn(`[voicelab] rebuild failed, still serving the list built ${h.builtAt}: ${e.message}`)
+          }
         }
       }
       const age = now - h.builtAtMs
