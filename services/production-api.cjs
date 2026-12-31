@@ -45,6 +45,7 @@ const languageCodeService = require('./language-code-service.cjs')
 const { decomposeText } = require('./phrase-decomposer.cjs')
 const { isScriptModeUpload, normalizeProvenance, buildProvenanceContext, resolveTakeVoiceId, retainAndProcessTake, MIN_TAKE_MS, DEFAULT_UPLOAD_MIME, readStyleForTake, takeGateText, refuseProcessedTake, recleanSourceRefusal, recleanTakeContext, RECLEAN_ROW_FIELDS } = require('./recording-upload-helpers.cjs')
 const speechGate = require('./recording-speech-gate.cjs')
+const { speechGateForLine } = require('./voice-engine/video-voiceover-lines.cjs')
 const { planScriptTakeFiling, fileScriptTake } = require('./script-take-filing.cjs')
 const { createLastGoodCache, rowOrThrow } = require('./shared/last-good-cache.cjs')
 // Course rows read by the upload seam, kept as last-good for a read blip (job #917).
@@ -6241,7 +6242,7 @@ async function handleRecordingUpload(req, res) {
     const gateText = takeGateText(metadata, podContext)
     let roomMeasures = null
     if (req.boothMarks) req.boothMarks('archive+master')
-    let gateRefusal = await refuseProcessedTake({ speechGate, processedBuffer, audioMeta, gateText, courseCode, kind: metadata.kind, audioId, rawKey, rawBuffer, mimeType, device: provenance.recording_device || provenance.recordingDevice || null, logger, onMeasured: (m) => { roomMeasures = m } })
+    let gateRefusal = await refuseProcessedTake({ speechGate: speechGateForLine(speechGate, req.recordistLineId), processedBuffer, audioMeta, gateText, courseCode, kind: metadata.kind, audioId, rawKey, rawBuffer, mimeType, device: provenance.recording_device || provenance.recordingDevice || null, logger, onMeasured: (m) => { roomMeasures = m } })
     // A CUT-OFF SOMEBODY HAS ALREADY HEARD AND ACCEPTED (cs #207·AI, Kai 16 Nov on the June angry-eyes
     // takes: "They mostly cut off at the end. I think you can use them for now"). Only the in-tray
     // (add-recording) can set req.acceptBoundaryCut, in-process, with a named person and basis; the

@@ -243,7 +243,7 @@
             <template v-if="!voice.setupCheck">
               <template v-if="startLine">
                 <p v-if="startKindWords" class="line-kind">{{ startKindWords }}</p>
-                <p class="ready-line" data-test="ready-line">{{ plainText(startLine.text) }}</p>
+                <p class="ready-line" :class="{ 'long-message': isLongMessage(startLine) }" data-test="ready-line">{{ plainText(startLine.text) }}</p>
                 <p v-if="startLine.knownText" class="line-known">{{ plainText(startLine.knownText) }}</p>
                 <p v-if="pinWhy(startLine)" class="pin-why" data-test="pin-why">{{ pinWhy(startLine) }}</p>
                 <!-- EDIT THIS LINE (Aran, 2026-10-15, job #709): Tom, Aran and Kai only — the server
@@ -272,7 +272,7 @@
         </main>
 
         <!-- ── Recording: ONE line, big ────────────────────────────────────────────────── -->
-        <main v-else-if="phase === 'recording'" ref="liveStageEl" class="stage centre" :class="{ 'is-paused': paused }">
+        <main v-else-if="phase === 'recording'" ref="liveStageEl" class="stage centre" :class="{ 'is-paused': paused, 'has-long-message': isLongMessage(current) }">
           <div class="centre-line">
             <!-- THE LINE NEVER MOVES (Aran, 2026-12-04, cs #919: "the recording page is jumping about").
                  Its top sits at a fixed share of the stage: what is said above it lives in this box,
@@ -311,7 +311,7 @@
                 @keydown.enter.prevent="commitEdit"
                 @blur="commitEdit"
               ></textarea>
-              <p v-else class="line-target" :class="{ tappable: current?.canEditText }"
+              <p v-else class="line-target" :class="{ tappable: current?.canEditText, 'long-message': isLongMessage(current) }"
                  @click="onLineTap($event)">
                 <span
                   v-for="(seg, i) in currentSegments"
@@ -1643,6 +1643,8 @@ const currentSegments = computed(() => segmentsFor(current.value?.text))
 // The same text with the markup taken out, for the places that show a line as
 // one plain string (the coming-up list, the listen-back rows). Without this the
 // recordist reads `<tgt>` in the queue preview.
+// A voiceover card's minute-long message (cs #873) is set smaller so all of it is on the screen while it is read.
+function isLongMessage(l) { return !!l && l.kind === 'voiceover' && String(l.text || '').length > 400 }
 function plainText(text) { return segmentsFor(text).map(s => s.text).join('') }
 
 // A LINE WHOSE TAKE IS STILL GOING UP IS NOT A LINE TO READ.
@@ -3653,6 +3655,7 @@ function describeTrack(t) {
   if (t.kind === 'voiceover') {
     // A script that is not laid onto a video (job #67, the Richard Parks pod) has no timings to describe.
     if (t.podTitle && !/video/i.test(t.podTitle)) {
+      if (t.total === 1) return { short: 'Message', cls: 'k-other', title: t.podTitle, what: 'One message, read straight through in a single take. Pause wherever it feels natural.' }
       return { short: 'Script', cls: 'k-other', title: t.podTitle, what: 'A short private script, one line at a time. Read each at a natural, relaxed pace.' }
     }
     return {
@@ -5370,6 +5373,12 @@ kbd {
   color: var(--ink, #f1f5f9);
 }
 .recordist.fit .ready-line.all-done { font-size: 1.5rem; }
+/* A MINUTE-LONG MESSAGE (cs #873, isLongMessage): sized so the whole of it is on a phone screen at once, with the
+   box above the line no taller than its label. Every ordinary line keeps the big size. */
+.recordist.fit .centre .line-target.long-message, .recordist.fit .centre .ready-line.long-message {
+  font-size: clamp(1rem, 4.4vw, 1.6rem); line-height: 1.38; letter-spacing: 0; max-width: 56ch;
+}
+.recordist.fit .stage.has-long-message .centre-line > .line-above { flex: 0 0 auto; }
 .recordist.fit .line-kind {
   margin: 0 0 0.6rem; font-size: 0.75rem; letter-spacing: 0.04em; text-transform: none; opacity: 1;
   color: var(--faint, #64748b); font-weight: 600;

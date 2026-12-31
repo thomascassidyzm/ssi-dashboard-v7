@@ -87,4 +87,32 @@ function voiceoverLinesFor(recordist, scripts = SCRIPTS) {
   return out
 }
 
-module.exports = { VOICEOVER_PREFIX, roleOf, voiceoverLineId, parseVoiceoverLineId, resolveVoiceoverLine, voiceoverLinesFor, SCRIPTS }
+/**
+ * A LONG MESSAGE HAS REAL PAUSES IN IT (cs #873). The boundary check refuses a take with 3 s of quiet inside it as the
+ * line read twice, which is right for a sentence and wrong for a minute-long message. A script line may say
+ * `pauseUpToSec`, and for THAT line only a quiet up to that long is a pause; its two ends are still checked. Every other
+ * line gets the gate module back untouched. It lives here, not in recording-speech-gate.cjs, because that file is in the
+ * recorder hash (sample-gate.cjs) and editing it would ask every artist for sample takes again.
+ */
+function speechGateForLine(speechGate, lineId, scripts = SCRIPTS) {
+  const parsed = parseVoiceoverLineId(lineId)
+  const video = parsed && (scripts.videos || []).find((v) => v.slug === parsed.slug)
+  const line = video && video.lines.find((l) => l.key === parsed.key)
+  const allowed = line && Number(line.pauseUpToSec)
+  if (!allowed) return speechGate
+  return {
+    ...speechGate,
+    async checkTakeBoundaries(args) {
+      const r = await speechGate.checkTakeBoundaries(args)
+      if (r.reason !== 'two_reads_in_one_take' || !(r.detail.internalGapSec <= allowed)) return r
+      const detail = { ...r.detail, maxInternalGapSec: allowed }
+      const startCut = detail.leadMarginSec < detail.minMarginSec
+      const endCut = detail.tailMarginSec < detail.minMarginSec
+      if (!startCut && !endCut) return { pass: true, checked: true, reason: 'boundaries_have_room', message: null, detail }
+      const reason = startCut && endCut ? 'speech_truncated_at_both_ends' : startCut ? 'speech_truncated_at_start' : 'speech_truncated_at_end'
+      return { pass: false, checked: true, reason, message: speechGate.MESSAGES[reason], detail }
+    },
+  }
+}
+
+module.exports = { speechGateForLine, VOICEOVER_PREFIX, roleOf, voiceoverLineId, parseVoiceoverLineId, resolveVoiceoverLine, voiceoverLinesFor, SCRIPTS }
