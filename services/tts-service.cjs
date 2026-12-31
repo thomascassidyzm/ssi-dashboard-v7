@@ -17,7 +17,8 @@ const { withProviderSlot, providerConcurrencyStats } = require('./shared/provide
 const { stripSynthesisCues } = require('./shared/synthesis-cues.cjs');
 const https = require('https');
 const { buildAzureSSMLBody } = require('./shared/ellipsis-ssml.cjs');
-const { isHumanVoiceCourse } = require('./shared/human-voice-courses.cjs');
+const { isHumanVoiceCourse, isWelshKnownLanguageSlot } = require('./shared/human-voice-courses.cjs');
+const { assertWelshKnownLine } = require('./shared/welsh-known-line.cjs');
 const { assertSelectableProvider } = require('./shared/tts-provider-policy.cjs');
 const consentGate = require('./shared/voice-consent-gate.cjs');
 const surfaceClones = require('./voicelab/surface-clones.cjs');
@@ -218,6 +219,8 @@ function assertNotHumanVoiceCourse(config) {
   const courseCode = config?.courseCode;
   if (!courseCode || !isHumanVoiceCourse(courseCode)) return;
   if (isKnownSideOfHumanVoiceCourse(courseCode, config?.language)) return;
+  // A Welsh course for speakers of any other language: its own known side (cs #855). The slot's role is checked upstream.
+  if (isWelshKnownLanguageSlot({ courseCode, role: 'known', language: config?.language })) return;
   throw new Error(`Human-voice course blocked (403): ${courseCode} is human-voiced only — no TTS may ever be generated (Tom's ruling 2026-07-25). Skip this course at the pipeline entry point.`);
 }
 
@@ -1015,6 +1018,8 @@ async function speak(text, provider, config = {}, maxRetries = 3) {
   const door = config.door || {};
   assertSpeakableExample(text, { audioTags: !!(door.trial && door.audioTags) });
   await assertMayRender(provider, config);
+  // Known side of a Welsh course not for English speakers: no Welsh words, Tom clone or Aran clone, trials included (cs #855).
+  assertWelshKnownLine({ courseCode: door.courseCode || config.courseCode || null, text, voiceId: config.voiceId || config.voiceName, language: door.language || config.language || config.locale });
 
   const { language, voiceId } = identityFromConfig(provider, config);
   if (!language || !voiceId) {

@@ -245,6 +245,7 @@ function decideProvider(voiceSettings = {}, { courseCode, language, role, explic
   }
   return decision.provider
 }
+const welshKnownLine = require('../shared/welsh-known-line.cjs')
 const { isHumanVoiceCourse, isHumanVoiceSlotBlocked, hasRenderableSlot, HUMAN_VOICE_TARGET_LANGS } = require('../shared/human-voice-courses.cjs')
 const logger = createLogger('Phase8-Audio-v13')
 const { bulkGetRegenerationCounts } = require('../supabase-client.cjs')
@@ -5822,7 +5823,7 @@ function buildRenderDeps({ verifiedApproval = null } = {}) {
         return { found: false, stored: null }
       },
       rerecordGranted: (want) => require('../shared/rerecord-gate.cjs').rerecordGranted(want),
-      resolve: async ({ courseCode, role, language, voiceId, trial, text, legoId, podSentenceId, podRecast, podCast, podSide }) => {
+      resolve: async ({ courseCode, role, language, voiceId, trial, text, spokenText, legoId, podSentenceId, podRecast, podCast, podSide }) => {
         // A human-voice course is refused whole, except its English known slot: Tom 2026-11-08 (r-2026-11-08-welsh-courses-
         // the-welsh-stays-human) for every cym_* course, and before it Aran 2026-10-29 (job #557) for nv2/sv2 in his own clone.
         // The slot's language is the one stated, else the role's own side, which needs the course row — so Breton and pdc are
@@ -5832,7 +5833,7 @@ function buildRenderDeps({ verifiedApproval = null } = {}) {
           .select('course_code, voice_config, known_lang, target_lang, voice_pool_key, dialect, known_dialect')
           .eq('course_code', courseCode).single()
         if (!course) throw new RenderRequestError(`Course not found: ${courseCode}`, 404, 'NO_COURSE')
-        if (isHumanVoiceSlotBlocked({ courseCode, role, language: language || roleNativeLanguage(role, course) })) throw new RenderRequestError(`${courseCode} ${role} is human-voice only — no TTS (Tom's ruling 2026-07-25); only its English known side may be synthesised (Tom 2026-11-08; Aran 2026-10-29, job #557)`, 409, 'HUMAN_VOICE_COURSE')
+        if (isHumanVoiceSlotBlocked({ courseCode, role, language: language || roleNativeLanguage(role, course) })) throw new RenderRequestError(`${courseCode} ${role} is human-voice only — no TTS (Tom's ruling 2026-07-25); only a Welsh course's known side may be synthesised, in the course's own known language (Tom 2026-11-08; Aran 2026-10-29, job #557)`, 409, 'HUMAN_VOICE_COURSE')
         course.voice_config = await voiceConfigService.resolveVoiceConfig({ voiceConfig: course.voice_config, course, courseCode })
         const vc = course.voice_config || {}
         const settings = vc.voices?.[role] || {}
@@ -5955,6 +5956,10 @@ function buildRenderDeps({ verifiedApproval = null } = {}) {
           : foreignCast ? foreignCast.voiceId.replace(POD_PROVIDER_PREFIX, '')
           : named ? named[2] : String(voiceId || settings.voiceId || vc[role] || '').replace(/^(azure|elevenlabs|xai|cartesia)_/, '') // a cast-resolved course voice is stored provider-prefixed; the provider wants the bare id (job #651)
         if (!held) throw new RenderRequestError(`No voice configured for role ${role} in ${courseCode} — name voiceId`, 400, 'NO_VOICE')
+        // A Welsh course not for English speakers (cs #855): its known side may be voiced, but never Welsh words, a Tom clone or
+        // Aran's English clone. Asked before the library, so a refused line is never linked either.
+        const welshLine = await welshKnownLine.refusalFor({ courseCode, role, text, spokenText, voiceId: held, language: lang, legoId }, { supabase })
+        if (welshLine) throw new RenderRequestError(welshLine.message, 409, welshLine.code)
         const provider = decideProvider({ ...settings, voiceId: held, ...(foreignCast ? { provider: foreignCast.provider } : {}), ...(voiceId ? { provider: named ? named[1] : undefined } : {}) }, { courseCode, role, language: lang, explicitProvider: named && named[1] === 'abair' ? 'abair' /* job #525: an abair_ voice is ABAIR, never laddered */ : courseVoice ? courseVoice.provider : (foreignCast ? undefined : providerForVoice(held, settings)) })
         const speed = courseVoiceConfig.renderSpeedFor(vc, role)
         const providerConfig =

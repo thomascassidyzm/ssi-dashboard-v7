@@ -74,6 +74,13 @@
  * route (/api/audio/render) and the tts-service chokepoint, which already
  * permitted a known-side English clip (2026-09-03). The nv2/sv2 stand-in rule
  * (aran-clone-standin.cjs) keeps its own one-voice restriction on those courses.
+ *
+ * SAME RULING, EVERY KNOWN LANGUAGE (cs #855, 2026-12-31): the ruling is about the
+ * WELSH, so a Welsh course for speakers of another language (cym_for_kor) opens its
+ * own known side too: isWelshKnownLanguageSlot below. Prompts, listening bookends
+ * and introductions, in the course's own known language only. What such a line may
+ * SAY, and in whose voice, is shared/welsh-known-line.cjs. The for_eng courses never
+ * match it, and Breton, pdc and every bulk queue stay shut as before.
  */
 
 const HUMAN_VOICE_COURSES = new Set([
@@ -120,6 +127,7 @@ function isHumanVoiceSlotBlocked({ courseCode, role, language } = {}) {
   if (!isHumanVoiceCourse(courseCode)) return false
   if (isWelshAranPresentationSlot({ courseCode, role, language })) return false
   if (isWelshEnglishKnownSlot({ courseCode, role, language })) return false
+  if (isWelshKnownLanguageSlot({ courseCode, role, language })) return false
   return !require('./aran-clone-standin.cjs').isCloneStandInSlot({ courseCode, role, language })
 }
 
@@ -144,6 +152,31 @@ function isWelshEnglishKnownSlot({ courseCode, role, language } = {}) {
   // Listening bookends are English known-side narration too; no other role is widened.
   if (require('./listening-bookend-roles.cjs').knownSlotForBookend(role) !== 'known') return false
   return ['eng', 'en'].includes(String(language || '').trim().toLowerCase().split(/[-_]/)[0])
+}
+
+/** The known language (iso3) of a cym_* course for speakers of a language other than English; null for every other course. */
+function welshCourseOtherKnownLang(courseCode) {
+  const m = /^cym_(?:.*_)?for_([a-z]{3})(?:_|$)/.exec(String(courseCode || ''))
+  return m && m[1] !== 'eng' && !HUMAN_VOICE_TARGET_LANGS.has(m[1]) ? m[1] : null
+}
+
+/** One spelling per language: iso3, iso1 or a locale in any region. Chinese is stored as both zho and cmn. */
+function sameLanguage(a, b) {
+  const { toIso3 } = require('../language-code-service.cjs')
+  const norm = (l) => { const c = toIso3(String(l).trim().toLowerCase().split(/[-_]/)[0]); return c === 'cmn' ? 'zho' : c }
+  return norm(a) === norm(b)
+}
+
+/**
+ * A WELSH COURSE'S KNOWN SIDE IN ANY LANGUAGE BUT ENGLISH (cs #855; English has its own rules above): role 'known', a
+ * listening bookend or 'presentation', in the course's OWN known language ('kor', 'ko', 'ko-KR' on cym_for_kor). Silence,
+ * Welsh and any third language are refused.
+ */
+function isWelshKnownLanguageSlot({ courseCode, role, language } = {}) {
+  const known = welshCourseOtherKnownLang(courseCode)
+  if (!known || !language) return false
+  if (role !== 'presentation' && require('./listening-bookend-roles.cjs').knownSlotForBookend(role) !== 'known') return false
+  return sameLanguage(language, known)
 }
 
 /**
@@ -219,6 +252,8 @@ module.exports = {
   isHumanVoiceSlotBlocked,
   isWelshAranPresentationSlot,
   isWelshEnglishKnownSlot,
+  isWelshKnownLanguageSlot,
+  welshCourseOtherKnownLang,
   hasRenderableSlot,
   isHumanVoiceLang,
   renderableLangSql,
