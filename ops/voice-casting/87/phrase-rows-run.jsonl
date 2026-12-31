@@ -11,3 +11,36 @@
 {"at":"2026-12-29T21:26:18.819Z","readBack":"ces:phrase:f:0","live":"[\"cartesia_b66b3a19-31b3-401f-8b08-40d46a61e4f1\",\"Kai 2026-11-19 (cs #87): target female — the only voice Kai liked in round 1 (Kai, 19 Nov 14:01Z: single option may be picked)\",\"kai-key:kai-87\",true]","fault":null}
 {"at":"2026-12-29T21:26:18.819Z","otherSlotsChanged":[]}
 {"at":"2026-12-29T21:26:18.819Z","STOP":"ces:phrase:f:0 saved, but the answer took 9873 ms","tried":["ces:phrase:m:0","ces:phrase:f:0"]}
+{"at":"2026-12-31T07:42:18.561Z","memory":1291,"sampledAt":"2026-12-31T07:41:21.229Z","ageS":57}
+{"at":"2026-12-31T07:42:21.750Z","call":"GET","url":"/api/voicelab/languages","started":"2026-12-31T07:42:18.562Z","answerMs":3121,"bytes":1660742}
+{"at":"2026-12-31T07:42:21.752Z","memory":1291,"sampledAt":"2026-12-31T07:42:20.493Z","ageS":1}
+{"at":"2026-12-31T07:42:27.928Z","call":"PUT","url":"/api/voicelab/languages/nor/slot","started":"2026-12-31T07:42:21.752Z","answerMs":6126,"bytes":198}
+{"at":"2026-12-31T07:42:27.928Z","wrote":"nor:phrase:f:0","reply":{"ok":true,"language":"nor","slot":"phrase","gender":"f","rank":0,"voiceId":"cartesia_4f7b1820-6263-4615-87a7-b105768d8f64","swapped":false,"displaced":null,"skipped":[],"skippedTotal":0,"reach":1},"answerMs":6126,"limitMs":20000,"fault":null}
+{"at":"2026-12-31T07:42:57.928Z","memory":1291,"sampledAt":"2026-12-31T07:42:20.493Z","ageS":37}
+{"at":"2026-12-31T07:43:01.747Z","call":"PUT","url":"/api/voicelab/languages/rus/slot","started":"2026-12-31T07:42:57.929Z","answerMs":3773,"bytes":198}
+{"at":"2026-12-31T07:43:01.747Z","wrote":"rus:phrase:m:0","reply":{"ok":true,"language":"rus","slot":"phrase","gender":"m","rank":0,"voiceId":"cartesia_1e4176b1-3db9-44d6-a601-4fe68b041942","swapped":false,"displaced":null,"skipped":[],"skippedTotal":0,"reach":1},"answerMs":3773,"limitMs":20000,"fault":null}
+{"at":"2026-12-31T07:43:31.747Z","memory":1286,"sampledAt":"2026-12-31T07:43:20.513Z","ageS":11}
+{"at":"2026-12-31T07:43:32.904Z","call":"PUT","url":"/api/voicelab/languages/rus/slot","started":"2026-12-31T07:43:31.748Z","answerMs":1108,"bytes":198}
+{"at":"2026-12-31T07:43:32.904Z","wrote":"rus:phrase:f:0","reply":{"ok":true,"language":"rus","slot":"phrase","gender":"f","rank":0,"voiceId":"cartesia_064b17af-d36b-4bfb-b003-be07dba1b649","swapped":false,"displaced":null,"skipped":[],"skippedTotal":0,"reach":1},"answerMs":1108,"limitMs":20000,"fault":null}
+{"at":"2026-12-31T07:44:02.905Z","memory":1286,"sampledAt":"2026-12-31T07:43:20.513Z","ageS":42}
+{"at":"2026-12-31T07:44:03.383Z","call":"PUT","url":"/api/voicelab/languages/guj/slot","started":"2026-12-31T07:44:02.905Z","answerMs":430,"bytes":198}
+{"at":"2026-12-31T07:44:03.383Z","wrote":"guj:phrase:m:0","reply":{"ok":true,"language":"guj","slot":"phrase","gender":"m","rank":0,"voiceId":"cartesia_91925fe5-42ee-4ebe-96c1-c84b12a85a32","swapped":false,"displaced":null,"skipped":[],"skippedTotal":0,"reach":1},"answerMs":430,"limitMs":20000,"fault":null}
+{"at":"2026-12-31T07:44:33.384Z","memory":1286,"sampledAt":"2026-12-31T07:44:20.227Z","ageS":13}
+{"at":"2026-12-31T07:44:33.938Z","call":"PUT","url":"/api/voicelab/languages/guj/slot","started":"2026-12-31T07:44:33.384Z","answerMs":517,"bytes":198}
+{"at":"2026-12-31T07:44:33.938Z","wrote":"guj:phrase:f:0","reply":{"ok":true,"language":"guj","slot":"phrase","gender":"f","rank":0,"voiceId":"cartesia_4590a461-bc68-4a50-8d14-ac04f5923d22","swapped":false,"displaced":null,"skipped":[],"skippedTotal":0,"reach":1},"answerMs":517,"limitMs":20000,"fault":null}
+{"at":"2026-12-31T07:45:03.940Z","memory":1286,"sampledAt":"2026-12-31T07:44:20.227Z","ageS":44}
+{"at":"2026-12-31T07:45:04.454Z","call":"PUT","url":"/api/voicelab/languages/pan/slot","started":"2026-12-31T07:45:03.940Z","answerMs":454,"bytes":198}
+{"at":"2026-12-31T07:45:04.454Z","wrote":"pan:phrase:m:0","reply":{"ok":true,"language":"pan","slot":"phrase","gender":"m","rank":0,"voiceId":"cartesia_8bacd442-a107-4ec1-b6f1-2fcb3f6f4d56","swapped":false,"displaced":null,"skipped":[],"skippedTotal":0,"reach":1},"answerMs":454,"limitMs":20000,"fault":null}
+{"at":"2026-12-31T07:45:34.455Z","memory":1282,"sampledAt":"2026-12-31T07:45:20.477Z","ageS":14}
+{"at":"2026-12-31T07:45:34.978Z","call":"PUT","url":"/api/voicelab/languages/tam/slot","started":"2026-12-31T07:45:34.455Z","answerMs":472,"bytes":198}
+{"at":"2026-12-31T07:45:34.978Z","wrote":"tam:phrase:m:0","reply":{"ok":true,"language":"tam","slot":"phrase","gender":"m","rank":0,"voiceId":"cartesia_19f28c21-ae34-499f-b64a-f7b09cd9b516","swapped":false,"displaced":null,"skipped":[],"skippedTotal":0,"reach":3},"answerMs":472,"limitMs":20000,"fault":null}
+{"at":"2026-12-31T07:45:35.507Z","call":"GET","url":"/api/voicelab/languages","started":"2026-12-31T07:45:34.978Z","answerMs":464,"bytes":1660646}
+{"at":"2026-12-31T07:45:35.509Z","readBack":"nor:phrase:f:0","live":"[\"cartesia_4f7b1820-6263-4615-87a7-b105768d8f64\",\"Kai 2026-11-19 (cs #87): target female — the only voice Kai liked in round 1 (Kai, 19 Nov 14:01Z: single option may be picked)\",\"kai-key:kai-87\",true]","fault":null}
+{"at":"2026-12-31T07:45:35.509Z","readBack":"rus:phrase:m:0","live":"[\"cartesia_1e4176b1-3db9-44d6-a601-4fe68b041942\",\"Kai 2026-11-19 (cs #87): target male — the only voice Kai liked in round 1 (Kai, 19 Nov 14:01Z: single option may be picked)\",\"kai-key:kai-87\",true]","fault":null}
+{"at":"2026-12-31T07:45:35.509Z","readBack":"rus:phrase:f:0","live":"[\"cartesia_064b17af-d36b-4bfb-b003-be07dba1b649\",\"Kai 2026-11-19 (cs #87): target female — the only voice Kai liked in round 1 (Kai, 19 Nov 14:01Z: single option may be picked)\",\"kai-key:kai-87\",true]","fault":null}
+{"at":"2026-12-31T07:45:35.509Z","readBack":"guj:phrase:m:0","live":"[\"cartesia_91925fe5-42ee-4ebe-96c1-c84b12a85a32\",\"Kai 2026-11-19 (cs #87): target male — the only voice Kai liked in round 1 (Kai, 19 Nov 14:01Z: single option may be picked)\",\"kai-key:kai-87\",true]","fault":null}
+{"at":"2026-12-31T07:45:35.509Z","readBack":"guj:phrase:f:0","live":"[\"cartesia_4590a461-bc68-4a50-8d14-ac04f5923d22\",\"Kai 2026-11-19 (cs #87): target female — the only voice Kai liked in round 1 (Kai, 19 Nov 14:01Z: single option may be picked)\",\"kai-key:kai-87\",true]","fault":null}
+{"at":"2026-12-31T07:45:35.509Z","readBack":"pan:phrase:m:0","live":"[\"cartesia_8bacd442-a107-4ec1-b6f1-2fcb3f6f4d56\",\"Kai 2026-11-19 (cs #87): target male — Kai favourite (round 2)\",\"kai-key:kai-87\",true]","fault":null}
+{"at":"2026-12-31T07:45:35.509Z","readBack":"tam:phrase:m:0","live":"[\"cartesia_19f28c21-ae34-499f-b64a-f7b09cd9b516\",\"Kai 2026-11-19 (cs #87): target male — the only voice Kai liked in round 1 (Kai, 19 Nov 14:01Z: single option may be picked)\",\"kai-key:kai-87\",true]","fault":null}
+{"at":"2026-12-31T07:45:35.509Z","otherSlotsChanged":[]}
+{"at":"2026-12-31T07:45:35.509Z","DONE":"all saves read back","tried":["nor:phrase:f:0","rus:phrase:m:0","rus:phrase:f:0","guj:phrase:m:0","guj:phrase:f:0","pan:phrase:m:0","tam:phrase:m:0"]}
