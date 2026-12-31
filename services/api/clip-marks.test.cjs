@@ -35,7 +35,7 @@ test('ids: each once and lower-cased; none, a bad one and more than the limit ar
   assert.match(parseIds(many(MAX_IDS + 1)).error, /at most 200/)
 })
 
-test('open flags of any course and either case are shown, all of them; closed and lapsed ones are not', async () => {
+test('open flags of any course and either case are shown, all of them; lapsed ones are listed apart with both versions; closed ones are not', async () => {
   const db = mockDb({
     course_audio: [clip(A, { audio_revision: 2 })],
     audio_flags: [
@@ -51,6 +51,7 @@ test('open flags of any course and either case are shown, all of them; closed an
   })
   const { clips } = await clipMarks(db, [A])
   assert.deepEqual(clips[0].openFlags.map((f) => f.reason), ['clipped', 'noisy', 'wrong word'])
+  assert.deepEqual(clips[0].lapsedFlags.map((f) => [f.reason, f.flagVersion, f.clipVersion]), [['earlier sound', 1, 2]])
 })
 
 test('wanted for re-recording and other spoken words are shown; an older revision\'s words are not', async () => {
@@ -66,6 +67,19 @@ test('wanted for re-recording and other spoken words are shown; an older revisio
   const { clips } = await clipMarks(db, [A, b, c])
   assert.deepEqual(clips.map((x) => x.recordedAsSaying), [null, 'Goodbye.', null])
   assert.deepEqual(clips.map((x) => x.rerecordWanted), [{ reason: 'clipped' }, null, null])
+})
+
+test('a question mark in only one of recorded and filed words is shown, either way round; other end punctuation is not', async () => {
+  const cases = [
+    ['You are ready.', 'You are ready?', true], ['You are ready?', 'you are ready', true],
+    ['You are ready?', 'you are ready?', false], ['You are ready.', 'You are ready!', false],
+    ['你好。', '你好？', true], ['Είσαι έτοιμος.', 'Είσαι έτοιμος;', true],
+  ]
+  const { clips } = await clipMarks(mockDb({
+    course_audio: cases.map(([text], i) => clip(uuid(i), { text })),
+    clip_spoken_text: cases.map(([, spoken_text], i) => ({ audio_id: uuid(i), spoken_text, audio_revision: 1 })),
+  }), cases.map((_, i) => uuid(i)))
+  assert.deepEqual(clips.map((c) => c.recordedAsSaying), cases.map(([, said, shown]) => (shown ? said : null)))
 })
 
 test('an id with no clip is named; every clip of a full call is answered in the order asked', async () => {
