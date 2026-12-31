@@ -7368,7 +7368,7 @@ app.get('/api/audio/render-candidate/:id', async (req, res) => {
 // to the library as a NAMED voice — artist, language/dialect, gender, text — through the
 // booth's own take path, then indexed (services/shared/audio-intake-entry.cjs).
 // POST /api/audio/add-recording { artist | register, text, audio (base64), mimeType?, purpose,
-//                                  language?, gender?, courseCode?, role?, replace? }
+//                                  language?, gender?, courseCode?, role?, replace?, booth? }
 app.post('/api/audio/add-recording', async (req, res) => {
   const intake = require('./shared/audio-intake-entry.cjs')
   const clipIndex = require('./shared/clip-index.cjs')
@@ -7394,6 +7394,13 @@ app.post('/api/audio/add-recording', async (req, res) => {
     const roomAccept = room && typeof room.by === 'string' && room.by.trim() && typeof room.basis === 'string' && room.basis.trim()
       ? { by: `${room.by.trim()} (via ${who})`, basis: room.basis.trim(), reviewer: room.by.trim() } : null
     if (room && !roomAccept) return res.status(400).json({ ok: false, code: 'ROOM_ACCEPT_UNNAMED', error: 'acceptRoomQuality needs { by: the reviewer who heard it, basis: what they said }' })
+    // A TAKE THE BOOTH SET ASIDE, SENT THROUGH AGAIN (cs #948): booth = { lineId, device } from its set-aside record. The
+    // room check chooses its limits by the microphone, so without the device a plug-in mic is judged by the wrong ones.
+    // This waives nothing: every check runs, and a take that fails is refused here exactly as in the booth.
+    const b = req.body && req.body.booth
+    const booth = b && typeof b.lineId === 'string' && b.lineId.trim() && typeof b.device === 'string' && b.device.trim()
+      ? { lineId: b.lineId.trim(), device: b.device.trim() } : null
+    if (b && !booth) return res.status(400).json({ ok: false, code: 'BOOTH_TAKE_UNNAMED', error: 'booth needs { lineId, device } from the set-aside take' })
     const body = { ...(req.body || {}) }
     if (body.rawKey && !body.audio) {
       const raw = await s3Service.getRawTakeBuffer(String(body.rawKey))
@@ -7454,13 +7461,15 @@ app.post('/api/audio/add-recording', async (req, res) => {
           const fakeRes = { code: 200, status(c) { this.code = c; return this }, json(b) { resolve({ status: this.code, body: b }) } }
           handleRecordingUpload({
             params: { courseCode }, headers: {}, libraryArtistVoiceId: voiceId,
+            // body.booth: a take the booth set aside, sent through again: judged and finished as the booth does (cs #948)
+            ...(booth ? { recordistVoiceId: voiceId, recordistLineId: booth.lineId } : {}),
             // body.acceptBoundaryCut: { by, basis } — the person who heard the cut-off and accepted it (see the waiver in handleRecordingUpload)
             acceptBoundaryCut: boundaryCut,
             // body.acceptRoomQuality: { by, basis } — the named reviewer who heard the room and accepted it (cs #916)
             acceptRoomQuality: roomAccept,
             body: { audioData: audio, mimeType,
               metadata: { mode: 'script', role, text, cadence: 'natural', voiceId, recordedBy: requestedBy, kind: role },
-              provenance: { recorded_by: requestedBy, speaker_dialect: artist.dialect || null } },
+              provenance: { recorded_by: requestedBy, speaker_dialect: artist.dialect || null, ...(booth ? { mode: 'recordist', recording_device: booth.device } : {}) } },
           }, fakeRes)
         })
         if (captured.status >= 400 || !captured.body.success) throw new intake.IntakeError(`the take was refused: ${captured.body.error || captured.body.reason || captured.status}`, 422, 'TAKE_REFUSED', { body: captured.body })
