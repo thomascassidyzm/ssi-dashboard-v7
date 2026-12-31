@@ -11,6 +11,8 @@
  *
  *   THE LIST (God admins only: Tom, Aran, Kai)
  *   GET  /list                          → { problems: [...] } — every open flag, newest first
+ *   GET  /worth-a-listen                → { marks: [...] } — filed takes a plug-in mic's own distance line let
+ *                                         through, newest first (booth-worth-a-listen.cjs); a signed agent may read it
  *   POST /resolve                       → { key, resolution? } — dealt with; the flag closes
  *   POST /pod-line                      → { key } — a flagged POD line's words now
  *   POST /pod-line/edit                 → { key, targetText?, knownText?, apply? } — change them
@@ -30,6 +32,7 @@
 
 const express = require('express')
 const problems = require('./booth-problems.cjs')
+const { listMarks } = require('./booth-worth-a-listen.cjs')
 const { isGodAdmin } = require('./booth-god-admins.cjs')
 const { sameWords } = require('../shared/pod-edit-ops.cjs')
 
@@ -41,6 +44,7 @@ module.exports = function createBoothProblemsRouter({
   requireAdmin,
   requireAdminOrAgent = null,
   boothKeyGate,
+  s3 = null,
   resolveRecordist = (...a) => require('./recordist-queue.cjs').resolveRecordist(...a),
   logger = console,
   doorUrl = process.env.COURSE_EDIT_DOOR_URL || DEFAULT_DOOR,
@@ -132,6 +136,16 @@ module.exports = function createBoothProblemsRouter({
       const rows = await problems.openFlags(db())
       res.json({ problems: rows.map((r) => problems.forList(r.key, r.value)) })
     } catch (err) { fail(res, 'list', err) }
+  })
+
+  router.get('/worth-a-listen', async (req, res) => {
+    try {
+      if (req.headers['x-agent-admin'] && typeof requireAdminOrAgent === 'function') {
+        if (!(await requireAdminOrAgent(req, res, 'takes:read'))) return
+      } else if (!(await godAdmin(req, res))) return
+      if (!s3) return res.status(503).json({ error: 'The audio store is not available.' })
+      res.json({ marks: await listMarks({ s3 }) })
+    } catch (err) { fail(res, 'worth a listen', err) }
   })
 
   router.post('/resolve', async (req, res) => {

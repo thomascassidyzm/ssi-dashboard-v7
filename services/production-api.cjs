@@ -736,6 +736,7 @@ app.use('/api/recording/problems',
     requireAdmin,
     requireAdminOrAgent,
     boothKeyGate,
+    s3: s3Service,
   }))
 
 app.use('/api/recording/admin',
@@ -6629,6 +6630,15 @@ async function handleRecordingUpload(req, res) {
 
     if (enhanceQueued && s3Key && (!isScriptMode || scriptFiling?.courseAudioId)) {
       enhancementRunner.enqueue({ audioId: responseUuid, courseCode, voiceId: enhanceVoice })
+    }
+
+    // Filed booth take that only a plug-in mic's own distance line let through (cs #948, 31 Dec 2026): noted
+    // for Tom, Aran and Kai to hear. Not awaited, never throws, and nothing about it goes to the recorder.
+    if (req.recordistVoiceId && (!isScriptMode || scriptFiling?.courseAudioId)) {
+      require('./voice-engine/booth-worth-a-listen.cjs').noteTake({
+        s3: s3Service, logger, measures: roomMeasures, device: provenance.recording_device || provenance.recordingDevice || null,
+        voiceId: req.recordistVoiceId, lineId: req.recordistLineId, text: gateText, courseCode, audioId: responseUuid, s3Key, rawKey,
+      })
     }
 
     // Emit recording_completed event

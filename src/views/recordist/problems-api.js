@@ -41,6 +41,8 @@ export const setFlag = async (voiceId, lineId, body) =>
 
 // ── The list (God admins) ───────────────────────────────────────────────────────────────────
 export const listProblems = async () => (await call('GET', `${apiBase()}${BASE}/list`)).problems || []
+/** Filed takes that only a plug-in mic's own distance line let through: [{ at, voiceId, text, voicedDb, url }]. */
+export const listWorthAListen = async () => (await call('GET', `${apiBase()}${BASE}/worth-a-listen`)).marks || []
 export const resolveProblem = (key, resolution = '') => call('POST', `${apiBase()}${BASE}/resolve`, { key, resolution })
 export const readPodLine = (key) => call('POST', `${apiBase()}${BASE}/pod-line`, { key })
 export const editPodLine = (key, edit, apply = false) => call('POST', `${apiBase()}${BASE}/pod-line/edit`, { key, ...edit, apply })

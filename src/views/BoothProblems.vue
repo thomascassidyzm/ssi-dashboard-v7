@@ -62,6 +62,23 @@
       </ul>
     </template>
 
+    <!-- Saved takes that were a little quiet for a plug-in mic (cs #948). The speaker is told nothing. -->
+    <section v-if="marks.length || marksError" class="bp-listen" data-test="bp-listen">
+      <h2>Worth a listen</h2>
+      <p v-if="marksError" class="bp-error">{{ marksError }}</p>
+      <template v-else>
+        <p class="bp-lede">Saved as normal, but a little quiet. Check they do not sound far from the microphone. The speaker has not been told.</p>
+        <ul class="bp-list">
+          <li v-for="m in marks" :key="m.audioId" class="bp-row bp-listen-row" data-test="bp-listen-row">
+            <p class="bp-target">{{ m.text || m.lineId }}</p>
+            <p class="bp-meta">{{ m.voiceId }} · {{ when(m.at) }} · {{ m.voicedDb }} dB</p>
+            <audio v-if="m.url" :src="m.url" controls preload="none"></audio>
+            <p v-else class="bp-note">This recording could not be loaded.</p>
+          </li>
+        </ul>
+      </template>
+    </section>
+
     <p v-if="doneNote" class="bp-done-note" role="status" data-test="bp-done-note">{{ doneNote }}</p>
 
     <!-- A seed sentence, LEGO or practice phrase: the booth's own "Edit this line". -->
@@ -78,7 +95,7 @@
 <script setup>
 import { ref, computed, onMounted } from 'vue'
 import BoothLineEditor from './recordist/BoothLineEditor.vue'
-import { listProblems, resolveProblem, readPodLine, editPodLine } from './recordist/problems-api.js'
+import { listProblems, listWorthAListen, resolveProblem, readPodLine, editPodLine } from './recordist/problems-api.js'
 
 const rows = ref([])
 const loading = ref(true)
@@ -88,6 +105,8 @@ const rowError = ref({})
 const doneNote = ref('')
 const rowEdit = ref(null)
 const pod = ref(null)
+const marks = ref([])
+const marksError = ref('')
 let doneTimer = null
 
 const UK = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })
@@ -109,6 +128,13 @@ async function load() {
       ? 'Only Tom, Aran and Kai can open this list. Sign in and try again.'
       : (err.message || 'The list did not load.')
   } finally { loading.value = false }
+}
+
+// Its own load: when it fails, the flagged lines above still show.
+async function loadMarks() {
+  try { marks.value = await listWorthAListen() } catch (err) {
+    if (err.status !== 401 && err.status !== 403) marksError.value = 'The "worth a listen" recordings did not load.'
+  }
 }
 
 async function resolve(p, resolution, words) {
@@ -185,7 +211,7 @@ async function savePod(p) {
   }
 }
 
-onMounted(load)
+onMounted(() => { load(); loadMarks() })
 </script>
 
 <style scoped>
@@ -203,6 +229,10 @@ h1 { font-family: 'Josefin Sans', sans-serif; font-size: 1.6rem; margin: 0 0 0.3
   background: var(--color-shadow, #1e293b); border: 1px solid var(--color-graphite, #475569);
   border-left: 6px solid #facc15; border-radius: 12px; padding: 0.9rem 1rem; margin-bottom: 0.8rem;
 }
+.bp-listen { margin-top: 2.2rem; }
+.bp-listen h2 { font-family: 'Josefin Sans', sans-serif; font-size: 1.25rem; margin: 0 0 0.3rem; }
+.bp-listen-row { border-left-color: #38bdf8; }
+.bp-listen-row audio { display: block; width: 100%; margin-top: 0.6rem; }
 .bp-target { font-size: 1.25rem; font-weight: 600; line-height: 1.35; margin: 0; overflow-wrap: anywhere; }
 .bp-known { font-size: 1rem; margin: 0.25rem 0 0; color: var(--color-paper-dim, #c1c1bb); overflow-wrap: anywhere; }
 .bp-flag-note { margin: 0.55rem 0 0; padding: 0.4rem 0.6rem; border-radius: 8px; background: rgba(250, 204, 21, 0.16); font-size: 1rem; overflow-wrap: anywhere; }
@@ -237,6 +267,7 @@ h1 { font-family: 'Josefin Sans', sans-serif; font-size: 1.6rem; margin: 0 0 0.3
 :root[data-theme="light"] .bp-lede, :root[data-theme="light"] .bp-note, :root[data-theme="light"] .bp-count,
 :root[data-theme="light"] .bp-meta, :root[data-theme="light"] .bp-known, :root[data-theme="light"] .bp-label { color: #4b5563; }
 :root[data-theme="light"] .bp-row { background: #fff; border-color: #e5e7eb; border-left-color: #eab308; }
+:root[data-theme="light"] .bp-listen-row { border-left-color: #0284c7; }
 :root[data-theme="light"] .bp-flag-note { background: #fef9c3; color: #111827; }
 :root[data-theme="light"] .bp-ghost { border-color: #9ca3af; }
 :root[data-theme="light"] .bp-edit { border-top-color: #e5e7eb; }
