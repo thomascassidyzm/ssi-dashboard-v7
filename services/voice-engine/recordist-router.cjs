@@ -575,7 +575,7 @@ module.exports = function createRecordistRouter({
   const savedBoothQueues = warmPhrasePlan ? createSavedQueues({ logger }) : null
   const boothQueue = createBoothQueueCache({
     inHuman: inHumanRequest,
-    onStored: savedBoothQueues ? (key, value, at) => savedBoothQueues.save(key, value, at, () => rerecordListFor(value)) : null,
+    onStored: savedBoothQueues ? (key, value, at, from) => savedBoothQueues.save(key, value, at, () => rerecordListFor(value), from) : null,
   })
   onLanguageQueueInvalidated((language) => { boothQueue.invalidateLanguage(language); invalidateArtistSummaries() })
   router.use('/voice/:voiceId', (req, res, next) => {
@@ -606,11 +606,11 @@ module.exports = function createRecordistRouter({
     m.delete(lineId); m.set(lineId, t)
     for (const [id, at] of m) { if (t - at > TAKEN_KEEP_MS || m.size > 5000) m.delete(id); else break }
   }
-  /** Line ids taken since the build `got` was made, over every spelling of the voice. */
+  /** Line ids taken since the build `got` came from STARTED, over every spelling of the voice. */
   function takenSinceBuild(got, ...voiceIds) {
     const out = new Set()
     if (!got || !got.value) return out
-    const since = Date.now() - (got.ageMs || 0) - TAKEN_MARGIN_MS
+    const since = Date.now() - (got.sinceMs || got.ageMs || 0) - TAKEN_MARGIN_MS
     const r = got.value.recordist || {}
     for (const v of new Set([...voiceIds, r.voiceId, ...(r.spellings || [])].filter(Boolean))) {
       for (const [id, at] of takenLines.get(v) || []) if (at >= since) out.add(id)
@@ -701,8 +701,8 @@ module.exports = function createRecordistRouter({
     const t0 = Date.now()
     savedLoad = savedBoothQueues.loadAll().then((saved) => {
       const seeded = []
-      for (const { key, at, value, list } of saved) {
-        if (!boothQueue.seed(key, value, at)) continue
+      for (const { key, at, from, value, list } of saved) {
+        if (!boothQueue.seed(key, value, at, from)) continue
         if (list) rerecordLists.set(value, Promise.resolve(list))
         seeded.push(`${key} (${Math.round((Date.now() - at) / 1000)} s old)`)
       }
@@ -729,7 +729,7 @@ module.exports = function createRecordistRouter({
   // What it costs: a booth nobody has opened for 12 h builds cold on its first opening (2-28 s).
   const boothWarmer = createBoothWarmer({
     voiceIds: () => [...new Set([...takenVoices.list(), ...recentBoothVoices.list()])],
-    due: (voiceId, held) => !held || Date.now() - held.ageMs < takenVoices.lastAt(voiceId) + TAKEN_MARGIN_MS,
+    due: (voiceId, held) => !held || Date.now() - held.sinceMs < takenVoices.lastAt(voiceId) + TAKEN_MARGIN_MS,
     ageOf: (voiceId) => boothQueue.ageOf(voiceId),
     lane: backgroundLane,
     logger,
