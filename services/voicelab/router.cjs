@@ -284,8 +284,10 @@ function mount (app, deps) {
   // them come through this router. One hook on the method beats remembering to
   // call invalidate() at eleven call sites and forgetting it at the twelfth.
   // Fires on the way OUT and only on success: a rejected cast changed nothing.
+  // The one exception is a POD pick: /languages never reads the picks (cs #283).
   app.use('/api/voicelab', (req, res, next) => {
-    if (req.method !== 'GET' && req.method !== 'OPTIONS') {
+    const podPick = /^\/pod-voices\/[^/]+\/pick\/?$/.test(req.path)
+    if (req.method !== 'GET' && req.method !== 'OPTIONS' && !podPick) {
       res.on('finish', () => { if (res.statusCode < 400) registry.invalidate() })
     }
     next()
@@ -558,7 +560,6 @@ function mount (app, deps) {
       const language = String(req.params.language || '').trim()
       const { gender, voice, expect } = req.body || {}
       await picksStore.savePick(supabase(), { language, gender, voice, by: who(user), expect })
-      podVoices.invalidate()
       logger.log?.(`[voicelab] pod voice picked: ${language} ${gender} -> ${voice && voice.voice_id} by ${who(user)}`)
       res.json({ ok: true, language, gender, pick: picksStore.pickFor(await picksStore.loadPicks(supabase()), language, gender) })
     } catch (err) { fail(res, err, `pod-pick ${req.params.language}`) }
@@ -571,7 +572,6 @@ function mount (app, deps) {
       const language = String(req.params.language || '').trim()
       const gender = String(req.query.gender || '')
       await picksStore.clearPick(supabase(), { language, gender })
-      podVoices.invalidate()
       logger.log?.(`[voicelab] pod voice pick cleared: ${language} ${gender} by ${who(user)}`)
       res.json({ ok: true, language, gender })
     } catch (err) { fail(res, err, `pod-pick-clear ${req.params.language}`) }
