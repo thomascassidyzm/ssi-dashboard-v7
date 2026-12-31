@@ -14,6 +14,7 @@ SELECT pg_get_functiondef('public.audit_content_change'::regproc);
 \echo == Columns the memory holds: each must refuse NULL, or a first fill would not be logged
 SELECT attname, attnotnull FROM pg_attribute
  WHERE attrelid = 'public.course_audio'::regclass AND attname IN ('voice_id', 'text', 'origin');
-\echo == The change log's indexes: one must be on (table_name, changed_at)
-SELECT indexname, indexdef FROM pg_indexes
- WHERE schemaname = 'public' AND tablename = 'content_audit_log' ORDER BY indexname;
+\echo == The change log's indexes: one must be on (table_name, changed_at), with valid = t. A backup carries valid indexes only
+SELECT c.relname AS index, i.indisvalid AS valid, pg_get_indexdef(c.oid) AS definition
+  FROM pg_index i JOIN pg_class c ON c.oid = i.indexrelid
+ WHERE i.indrelid = 'public.content_audit_log'::regclass ORDER BY 1;
