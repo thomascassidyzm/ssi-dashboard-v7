@@ -8,6 +8,9 @@
     <h1>Problems</h1>
     <p class="bp-lede">Lines a speaker flagged while recording. Fix the words, or mark the line done if nothing needs to change.</p>
 
+    <!-- Drawn for Aran only, and only while an accepted list is waiting (cs #948). -->
+    <SetAsideFiling />
+
     <p v-if="loading" class="bp-note">Reading the list…</p>
     <p v-else-if="loadError" class="bp-error" data-test="bp-error">{{ loadError }}</p>
     <p v-else-if="!rows.length" class="bp-empty" data-test="bp-empty">No open problems. Nothing is flagged.</p>
@@ -95,6 +98,7 @@
 <script setup>
 import { ref, computed, onMounted } from 'vue'
 import BoothLineEditor from './recordist/BoothLineEditor.vue'
+import SetAsideFiling from './recordist/SetAsideFiling.vue'
 import { listProblems, listWorthAListen, resolveProblem, readPodLine, editPodLine } from './recordist/problems-api.js'
 
 const rows = ref([])
