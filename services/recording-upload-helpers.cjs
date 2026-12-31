@@ -483,7 +483,7 @@ async function refuseRoomQuality({ rawBuffer, mimeType, audioId, rawKey, device 
     return null
   }
   if (verdict.pass) return null
-  const detail = { flags: verdict.flags, device: device || null, floorDb: measures.floorDb, speechDb: measures.speechDb, cleanSnrDb: measures.cleanSnrDb, clipFracPct: measures.clipFracPct, thresholds: roomThresholds(setupCheck, device) }
+  const detail = { flags: verdict.flags, device: device || null, floorDb: measures.floorDb, speechDb: measures.speechDb, voicedDb: measures.voicedDb, cleanSnrDb: measures.cleanSnrDb, clipFracPct: measures.clipFracPct, thresholds: roomThresholds(setupCheck, device) }
   logger.error(`[Upload] REFUSED room-quality take ${audioId} (raw ${rawKey || 'not retained'}): ${verdict.flags.join(',')} ${JSON.stringify(detail)}`)
   return { status: 422, body: {
     error: roomMessage(verdict.flags[0], device),

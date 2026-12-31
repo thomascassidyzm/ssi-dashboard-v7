@@ -168,7 +168,7 @@ const SETUP_VERDICT = Object.freeze({
    *  without complaint (noisiest 50.8 as served; raw reads the same or higher), and Aran's 1 Dec Miliwn a
    *  Mwy takes, flagged (cleanest 45.4 served, at most ~48 raw). The room gate refuses on this line too. */
   CLEAN_SNR_MIN_DB: 49,
-  /** Loudest half-second quieter than this = too far from the mic. Worst accepted: -23. */
+  /** Loudest half-second (a shorter word: its voice alone, voicedDb) quieter than this = too far from the mic. Worst accepted: -23. */
   SPEECH_MIN_DB: -32,
   /** More than this % of samples at full scale = audible clipping. Worst accepted: 0.021. */
   CLIP_FRAC_MAX_PCT: 0.1,
@@ -238,6 +238,16 @@ const SETUP_HINTS = Object.freeze({
 
 const FLOOR_WINDOW = 320 // 20 ms at 16 kHz
 
+// A SHORT WORD IS JUDGED ON ITS VOICE, NOT ON THE SILENCE ROUND IT (cs #948, 31 Dec 2026). speechDb averages the
+// loudest 500 ms; "hat" has about 250 ms of voice, so the rest of that half second is silence and the word reads up
+// to 4 dB further away than a sentence at the same distance. Of Aran's single English words on 31 Dec the booth set
+// aside 19 of 34 with under 0.5 s of voice and 1 of 43 with over 0.7 s, at the same mic and the same peak level.
+// So 'far' alone reads voicedDb: the voice windows only (within 15 dB of the loudest window), when there are fewer
+// than 25 of them. With 25 or more it IS speechDb, so longer takes are judged exactly as before. Never fewer than
+// 10 windows, so a click or a knock cannot pass for a close voice. The noise rule keeps speechDb.
+const VOICED_BELOW_LOUDEST_DB = 15
+const VOICED_MIN_WINDOWS = 10
+
 /**
  * Waveform health of one take from its decoded samples (mono floats, -1..1). Pure.
  * floorDb is the 10th-percentile 20 ms window; speechDb the mean power of the loudest
@@ -259,6 +269,10 @@ function analyseSamples(x, rate = 16000) {
   const floorDb = sorted[Math.floor(0.1 * (n - 1))]
   const top = sorted.slice(-Math.min(25, n))
   const speechDb = 10 * Math.log10(top.reduce((a, v) => a + 10 ** (v / 10), 0) / top.length)
+  const loudest = sorted[n - 1]
+  const voiced = Math.max(VOICED_MIN_WINDOWS, top.filter((v) => v >= loudest - VOICED_BELOW_LOUDEST_DB).length)
+  const voice = top.slice(-voiced)
+  const voicedDb = 10 * Math.log10(voice.reduce((a, v) => a + 10 ** (v / 10), 0) / voice.length)
   const active = speechDb - 25
   const first = tr.findIndex((v) => v > active)
   let last = -1
@@ -266,6 +280,7 @@ function analyseSamples(x, rate = 16000) {
   return {
     floorDb: round1(floorDb),
     speechDb: round1(speechDb),
+    voicedDb: round1(voicedDb),
     cleanSnrDb: round1(speechDb - floorDb),
     clipFracPct: (100 * clipped) / x.length,
     clippedSamples: clipped,
@@ -310,7 +325,8 @@ function judgeSetupCheck(measuresByPhrase, T = SETUP_VERDICT) {
     const flags = []
     if (Number.isFinite(m.clipFracPct) && m.clipFracPct > T.CLIP_FRAC_MAX_PCT) flags.push('clipping')
     if (m.floorDb > T.NOISE_FLOOR_MAX_DB || m.cleanSnrDb < T.CLEAN_SNR_MIN_DB) flags.push('noise')
-    if (m.speechDb < T.SPEECH_MIN_DB) flags.push('far')
+    const voiceLevel = Number.isFinite(m.voicedDb) ? m.voicedDb : m.speechDb // measures stored before voicedDb keep the old reading
+    if (voiceLevel < T.SPEECH_MIN_DB) flags.push('far')
     for (const f of flags) counts[f] += 1
     perTake.push({ id, flags })
   }
