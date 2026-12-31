@@ -78,6 +78,7 @@ const { backgroundLane } = require('../shared/db-load-gate.cjs')
 const { invalidateArtistSummaries } = require('./booth-artists-summary-cache.cjs')
 const { createBoothQueueCache } = require('./booth-queue-cache.cjs')
 const { createLoopStalls } = require('./loop-stalls.cjs')
+const { createBoothSlowAlert } = require('./booth-slow-alert.cjs')
 const phraseQueue = require('./phrase-queue.cjs')
 const phraseTextSwaps = require('./phrase-text-swaps.cjs')
 const wantedPhrases = require('./booth-wanted-phrases.cjs')
@@ -575,6 +576,7 @@ module.exports = function createRecordistRouter({
   // after a restart is answered from the last copy while it is rebuilt (booth-queue-saved.cjs).
   const savedBoothQueues = warmPhrasePlan ? createSavedQueues({ logger }) : null
   const loopStalls = createLoopStalls()
+  const boothSlowAlert = createBoothSlowAlert({ logger })
   const boothQueue = createBoothQueueCache({
     inHuman: inHumanRequest,
     onStored: savedBoothQueues ? (key, value, at) => savedBoothQueues.save(key, value, at, () => rerecordListFor(value)) : null,
@@ -633,10 +635,20 @@ module.exports = function createRecordistRouter({
     const got = await boothQueue.get(voiceIdParam, async () => {
       const recordist = await resolveRecordist(db(), voiceIdParam, {})
       if (!recordist) return null
-      const [queue, setupRow] = await Promise.all([
-        buildQueue(db(), recordist, { includeRecorded: true }),
-        loadSetupRow(recordist.voiceId),
-      ])
+      // How long this build froze the process (cs #948): logged, and told to Kai when it keeps happening.
+      const stopStallWatch = loopStalls.watch()
+      const buildStart = Date.now()
+      let queue, setupRow
+      try {
+        [queue, setupRow] = await Promise.all([
+          buildQueue(db(), recordist, { includeRecorded: true }),
+          loadSetupRow(recordist.voiceId),
+        ])
+      } finally {
+        const stall = stopStallWatch()
+        logger.log(`[BoothBuild] ${new Date().toISOString()} voice=${recordist.voiceId} ms=${Date.now() - buildStart} frozenMs=${stall.total} frozenMaxMs=${stall.max}`)
+        try { boothSlowAlert.onBuild({ voiceId: recordist.voiceId, frozenMaxMs: stall.max }) } catch { /* never the build's problem */ }
+      }
       const value = { recordist, queue, setupRow }
       // THE RE-RECORD LIST IS PART OF THE BUILD (cs #409·AO): a new build only replaces the old one
       // once its re-record list is ready, so a re-record batch read while it builds is answered from
@@ -2691,7 +2703,10 @@ module.exports = function createRecordistRouter({
         if (res.statusCode >= 200 && res.statusCode < 300 && logLine !== '?') noteTaken(req.params.voiceId, logLine) // cs #988
         try { takeFailureAlert.onTakeFinished({ voiceId: req.params.voiceId, status: res.statusCode, course: alertCourse, message: failureWords }) } catch { /* never the take's problem */ }
         const stall = stopStallWatch()
-        logger.log(`[BoothTake]${new Date().toISOString()} voice=${req.params.voiceId} line=${logLine} status=${res.statusCode} ms=${Date.now() - tookStart} lockWaitMs=${lockWaitMs} inFlight=${inFlightAtStart}${boothAdvanceLogFields(advanceFields)}${stageMarks.length ? ` stages=${stageMarks.join(',')}` : ''} frozenMs=${stall.total} frozenMaxMs=${stall.max} builds=${buildsSeen}`)
+        const stages = stageMarks.join(',')
+        const ms = Date.now() - tookStart
+        try { boothSlowAlert.onTake({ voiceId: req.params.voiceId, ms, frozenMs: stall.total, builds: buildsSeen, stages }) } catch { /* never the take's problem */ }
+        logger.log(`[BoothTake]${new Date().toISOString()} voice=${req.params.voiceId} line=${logLine} status=${res.statusCode} ms=${ms} lockWaitMs=${lockWaitMs} inFlight=${inFlightAtStart}${boothAdvanceLogFields(advanceFields)}${stages ? ` stages=${stages}` : ''} frozenMs=${stall.total} frozenMaxMs=${stall.max} builds=${buildsSeen}`)
       })
     }
     try {
