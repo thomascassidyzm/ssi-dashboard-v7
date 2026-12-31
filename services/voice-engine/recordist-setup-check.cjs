@@ -184,8 +184,7 @@ const SETUP_VERDICT = Object.freeze({
 // (the sessions he and Tom treat as his good sound): floor -69.2 / -59.8 / -50.5, speech -28.4 worst,
 // clean SNR 27.8 / 36.1 / 46.7 (min / median / max), clipping 0. His five refused 3 Dec raw takes:
 // floor -64.8..-62.4, SNR 37.4..39.8 -- inside that spread. So raw takes are judged on their own lines,
-// set clear of the worst accepted raw take as SETUP_VERDICT's are; speech level and clipping are unchanged
-// (raw does not move them). A floor above -46 dBFS or SNR under 24 on a raw plug-in mic is still a noisy
+// set clear of the worst accepted raw take as SETUP_VERDICT's are; clipping is unchanged (raw does not move it). A floor above -46 dBFS or SNR under 24 on a raw plug-in mic is still a noisy
 // room and is still refused. Phones and built-in mics never qualify: they keep SETUP_VERDICT.
 const RAW_SETUP_VERDICT = Object.freeze({
   ...SETUP_VERDICT,
@@ -193,6 +192,12 @@ const RAW_SETUP_VERDICT = Object.freeze({
   NOISE_FLOOR_MAX_DB: -46,
   /** Worst accepted raw: 27.8. */
   CLEAN_SNR_MIN_DB: 24,
+  /** QUIET IS MENDED BY MASTERING, DISTANCE IS NOT (cs #948, Tom 31 Dec 2026). The booth set aside some 58 of Aran's
+   *  single words that night, all read as 'far', quietest voice -33.9 against -31.8 for the worst accepted. Mastered
+   *  as filing masters them, their background and echo tail sit with the accepted takes. So the line moves below them.
+   *  It stays as the stand-in for distance: the echo measures tried did not separate near from far on short words.
+   *  Unproven on a real far take until the mic-distance-test pack has been read at one metre. */
+  SPEECH_MIN_DB: -35,
 })
 
 // The take's provenance string (RecordistRoom micLabel): "<mic label> · capture:<p> · got:ec#ns#agc#@#k · class:<c> · <UA>".
