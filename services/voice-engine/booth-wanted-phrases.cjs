@@ -672,4 +672,40 @@ function pinnedLegoFor(line, spellings, pins = PINNED_LEGO_LINES) {
   return pins.find((p) => (spellings || []).includes(p.voiceId) && line.id === p.lineId && spokenWordsKey(line.text) === spokenWordsKey(p.text)) || null
 }
 
-module.exports = { PINNED_LEGO_LINES, pinnedLegoFor, PINNED_PHRASE_LINES, isPinnedPhraseLine, PINNED_INTRO_LINES, isPinnedIntroLine, introReplaceableByRow, pinnedIntroFor, WANTED_KIND, WANTED_PHRASE_SLOTS, wantedFor, wantsForVoice, wantedPhraseLinesFor }
+/**
+ * FIRST ON THE CARD (cs #850, Aran 31 Dec): the North lines of the free section (cym_nv2_for_eng seeds 1-19) with no
+ * recording open 'Record these first', in course order, each with a reason. `lines` = [line id without role, words, roles?];
+ * no roles = both Welsh voices. The practice phrases are already pinned (NV2_FULLBUILD_PINS): this gives them only place
+ * and reason. A seed sentence is pinned by this list alone; its line id is the older North course's row, because one
+ * take fills the same words in both courses (linkSeedSlotsByWords). Unrecorded lines only; delete an entry to undo.
+ */
+const FREE_SECTION = require('./booth-pins-nv2-free-section.json')
+const FIRST_ON_CARD = Object.freeze(FREE_SECTION.lines.flatMap(([id, text, roles], rank) =>
+  Object.entries(FREE_SECTION.voices).filter(([role]) => !roles || roles.includes(role)).map(([role, voiceId]) => Object.freeze({
+    lineId: `${id}:${role}`, role, voiceId, text, rank, pinReason: FREE_SECTION.reason, pinnedAt: FREE_SECTION.pinnedAt }))))
+
+/** The FIRST_ON_CARD entry for this line of this reader, while its words still match, or null. */
+function firstOnCardFor(line, spellings, pins = FIRST_ON_CARD) {
+  if (!line) return null
+  return pins.find((p) => (spellings || []).includes(p.voiceId) && line.id === p.lineId && spokenWordsKey(line.text) === spokenWordsKey(p.text)) || null
+}
+
+/** The pin entry for this seed-sentence line, or null. */
+function pinnedSeedFor(line, spellings, pins = FIRST_ON_CARD) {
+  return line && line.kind === 'seed' ? firstOnCardFor(line, spellings, pins) : null
+}
+
+/** Put the FIRST_ON_CARD lines ahead of the other pinned lines, by rank. Every other line keeps its place and order. */
+function putFirstOnCard(lines, spellings, pins = FIRST_ON_CARD) {
+  const at = []
+  lines.forEach((l, i) => { if (l.kind === PINNED_KIND) at.push(i) })
+  const ranked = at.map((i) => ({ line: lines[i], pin: firstOnCardFor(lines[i], spellings, pins) }))
+  const top = ranked.filter((x) => x.pin).sort((a, b) => a.pin.rank - b.pin.rank)
+  if (!top.length) return lines
+  const out = lines.slice()
+  const order = [...top.map((x) => ({ ...x.line, pinReason: x.pin.pinReason, pinnedAt: x.pin.pinnedAt })), ...ranked.filter((x) => !x.pin).map((x) => x.line)]
+  at.forEach((i, n) => { out[i] = order[n] })
+  return out
+}
+
+module.exports = { FIRST_ON_CARD, firstOnCardFor, pinnedSeedFor, putFirstOnCard, PINNED_LEGO_LINES, pinnedLegoFor, PINNED_PHRASE_LINES, isPinnedPhraseLine, PINNED_INTRO_LINES, isPinnedIntroLine, introReplaceableByRow, pinnedIntroFor, WANTED_KIND, WANTED_PHRASE_SLOTS, wantedFor, wantsForVoice, wantedPhraseLinesFor }

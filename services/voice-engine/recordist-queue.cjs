@@ -3936,7 +3936,10 @@ async function buildQueue(db, recordist, { includeRecorded = false, quarryMaxSee
   const queue = await finishQueue(db, recordist, pinIntroLines(mine, recordist, recordedKeys), language, { includeRecorded, maskRejectedHistory, recordedKeys })
   // The Encouragements read failed: say so, so the home screen keeps the card listed (booth-home partialKinds).
   if (encouragementRows === null) queue.encouragementsUnavailable = true
-  return withPhraseBatch(db, recordist, queue, { includeRecorded, recordedKeys })
+  const full = await withPhraseBatch(db, recordist, queue, { includeRecorded, recordedKeys })
+  // Assigned, not copied: the queue carries non-enumerable openPhraseBatch / allPhraseLines.
+  full.lines = wantedPhrases.putFirstOnCard(full.lines, recordist.spellings)
+  return full
 }
 
 /**
@@ -3950,10 +3953,11 @@ function pinIntroLines(lines, recordist, recordedKeys) {
   const pinnedWords = new Set()
   const out = lines.map((l) => {
     // A pinned LEGO line (cs #759, booth-wanted-phrases PINNED_LEGO_LINES) moves to 'Record these first' the same way.
-    const pin = wantedPhrases.pinnedIntroFor(l, recordist.spellings) || wantedPhrases.pinnedLegoFor(l, recordist.spellings)
+    const pin = wantedPhrases.pinnedIntroFor(l, recordist.spellings) || wantedPhrases.pinnedLegoFor(l, recordist.spellings) ||
+      wantedPhrases.pinnedSeedFor(l, recordist.spellings) // a seed sentence, the same way (cs #850)
     if (!pin) return l
     if (isLineRecorded(l, { recordedKeys, spellings: recordist.spellings })) return l
-    if (l.kind !== 'lego') pinnedWords.add(spokenWordsKey(l.text))
+    if (l.kind !== 'lego' && l.kind !== 'seed') pinnedWords.add(spokenWordsKey(l.text))
     // A pin's own reason and date, drawn under the line (cs #633·AQ); none = the booth says nothing (cs #572·AT).
     return { ...l, kind: PINNED_KIND, ...(pin.pinReason ? { pinReason: pin.pinReason, pinnedAt: pin.pinnedAt || null } : {}) }
   })
