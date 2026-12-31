@@ -73,6 +73,11 @@ function recastKnown(course, turns) {
 // KNOWN SIDES CUT TO MATCH (cs #963): row id -> pieces, both sides spans of the turn's own two recordings.
 const KNOWN_CUTS = path.join(SPANS, 'known-cuts');
 const knownCutsOf = (c) => { const f = path.join(KNOWN_CUTS, `${c}.json`); return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')).turns || {} : {}; };
+// Why a human-take piece may be over size (cs #876): turn id -> { known text of the piece: reason }. By words, not by
+// index, so the same file serves the cut and its undo. Only size.cjs's "no reason" is answered; a sentence end still refuses.
+const SIZE_REASONS = path.join(SPANS, 'size-reasons.json');
+const sizeReasons = fs.existsSync(SIZE_REASONS) ? JSON.parse(fs.readFileSync(SIZE_REASONS, 'utf8')) : {};
+const reasonsFor = (turns) => Object.fromEntries(Object.entries(turns).filter(([id]) => sizeReasons[id]).map(([id, ps]) => [id, ps.map((p) => sizeReasons[id][p[1]])]));
 const knownCutReasons = (c) => { const f = path.join(KNOWN_CUTS, `${c}.plan.json`); return fs.existsSync(f) ? Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync(f, 'utf8'))).map(([sid, p]) => [sid, p.why || {}])) : {}; };
 // --course=<c> wires that one course alone (job #865): its two files are written, every other course's files are left as
 // they are and wired.json keeps their last counts. A human-take course needs nothing from Popty's API this way.
@@ -141,7 +146,7 @@ function checkSize(course, turns, why = {}) {
       if (red.length) { console.error(`REFUSED: ${course} English recast (spans/known-voice.json) does not fit the span pieces. Nothing written.\n${red.join('\n')}`); process.exit(4); }
       summary[course] = { turns: Object.keys(turns).length, whole: 0, split: 0, pieces: Object.values(turns).flat().length, spans: Object.keys(turns).length, recastKnown: knownVoice.filter((x) => x.turn.startsWith(`${course}:`)).length, unresolved: [] };
       mismatched.push(...splitFaults(course, turns));
-      checkSize(course, turns);
+      checkSize(course, turns, reasonsFor(turns));
       files[course] = piecesJson({ course, note: NOTE_HUMAN }, turns);
       continue;
     }

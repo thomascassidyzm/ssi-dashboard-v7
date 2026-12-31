@@ -11,13 +11,16 @@ if (!course || !file) { console.error('usage: merge-turn-cuts.cjs <course> <cuts
 const SPANS = path.join(__dirname, '../../../ops/pod-drill/spans');
 const { piecesJson } = require('./pieces/pieces-format.cjs');
 const cuts = JSON.parse(fs.readFileSync(file, 'utf8'));
+const f = path.join(SPANS, `${course}.json`), { turns, ...head } = JSON.parse(fs.readFileSync(f, 'utf8'));
+// A side with no span is a clip of its own: it stays exactly as the file already holds it (cs #876).
+const ownClip = (id, i, side, p) => { const was = (turns[id] || [])[i]; return !p[side] && !!was && !was[side] && was[side - 2] === p[side - 2] && was[side - 4] === p[side - 4]; };
 for (const [id, ps] of Object.entries(cuts)) {
   if (!id.startsWith(`${course}:`) || ps.length < 2) throw new Error(`${id}: not a split turn of ${course}`);
   for (const side of [4, 5]) ps.forEach((p, i) => {
-    if (!p[side] || p[side][0] >= p[side][1] || (i && p[side][0] < ps[i - 1][side][0])) throw new Error(`${id} piece ${i}: bad span ${p[side]}`);
+    if (ps.length === (turns[id] || []).length && ownClip(id, i, side, p)) return;
+    if (!p[side] || p[side][0] >= p[side][1] || (i && ps[i - 1][side] && p[side][0] < ps[i - 1][side][0])) throw new Error(`${id} piece ${i}: bad span ${p[side]}`);
   });
 }
-const f = path.join(SPANS, `${course}.json`), { turns, ...head } = JSON.parse(fs.readFileSync(f, 'utf8'));
 const merged = Object.fromEntries(Object.entries({ ...turns, ...cuts }).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0)));
 fs.writeFileSync(f, piecesJson(head, merged));
 const kv = path.join(SPANS, 'known-voice.json'), voice = JSON.parse(fs.readFileSync(kv, 'utf8'));
