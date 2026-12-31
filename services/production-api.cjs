@@ -5618,6 +5618,9 @@ app.get('/api/admin/pods/:courseCode/audio-plan', async (req, res) => {
   for (const tool of ['clone', 'language-text', 'switchover', 'rerecord', 'switch-clips', 'undo-clips', 'splice']) {
     app.post(`/api/admin/pods/:courseCode/${tool}`, podToolRoute(tool, podToolDeps))
   }
+  // Read-only, same gate: what is already known against each of a list of clips (open flags of any course, wanted for
+  // re-recording, recorded as saying other words), looked at before lines that share clips go to learners (cs #149).
+  app.get('/api/admin/clip-marks', require('./api/clip-marks.cjs').handler({ gate: podToolDeps.gate, getClient: () => supabaseClient.getClient() }))
 }
 
 // POST /api/admin/pods/:courseCode/generate-audio — fill MISSING pod audio.
