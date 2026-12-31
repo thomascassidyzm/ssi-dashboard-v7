@@ -16,13 +16,15 @@
  *     transaction (trigger course_audio_audit), whoever made it: Popty, a tool, or direct SQL. Before answering, the
  *     log is read for rows newer than the last look (at most every SYNC_MS) and each clip named there is forgotten.
  *     voice_id, text and origin are NOT NULL, so no change to them can miss that log.
- *   - lookAgain() makes the next answer wait for a new look, however recent the last one. Before this is
- *     switched on, every booth list build must call it as it starts, and so must every write that drops a language's
- *     lines (neither does yet: nothing calls this file but its check), so that no list is made from facts older than
+ *   - lookAgain() makes the next answer wait for a new look, however recent the last one. Every booth list build must
+ *     call it as it starts, and so must every write that drops a language's lines, so no list is made from facts older than
  *     its own start or the take just saved. (The phrase plan and the held booth copies still reuse earlier builds, as
  *     they did before this file.)
  *   - changed_at is the START of the writing transaction, so a change can appear in the log later than its own time.
  *     Every look therefore goes back OVERLAP_MS; only a transaction held open longer than that could be missed.
+ *     Where a take reads clips live anyway, throughTake() compares them with what is remembered: a difference corrects
+ *     the memory at once, and one the next look at the log cannot account for is logged. No read is added for it, so a
+ *     missed change to a clip no take happens to read is not reported.
  *   - A clip the database did not return is never remembered: "not found" is always asked live.
  *   - THE ONE GAP: a clip changed by hand with triggers off writes no log row, so lists show its old voice until the
  *     memory is emptied: whoever does that deletes the saved file and restarts Popty. Takes are unaffected: they read
@@ -31,7 +33,7 @@
  *     (LOG_REACH_MS): nothing remembered is used, the read is live.
  *
  * Off until enable(getDb) is called, and then only for that one client. The Popty server's call is one line of its own
- * in recordist-router.cjs, added once tools/recording/clip-facts-compare.cjs and the booth list comparison have passed from main; until it is there
+ * in recordist-router.cjs, added only once the live comparison has passed from main; until it is there
  * every list reads live. Taking that line out, or POPTY_CLIP_FACTS=off and a restart, goes back to reading live.
  */
 'use strict'
@@ -59,6 +61,7 @@ function createClipFacts({ now = () => Date.now(), logger = console, file = null
   let looksAsked = 0 // moves at each lookAgain()
   let lookedFor = 0 // the newest lookAgain() a finished look has answered
   let seen = new Map() // audit row id -> when seen
+  const suspects = new Map() // clip id -> what differed, until a look finds the change in the log or reports it missing
   let seq = 0 // moves at each forgetting; a read that began before it must not store what it forgot
   let clearedSeq = 0
   const forgotten = new Map() // clip id -> { seq, at }
@@ -68,7 +71,7 @@ function createClipFacts({ now = () => Date.now(), logger = console, file = null
   const n = { asked: 0, live: 0, forgotten: 0, looks: 0, failed: 0, cleared: 0 }
 
   function fresh() { return Object.fromEntries(KINDS.map((k) => [k, new Map()])) }
-  function clear() { store = fresh(); clearedSeq = ++seq; n.cleared += 1; dirty = true }
+  function clear() { store = fresh(); suspects.clear(); clearedSeq = ++seq; n.cleared += 1; dirty = true }
   function forget(ids) {
     if (!ids.length) return
     seq += 1
@@ -97,11 +100,16 @@ function createClipFacts({ now = () => Date.now(), logger = console, file = null
     n.looks += 1
     // Nothing remembered yet, or the log no longer reaches back to the last look: start empty.
     if (syncedTo < at - LOG_REACH_MS) { clear(); syncedTo = at; return }
+    const differed = [...suspects.keys()] // seen live before this read of the log began, so their changes should be in it
     const rows = await readChanges(db, syncedTo - OVERLAP_MS)
     if (rows === null) { clear(); seen = new Map() } else {
       const news = rows.filter((r) => !seen.has(r.id))
       for (const r of news) seen.set(r.id, at)
       forget(news.map((r) => String(r.primary_key)))
+      for (const r of news) suspects.delete(String(r.primary_key))
+      const never = differed.filter((id) => suspects.has(id))
+      if (never.length) logger.warn(`[ClipFacts] ${never.length} clip(s) changed but the change log never showed it (held open over ${OVERLAP_MS / 60_000} minutes, or made with triggers off): ${never.slice(0, 10).map((id) => `${id} ${suspects.get(id)}`).join('; ')}`)
+      for (const id of never) suspects.delete(id)
     }
     syncedTo = at
     for (const [id, t] of seen) if (t < at - KEEP_MS) seen.delete(id)
@@ -162,6 +170,28 @@ function createClipFacts({ now = () => Date.now(), logger = console, file = null
     return out
   }
 
+  /**
+   * A TAKE'S OWN LIVE READ, PASSED THROUGH UNCHANGED (cs #450, Kai's Watson's condition). The caller always gets
+   * exactly what readLive gave; nothing extra is read. If the live voice is not the remembered one, the clip is
+   * forgotten, and the next look at the log says whether the log ever showed that change (look()).
+   */
+  async function throughTake(db, ids, readLive) {
+    const began = seq
+    const got = await readLive(db, ids)
+    if (!liveDb || off() || db !== liveDb()) return got
+    const differs = []
+    for (const id of new Set((ids || []).filter(Boolean))) {
+      const f = forgotten.get(id)
+      if (clearedSeq > began || (f && f.seq > began)) continue // the change was found while this was being read
+      const held = store.voice.has(id) ? store.voice.get(id) : (store.voiceText.get(id) || {}).voice
+      if (held === undefined || held === got.get(id)) continue
+      suspects.set(id, `(remembered ${held}, live ${got.has(id) ? got.get(id) : 'gone'})`)
+      differs.push(id)
+    }
+    forget(differs)
+    return got
+  }
+
   function report() {
     if (now() - loggedAt < LOG_EVERY_MS) return
     loggedAt = now()
@@ -193,7 +223,7 @@ function createClipFacts({ now = () => Date.now(), logger = console, file = null
     logger.info(`[ClipFacts] ${KINDS.map((k) => `${k}=${store[k].size}`).join(' ')} loaded, last checked ${new Date(syncedTo).toISOString()}`)
   }
 
-  return { byId, lookAgain() { looksAsked += 1 }, enable(getDb) { if (!liveDb) { liveDb = getDb; load() } } }
+  return { byId, throughTake, lookAgain() { looksAsked += 1 }, enable(getDb) { if (!liveDb) { liveDb = getDb; load() } } }
 }
 
 const shared = createClipFacts({
@@ -202,4 +232,4 @@ const shared = createClipFacts({
     `clip-facts-${process.env.PRODUCTION_API_PORT || process.env.PORT || 'default'}.json`),
 })
 
-module.exports = { KINDS, createClipFacts, clipFactsById: shared.byId, enableClipFacts: shared.enable, clipFactsLookAgain: shared.lookAgain }
+module.exports = { KINDS, createClipFacts, clipFactsById: shared.byId, clipFactsThroughTake: shared.throughTake, enableClipFacts: shared.enable, clipFactsLookAgain: shared.lookAgain }

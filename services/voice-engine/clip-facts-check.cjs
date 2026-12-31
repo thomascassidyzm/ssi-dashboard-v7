@@ -24,7 +24,7 @@ const START_MB = 1200
 const SLOWEST_READ_MS = 3000
 
 /** Two readings over a minute apart (the log gains a line a minute), both at START_MB or more, or no run. */
-async function roomToStart(state) {
+async function roomToStart(state = {}) {
   for (let i = 0; i < 2; i += 1) {
     for (let s = 0; i && s < 70 && !state.stopped; s += 1) await new Promise((done) => setTimeout(done, 1000))
     if (state.stopped) throw new Error(state.stopped)
@@ -167,8 +167,9 @@ async function compare({ live, takenAt, changed, deleted, groups, facts: given, 
     // A pass must have tested something: live against live always agrees. An old fact counts as forgotten only when the
     // clip changed BEFORE the run and all three answers now match live; a change made mid-run proves nothing.
     const agrees = (id, value) => KINDS.every((k) => same(value(k), truth.get(id) && valueOf[k](truth.get(id))))
-    const forgotten = ids.filter((id) => known.has(id) && KINDS.every((k) => start[k].has(id))
-      && !agrees(id, (k) => start[k].get(id)) && agrees(id, (k) => answers[k].get(id))).length
+    const forgotten = ids.filter((id) => known.has(id)
+      && KINDS.some((k) => start[k].has(id) && !same(start[k].get(id), truth.get(id) && valueOf[k](truth.get(id))))
+      && agrees(id, (k) => answers[k].get(id))).length
     let steady = 0
     let remembered = 0
     for (const id of ids) {
