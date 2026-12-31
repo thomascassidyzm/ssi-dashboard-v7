@@ -638,7 +638,7 @@ module.exports = function createRecordistRouter({
       // How long this build froze the process (cs #948): logged, and told to Kai when it keeps happening.
       const stopStallWatch = loopStalls.watch()
       const buildStart = Date.now()
-      let queue, setupRow
+      let queue, setupRow, frozenMaxMs = 0
       try {
         [queue, setupRow] = await Promise.all([
           buildQueue(db(), recordist, { includeRecorded: true }),
@@ -647,14 +647,20 @@ module.exports = function createRecordistRouter({
       } finally {
         const stall = stopStallWatch()
         logger.log(`[BoothBuild] ${new Date().toISOString()} voice=${recordist.voiceId} ms=${Date.now() - buildStart} frozenMs=${stall.total} frozenMaxMs=${stall.max}`)
-        try { boothSlowAlert.onBuild({ voiceId: recordist.voiceId, frozenMaxMs: stall.max }) } catch { /* never the build's problem */ }
+        frozenMaxMs = stall.max
       }
       const value = { recordist, queue, setupRow }
       // THE RE-RECORD LIST IS PART OF THE BUILD (cs #409·AO): a new build only replaces the old one
       // once its re-record list is ready, so a re-record batch read while it builds is answered from
       // the old build's list at once (measured: 6.3 s when the list was computed on the reader's tap).
       // A list that fails is not cached (rerecordListFor) and is tried again on the read.
+      // Its freeze is watched with the build's (cs #948): on 31 Dec the build held the process 0.2 s and this 9 s.
+      const stopListWatch = loopStalls.watch()
+      const listStart = Date.now()
       await rerecordListFor(value).catch(() => {})
+      const listStall = stopListWatch()
+      logger.log(`[BoothRerecordList] ${new Date().toISOString()} voice=${recordist.voiceId} ms=${Date.now() - listStart} frozenMs=${listStall.total} frozenMaxMs=${listStall.max}`)
+      try { boothSlowAlert.onBuild({ voiceId: recordist.voiceId, frozenMaxMs: Math.max(frozenMaxMs, listStall.max) }) } catch { /* never the build's problem */ }
       return value
     }, { allowStale })
     if (!got.value) { boothQueue.invalidateVoice(voiceIdParam); return null }

@@ -10,6 +10,7 @@
  *   node --cpu-prof --cpu-prof-dir=<dir> tools/recording/booth-build-profile.cjs human_aran_eng     which code it is
  *
  *   node tools/recording/booth-build-profile.cjs human_aran_eng --replay 40       takes against rebuilds, for 40 s
+ *   node tools/recording/booth-build-profile.cjs human_aran_eng --rerecord        the re-record card's list, per step
  *
  * Prints, per build, wall time, processor time and the longest freeze (a 20 ms timer's lateness). The reads are local,
  * so wall time is shorter than on live; processor time and freezes are the comparable figures. `list` is a fingerprint
@@ -22,7 +23,8 @@
 'use strict'
 const crypto = require('crypto')
 const { openNightlyCopy } = require('../lib/nightly-copy-client.cjs')
-const { resolveRecordist, buildQueue } = require('../../services/voice-engine/recordist-queue.cjs')
+const { resolveRecordist, buildQueue, voiceTakes } = require('../../services/voice-engine/recordist-queue.cjs')
+const boothRerecord = require('../../services/voice-engine/booth-rerecord.cjs')
 const { createBoothQueueCache } = require('../../services/voice-engine/booth-queue-cache.cjs')
 const { invalidateLanguageQueueCache } = require('../../services/voice-engine/recordist-queue-cache.cjs')
 
@@ -72,11 +74,33 @@ async function replay(copy, seconds) {
   console.log(`replay, ${takes.length} pretend takes: takes ${list(takes)} s (4.0 = unhindered); fresh lists ${list(reads)} s; ${built} builds, at most ${most} together; frozen ${late.reduce((a, b) => a + b, 0)} ms in all, longest ${late[0] || 0} ms`)
 }
 
+/** The re-record card's list, made after EVERY fresh build (recordist-router rerecordListFor): each step's processor time. */
+async function rerecord(copy) {
+  const recordist = await resolveRecordist(copy.db, voiceId, {})
+  if (!recordist) throw new Error(`no such booth voice: ${voiceId}`)
+  const queue = await buildQueue(copy.db, recordist, { includeRecorded: true })
+  const step = async (name, fn) => {
+    const cpu = process.cpuUsage()
+    const stop = watchFreezes()
+    const got = await fn()
+    await wait(50)
+    const used = process.cpuUsage(cpu)
+    console.log(`${name}: processor ${Math.round((used.user + used.system) / 1000)} ms, longest freeze ${stop()[0] || 0} ms`)
+    return got
+  }
+  const idx = await step('index the lines', () => boothRerecord.indexQueue(queue))
+  const takes = await step('read the takes', () => voiceTakes(copy.db, recordist, idx.courses, { provenanceFor: (t) => boothRerecord.isOrphanTake(idx, t) }))
+  const list = await step('pair the text changes', () => boothRerecord.buildRerecordList(queue, takes, idx))
+  const print = crypto.createHash('sha256').update(JSON.stringify(list.items)).digest('hex').slice(0, 16)
+  console.log(`${idx.pool.size} lines, ${takes.length} takes (${takes.filter((t) => boothRerecord.isOrphanTake(idx, t)).length} orphans), ${list.items.length} on the card, ${list.items.filter((it) => it.why === 'text_changed').length} text changes, list ${print}`)
+}
+
 async function main() {
   if (!voiceId || voiceId.startsWith('--')) throw new Error('name a booth voice, e.g. human_aran_eng')
   const copy = await openNightlyCopy({ app: 'tool:booth-build-profile' })
   try {
     console.log(`${voiceId} on ${copy.name}`)
+    if (process.argv.includes('--rerecord')) return await rerecord(copy)
     const r = process.argv.indexOf('--replay')
     if (r > 0) return await replay(copy, Math.min(Math.max(Number(process.argv[r + 1]) || 40, 4), 120))
     for (let n = 1; n <= builds; n += 1) {

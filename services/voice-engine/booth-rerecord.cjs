@@ -172,9 +172,9 @@ const MATCH_TEXT_ONLY = 0.75
  * (the first pass) stays as it was, as a LEGO's whole text is often the one stretch edited.
  */
 const SHARED_KEEP = 0.5
-function couldBeEditOf(lineText, takeText) {
-  const a = words(lineText)
-  const b = words(takeText)
+function couldBeEditOf(lineText, takeText, wordsFor = words) {
+  const a = wordsFor(lineText)
+  const b = wordsFor(takeText)
   const n = Math.min(a.length, b.length)
   let head = 0
   while (head < n && a[head] === b[head]) head += 1
@@ -219,21 +219,75 @@ function takeRoleOf(line) {
 function pairTextChanges(lines, liveKeys, takes) {
   const orphans = (takes || []).filter((t) => !wordKeys(t.text_normalized || t.text).some((k) => liveKeys.has(k)))
   if (!orphans.length || !lines.some((l) => !l.recorded)) return new Map()
-  const byCourse = new Map()
-  for (const t of orphans) {
-    if (!byCourse.has(t.course_code)) byCourse.set(t.course_code, [])
-    byCourse.get(t.course_code).push(t)
+  // EACH TEXT IS SPLIT INTO WORDS ONCE (cs #948). This list is remade after every fresh build, and it called
+  // similarity() on every line against every orphan of its course, normalising both texts each time: 26,519 lines
+  // against 3,195 orphans on Aran's English booth held the whole process for 9 s about once a minute while Aran
+  // recorded, and every take in flight waited. Same pairs, same scores, same order; only the repeated work is gone.
+  const split = new Map()
+  const wordsOf = (text) => {
+    let w = split.get(text)
+    if (!w) { w = words(text); split.set(text, w) }
+    return w
   }
+  const countsOf = (list) => {
+    const n = new Map()
+    for (const w of list) n.set(w, (n.get(w) || 0) + 1)
+    return n
+  }
+  // Per course, and in it per seed ('' = the take names none): its orphans in order, and which of them hold each word.
+  // A line with a seed can only pair with that seed's takes and with those naming none.
+  const byCourse = new Map()
+  orphans.forEach((t, at) => {
+    if (!byCourse.has(t.course_code)) byCourse.set(t.course_code, new Map())
+    const seeds = byCourse.get(t.course_code)
+    const seed = t.seedNumber == null ? '' : Number(t.seedNumber)
+    if (!seeds.has(seed)) seeds.set(seed, new Map())
+    const holding = seeds.get(seed)
+    const w = wordsOf(t.text)
+    const orphan = { at, take: t, size: w.length, counts: countsOf(w) }
+    for (const word of orphan.counts.keys()) {
+      if (!holding.has(word)) holding.set(word, [])
+      holding.get(word).push(orphan)
+    }
+  })
   const pairs = []
   for (const line of lines) {
+    const seeds = byCourse.get(line.courseCode)
+    if (!seeds) continue
     const role = takeRoleOf(line)
-    for (const t of byCourse.get(line.courseCode) || []) {
-      if (role && t.role && t.role !== role) continue
-      const sameSeed = line.seedNumber != null && t.seedNumber != null && Number(t.seedNumber) === Number(line.seedNumber)
-      if (line.seedNumber != null && t.seedNumber != null && !sameSeed) continue
-      const s = similarity(line.text, t.text)
-      if (s >= (sameSeed ? MATCH_SAME_SEED : MATCH_TEXT_ONLY) && s < 1) pairs.push({ line, take: t, s: s + (sameSeed ? 1 : 0) })
+    const lineWords = wordsOf(line.text)
+    const counts = countsOf(lineWords)
+    const lineSeed = line.seedNumber == null ? null : Number(line.seedNumber)
+    const close = []
+    for (const seed of lineSeed == null ? seeds.keys() : [lineSeed, '']) {
+      const holding = seeds.get(seed)
+      if (!holding) continue
+      const sameSeed = lineSeed != null && seed === lineSeed
+      const need = sameSeed ? MATCH_SAME_SEED : MATCH_TEXT_ONLY
+      // To score `need`, a take must hold at least need/(2 - need) of the line's words, so it holds one of the line's
+      // RAREST words: only takes found under those are scored, not every take that also says "I" or "the".
+      const spare = lineWords.length - (lineWords.length * need) / (2 - need) + 1e-9
+      const rarest = [...counts].map(([word, n]) => [holding.get(word) || [], n]).sort((a, b) => a[0].length - b[0].length)
+      const tried = new Set()
+      let passed = 0
+      for (const [held, n] of rarest) {
+        if (passed > spare) break // a take under none of the words so far is missing too many to reach the bar
+        passed += n
+        for (const o of held) {
+          if (tried.has(o)) continue
+          tried.add(o)
+          if ((2 * Math.min(lineWords.length, o.size)) / (lineWords.length + o.size) < need) continue
+          if (role && o.take.role && o.take.role !== role) continue
+          let shared = 0
+          for (const [word, m] of counts) shared += Math.min(m, o.counts.get(word) || 0)
+          const s = (2 * shared) / (lineWords.length + o.size) // similarity()'s own sum
+          if (s >= need && s < 1) close.push([o.at, { line, take: o.take, s: s + (sameSeed ? 1 : 0) }])
+        }
+      }
     }
+    // In the takes' own order: a tie below is settled by it.
+    close.sort((a, b) => a[0] - b[0])
+    for (const [, pair] of close) pairs.push(pair)
   }
   pairs.sort((a, b) => (b.s - a.s) || (Number(!!a.line.recorded) - Number(!!b.line.recorded)))
   const out = new Map()
@@ -258,7 +312,7 @@ function pairTextChanges(lines, liveKeys, takes) {
   const seen = new Set()
   for (const p of pairs) {
     if (p.line.recorded || out.has(p.line.id) || seen.has(p.line.id)) continue
-    if (!couldBeEditOf(p.line.text, p.take.text)) continue // job #234: the take must read as this line before ONE edit
+    if (!couldBeEditOf(p.line.text, p.take.text, wordsOf)) continue // job #234: the take must read as this line before ONE edit
     seen.add(p.line.id) // pairs are sorted best first: this is the line's best take that could be its old words
     if (!usedTakes.has(p.take.id) || claimedByRecorded.has(p.take.id) || p.s < 1 + MATCH_SAME_SEED) continue // sharing needs the seed to agree; a take a RECORDED line claimed (job #261) is never shared
     out.set(p.line.id, p.take)
