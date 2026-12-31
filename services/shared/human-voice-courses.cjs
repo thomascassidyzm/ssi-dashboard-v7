@@ -150,6 +150,7 @@ function isWelshAranPresentationSlot({ courseCode, role, language } = {}) {
  */
 function isWelshEnglishKnownSlot({ courseCode, role, language } = {}) {
   if (!/^cym_/.test(String(courseCode || ''))) return false
+  if (welshCourseOtherKnownLang(courseCode)) return false // its learner does not speak English to us: a line called English there is a wrong label (cs #855)
   // Listening bookends are English known-side narration too; no other role is widened.
   if (require('./listening-bookend-roles.cjs').knownSlotForBookend(role) !== 'known') return false
   return ['eng', 'en'].includes(String(language || '').trim().toLowerCase().split(/[-_]/)[0])
@@ -168,6 +169,14 @@ function isWelshSpeakersKnownSide({ courseCode, role } = {}) {
 function welshCourseOtherKnownLang(courseCode) {
   const m = /^cym_(?:.*_)?for_([a-z]{3})(?:_|$)/.exec(String(courseCode || ''))
   return m && m[1] !== 'eng' && !HUMAN_VOICE_TARGET_LANGS.has(m[1]) ? m[1] : null
+}
+
+/**
+ * Learner's-side clips that only /api/audio/render may voice, because only it reads the line for Welsh: a Welsh course not for
+ * English speakers, and a course for Welsh speakers (which /render then refuses outright). The one-clip regenerate routes ask this.
+ */
+function isKnownSideRenderRouteOnly({ courseCode, role } = {}) {
+  return (role === 'known' || role === 'presentation') && !!(welshCourseOtherKnownLang(courseCode) || isWelshSpeakersKnownSide({ courseCode, role }))
 }
 
 /** One spelling per language: iso3, iso1 or a locale in any region. Chinese is stored as both zho and cmn. */
@@ -266,6 +275,7 @@ module.exports = {
   welshCourseOtherKnownLang,
   isWelshSpeakersKnownSide,
   sameLanguage,
+  isKnownSideRenderRouteOnly,
   hasRenderableSlot,
   isHumanVoiceLang,
   renderableLangSql,

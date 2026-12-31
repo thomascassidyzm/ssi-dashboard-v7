@@ -246,7 +246,7 @@ function decideProvider(voiceSettings = {}, { courseCode, language, role, explic
   return decision.provider
 }
 const welshKnownLine = require('../shared/welsh-known-line.cjs')
-const { isHumanVoiceCourse, isHumanVoiceSlotBlocked, hasRenderableSlot, HUMAN_VOICE_TARGET_LANGS } = require('../shared/human-voice-courses.cjs')
+const { isHumanVoiceCourse, isHumanVoiceSlotBlocked, isKnownSideRenderRouteOnly, hasRenderableSlot, HUMAN_VOICE_TARGET_LANGS } = require('../shared/human-voice-courses.cjs')
 const logger = createLogger('Phase8-Audio-v13')
 const { bulkGetRegenerationCounts } = require('../supabase-client.cjs')
 const { toIso3, getName: getLangEnglishName, databaseToManifest, getAzureLocale } = require('../language-code-service.cjs')
@@ -6810,6 +6810,7 @@ app.post('/regenerate-presentation/:courseCode/:legoId', async (req, res) => {
     const voiceConfig = course.voice_config || {}
     const voiceSettings = voiceConfig.voices?.presentation || {}
     const voiceId = voiceSettings.voiceId || voiceConfig.presentation
+    if (isKnownSideRenderRouteOnly({ courseCode, role: 'presentation' })) return res.status(409).json({ error: `${courseCode}: use /api/audio/render, which checks the line for Welsh (cs #855)`, code: 'HUMAN_VOICE_COURSE' })
     const voiceProvider = decideProvider({ ...voiceSettings, voiceId }, { courseCode, role: 'presentation', language: knownLang })
     const speed = courseVoiceConfig.renderSpeedFor(voiceConfig, 'presentation') // 1.0 on app-played speed (course-voice-config.cjs)
 
@@ -7371,6 +7372,8 @@ app.post('/regenerate-phrase/:courseCode/:phraseId', async (req, res) => {
         logger.info(`[Regen Phrase] SKIP ${phraseId} ${role}: human recording ${guardedHuman.id} holds this key — phrase rebound to the human take`)
         continue
       }
+
+      if (isKnownSideRenderRouteOnly({ courseCode, role })) return res.status(409).json({ error: `${courseCode} ${role}: use /api/audio/render, which checks the line for Welsh (cs #855)`, code: 'HUMAN_VOICE_COURSE' })
 
       // ── A-137 CROSS-COURSE REUSE ──────────────────────────────────────────
       // The paragraph above is about OWN-course dedup and still holds: a flagged
