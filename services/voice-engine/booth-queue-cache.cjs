@@ -26,7 +26,8 @@
  *      every take wait for a whole cold rebuild — 8-29 s for Aran's re-record batch while he
  *      recorded — and the page sat on "Getting your lines…"). A build that was already running
  *      when the write landed is still stored, but dirty, so the next allowStale read is served
- *      it at once and a fresh caller starts a new build.
+ *      it at once and a fresh caller starts a new build. An allowStale caller with nothing held
+ *      to be served waits for that running build too, and is told `fresh: false` (cs #450).
  * A take made through ANOTHER process (production and staging share one database) is caught by
  * rule 1's age limit, and on the home screen by the client asking again when told `fresh: false`.
  *
@@ -40,12 +41,12 @@ const FRESH_MS = 60_000
 // "Getting your lines…" (2-28 s measured 2026-12-04; Frisian 27.9 s). Every allowStale caller reads
 // again behind a stale answer (the batch with ?fresh=1 at once, the home screen and re-record card
 // 4 s later), so how old the copy is decides only what shows for those seconds, never a write: it is
-// now as long as a saved copy's, and the booth keep-warm (recordist-router) rebuilds every cast
-// voice's copy well inside it.
+// now as long as a saved copy's. Nothing rebuilds a copy on a clock (cs #450): past this, the first
+// reader waits for the build. recordist-router's TAKEN_KEEP_MS must stay longer than this.
 const STALE_MS = 12 * 60 * 60_000
 const MAX_ENTRIES = 64
 // A copy loaded from disk after a restart is served stale for longer than STALE_MS (cs #455·AO):
-// it is the only copy there is, the page reads again behind it, and the boot warm rebuilds it.
+// it is the only copy there is, the page reads again behind it, and a take newer than it has it rebuilt after boot.
 const SAVED_STALE_MS = 12 * 60 * 60_000
 
 function createBoothQueueCache({ freshMs = FRESH_MS, staleMs = STALE_MS, savedStaleMs = SAVED_STALE_MS, maxEntries = MAX_ENTRIES, now = () => Date.now(), inHuman = () => false, onStored = null } = {}) {
@@ -54,7 +55,7 @@ function createBoothQueueCache({ freshMs = FRESH_MS, staleMs = STALE_MS, savedSt
 
   function start(key, build) {
     const gen = ++generation
-    const entry = { promise: null, value: null, at: 0, language: null, voiceIds: [key], generation: gen, building: true, human: inHuman() }
+    const entry = { promise: null, value: null, at: 0, language: null, voiceIds: [key], generation: gen, building: true, startedAt: now(), human: inHuman() }
     const prev = entries.get(key)
     // Keep serving the previous value (if any) to allowStale callers while this one builds.
     // ...marked dirty, so a failed rebuild never turns the old value back into a fresh one.
@@ -106,12 +107,18 @@ function createBoothQueueCache({ freshMs = FRESH_MS, staleMs = STALE_MS, savedSt
     // Nor does a PERSON join a background build (the boot warm runs from a timer, so the database
     // governor holds its reads back: cs #409·AO measured 121 s for one voice's warm just after a
     // restart) — `inHuman` is the db load gate's reading of the request context.
-    const joined = !!(hit && hit.building && !hit.dirtyOnArrival && (hit.human || !inHuman()))
+    // An allowStale caller DOES wait for an overtaken build (cs #450): the page gives up on a slow list at 20 s and
+    // asks again, and starting over each time a take landed in the language built the same list twice and could
+    // outlast the page. It is told fresh:false and the age since the build STARTED, so the page reads again behind it
+    // and the router's takenSinceBuild still marks every line taken while it ran.
+    const overtaken = !!(hit && hit.building && hit.dirtyOnArrival)
+    const joined = !!(hit && hit.building && (!overtaken || allowStale) && (hit.human || !inHuman()))
     // Why it was not served from what was held, for the log: nothing held, held but too old for
     // this caller, or a fresh-only caller.
     const missed = !hit || !hit.value ? 'none' : (allowStale ? `too-old:${t - hit.at}` : 'fresh-only')
     const entry = joined ? hit : start(key, build)
     const value = await entry.promise
+    if (joined && overtaken) return { value, fresh: false, ageMs: now() - hit.startedAt, how: 'joined-overtaken', missed }
     return { value, fresh: true, ageMs: 0, how: joined ? 'joined' : 'built', missed }
   }
 
@@ -163,7 +170,7 @@ function createBoothQueueCache({ freshMs = FRESH_MS, staleMs = STALE_MS, savedSt
     for (const [key, e] of [...entries]) if (!language || !e.language || e.language === language) markDirty(key, e)
   }
 
-  /** How old the held copy is (ms) and whether a build is running, or null — the keep-warm's question. */
+  /** How old the held copy is (ms) and whether a build is running, or null — the after-boot pass's question. */
   function ageOf(key) {
     const hit = entries.get(key)
     if (!hit || !hit.value) return hit && hit.building ? { ageMs: Infinity, building: true } : null

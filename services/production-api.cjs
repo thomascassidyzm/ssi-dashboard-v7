@@ -1465,6 +1465,7 @@ const ESTATE_MAP_TTL_MS = 5 * 60 * 1000
 async function loadEstateMapBase() {
   if (!supabaseClient.isInitialized()) throw new Error('Supabase not initialized')
   const supabase = supabaseClient.getClient()
+  await refreshEstateAudioIfDue() // a failure keeps the last totals
     // 1. The derived rows — one round trip, aggregated in SQL (~1.8s over ~2.5M audio rows).
     //    Returns { courses, pods_by_language }: pods are counted per LANGUAGE as well
     //    as per course, because per-language is the unit a render is actually costed in.
@@ -1510,28 +1511,39 @@ async function loadEstateMapBase() {
   return { courses, podsByLanguage }
 }
 // The audio totals estate_map() reads are precomputed per course (database/changes/20261030_estate_map_*),
-// refreshed here one course per rpc so no statement can reach the 8 s DB limit. 30 min: a cycle
-// re-reads every course's index once, so shorter costs more DB than the freshness is worth;
-// estate_audio_refresh_log records when totals really moved so the interval can be tuned.
+// refreshed here one course per rpc so no statement can reach the 8 s DB limit. Run when the estate map is
+// loaded (loadEstateMapBase), never on a clock, at most once in 30 min, and only for the courses whose content
+// moved since their last count (coursesDue). POPTY_ESTATE_AUDIO_ALL=on recounts every course each time.
 const ESTATE_AUDIO_REFRESH_MS = 30 * 60 * 1000
 function refreshEstateAudioSummaryNow() {
   const supabase = supabaseClient.getClient()
   return require('./shared/estate-audio-summary.cjs').refreshEstateAudioSummary({
     rpc: (fn, args) => supabase.rpc(fn, args),
     listCourses: async () => {
-      const { data, error } = await supabase.from('courses').select('course_code').order('course_code')
+      const { data, error } = await supabase.from('courses').select('course_code, content_stamp').order('course_code')
       if (error) throw new Error(`list courses: ${error.message}`)
-      return data.map(r => r.course_code)
+      const all = data.map(r => r.course_code)
+      if (process.env.POPTY_ESTATE_AUDIO_ALL === 'on') return all
+      const last = await supabase.from('estate_audio_course_summary').select('course_code, refreshed_at')
+      if (last.error) {
+        logger.warn(`estate audio summary: last counts unread, recounting every course: ${last.error.message}`)
+        return all
+      }
+      return require('./shared/estate-audio-summary.cjs').coursesDue({ courses: data, summaries: last.data })
     },
     log: m => logger.info(m),
+    // Reads the box's own memory log, never the database. An unread log is "unknown", never "fine".
+    hasRoom: () => {
+      const { freeMB, low } = require('./shared/db-memory-floor.cjs').dbFreeMemory()
+      return freeMB != null && !low
+    },
   })
 }
-if (!process.env.VITEST) {
-  require('./shared/estate-audio-summary.cjs').scheduleEstateAudioSummary({
-    run: () => supabaseClient.isInitialized() ? refreshEstateAudioSummaryNow() : Promise.resolve(),
-    intervalMs: ESTATE_AUDIO_REFRESH_MS,
-    onError: err => logger.error('estate audio summary refresh failed:', err.message),
-  })
+let estateAudioRefreshedAt = -Infinity
+async function refreshEstateAudioIfDue() {
+  if (process.env.VITEST || Date.now() - estateAudioRefreshedAt < ESTATE_AUDIO_REFRESH_MS) return
+  estateAudioRefreshedAt = Date.now()
+  await refreshEstateAudioSummaryNow().catch(err => logger.error('estate audio summary refresh failed:', err.message))
 }
 const estateMapCache = require('./shared/swr-cache.cjs').createSwrCache({
   load: loadEstateMapBase,

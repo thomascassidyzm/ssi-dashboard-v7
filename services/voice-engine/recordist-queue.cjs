@@ -135,6 +135,8 @@ const introSentences = require('./intro-sentence-lines.cjs')
 const encouragementLines = require('./encouragement-lines.cjs')
 const { primaryPhraseCourse, phraseTrackKey } = require('./booth-home.cjs')
 const langService = require('../language-code-service.cjs')
+// List building only: a path that links or replaces a clip calls the plain reader and gets the live row (cs #450).
+const { clipFactsById, clipFactsThroughTake, clipFactsLookAgain } = require('./clip-facts.cjs')
 
 /**
  * THE QUEUE'S OWN CACHE — one in-process read of `buildLanguageLines` per
@@ -1737,10 +1739,10 @@ async function buildLanguageLines(db, language, { quarryMaxSeed = DEFAULT_MAX_SE
   // TAKE G CLIPS ARE READ HERE TOO, in the same one call. A Take G line is
   // scored by its own slot alone and a second round trip for them would be
   // pure latency on a page that has already been tuned twice for it.
-  const slotVoiceById = await fetchClipVoices(db, [
+  const slotVoiceById = await clipFactsById('voice', db, [
     ...sentences.map((s) => s.target_audio_id),
     ...sentences.flatMap((s) => (Array.isArray(s.takeg_audio_ids) ? s.takeg_audio_ids : [])),
-  ])
+  ], fetchClipVoices)
 
   const byBucket = new Map()
   // The minimal set's own arithmetic, so the screen can say how big the job is
@@ -2278,7 +2280,7 @@ async function buildLanguageLines(db, language, { quarryMaxSeed = DEFAULT_MAX_SE
     for (const seed of seeds) {
       linkedIds.push(seed.known_audio_id, seed.target1_audio_id, seed.target2_audio_id)
     }
-    const clipVoice = await audioVoicesById(db, linkedIds)
+    const clipVoice = await clipFactsById('voice', db, linkedIds, audioVoicesById)
     // The ORIGIN of every clip a castOn-with-`synthetic` slot holds, so a slot
     // held only by synthetic speech can be told from one holding a human take.
     // Read only for those (course, role) slots: one live course's prompts today.
@@ -2293,7 +2295,7 @@ async function buildLanguageLines(db, language, { quarryMaxSeed = DEFAULT_MAX_SE
           if (cast[role] && cast[role].synthetic && seed[`${role}_audio_id`]) wantOrigin.push(seed[`${role}_audio_id`])
         }
       }
-      for (const [id, origin] of (await audioOriginsById(db, wantOrigin)).entries()) {
+      for (const [id, origin] of (await clipFactsById('origin', db, wantOrigin, audioOriginsById)).entries()) {
         if (origin && origin !== 'human') syntheticIds.add(id)
       }
     }
@@ -2467,7 +2469,7 @@ async function buildLanguageLines(db, language, { quarryMaxSeed = DEFAULT_MAX_SE
       servedLegos.push({ lego, seed, at: seedPosition(seed, runningOrder) * 100 + lego.lego_index })
     }
     servedLegos.sort((a, b) => a.at - b.at)
-    const legoClips = await audioVoiceTextById(db, servedLegos.flatMap(({ lego }) => SEED_TARGET_ROLES.map((r) => lego[`${r}_audio_id`])))
+    const legoClips = await clipFactsById('voiceText', db, servedLegos.flatMap(({ lego }) => SEED_TARGET_ROLES.map((r) => lego[`${r}_audio_id`])), audioVoiceTextById)
     const legoSeen = new Map()
     const legoFills = new Map() // line -> { fills: [voice], empty: copies with a silent slot }
     for (const { lego, at } of servedLegos) {
@@ -2585,7 +2587,7 @@ async function buildLanguageLines(db, language, { quarryMaxSeed = DEFAULT_MAX_SE
       // estate's own statement that this piece is done, and by whom. Resolved
       // to a voice rather than left as "has audio", because a slot filled by
       // somebody else is not this recordist's take (#378, 2026-09-03).
-      const pieceVoice = await audioVoicesById(db, quarry.pieces.map((p) => p.audioId))
+      const pieceVoice = await clipFactsById('voice', db, quarry.pieces.map((p) => p.audioId), audioVoicesById)
 
       quarry.pieces.forEach((piece, i) => {
         byBucket.get(bucket).push({
@@ -2656,7 +2658,7 @@ async function buildLanguageLines(db, language, { quarryMaxSeed = DEFAULT_MAX_SE
 //
 // The rules are in phrase-queue.cjs (pure); this is the read, the cache, the
 // serve and the link. Kept OUT of buildLanguageLines on purpose: that read is
-// kept warm every minute for every language, and ~32k phrase rows a minute is
+// at most a minute old whenever a booth asks, and ~32k phrase rows each time is
 // load nobody asked for. Phrase CONTENT changes rarely, and whether a line is
 // recorded is answered fresh on every request from the reader's own takes
 // (recordedTextKeys, by text), so the plan may be a few minutes old without a
@@ -2828,7 +2830,7 @@ async function buildPhrasePlan(db, memo = new Map()) {
     const phrases = (maxSeed ? await stage(`phrases:${code}`, () => readCoursePhrases(db, code, maxSeed)) : []).map(phraseTextSwaps.overlay)
     const slotIds = new Set()
     for (const p of phrases) for (const col of ['known_audio_id', 'target1_audio_id', 'target2_audio_id']) if (p[col]) slotIds.add(p[col])
-    const voiceOf = await stage(`clips:${code}`, () => clipVoicesById(db, [...slotIds]))
+    const voiceOf = await stage(`clips:${code}`, () => clipFactsById('voice', db, [...slotIds], clipVoicesById))
     const ownClips = new Map()
     for (const [id, voice] of voiceOf) if (allSpellings.has(voice)) ownClips.set(id, voice)
     const planRoles = {}
@@ -3102,6 +3104,23 @@ function fillOrReplaceStandIn(update, col, copy) {
 }
 
 /**
+ * Which of these copies' stand-ins are STILL the clone, asked of the live rows just before the write: the plan's
+ * voices may be remembered (clip-facts.cjs), and a take must never replace a clip that has since become a real voice
+ * under the same id (cs #450). Unread means not replaced: the slot keeps its clip and the back-fill covers it.
+ */
+async function standInsStillLive(db, copies, role, logger) {
+  const held = copies.filter((c) => c.standIn)
+  if (!held.length) return new Set()
+  try {
+    const voiceOf = await clipFactsThroughTake(db, [...new Set(held.map((c) => c.standIn))], clipVoicesById)
+    return new Set(held.filter((c) => isReplaceableStandIn({ courseCode: c.courseCode, role, voiceId: voiceOf.get(c.standIn) })).map((c) => c.standIn))
+  } catch (e) {
+    logger.error(`[Recordist] stand-in voices unread, so none is replaced: ${e.message}`)
+    return new Set()
+  }
+}
+
+/**
  * Point every EMPTY slot of this phrase line's copies at a new take. FILL-EMPTY
  * ONLY, by a conditional update (`slot IS NULL`), so a slot that gained a clip
  * since the plan was read — anybody's — is never overwritten. Nothing is deleted.
@@ -3126,9 +3145,11 @@ async function linkPhraseTake({ db, recordist, phraseId, role, audioId, logger =
   // 16 of Auke's lines, re-read up to 7 times. Make-before-break holds: the take is filed before this runs.
   let granted = new Set()
   try { granted = await clipsGrantedTo(db, copies.map((c) => c.clipId).filter((id) => id && id !== audioId), recordist) } catch (e) { logger.error(`[Recordist] phrase grant read failed (fill-empty only): ${e.message}`) }
+  const standIns = await standInsStillLive(db, copies, role, logger)
   for (const c of copies) {
     if (c.clipId && c.clipId === audioId) continue
     const asked = !!c.clipId && granted.has(c.clipId)
+    if (c.standIn && !asked && !standIns.has(c.standIn)) continue
     const update = db.from('course_practice_phrases').update({ [col]: audioId }).eq('id', c.phraseId)
     const { data, error } = await (asked ? update.eq(col, c.clipId) : fillOrReplaceStandIn(update, col, c))
       .select('id, course_code')
@@ -3159,8 +3180,10 @@ async function linkPhraseSlotsByWords({ db, recordist, role, text, audioId, logg
     .filter((l) => side(l.role) === side(role) && spokenWordsKey(l.text) === key)
   for (const line of lines) {
     const col = `${line.role}_audio_id`
+    const standIns = await standInsStillLive(db, line.copies, line.role, logger)
     for (const c of line.copies) {
       if (c.holder || c.pendingSwap) continue
+      if (c.standIn && !standIns.has(c.standIn)) continue
       const { data, error } = await fillOrReplaceStandIn(db.from('course_practice_phrases').update({ [col]: audioId }).eq('id', c.phraseId), col, c)
         .select('id, course_code')
       if (error) { logger.error(`[Recordist] phrase link failed for ${c.phraseId}: ${error.message}`); continue }
@@ -3237,7 +3260,7 @@ async function sameWordsGaps({ db, recordist }) {
     const codes = castTo(role)
     const seeds = await fetchSeeds(db, codes)
     // Filled seed slots that hold a STAND-IN (job #557) are still back-fill work: read their clips' voices.
-    const heldVoice = role === 'known' ? await audioVoicesById(db, seeds.map((s) => s.known_audio_id)) : new Map()
+    const heldVoice = role === 'known' ? await clipFactsThroughTake(db, seeds.map((s) => s.known_audio_id), audioVoicesById) : new Map()
     for (const s of seeds) {
       const held = s[`${role}_audio_id`]
       const standIn = held && isReplaceableStandIn({ courseCode: s.course_code, role, voiceId: heldVoice.get(held) }) ? held : null
@@ -3250,7 +3273,7 @@ async function sameWordsGaps({ db, recordist }) {
       const codes = englishLegos.standInLegoCoursesFor(recordist)
       if (codes.length) {
         const legos = await fetchLegoKnownRows(db, codes)
-        const lv = await audioVoicesById(db, legos.map((l) => l.known_audio_id))
+        const lv = await clipFactsThroughTake(db, legos.map((l) => l.known_audio_id), audioVoicesById)
         for (const l of legos) {
           if (!l.lego_id) continue
           const held = l.known_audio_id
@@ -3271,9 +3294,13 @@ async function sameWordsGaps({ db, recordist }) {
   const langs = await phraseQueueLanguages(db)
   if (langs.has(recordist.language)) {
     const plan = await getPhrasePlan(db)
-    for (const line of recordist.spellings.flatMap((sp) => plan.byVoice.get(sp) || [])) {
+    const phraseLines = recordist.spellings.flatMap((sp) => plan.byVoice.get(sp) || [])
+    // Only the known side has stand-ins; one read per 100 clips, not one per line.
+    const standIns = await standInsStillLive(db, phraseLines.filter((l) => l.role === 'known').flatMap((l) => l.copies), 'known', console)
+    for (const line of phraseLines) {
       for (const c of line.copies) {
         if (c.holder || c.pendingSwap) continue
+        if (c.standIn && !standIns.has(c.standIn)) continue
         // The copy's OWN words: copies merged across courses may differ in punctuation (job #198).
         op(c.courseCode, 'phrase', line.role, c.text || line.text, { target: 'phrase', phrase_id: c.phraseId }, c.standIn || null)
       }
@@ -3392,10 +3419,10 @@ async function fetchEnglishLegoInputs(db, recordist) {
       const maxSeed = Math.max(0, ...seeds.filter((s) => s.course_code === c).map((s) => s.seed_number))
       if (maxSeed) phrases.push(...await readCoursePhrases(db, c, maxSeed))
     }
-    const introVoices = await audioVoiceTextById(db, legos.map((l) => l.presentation_audio_id))
+    const introVoices = await clipFactsById('voiceText', db, legos.map((l) => l.presentation_audio_id), audioVoiceTextById)
     // Which LEGO known slots hold the clone stand-in (cs #622): those are owed a real take.
     const standInCourses = new Set(englishLegos.standInLegoCoursesFor(recordist))
-    const knownVoices = await audioVoicesById(db, legos.filter((l) => standInCourses.has(l.course_code)).map((l) => l.known_audio_id))
+    const knownVoices = await clipFactsById('voice', db, legos.filter((l) => standInCourses.has(l.course_code)).map((l) => l.known_audio_id), audioVoicesById)
     const value = {
       cloneHeldIds: new Set(legos.filter((l) => standInCourses.has(l.course_code) && l.known_audio_id &&
         isReplaceableStandIn({ courseCode: l.course_code, role: 'known', voiceId: knownVoices.get(l.known_audio_id) })).map((l) => String(l.known_audio_id))),
@@ -3446,7 +3473,7 @@ async function fetchPodEnglishInputs(db, recordist) {
     const sentences = await pagedRead((from, to) => db.from('listening_pod_sentences')
       .select('id, pod_id, scene_number, global_order, speaker, target_text, known_text, known_audio_id')
       .in('pod_id', podIds).order('id').range(from, to))
-    const slotVoiceById = await fetchClipVoices(db, sentences.map((s) => s.known_audio_id))
+    const slotVoiceById = await clipFactsById('voice', db, sentences.map((s) => s.known_audio_id), fetchClipVoices)
     const podCastByCourse = await fetchPodCastByCourse(db, (pods || []).map((p) => p.course_code))
     const value = { podIds, pods: pods || [], sentences, slotVoiceById, podCastByCourse }
     podEnglishInputCache.set(key, { at: Date.now(), value })
@@ -3891,6 +3918,7 @@ async function podTextSwapReport(db, { apply = false, switched = null, logger = 
  * @returns {Promise<{lines: Array, total, recorded, remaining, uncast, duplicatesCollapsed}>}
  */
 async function buildQueue(db, recordist, { includeRecorded = false, quarryMaxSeed, maskRejectedHistory = true } = {}) {
+  clipFactsLookAgain() // this list uses no clip fact older than this moment (cs #450)
   const language = await cachedLanguageLines(db, recordist.language, { quarryMaxSeed, cache: new Map() })
   // By VOICE ID, for a policy voice and a cast-only voice alike (linesForVoice). A voice whose own takes make a
   // course's LEGO intros also reads that course's once-recorded intro pieces first (job #210, intro-piece-lines.cjs).
@@ -4806,7 +4834,7 @@ async function linkSeedSlotsByWords({ db, recordist, role, text, audioId, fillOn
   })
   const held = candidates.map((row) => row[`${role}_audio_id`]).filter(Boolean)
   if (held.length) {
-    const voices = await audioVoicesById(db, held)
+    const voices = await clipFactsThroughTake(db, held, audioVoicesById)
     for (const [id, voice] of voices.entries()) owners.set(id, voice)
   }
   // A slot whose clip carries a re-queue grant for THIS reader asked for his new take (cs #896·AK).
@@ -4903,7 +4931,7 @@ async function linkLegoKnownStandIns({ db, recordist, text, audioId, logger = co
   if (!audioId || !key || !codes.length) return out
   const same = (await fetchLegoKnownRows(db, codes)).filter((r) => r.known_audio_id !== audioId && spokenWordsKey(String(r.known_text || '').trim()) === key)
   if (!same.length) return out
-  const heldVoice = await audioVoicesById(db, same.map((r) => r.known_audio_id))
+  const heldVoice = await clipFactsThroughTake(db, same.map((r) => r.known_audio_id), audioVoicesById)
   for (const row of same) {
     const held = row.known_audio_id
     if (held && !isReplaceableStandIn({ courseCode: row.course_code, role: 'known', voiceId: heldVoice.get(held) })) continue
@@ -4941,7 +4969,7 @@ async function linkLegoSlotsByWords({ db, recordist, role, text, audioId, inCour
   // the new take and leave the slot on the old one, so Again would change nothing
   // the learner hears. A slot held by anybody else's clip is still never moved,
   // and the update is conditional on the slot still holding what was read.
-  const heldVoice = fillOnly ? new Map() : await audioVoicesById(db, sameText.map((r) => r[col]))
+  const heldVoice = fillOnly ? new Map() : await clipFactsThroughTake(db, sameText.map((r) => r[col]), audioVoicesById)
   // ...and a slot whose clip carries a re-queue grant for this reader, fill-only or not (cs #896·AK).
   const granted = await clipsGrantedTo(db, sameText.map((r) => r[col]), recordist)
   const copies = sameText.filter((r) => !r[col] || granted.has(r[col]) || (!fillOnly && recordist.spellings.includes(heldVoice.get(r[col]))))
