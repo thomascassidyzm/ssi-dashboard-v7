@@ -176,7 +176,38 @@ const TOM_CLONE_PACK = {
   ],
 }
 
-const PACKS = new Map([[TOM_CLONE_PACK.voiceId, TOM_CLONE_PACK]])
+/**
+ * THE CLOSE / ONE-METRE COMPARISON (cs #948, 31 Dec 2026). The booth's "too far from the mic" check was
+ * refusing short words read close up, and nobody had takes KNOWN to be far to settle it on. So: ten short
+ * words read twice on the same mic in the same room, close up and then from a metre away. A pack, because a
+ * pack take is kept whatever any check says, files nothing for learners, sits under no artist's voice, and is
+ * the same recorder and upload as a real take. The raw bytes are then put through the real processing and
+ * check offline. Hissing words (ship, shell, chef, socks, ice, bus) are the ones in doubt; the rest are plain.
+ *
+ * The spoken line between the rounds is there because the mic stays open while the reader moves back: the
+ * chair and the footsteps land in that take, not in the first far word.
+ *
+ * `role` on the far round is what makes the booth offer it at all: one take serves every line with the same
+ * words on the same side (src/views/recordist/spoken-words.js twinKey), so without it each far word would be
+ * skipped as already said.
+ */
+const MIC_DISTANCE_WORDS = ['ship', 'dog', 'shell', 'milk', 'socks', 'ball', 'chef', 'hat', 'ice', 'bus']
+const MIC_DISTANCE_PACK = {
+  id: 'mic-distance-test',
+  voiceId: 'pack-mic-distance-test',
+  displayName: 'Test',
+  title: 'Microphone test: close up, then a metre away',
+  purpose: 'mic-distance-test',
+  language: 'eng',
+  languageName: 'English',
+  items: [
+    ...MIC_DISTANCE_WORDS.map((w, i) => ({ id: `close-${w}`, title: 'CLOSE UP, sitting as usual', text: w, note: `word ${i + 1} of 10` })),
+    { id: 'move-back', title: 'NOW MOVE BACK about a metre from the mic', text: 'I am a metre away now.', note: 'read this line when you are there, then stay there' },
+    ...MIC_DISTANCE_WORDS.map((w, i) => ({ id: `far-${w}`, role: 'known', title: 'A METRE AWAY, same voice as before', text: w, note: `word ${i + 1} of 10` })),
+  ].map((item, i) => ({ ...item, order: i + 1 })),
+}
+
+const PACKS = new Map([TOM_CLONE_PACK, MIC_DISTANCE_PACK].map((p) => [p.voiceId, p]))
 
 /**
  * The pack a recordist-surface voice id names, or null if it names no pack.
@@ -204,6 +235,7 @@ function findItem(pack, itemId) {
 module.exports = {
   PACK_VOICE_PREFIX,
   TOM_CLONE_PACK,
+  MIC_DISTANCE_PACK,
   resolvePack,
   looksLikePack,
   findItem,

@@ -169,7 +169,7 @@ function buildPackQueue(pack, takesByItem, { includeRecorded = false } = {}) {
         rerecordWanted: false,
         alsoFills: 0,
         kind: 'pack',
-        role: null,
+        role: item.role || null,
         rerecordReason: item.why || null,
       })
     }

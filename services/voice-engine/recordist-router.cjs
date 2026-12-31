@@ -459,7 +459,7 @@ module.exports = function createRecordistRouter({
         packId: pack.id,
         itemId: item.id,
         // Says in the object itself what this is and what it must not become.
-        purpose: 'tts-bakeoff-clone-source',
+        purpose: pack.purpose || 'tts-bakeoff-clone-source',
         notCourseAudio: 'true',
         durationSeconds: seconds === null ? 'unknown' : seconds.toFixed(2),
         rejected: overCap ? 'over_cap' : 'false',
