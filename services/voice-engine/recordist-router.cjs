@@ -77,6 +77,7 @@ const { asBackgroundWarm, enableRewarmAfterInvalidate, onLanguageQueueInvalidate
 const { backgroundLane } = require('../shared/db-load-gate.cjs')
 const { invalidateArtistSummaries } = require('./booth-artists-summary-cache.cjs')
 const { createBoothQueueCache } = require('./booth-queue-cache.cjs')
+const { createLoopStalls } = require('./loop-stalls.cjs')
 const phraseQueue = require('./phrase-queue.cjs')
 const phraseTextSwaps = require('./phrase-text-swaps.cjs')
 const wantedPhrases = require('./booth-wanted-phrases.cjs')
@@ -573,6 +574,7 @@ module.exports = function createRecordistRouter({
   // SAVED TO DISK AS IT IS BUILT (cs #455·AO), production only (warmPhrasePlan): the first read
   // after a restart is answered from the last copy while it is rebuilt (booth-queue-saved.cjs).
   const savedBoothQueues = warmPhrasePlan ? createSavedQueues({ logger }) : null
+  const loopStalls = createLoopStalls()
   const boothQueue = createBoothQueueCache({
     inHuman: inHumanRequest,
     onStored: savedBoothQueues ? (key, value, at) => savedBoothQueues.save(key, value, at, () => rerecordListFor(value)) : null,
@@ -660,6 +662,7 @@ module.exports = function createRecordistRouter({
     const how = got ? (got.how || '?') : 'none'
     const parts = [`[BoothLines] ${new Date().toISOString()} route=${route} voice=${voiceId} lang=${lang} cache=${how}`]
     if (got && got.missed) parts.push(`missed=${got.missed}`)
+    if (got && got.waited) parts.push(`waited=${got.waited}`)
     if (got) parts.push(`ageMs=${got.ageMs || 0} savedWaitMs=${got.savedWaitMs || 0} cacheMs=${got.cacheMs || 0}`)
     if (extra) parts.push(extra)
     parts.push(`ms=${ms} upS=${Math.round((Date.now() - bootAt) / 1000)}`)
@@ -1226,6 +1229,7 @@ module.exports = function createRecordistRouter({
       params: { courseCode: clip.course_code },
       headers: { authorization: req.headers.authorization },
       socket: req.socket,
+      boothMarks: req.boothMarks,
       recordistVoiceId: recordist.voiceId,
       // which booth line this take is for: its script check reports back to that line (job #842)
       recordistLineId: lineId,
@@ -1387,6 +1391,7 @@ module.exports = function createRecordistRouter({
       params: { courseCode: resolved.seed.course_code },
       headers: { authorization: req.headers.authorization },
       socket: req.socket,
+      boothMarks: req.boothMarks,
       recordistVoiceId: recordist.voiceId,
       // which booth line this take is for: its script check reports back to that line (job #842)
       recordistLineId: parsed.raw,
@@ -1581,6 +1586,7 @@ module.exports = function createRecordistRouter({
       params: { courseCode: resolved.course.course_code },
       headers: { authorization: req.headers.authorization },
       socket: req.socket,
+      boothMarks: req.boothMarks,
       recordistVoiceId: recordist.voiceId,
       // which booth line this take is for: its script check reports back to that line (job #842)
       recordistLineId: parsed.raw,
@@ -1782,6 +1788,7 @@ module.exports = function createRecordistRouter({
       params: { courseCode: resolved.course.course_code },
       headers: { authorization: req.headers.authorization },
       socket: req.socket,
+      boothMarks: req.boothMarks,
       recordistVoiceId: recordist.voiceId,
       // A minimal-set piece is always role target1, so the slot would name whoever the course casts there (Catrin on cym_n),
       // not the person reading it — the 2026-11-09 pod-swap misfiling. The voice on a take is the recordist's.
@@ -2180,6 +2187,7 @@ module.exports = function createRecordistRouter({
     const audioId = filing && filing.courseAudioId ? filing.courseAudioId : null
     if (!audioId) logger.error(`[Recordist] ${metaKind} take ${raw} was NOT filed as a clip: ${filing && filing.reason}`)
     const after = audioId && afterFiled ? await afterFiled(audioId) : null
+    if (req.boothMarks) req.boothMarks('linked')
     return res.json({
       ok: true, audioId, kind, role,
       ...(after && kind === encouragementLines.ENCOURAGEMENT_KIND ? { encouragement: { mode: after.mode, rowId: after.rowId, errors: after.errors } } : {}),
@@ -2418,6 +2426,7 @@ module.exports = function createRecordistRouter({
       params: { courseCode: resolved.phrase.course_code },
       headers: { authorization: req.headers.authorization },
       socket: req.socket,
+      boothMarks: req.boothMarks,
       recordistVoiceId: recordist.voiceId,
       // which booth line this take is for: its script check reports back to that line (job #842)
       recordistLineId: parsed.raw,
@@ -2539,6 +2548,7 @@ module.exports = function createRecordistRouter({
       params: { courseCode: resolved.lego.course_code },
       headers: { authorization: req.headers.authorization },
       socket: req.socket,
+      boothMarks: req.boothMarks,
       recordistVoiceId: recordist.voiceId,
       // which booth line this take is for: its script check reports back to that line (job #842)
       recordistLineId: parsed.raw,
@@ -2667,12 +2677,21 @@ module.exports = function createRecordistRouter({
     // Where the time goes (cs #938): each mark is ms since the take arrived; 'parse' is the body
     // arriving over the network, the rest are server steps. Logged on the [BoothTake] line.
     const stageMarks = []
-    req.boothMarks = (name) => { stageMarks.push(`${name}:${Date.now() - tookStart}`) }
+    // ...and how long the whole process was frozen, and how many queue builds were running, meanwhile (cs #948):
+    // frozen time is nobody's stage, so without it every stage just looks slow.
+    let buildsSeen = boothQueue.running()
+    req.boothMarks = (name) => {
+      buildsSeen = Math.max(buildsSeen, boothQueue.running())
+      stageMarks.push(`${name}:${Date.now() - tookStart}`)
+    }
     if (typeof res.on === 'function') {
+      const stopStallWatch = loopStalls.watch()
+      res.on('close', stopStallWatch) // a phone that went away before the answer
       res.on('finish', () => {
         if (res.statusCode >= 200 && res.statusCode < 300 && logLine !== '?') noteTaken(req.params.voiceId, logLine) // cs #988
         try { takeFailureAlert.onTakeFinished({ voiceId: req.params.voiceId, status: res.statusCode, course: alertCourse, message: failureWords }) } catch { /* never the take's problem */ }
-        logger.log(`[BoothTake]${new Date().toISOString()} voice=${req.params.voiceId} line=${logLine} status=${res.statusCode} ms=${Date.now() - tookStart} lockWaitMs=${lockWaitMs} inFlight=${inFlightAtStart}${boothAdvanceLogFields(advanceFields)}${stageMarks.length ? ` stages=${stageMarks.join(',')}` : ''}`)
+        const stall = stopStallWatch()
+        logger.log(`[BoothTake]${new Date().toISOString()} voice=${req.params.voiceId} line=${logLine} status=${res.statusCode} ms=${Date.now() - tookStart} lockWaitMs=${lockWaitMs} inFlight=${inFlightAtStart}${boothAdvanceLogFields(advanceFields)}${stageMarks.length ? ` stages=${stageMarks.join(',')}` : ''} frozenMs=${stall.total} frozenMaxMs=${stall.max} builds=${buildsSeen}`)
       })
     }
     try {
@@ -3024,6 +3043,7 @@ module.exports = function createRecordistRouter({
         logger.error(`[Recordist] want retirement failed (take is stored and linked): ${wantErr.message}`)
       }
 
+      req.boothMarks('linked')
       const warnings = []
       if (propagationError) warnings.push(`duplicates of this line were not filled (${propagationError}); their re-record marks stay`)
       for (const f of notFilled) warnings.push(`duplicate ${f.sentenceId} in ${f.courseCode} not filled at ${f.stage}: ${f.error}; its re-record mark stays`)

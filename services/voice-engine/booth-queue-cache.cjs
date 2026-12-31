@@ -26,7 +26,13 @@
  *      every take wait for a whole cold rebuild — 8-29 s for Aran's re-record batch while he
  *      recorded — and the page sat on "Getting your lines…"). A build that was already running
  *      when the write landed is still stored, but dirty, so the next allowStale read is served
- *      it at once and a fresh caller starts a new build.
+ *      it at once and a fresh caller waits for the next build (rule 4).
+ *   4. ONE BUILD OF A VOICE AT A TIME (cs #948). A fresh caller that finds the running build
+ *      overtaken by a write waits for it to end, and every such caller then shares ONE new build,
+ *      which starts after all their writes. Each used to start its own beside the overtaken one: with a
+ *      take every few seconds and the phone asking again after 20 s, up to six builds of Aran's queue ran
+ *      together on 31 Dec 2026 (76-115 s each) and his takes waited behind them. The one exception is
+ *      a person finding a BACKGROUND build, who still starts their own (cs #409·AO).
  * A take made through ANOTHER process (production and staging share one database) is caught by
  * rule 1's age limit, and on the home screen by the client asking again when told `fresh: false`.
  *
@@ -52,8 +58,11 @@ function createBoothQueueCache({ freshMs = FRESH_MS, staleMs = STALE_MS, savedSt
   const entries = new Map() // key -> { promise, value, at, language, voiceIds, generation }
   let generation = 0
 
+  let running = 0 // builds under way now, overtaken ones included: a slow take's log line says it
+
   function start(key, build) {
     const gen = ++generation
+    running += 1
     const entry = { promise: null, value: null, at: 0, language: null, voiceIds: [key], generation: gen, building: true, human: inHuman() }
     const prev = entries.get(key)
     // Keep serving the previous value (if any) to allowStale callers while this one builds.
@@ -81,6 +90,7 @@ function createBoothQueueCache({ freshMs = FRESH_MS, staleMs = STALE_MS, savedSt
       }
       throw err
     })
+    entry.promise.catch(() => {}).then(() => { running -= 1 })
     entries.delete(key) // re-insert = most recently used last
     entries.set(key, entry)
     while (entries.size > maxEntries) entries.delete(entries.keys().next().value)
@@ -91,6 +101,13 @@ function createBoothQueueCache({ freshMs = FRESH_MS, staleMs = STALE_MS, savedSt
    * @returns {Promise<{value, fresh: boolean, ageMs: number}>}
    */
   async function get(key, build, { allowStale = false } = {}) {
+    // Rule 4: wait out an overtaken build, then look again. The callers waiting on it resume together:
+    // the first starts the next build and the rest join it. Capped, so a caller cannot wait for ever.
+    let waited = 0
+    for (let h = entries.get(key); !allowStale && waited < 2 && h && h.building && h.dirtyOnArrival && (h.human || !inHuman()); h = entries.get(key)) {
+      waited += 1
+      await h.promise.catch(() => {})
+    }
     const hit = entries.get(key)
     const t = now()
     // `how` says which of the paths below answered (cs #956·AO, the booth lines log): fresh, stale
@@ -102,7 +119,7 @@ function createBoothQueueCache({ freshMs = FRESH_MS, staleMs = STALE_MS, savedSt
       return { value: hit.value, fresh: false, ageMs: t - hit.at, saved: !!hit.saved, how: hit.saved ? 'stale-saved' : 'stale' }
     }
     // A fresh caller never joins a build that a write has overtaken (dirtyOnArrival): it would be
-    // handed counts missing the take it just made. It starts its own; the old one is not stored.
+    // handed counts missing the take it just made. It waited for that one to end, above.
     // Nor does a PERSON join a background build (the boot warm runs from a timer, so the database
     // governor holds its reads back: cs #409·AO measured 121 s for one voice's warm just after a
     // restart) — `inHuman` is the db load gate's reading of the request context.
@@ -112,7 +129,7 @@ function createBoothQueueCache({ freshMs = FRESH_MS, staleMs = STALE_MS, savedSt
     const missed = !hit || !hit.value ? 'none' : (allowStale ? `too-old:${t - hit.at}` : 'fresh-only')
     const entry = joined ? hit : start(key, build)
     const value = await entry.promise
-    return { value, fresh: true, ageMs: 0, how: joined ? 'joined' : 'built', missed }
+    return { value, fresh: true, ageMs: 0, how: joined ? 'joined' : 'built', missed, waited }
   }
 
   /**
@@ -170,7 +187,7 @@ function createBoothQueueCache({ freshMs = FRESH_MS, staleMs = STALE_MS, savedSt
     return { ageMs: now() - hit.at, building: !!hit.building, dirty: !!hit.dirty }
   }
 
-  return { get, peekFresh, invalidateVoice, invalidateLanguage, seed, ageOf, size: () => entries.size }
+  return { get, peekFresh, invalidateVoice, invalidateLanguage, seed, ageOf, running: () => running, size: () => entries.size }
 }
 
 module.exports = { createBoothQueueCache, FRESH_MS, STALE_MS, SAVED_STALE_MS }

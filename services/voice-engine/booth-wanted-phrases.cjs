@@ -590,11 +590,32 @@ function isPinnedIntroLine(line, spellings, pins = PINNED_INTRO_LINES) {
   return pins.some((p) => (spellings || []).includes(p.voiceId) && line.id === p.lineId && spokenWordsKey(line.text) === spokenWordsKey(p.text))
 }
 
+/**
+ * THE PHRASE PINS BY PHRASE AND ROLE (cs #948, Aran's takes at 25-38 s, 31 Dec 2026). A booth build asks "is this
+ * pinned?" of every unread phrase of the voice; each question used to walk the whole list, and at 5,363 pins one build
+ * froze the API for 3.5 s — no take could be answered meanwhile. A frozen list is indexed once and kept; any other
+ * list (a test's) is indexed per call, so an edit to it is never missed. Keep pins a lookup: this list only grows.
+ */
+const PHRASE_PIN_INDEX = new WeakMap()
+function phrasePinIndex(pins) {
+  const kept = PHRASE_PIN_INDEX.get(pins)
+  if (kept) return kept
+  const index = new Map()
+  for (const p of pins) {
+    const key = `${p.phraseId}|${p.role}`
+    if (index.has(key)) index.get(key).push(p)
+    else index.set(key, [p])
+  }
+  if (Object.isFrozen(pins)) PHRASE_PIN_INDEX.set(pins, index)
+  return index
+}
+
 /** Is this phrase-plan line (`{role, text, copies:[{phraseId}]}`; one line may carry several same-words rows) pinned for this reader? */
 function isPinnedPhraseLine(line, spellings, pins = PINNED_PHRASE_LINES) {
   if (!line || !Array.isArray(line.copies)) return false
-  return pins.some((p) => (spellings || []).includes(p.voiceId) && line.role === p.role &&
-    line.copies.some((c) => c.phraseId === p.phraseId) && spokenWordsKey(line.text) === spokenWordsKey(p.text))
+  const index = phrasePinIndex(pins)
+  return line.copies.some((c) => (index.get(`${c.phraseId}|${line.role}`) || []).some((p) =>
+    (spellings || []).includes(p.voiceId) && spokenWordsKey(line.text) === spokenWordsKey(p.text)))
 }
 
 function isWantedVoice(want, spellings) {

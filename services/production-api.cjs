@@ -6471,6 +6471,7 @@ async function handleRecordingUpload(req, res) {
       logger.error(`[ScriptTake] FILING SKIPPED for ${courseCode}: Supabase not initialized — take ${s3Key} has no course_audio row`)
     }
 
+    if (req.boothMarks) req.boothMarks('filed') // course row read, clip row filed and attached (cs #948)
     // Update the sample flag in Supabase to mark as recorded.
     // Regeneration mode only: script-mode takes have no sample_flags row (their
     // identity is server-minted) and the insert here used to 500 the upload AFTER
@@ -6613,6 +6614,7 @@ async function handleRecordingUpload(req, res) {
       }
     }
 
+    if (req.boothMarks) req.boothMarks('provenance') // who/when row written, earlier takes superseded
     // Pod mode: the take's canonical identity is the course_audio row the
     // sentence FK now points at (clients carry this, not the minted s3 uuid).
     // Script mode: the course_audio row's id when the take was filed, so the

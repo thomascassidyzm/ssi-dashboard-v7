@@ -69,8 +69,42 @@ const { createBoothQueueCache } = require('./booth-queue-cache.cjs')
   cache.invalidateVoice('w')
   r = cache.get('w', async () => ({ n: 'own', recordist: { voiceId: 'w', language: 'cym' } }))
   release2()
-  assert.strictEqual((await r).value.n, 'own', 'a fresh read starts its own build past an overtaken one')
+  assert.strictEqual((await r).value.n, 'own', 'a fresh read is answered from a new build, never the overtaken one')
   assert.strictEqual((await pending2).value.n, 'slow2')
+
+  // ONE BUILD OF A VOICE AT A TIME (cs #948): fresh reads that find the running build overtaken by a
+  // take wait for it, then share one new build started after the take. They used to start one each.
+  let started = 0
+  let running = 0
+  let most = 0
+  const ends = []
+  const counted = () => new Promise((ok) => {
+    const n = ++started
+    running += 1
+    most = Math.max(most, running)
+    ends.push(() => { running -= 1; ok({ n, recordist: { voiceId: 'x', language: 'eng' } }) })
+  })
+  const tick = () => new Promise((ok) => setImmediate(ok))
+  const reads = [cache.get('x', counted)]
+  await tick()
+  for (let i = 0; i < 5; i += 1) { cache.invalidateVoice('x'); reads.push(cache.get('x', counted)); await tick() }
+  assert.strictEqual(started, 1, 'nothing starts beside the overtaken build')
+  ends[0](); await tick()
+  assert.strictEqual(started, 2, 'then one new build')
+  ends[1]()
+  assert.deepStrictEqual((await Promise.all(reads)).map((x) => x.value.n), [1, 2, 2, 2, 2, 2], 'shared by all five')
+  assert.deepStrictEqual([most, cache.running()], [1, 0])
+
+  // The exception: a person never waits behind a background build, overtaken or not (cs #409·AO).
+  let human = false
+  const mixed = createBoothQueueCache({ inHuman: () => human })
+  let endWarm
+  const warm = mixed.get('y', () => new Promise((ok) => { endWarm = () => ok({ n: 'warm' }) }))
+  await tick()
+  mixed.invalidateVoice('y')
+  human = true
+  assert.strictEqual((await mixed.get('y', async () => ({ n: 'mine' }))).value.n, 'mine')
+  endWarm(); await warm
 
   console.log('booth-queue-cache: all assertions passed')
 })().catch((e) => { console.error(e); process.exit(1) })
