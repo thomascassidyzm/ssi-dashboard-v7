@@ -78,6 +78,10 @@ function voiceoverLinesFor(recordist, scripts = SCRIPTS) {
       // The card's name ("Neath video"), carried as the track title (booth-home podTitle).
       podTitle: video.title,
       readStyle: 'natural',
+      // WHY THIS LINE IS ASKED FOR FIRST (cs #508, Aran 31 Dec 2026): a script line may name a `pinReason`. While it has
+      // no take it is drawn on 'Record these first' with that reason (recordist-queue pinIntroLines); recorded, it goes
+      // back to its own card. Its id never changes, so the take files the same way.
+      ...(line.pinReason ? { pinReason: line.pinReason, pinnedAt: line.pinnedAt || null } : {}),
       // What the booth shows under the line: where it goes in the video and how long it may run.
       // `card` (job #412·AN): a script that names its own card is never merged into another script filed under the
       // same course; absent = the card is the course (voiceover.<fileUnder>), as before.

@@ -3954,10 +3954,11 @@ function pinIntroLines(lines, recordist, recordedKeys) {
   const out = lines.map((l) => {
     // A pinned LEGO line (cs #759, booth-wanted-phrases PINNED_LEGO_LINES) moves to 'Record these first' the same way.
     const pin = wantedPhrases.pinnedIntroFor(l, recordist.spellings) || wantedPhrases.pinnedLegoFor(l, recordist.spellings) ||
-      wantedPhrases.pinnedSeedFor(l, recordist.spellings) // a seed sentence, the same way (cs #850)
+      wantedPhrases.pinnedSeedFor(l, recordist.spellings) || // a seed sentence, the same way (cs #850)
+      (l.kind === 'voiceover' && l.pinReason ? l : null) // a script line whose words changed (cs #508, video-voiceover-lines)
     if (!pin) return l
     if (isLineRecorded(l, { recordedKeys, spellings: recordist.spellings })) return l
-    if (l.kind !== 'lego' && l.kind !== 'seed') pinnedWords.add(spokenWordsKey(l.text))
+    if (l.kind !== 'lego' && l.kind !== 'seed' && l.kind !== 'voiceover') pinnedWords.add(spokenWordsKey(l.text))
     // A pin's own reason and date, drawn under the line (cs #633·AQ); none = the booth says nothing (cs #572·AT).
     return { ...l, kind: PINNED_KIND, ...(pin.pinReason ? { pinReason: pin.pinReason, pinnedAt: pin.pinnedAt || null } : {}) }
   })
