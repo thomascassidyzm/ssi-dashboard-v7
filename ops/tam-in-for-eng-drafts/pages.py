@@ -1,0 +1,31 @@
+"""Makes the reader's pages from sentences.txt and questions.json: one page of questions, then the sentences in short sets.
+python3 pages.py <out dir> [--internal]  writes one request body per page for the command surface's /api/review-page."""
+import json,os,sys
+import build as b
+out=sys.argv[1];internal='--internal' in sys.argv
+R=b.load();Q=json.load(open(b.P('questions.json')));ch=json.load(open(b.P('choices.json')))
+en={int(x):y.strip() for x,y in (l.split(' | ',1) for l in open(b.P('english-001-279.txt')))}
+uses={n:b.names(r['t'])+r['tags'] for n,r in R.items()}
+no={q['k']:i+1 for i,q in enumerate(Q)}
+loose={u for v in uses.values() for u in v}-set(no); assert not loose,loose
+def other(q):
+    c=dict(ch);c[q['k']]='A' if ch.get(q['k'])=='B' else 'B'
+    return b.render(R[q['n']]['t'],c)
+qi=[]
+for q in Q:
+    c=sum(q['k'] in v for v in uses.values()); assert q['k'] in uses[q['n']],q
+    cur=b.render(R[q['n']]['t'],ch);o=[x for x in [other(q)] if x!=cur]+q.get('o',[])+q.get('o+',[])
+    lead='The English word, or the Tamil one? Which would people in Chennai say? ' if q.get('w') else q['g']+' '
+    qi.append(dict(id='q-'+q['k'],source=f"{no[q['k']]}. {q['t']}\n{en[q['n']]}",proposed=cur,note=lead+f"Your answer is used in {c} sentence{'s' if c>1 else ''}.",**({'options':o} if o else {})))
+def sent(n):
+    r=R[n];g=[q for q in Q if q['k'] in uses[n]]
+    note=[r['note']] if r['note'] else []
+    if g: note.append('Already asked on the questions page, so no need to mark it here: '+', '.join(f"{no[q['k']]} ({q['t'].replace('Word choice: ','')})" for q in g)+'.')
+    return dict(id=f's{n}',source=f'{n}. {en[n]}',proposed=b.render(r['t'],ch),**({'note':' '.join(note)} if note else {}),**({'options':[r['alt']]} if r['alt'] else {}))
+sets=[(1,33),(34,80),(81,130),(131,180),(181,230),(231,279)]
+P=[('Chennai Tamil: start here. Questions to answer once. Press Accept if the first way is right, tap the other way, or write your own. Press Submit at the end.',qi)]
+P+=[(f'Chennai Tamil: sentences {a} to {z}. Would a polite person in Chennai say this? Accept, or write your own wording. Press Submit at the end.',[sent(n) for n in sorted(R) if a<=n<=z]) for a,z in sets]
+for i,(t,items) in enumerate(P):
+    assert len(t)<=200,(len(t),t)
+    json.dump(dict(title=t,conv_id=os.environ.get('CONV',''),items=items,**({'internal':True} if internal else {})),open(f'{out}/page{i}.json','w'),ensure_ascii=False)
+    print(i,len(items),t[:60])

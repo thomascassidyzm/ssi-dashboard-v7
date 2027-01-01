@@ -118,7 +118,7 @@
    "ta": "அப்புறம் நாளைக்கு என்கூட தமிழ் நீங்க பேசணும்னு விரும்புறேன்",
    "questions": [
     "youfirst",
-    "want"
+    "wantyou"
    ]
   },
   {
@@ -194,7 +194,8 @@
    "ta": "சுலபமா ஞாபகப்படுத்திக்க என்னால முடியாது",
    "questions": [
     "can",
-    "remember"
+    "remember",
+    "cant"
    ]
   },
   {
@@ -448,7 +449,7 @@
    "ta": "உங்களுக்கு இன்னும் கொஞ்சம் நேரம் கொடுக்க விரும்பினோம்",
    "questions": [
     "want",
-    "spelling"
+    "give"
    ]
   },
   {
@@ -474,7 +475,8 @@
    "en": "I can't remember how to say what I wanted to say.",
    "ta": "நான் சொல்ல விரும்பினதை எப்படி சொல்றதுன்னு எனக்கு ஞாபகம் வரல",
    "questions": [
-    "want"
+    "want",
+    "cant"
    ]
   },
   {
@@ -524,7 +526,8 @@
    "ta": "எனக்கு உதவி பண்றது உங்களுக்கு நிஜமாவே பிரச்சினை இல்லையா",
    "questions": [
     "mind"
-   ]
+   ],
+   "note": "'Are you sure' is carried only by நிஜமாவே (really). Is that enough?"
   },
   {
    "n": 64,
@@ -915,7 +918,9 @@
    "n": 113,
    "en": "Why can't I remember what you said?",
    "ta": "நீங்க சொன்னது ஏன் எனக்கு ஞாபகம் வரல",
-   "questions": []
+   "questions": [
+    "cant"
+   ]
   },
   {
    "n": 114,
@@ -1141,7 +1146,8 @@
    "questions": [
     "sorry",
     "try",
-    "can"
+    "can",
+    "cant"
    ]
   },
   {
@@ -1207,7 +1213,8 @@
    "ta": "என்னால பதில் சொல்ல முடியாதப்போ அவர் அவ்வளவு பொறுமையா இல்ல",
    "questions": [
     "short",
-    "when"
+    "when",
+    "cant"
    ]
   },
   {
@@ -1222,7 +1229,7 @@
   {
    "n": 150,
    "en": "Can you tell me what your name is?",
-   "ta": "உங்க பேர் என்னன்னு என்கிட்ட சொல்ல முடியுமா",
+   "ta": "உங்க பேரு என்னன்னு என்கிட்ட சொல்ல முடியுமா",
    "questions": [
     "request"
    ]
@@ -1275,7 +1282,8 @@
    "questions": [
     "night",
     "want"
-   ]
+   ],
+   "note": "ஹோட்டல் is meant as a place to eat. Is that what you would say?"
   },
   {
    "n": 157,
@@ -1312,7 +1320,7 @@
    "questions": [
     "book",
     "request",
-    "spelling"
+    "give"
    ]
   },
   {
@@ -1347,7 +1355,7 @@
   {
    "n": 166,
    "en": "My name is not very unusual.",
-   "ta": "என் பேர் அவ்வளவு வித்தியாசமானது இல்ல",
+   "ta": "என் பேரு அவ்வளவு வித்தியாசமானது இல்ல",
    "questions": [
     "short"
    ]
@@ -1374,7 +1382,7 @@
    "en": "What do you want me to do?",
    "ta": "நான் என்ன பண்ணணும்னு விரும்புறீங்க",
    "questions": [
-    "want",
+    "wantyou",
     "do"
    ]
   },
@@ -1383,7 +1391,7 @@
    "en": "I'd like you to tell me what you need.",
    "ta": "உங்களுக்கு என்ன வேணும்னு நீங்க என்கிட்ட சொல்லணும்னு விரும்புறேன்",
    "questions": [
-    "want"
+    "wantyou"
    ]
   },
   {
@@ -1391,7 +1399,7 @@
    "en": "Do you want me to help you look for it?",
    "ta": "அதை தேட நான் உங்களுக்கு உதவி பண்ணணும்னு விரும்புறீங்களா",
    "questions": [
-    "want"
+    "wantyou"
    ]
   },
   {
@@ -1490,7 +1498,7 @@
   {
    "n": 184,
    "en": "Yes I saw them in the office a while ago.",
-   "ta": "ஆமா கொஞ்ச நேரம் முன்னாடி அதை ஆபீஸ்ல பாத்தேன்",
+   "ta": "ஆமா கொஞ்ச நேரத்துக்கு முன்னாடி அதை ஆபீஸ்ல பாத்தேன்",
    "questions": []
   },
   {
@@ -1583,7 +1591,7 @@
   {
    "n": 197,
    "en": "My son works as a teacher.",
-   "ta": "என் பையன் டீச்சரா வேலை செய்றான்",
+   "ta": "என் பையன் டீச்சரா வேலை செய்றார்",
    "questions": [
     "child"
    ]
@@ -1591,7 +1599,7 @@
   {
    "n": 198,
    "en": "My daughter works for the council.",
-   "ta": "என் பொண்ணு கார்ப்பரேஷன்ல வேலை செய்றா",
+   "ta": "என் பொண்ணு கார்ப்பரேஷன்ல வேலை செய்றாங்க",
    "questions": [
     "child"
    ]
@@ -1640,7 +1648,7 @@
    "en": "I wanted her to help you to deal with the arrangements.",
    "ta": "ஏற்பாட்டை எல்லாம் கவனிக்க அவங்க உங்களுக்கு உதவி பண்ணணும்னு விரும்பினேன்",
    "questions": [
-    "want"
+    "wantyou"
    ]
   },
   {
@@ -1908,7 +1916,7 @@
    "ta": "வார கடைசிக்கு முன்னாடி நான் உங்ககிட்ட சொல்லணும்னு அவர் விரும்பினார்",
    "questions": [
     "weekend",
-    "want"
+    "wantyou"
    ]
   },
   {
@@ -1916,7 +1924,7 @@
    "en": "He wanted you to tell me yesterday.",
    "ta": "நேத்து நீங்க என்கிட்ட சொல்லணும்னு அவர் விரும்பினார்",
    "questions": [
-    "want"
+    "wantyou"
    ]
   },
   {
@@ -1936,8 +1944,8 @@
    "en": "I don't want to give it to him.",
    "ta": "அதை அவருக்கு கொடுக்க விரும்பல",
    "questions": [
-    "dontwant",
-    "spelling"
+    "give",
+    "dontwant"
    ]
   },
   {
@@ -1946,7 +1954,7 @@
    "ta": "அவங்களுக்கு இன்னும் அதிக நேரம் கொடுக்க விரும்புறேன்",
    "questions": [
     "want",
-    "spelling"
+    "give"
    ]
   },
   {
@@ -1975,7 +1983,7 @@
    "en": "I wanted her to help you but she was too busy.",
    "ta": "அவங்க உங்களுக்கு உதவி பண்ணணும்னு விரும்பினேன் ஆனா அவங்க ரொம்ப வேலையா இருந்தாங்க",
    "questions": [
-    "want",
+    "wantyou",
     "busy"
    ]
   },
@@ -2001,7 +2009,7 @@
    "en": "I want you to help me before you go.",
    "ta": "நீங்க போறதுக்கு முன்னாடி எனக்கு உதவி பண்ணணும்னு விரும்புறேன்",
    "questions": [
-    "want"
+    "wantyou"
    ]
   },
   {
@@ -2136,7 +2144,8 @@
    "ta": "அவர் என் அப்பாவோட பழைய நண்பர்",
    "questions": [
     "friend"
-   ]
+   ],
+   "note": "The English is 'was'. The Tamil has no word for it. Is that natural?"
   },
   {
    "n": 267,

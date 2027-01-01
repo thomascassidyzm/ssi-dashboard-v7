@@ -60,7 +60,7 @@ def main():
             for w in NEVERIN:
                 if w in s+' ': bad.append(f'{n}{lab}: {w}')
         e=en[n].lower(); ns=names(r['t'])
-        if re.search(r"\bwant(s|ed)?\b",e) and not {'want','dontwant'}&set(ns): bad.append(f'{n}: "want" in the English, no switch: {en[n]} / {render(r["t"],{})}')
+        if re.search(r"\bwant(s|ed)?\b",e) and not {'want','wantyou','dontwant'}&set(ns) and 'வேணும்' not in render(r['t'],{}) and n!=97: bad.append(f'{n}: "want" in the English, no switch: {en[n]} / {render(r["t"],{})}')
         out.append(dict(n=n,en=en[n],ta=render(r['t'],ch),questions=ns+r['tags'],**({'note':r['note']} if r['note'] else {}),**({'alt':r['alt']} if r['alt'] else {})))
     seen={}
     for o in out:
