@@ -33,7 +33,7 @@ is changed once. The Tamil is always shown with it.
 10. **One English letter can stand for more than one Tamil letter.** n is ந, ன and ண; l is ல and ள; r is ர and ற.
     The ear and the Tamil letters show the difference. We do not use capitals or dots for it.
 11. **English words keep their English spelling,** with the Tamil ending after a hyphen: bus-la (on the bus).
-12. **No capitals and no punctuation,** as in the Tamil. Spaces fall exactly where the Tamil has them.
+12. **No capitals and no punctuation,** as in the Tamil (TV is the one exception). Spaces fall exactly where the Tamil has them.
 
 ## Letter by letter, for the writing practice
 
