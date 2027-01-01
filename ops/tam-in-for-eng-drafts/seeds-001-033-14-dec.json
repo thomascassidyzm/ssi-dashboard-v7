@@ -1,0 +1,926 @@
+{
+ "about": "Tamil (India, spoken Tamil Nadu) for English speakers, seeds 1-33, exactly as the 14 Dec 2026 stage 3 pass left them (published document a722ef9e; its rulebook is d26078bb). Text only, no native read, not in Popty. Questions for a native Chennai speaker: chennai-questions.json.",
+ "seeds": [
+  {
+   "n": 1,
+   "en": "I want to speak Tamil with you now",
+   "conf": "H",
+   "legos": [
+    {
+     "ta": "இப்போ",
+     "en": "now",
+     "syl": 2
+    },
+    {
+     "ta": "உங்ககூட",
+     "en": "with you",
+     "syl": 4
+    },
+    {
+     "ta": "தமிழ்",
+     "en": "Tamil",
+     "syl": 2
+    },
+    {
+     "ta": "பேச",
+     "en": "to speak",
+     "syl": 2
+    },
+    {
+     "ta": "விரும்புறேன்",
+     "en": "I want",
+     "syl": 4
+    }
+   ],
+   "ta": "இப்போ உங்ககூட தமிழ் பேச விரும்புறேன்",
+   "syl": 14
+  },
+  {
+   "n": 2,
+   "en": "I'm trying to learn",
+   "conf": "H",
+   "legos": [
+    {
+     "ta": "கத்துக்க",
+     "en": "to learn",
+     "syl": 3
+    },
+    {
+     "ta": "முயற்சி பண்றேன்",
+     "en": "I'm trying",
+     "syl": 5
+    }
+   ],
+   "ta": "கத்துக்க முயற்சி பண்றேன்",
+   "syl": 8
+  },
+  {
+   "n": 3,
+   "en": "how to speak as often as possible",
+   "conf": "M",
+   "legos": [
+    {
+     "ta": "முடிஞ்ச அளவுக்கு",
+     "en": "as possible",
+     "syl": 7
+    },
+    {
+     "ta": "அடிக்கடி",
+     "en": "as often",
+     "syl": 4
+    },
+    {
+     "ta": "எப்படி பேசுறது",
+     "en": "how to speak",
+     "syl": 7
+    }
+   ],
+   "ta": "முடிஞ்ச அளவுக்கு அடிக்கடி எப்படி பேசுறது",
+   "syl": 18,
+   "note_14_dec": "CHANGED: reordered so 'how to speak' is one LEGO (was பேசுறது glossed 'to speak (how to …)', which gave the prompt 'to speak' two Tamil forms, பேச and பேசுறது — ZUT). Gloss 'as … as possible' had a '…' gap (L35): now 'as possible' + 'as often'. KAI CALL A."
+  },
+  {
+   "n": 4,
+   "en": "how to say something in Tamil",
+   "conf": "H",
+   "legos": [
+    {
+     "ta": "தமிழ்ல",
+     "en": "in Tamil",
+     "syl": 3
+    },
+    {
+     "ta": "ஏதாவது",
+     "en": "something",
+     "syl": 4
+    },
+    {
+     "ta": "எப்படி சொல்றது",
+     "en": "how to say",
+     "syl": 6
+    }
+   ],
+   "ta": "தமிழ்ல ஏதாவது எப்படி சொல்றது",
+   "syl": 13,
+   "note_14_dec": "CHANGED: 'how to say' one LEGO, same reason as seed 3 (bracketed gloss is a grammar label, L11)."
+  },
+  {
+   "n": 5,
+   "en": "I'm going to practise speaking with someone else",
+   "conf": "M",
+   "legos": [
+    {
+     "ta": "வேற யாராவதுகூட",
+     "en": "with someone else",
+     "syl": 8
+    },
+    {
+     "ta": "பேசி பழக",
+     "en": "to practise speaking",
+     "syl": 5
+    },
+    {
+     "ta": "போறேன்",
+     "en": "I'm going to",
+     "syl": 2
+    }
+   ],
+   "ta": "வேற யாராவதுகூட பேசி பழக போறேன்",
+   "syl": 15
+  },
+  {
+   "n": 6,
+   "en": "I'm trying to remember a word",
+   "conf": "M",
+   "legos": [
+    {
+     "ta": "ஒரு வார்த்தை",
+     "en": "a word",
+     "syl": 4
+    },
+    {
+     "ta": "ஞாபகப்படுத்திக்க",
+     "en": "to remember",
+     "syl": 7
+    },
+    {
+     "ta": "முயற்சி பண்றேன்",
+     "en": "I'm trying",
+     "syl": 5
+    }
+   ],
+   "ta": "ஒரு வார்த்தை ஞாபகப்படுத்திக்க முயற்சி பண்றேன்",
+   "syl": 16,
+   "note_14_dec": "'to remember' = ஞாபகப்படுத்திக்க course-wide — SETTLED (recall sense, seeds 6/10/24). ஞாபகம் வச்சுக்க is kept back for 'keep in mind'."
+  },
+  {
+   "n": 7,
+   "en": "I want to try as hard as I can today",
+   "conf": "H",
+   "legos": [
+    {
+     "ta": "இன்னிக்கு",
+     "en": "today",
+     "syl": 3
+    },
+    {
+     "ta": "முடிஞ்ச அளவுக்கு",
+     "en": "as hard as I can",
+     "syl": 7
+    },
+    {
+     "ta": "முயற்சி பண்ண",
+     "en": "to try",
+     "syl": 5
+    },
+    {
+     "ta": "விரும்புறேன்",
+     "en": "I want",
+     "syl": 4
+    }
+   ],
+   "ta": "இன்னிக்கு முடிஞ்ச அளவுக்கு முயற்சி பண்ண விரும்புறேன்",
+   "syl": 19
+  },
+  {
+   "n": 8,
+   "en": "I'm going to try to explain what I mean",
+   "conf": "M",
+   "legos": [
+    {
+     "ta": "என்ன சொல்ல வர்றேன்னு",
+     "en": "what I mean",
+     "syl": 7
+    },
+    {
+     "ta": "விளக்க",
+     "en": "to explain",
+     "syl": 3
+    },
+    {
+     "ta": "முயற்சி பண்ண",
+     "en": "to try",
+     "syl": 5
+    },
+    {
+     "ta": "போறேன்",
+     "en": "I'm going to",
+     "syl": 2
+    }
+   ],
+   "ta": "என்ன சொல்ல வர்றேன்னு விளக்க முயற்சி பண்ண போறேன்",
+   "syl": 17
+  },
+  {
+   "n": 9,
+   "en": "I speak a little Tamil now",
+   "conf": "H",
+   "legos": [
+    {
+     "ta": "இப்போ",
+     "en": "now",
+     "syl": 2
+    },
+    {
+     "ta": "கொஞ்சம்",
+     "en": "a little",
+     "syl": 2
+    },
+    {
+     "ta": "தமிழ்",
+     "en": "Tamil",
+     "syl": 2
+    },
+    {
+     "ta": "பேசுறேன்",
+     "en": "I speak",
+     "syl": 3
+    }
+   ],
+   "ta": "இப்போ கொஞ்சம் தமிழ் பேசுறேன்",
+   "syl": 9
+  },
+  {
+   "n": 10,
+   "en": "I'm not sure if I can remember the whole sentence",
+   "conf": "M",
+   "legos": [
+    {
+     "ta": "முழு வாக்கியத்தையும்",
+     "en": "the whole sentence",
+     "syl": 7
+    },
+    {
+     "ta": "ஞாபகப்படுத்திக்க",
+     "en": "to remember",
+     "syl": 7
+    },
+    {
+     "ta": "முடியுமான்னு",
+     "en": "if I can",
+     "syl": 5
+    },
+    {
+     "ta": "சரியா தெரியல",
+     "en": "I'm not sure",
+     "syl": 7
+    }
+   ],
+   "ta": "முழு வாக்கியத்தையும் ஞாபகப்படுத்திக்க முடியுமான்னு சரியா தெரியல",
+   "syl": 26,
+   "note_14_dec": "R13 departure SETTLED as a rule refinement: R13 governs a main-clause 'can'; inside an if-clause the form is முடியுமான்னு with என்னால dropped."
+  },
+  {
+   "n": 11,
+   "en": "I'd like to be able to speak after you finish",
+   "conf": "L",
+   "legos": [
+    {
+     "ta": "நீங்க முடிச்சதும்",
+     "en": "after you finish",
+     "syl": 6
+    },
+    {
+     "ta": "பேச",
+     "en": "to speak",
+     "syl": 2
+    },
+    {
+     "ta": "முடிஞ்சா நல்லா இருக்கும்",
+     "en": "I'd like to be able",
+     "syl": 8
+    }
+   ],
+   "ta": "நீங்க முடிச்சதும் பேச முடிஞ்சா நல்லா இருக்கும்",
+   "syl": 16
+  },
+  {
+   "n": 12,
+   "en": "I wouldn't like to guess what's going to happen tomorrow",
+   "conf": "M",
+   "legos": [
+    {
+     "ta": "நாளைக்கு",
+     "en": "tomorrow",
+     "syl": 3
+    },
+    {
+     "ta": "என்ன",
+     "en": "what",
+     "syl": 2
+    },
+    {
+     "ta": "நடக்க போகுதுன்னு",
+     "en": "is going to happen",
+     "syl": 7
+    },
+    {
+     "ta": "ஊகிக்க",
+     "en": "to guess",
+     "syl": 3
+    },
+    {
+     "ta": "விரும்ப மாட்டேன்",
+     "en": "I wouldn't like",
+     "syl": 5
+    }
+   ],
+   "ta": "நாளைக்கு என்ன நடக்க போகுதுன்னு ஊகிக்க விரும்ப மாட்டேன்",
+   "syl": 20,
+   "note_14_dec": "என்ன stays a bare question-word LEGO (like ஏன், L2); நாளைக்கு என்ன would be a non-contiguous English prompt."
+  },
+  {
+   "n": 13,
+   "en": "You speak Tamil very well",
+   "conf": "H",
+   "legos": [
+    {
+     "ta": "தமிழ்",
+     "en": "Tamil",
+     "syl": 2
+    },
+    {
+     "ta": "ரொம்ப நல்லா",
+     "en": "very well",
+     "syl": 4
+    },
+    {
+     "ta": "பேசுறீங்க",
+     "en": "you speak",
+     "syl": 4
+    }
+   ],
+   "ta": "தமிழ் ரொம்ப நல்லா பேசுறீங்க",
+   "syl": 10
+  },
+  {
+   "n": 14,
+   "en": "Do you speak Tamil all day?",
+   "conf": "H",
+   "legos": [
+    {
+     "ta": "நாள் முழுக்க",
+     "en": "all day",
+     "syl": 4
+    },
+    {
+     "ta": "தமிழ்",
+     "en": "Tamil",
+     "syl": 2
+    },
+    {
+     "ta": "பேசுறீங்களா",
+     "en": "do you speak",
+     "syl": 5
+    }
+   ],
+   "ta": "நாள் முழுக்க தமிழ் பேசுறீங்களா",
+   "syl": 11
+  },
+  {
+   "n": 15,
+   "en": "And I want you to speak Tamil with me tomorrow",
+   "conf": "M",
+   "legos": [
+    {
+     "ta": "அப்புறம்",
+     "en": "and",
+     "syl": 3
+    },
+    {
+     "ta": "நாளைக்கு",
+     "en": "tomorrow",
+     "syl": 3
+    },
+    {
+     "ta": "என்கூட",
+     "en": "with me",
+     "syl": 3
+    },
+    {
+     "ta": "தமிழ்",
+     "en": "Tamil",
+     "syl": 2
+    },
+    {
+     "ta": "நீங்க பேசணும்னு",
+     "en": "you to speak",
+     "syl": 6
+    },
+    {
+     "ta": "விரும்புறேன்",
+     "en": "I want",
+     "syl": 4
+    }
+   ],
+   "ta": "அப்புறம் நாளைக்கு என்கூட தமிழ் நீங்க பேசணும்னு விரும்புறேன்",
+   "syl": 21,
+   "note_14_dec": "CHANGED: 'you … with me' had a '…' gap (L35). நீங்க now rides with its own verb (நீங்க பேசணும்னு = 'you to speak', contiguous in the English), and விரும்புறேன் is reused as 'I want' instead of a new 8-syllable M-LEGO. 'I want YOU' kept (S7). Proofreader: is நீங்க just before the verb natural here?"
+  },
+  {
+   "n": 16,
+   "en": "He wants to come back with everyone else later on",
+   "conf": "M",
+   "legos": [
+    {
+     "ta": "அப்புறமா",
+     "en": "later on",
+     "syl": 4
+    },
+    {
+     "ta": "மத்த எல்லார்கூடயும்",
+     "en": "with everyone else",
+     "syl": 7
+    },
+    {
+     "ta": "திரும்பி வர",
+     "en": "to come back",
+     "syl": 5
+    },
+    {
+     "ta": "விரும்புறார்",
+     "en": "he wants",
+     "syl": 4
+    }
+   ],
+   "ta": "அப்புறமா மத்த எல்லார்கூடயும் திரும்பி வர விரும்புறார்",
+   "syl": 20,
+   "note_14_dec": "3rd-person pronoun drop SETTLED: the ending carries he/she/they, the English prompt names the person, and a bare அவர் would be an L6 LEGO."
+  },
+  {
+   "n": 17,
+   "en": "She wants to find out what the answer is",
+   "conf": "M",
+   "legos": [
+    {
+     "ta": "பதில் என்னன்னு",
+     "en": "what the answer is",
+     "syl": 5
+    },
+    {
+     "ta": "தெரிஞ்சுக்க",
+     "en": "to find out",
+     "syl": 4
+    },
+    {
+     "ta": "விரும்புறாங்க",
+     "en": "she wants",
+     "syl": 5
+    }
+   ],
+   "ta": "பதில் என்னன்னு தெரிஞ்சுக்க விரும்புறாங்க",
+   "syl": 14,
+   "note_14_dec": "Pronoun drop settled as for 16."
+  },
+  {
+   "n": 18,
+   "en": "We want to meet at six o'clock this evening",
+   "conf": "H",
+   "legos": [
+    {
+     "ta": "இன்னிக்கு சாயங்காலம்",
+     "en": "this evening",
+     "syl": 7
+    },
+    {
+     "ta": "ஆறு மணிக்கு",
+     "en": "at six o'clock",
+     "syl": 5
+    },
+    {
+     "ta": "சந்திக்க",
+     "en": "to meet",
+     "syl": 3
+    },
+    {
+     "ta": "விரும்புறோம்",
+     "en": "we want",
+     "syl": 4
+    }
+   ],
+   "ta": "இன்னிக்கு சாயங்காலம் ஆறு மணிக்கு சந்திக்க விரும்புறோம்",
+   "syl": 19
+  },
+  {
+   "n": 19,
+   "en": "But I don't want to stop talking",
+   "conf": "H",
+   "legos": [
+    {
+     "ta": "ஆனா",
+     "en": "but",
+     "syl": 2
+    },
+    {
+     "ta": "பேசுறதை",
+     "en": "talking",
+     "syl": 4
+    },
+    {
+     "ta": "நிறுத்த",
+     "en": "to stop",
+     "syl": 3
+    },
+    {
+     "ta": "விரும்பல",
+     "en": "I don't want",
+     "syl": 4
+    }
+   ],
+   "ta": "ஆனா பேசுறதை நிறுத்த விரும்பல",
+   "syl": 13
+  },
+  {
+   "n": 20,
+   "en": "You want to learn his name quickly",
+   "conf": "M",
+   "legos": [
+    {
+     "ta": "அவர் பேரை",
+     "en": "his name",
+     "syl": 4
+    },
+    {
+     "ta": "சீக்கிரமா",
+     "en": "quickly",
+     "syl": 4
+    },
+    {
+     "ta": "கத்துக்க",
+     "en": "to learn",
+     "syl": 3
+    },
+    {
+     "ta": "விரும்புறீங்க",
+     "en": "you want",
+     "syl": 5
+    }
+   ],
+   "ta": "அவர் பேரை சீக்கிரமா கத்துக்க விரும்புறீங்க",
+   "syl": 16,
+   "note_14_dec": "soon/quickly SETTLED: சீக்கிரமா answers both 'quickly' (20) and 'soon' (23) — two English prompts, one Tamil, allowed (memo §5). சீக்கிரமே is dropped from the course."
+  },
+  {
+   "n": 21,
+   "en": "Why are you learning her name?",
+   "conf": "M",
+   "legos": [
+    {
+     "ta": "அவங்க பேரை",
+     "en": "her name",
+     "syl": 5
+    },
+    {
+     "ta": "ஏன்",
+     "en": "why",
+     "syl": 1
+    },
+    {
+     "ta": "கத்துக்கிறீங்க",
+     "en": "are you learning",
+     "syl": 5
+    }
+   ],
+   "ta": "அவங்க பேரை ஏன் கத்துக்கிறீங்க",
+   "syl": 11
+  },
+  {
+   "n": 22,
+   "en": "Because I want to meet people who speak Tamil",
+   "conf": "H",
+   "legos": [
+    {
+     "ta": "ஏன்னா",
+     "en": "because",
+     "syl": 2
+    },
+    {
+     "ta": "தமிழ்",
+     "en": "Tamil",
+     "syl": 2
+    },
+    {
+     "ta": "பேசுறவங்களை",
+     "en": "people who speak",
+     "syl": 6
+    },
+    {
+     "ta": "சந்திக்க",
+     "en": "to meet",
+     "syl": 3
+    },
+    {
+     "ta": "விரும்புறேன்",
+     "en": "I want",
+     "syl": 4
+    }
+   ],
+   "ta": "ஏன்னா தமிழ் பேசுறவங்களை சந்திக்க விரும்புறேன்",
+   "syl": 17
+  },
+  {
+   "n": 23,
+   "en": "I'm going to start talking more soon",
+   "conf": "M",
+   "legos": [
+    {
+     "ta": "சீக்கிரமா",
+     "en": "soon",
+     "syl": 4
+    },
+    {
+     "ta": "இன்னும் அதிகமா",
+     "en": "more",
+     "syl": 6
+    },
+    {
+     "ta": "பேச ஆரம்பிக்க போறேன்",
+     "en": "I'm going to start talking",
+     "syl": 8
+    }
+   ],
+   "ta": "சீக்கிரமா இன்னும் அதிகமா பேச ஆரம்பிக்க போறேன்",
+   "syl": 18,
+   "note_14_dec": "CHANGED: சீக்கிரமே → சீக்கிரமா. பேச was glossed 'to speak' where the seed says 'talking' (L25), so the verb grows to one 8-syllable LEGO; போறேன் and பேச are already taught (L13)."
+  },
+  {
+   "n": 24,
+   "en": "I'm not going to be able to remember easily",
+   "conf": "M",
+   "legos": [
+    {
+     "ta": "சுலபமா",
+     "en": "easily",
+     "syl": 4
+    },
+    {
+     "ta": "ஞாபகப்படுத்திக்க",
+     "en": "to remember",
+     "syl": 7
+    },
+    {
+     "ta": "என்னால முடியாது",
+     "en": "I'm not going to be able",
+     "syl": 7
+    }
+   ],
+   "ta": "சுலபமா ஞாபகப்படுத்திக்க என்னால முடியாது",
+   "syl": 18
+  },
+  {
+   "n": 25,
+   "en": "Are you going to help me before I have to go?",
+   "conf": "L",
+   "legos": [
+    {
+     "ta": "நான் போறதுக்கு முன்னாடி",
+     "en": "before I go",
+     "syl": 8
+    },
+    {
+     "ta": "எனக்கு உதவி பண்ண",
+     "en": "to help me",
+     "syl": 8
+    },
+    {
+     "ta": "போறீங்களா",
+     "en": "are you going to",
+     "syl": 4
+    }
+   ],
+   "ta": "நான் போறதுக்கு முன்னாடி எனக்கு உதவி பண்ண போறீங்களா",
+   "syl": 20,
+   "note_14_dec": "OPEN — KAI CALL B: 'have to' is not carried (S7). Kept as drafted until Kai answers."
+  },
+  {
+   "n": 26,
+   "en": "I like feeling as if I'm nearly ready to go",
+   "conf": "L",
+   "legos": [
+    {
+     "ta": "கிட்டத்தட்ட",
+     "en": "nearly",
+     "syl": 4
+    },
+    {
+     "ta": "போக",
+     "en": "to go",
+     "syl": 2
+    },
+    {
+     "ta": "தயாரா",
+     "en": "ready",
+     "syl": 3
+    },
+    {
+     "ta": "இருக்கிற மாதிரி",
+     "en": "as if I'm",
+     "syl": 7
+    },
+    {
+     "ta": "உணர்றது",
+     "en": "feeling",
+     "syl": 4
+    },
+    {
+     "ta": "எனக்கு பிடிக்கும்",
+     "en": "I like",
+     "syl": 6
+    }
+   ],
+   "ta": "கிட்டத்தட்ட போக தயாரா இருக்கிற மாதிரி உணர்றது எனக்கு பிடிக்கும்",
+   "syl": 26
+  },
+  {
+   "n": 27,
+   "en": "I don't like taking too much time to answer",
+   "conf": "M",
+   "legos": [
+    {
+     "ta": "பதில் சொல்ல",
+     "en": "to answer",
+     "syl": 4
+    },
+    {
+     "ta": "ரொம்ப நேரம்",
+     "en": "too much time",
+     "syl": 4
+    },
+    {
+     "ta": "எடுக்கிறது",
+     "en": "taking",
+     "syl": 5
+    },
+    {
+     "ta": "எனக்கு பிடிக்காது",
+     "en": "I don't like",
+     "syl": 7
+    }
+   ],
+   "ta": "பதில் சொல்ல ரொம்ப நேரம் எடுக்கிறது எனக்கு பிடிக்காது",
+   "syl": 20
+  },
+  {
+   "n": 28,
+   "en": "It's useful to start talking as soon as you can",
+   "conf": "M",
+   "legos": [
+    {
+     "ta": "கூடிய சீக்கிரம்",
+     "en": "as soon as you can",
+     "syl": 6
+    },
+    {
+     "ta": "பேச ஆரம்பிக்கிறது",
+     "en": "to start talking",
+     "syl": 8
+    },
+    {
+     "ta": "உபயோகமா இருக்கும்",
+     "en": "it's useful",
+     "syl": 8
+    }
+   ],
+   "ta": "கூடிய சீக்கிரம் பேச ஆரம்பிக்கிறது உபயோகமா இருக்கும்",
+   "syl": 22,
+   "note_14_dec": "CHANGED: 'as … as you can' + 'soon' (a '…' gap, L35) → the idiom கூடிய சீக்கிரம் 'as soon as possible', one 6-syllable LEGO (L12). Gloss 'starting to talk' → the seed's own 'to start talking'."
+  },
+  {
+   "n": 29,
+   "en": "I'm looking forward to speaking better as soon as I can",
+   "conf": "L",
+   "legos": [
+    {
+     "ta": "கூடிய சீக்கிரம்",
+     "en": "as soon as I can",
+     "syl": 6
+    },
+    {
+     "ta": "இன்னும் நல்லா",
+     "en": "better",
+     "syl": 4
+    },
+    {
+     "ta": "பேசுறதுக்காக",
+     "en": "to speaking",
+     "syl": 6
+    },
+    {
+     "ta": "ஆவலா காத்திருக்கேன்",
+     "en": "I'm looking forward",
+     "syl": 7
+    }
+   ],
+   "ta": "கூடிய சீக்கிரம் இன்னும் நல்லா பேசுறதுக்காக ஆவலா காத்திருக்கேன்",
+   "syl": 23,
+   "note_14_dec": "CHANGED: as seed 28."
+  },
+  {
+   "n": 30,
+   "en": "I wanted to ask you something yesterday",
+   "conf": "H",
+   "legos": [
+    {
+     "ta": "நேத்து",
+     "en": "yesterday",
+     "syl": 2
+    },
+    {
+     "ta": "ஏதாவது",
+     "en": "something",
+     "syl": 4
+    },
+    {
+     "ta": "உங்ககிட்ட கேக்க",
+     "en": "to ask you",
+     "syl": 6
+    },
+    {
+     "ta": "விரும்பினேன்",
+     "en": "I wanted",
+     "syl": 4
+    }
+   ],
+   "ta": "நேத்து ஏதாவது உங்ககிட்ட கேக்க விரும்பினேன்",
+   "syl": 16,
+   "note_14_dec": "CHANGED: உங்ககிட்ட was glossed 'you (to ask)' — a bracket label (L11). ஏதாவது moved first so 'to ask you' is one 6-syllable LEGO."
+  },
+  {
+   "n": 31,
+   "en": "You wanted to speak with me tonight",
+   "conf": "H",
+   "legos": [
+    {
+     "ta": "இன்னிக்கு ராத்திரி",
+     "en": "tonight",
+     "syl": 6
+    },
+    {
+     "ta": "என்கூட",
+     "en": "with me",
+     "syl": 3
+    },
+    {
+     "ta": "பேச",
+     "en": "to speak",
+     "syl": 2
+    },
+    {
+     "ta": "விரும்பினீங்க",
+     "en": "you wanted",
+     "syl": 5
+    }
+   ],
+   "ta": "இன்னிக்கு ராத்திரி என்கூட பேச விரும்பினீங்க",
+   "syl": 16
+  },
+  {
+   "n": 32,
+   "en": "Did you want to show me something?",
+   "conf": "H",
+   "legos": [
+    {
+     "ta": "ஏதாவது",
+     "en": "something",
+     "syl": 4
+    },
+    {
+     "ta": "எனக்கு காட்ட",
+     "en": "to show me",
+     "syl": 5
+    },
+    {
+     "ta": "விரும்பினீங்களா",
+     "en": "did you want",
+     "syl": 6
+    }
+   ],
+   "ta": "ஏதாவது எனக்கு காட்ட விரும்பினீங்களா",
+   "syl": 15
+  },
+  {
+   "n": 33,
+   "en": "How long have you been learning Tamil?",
+   "conf": "M",
+   "legos": [
+    {
+     "ta": "எவ்வளவு நாளா",
+     "en": "how long",
+     "syl": 6
+    },
+    {
+     "ta": "தமிழ்",
+     "en": "Tamil",
+     "syl": 2
+    },
+    {
+     "ta": "கத்துக்கிறீங்க",
+     "en": "have you been learning",
+     "syl": 5
+    }
+   ],
+   "ta": "எவ்வளவு நாளா தமிழ் கத்துக்கிறீங்க",
+   "syl": 13
+  }
+ ]
+}

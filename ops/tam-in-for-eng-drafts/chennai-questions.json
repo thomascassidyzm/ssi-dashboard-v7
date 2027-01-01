@@ -1,0 +1,231 @@
+{
+ "about": "Where natural, polite Chennai speech may differ from the 14 Dec rulebook (d26078bb) and seeds 1-33 (a722ef9e). Written by an agent, not a native speaker: every line is a question. q 1-4 decide many later lines, so they come first.",
+ "questions": [
+  {
+   "q": 1,
+   "topic": "'I want to …'",
+   "seeds": [
+    1,
+    7,
+    15,
+    16,
+    17,
+    18,
+    20,
+    22,
+    30,
+    31,
+    32
+   ],
+   "existing": "விரும்புறேன் after the verb: பேச விரும்புறேன் (pesa virumbaren)",
+   "chennai": "-ணும் on the verb: பேசணும் (pesanum). Sentence 1 becomes இப்போ உங்ககூட தமிழ் பேசணும். For others and for the past: வரணும்னு நினைக்கிறார் (he wants to come), கேக்கணும்னு நினைச்சேன் (I wanted to ask)",
+   "recommendation": "Change to -ணும். விரும்புறேன் is polite and understood, but sounds bookish. The cost: -ணும் also means 'need to', it does not say who, so நான் or நீங்க is sometimes needed, and learners meet it verb by verb instead of as one reusable piece."
+  },
+  {
+   "q": 2,
+   "topic": "Everyday English words",
+   "seeds": [
+    2,
+    6,
+    7,
+    8,
+    10,
+    18,
+    22,
+    26,
+    28
+   ],
+   "existing": "Tamil words throughout: முயற்சி (try), சந்திக்க (meet), தயாரா (ready), வாக்கியம் (sentence), உபயோகமா (useful)",
+   "chennai": "Chennai speakers often say ட்ரை பண்றேன், மீட் பண்ண, ரெடியா, சென்டென்ஸ், யூஸ்ஃபுல்லா",
+   "recommendation": "Use the English word only where the Tamil one sounds like a book. My guess: ரெடியா and மீட் பண்ண change; the other three stay Tamil. Please mark each one."
+  },
+  {
+   "q": 3,
+   "topic": "'I can' and 'I can't'",
+   "seeds": [
+    24
+   ],
+   "existing": "Kept together at the end: … என்னால முடியாது",
+   "chennai": "Split, with the verb inside: என்னால சுலபமா ஞாபகப்படுத்திக்க முடியாது",
+   "recommendation": "Change to the split order. It is harder to cut into pieces, but it is how the sentence is normally said."
+  },
+  {
+   "q": 4,
+   "topic": "Short everyday forms",
+   "seeds": [
+    8,
+    33
+   ],
+   "existing": "வேண்டாம் (don't want), வர்றேன் (I come), எவ்வளவு (how much)",
+   "chennai": "வேணாம், வரேன், எவ்ளோ",
+   "recommendation": "Change all three. The rulebook bans வேணாம், yet already writes its partner வேணும் the way it is said. Keep the longer -க்கிறேன் endings, as in கத்துக்கிறேன்."
+  },
+  {
+   "q": 5,
+   "topic": "'I'm …ing' and 'have been …ing'",
+   "seeds": [
+    2,
+    6,
+    33
+   ],
+   "existing": "The plain present for both: கத்துக்கிறீங்க",
+   "chennai": "The longer form, கத்துக்கிட்டு இருக்கீங்க, for something going on over time: எவ்ளோ நாளா தமிழ் கத்துக்கிட்டு இருக்கீங்க",
+   "recommendation": "Keep the plain form in the first belt. Use the longer one in 33."
+  },
+  {
+   "q": 6,
+   "topic": "'something' in a statement",
+   "seeds": [
+    4,
+    30,
+    32
+   ],
+   "existing": "ஏதாவது everywhere",
+   "chennai": "ஏதாவது is nearer 'something or other'. To say 'I wanted to ask you something': உங்ககிட்ட ஒண்ணு கேக்கணும்னு நினைச்சேன்",
+   "recommendation": "Change 30. Keep ஏதாவது in 4 and 32, if you agree."
+  },
+  {
+   "q": 7,
+   "topic": "'with someone else'",
+   "seeds": [
+    5
+   ],
+   "existing": "வேற யாராவதுகூட",
+   "chennai": "வேற யார்கூடயாவது",
+   "recommendation": "Change."
+  },
+  {
+   "q": 8,
+   "topic": "'to practise speaking'",
+   "seeds": [
+    5
+   ],
+   "existing": "பேசி பழக",
+   "chennai": "After 'with someone', பழக can also mean 'get to know them'. Some would say பேசி ப்ராக்டிஸ் பண்ண",
+   "recommendation": "Keep, unless it misleads."
+  },
+  {
+   "q": 9,
+   "topic": "Order of 'as often as possible'",
+   "seeds": [
+    3
+   ],
+   "existing": "முடிஞ்ச அளவுக்கு அடிக்கடி எப்படி பேசுறது",
+   "chennai": "Perhaps எப்படி earlier, or முடிஞ்ச வரைக்கும் for முடிஞ்ச அளவுக்கு",
+   "recommendation": "Keep."
+  },
+  {
+   "q": 10,
+   "topic": "'speak Tamil' or 'speak in Tamil'",
+   "seeds": [
+    1,
+    15
+   ],
+   "existing": "தமிழ் பேச",
+   "chennai": "தமிழ்ல பேச, when it means this one conversation",
+   "recommendation": "Keep தமிழ், unless it sounds wrong with 'with you now'."
+  },
+  {
+   "q": 11,
+   "topic": "Habits",
+   "seeds": [
+    14
+   ],
+   "existing": "தமிழ் பேசுறீங்களா",
+   "chennai": "தமிழ் பேசுவீங்களா, for what someone usually does",
+   "recommendation": "Change 14."
+  },
+  {
+   "q": 12,
+   "topic": "Where 'you' goes",
+   "seeds": [
+    15
+   ],
+   "existing": "… என்கூட தமிழ் நீங்க பேசணும்னு …",
+   "chennai": "… நாளைக்கு நீங்க என்கூட தமிழ் பேசணும்னு …",
+   "recommendation": "Change: நீங்க earlier."
+  },
+  {
+   "q": 13,
+   "topic": "Learning a name",
+   "seeds": [
+    20,
+    21
+   ],
+   "existing": "பேரை கத்துக்க",
+   "chennai": "பேரை தெரிஞ்சுக்க, 'get to know'",
+   "recommendation": "Change."
+  },
+  {
+   "q": 14,
+   "topic": "'I don't want to' and 'I wouldn't like to'",
+   "seeds": [
+    12,
+    19
+   ],
+   "existing": "விரும்பல, விரும்ப மாட்டேன்",
+   "chennai": "எனக்கு இஷ்டம் இல்ல, as in ஆனா பேசுறதை நிறுத்த எனக்கு இஷ்டம் இல்ல. ஊகிக்க (guess) also sounds bookish",
+   "recommendation": "Change, with your wording. I am least sure of this one."
+  },
+  {
+   "q": 15,
+   "topic": "'remember' as 'bring back to mind'",
+   "seeds": [
+    6,
+    10,
+    24
+   ],
+   "existing": "ஞாபகப்படுத்திக்க",
+   "chennai": "Possibly something lighter",
+   "recommendation": "Keep."
+  },
+  {
+   "q": 16,
+   "topic": "'before I have to go'",
+   "seeds": [
+    25
+   ],
+   "existing": "நான் போறதுக்கு முன்னாடி, which only says 'before I go'",
+   "chennai": "கிளம்புறதுக்கு முன்னாடி (before I set off)",
+   "recommendation": "Please reword so that 'have to' is there, if it can be said naturally."
+  },
+  {
+   "q": 17,
+   "topic": "'I like feeling as if I'm nearly ready to go'",
+   "seeds": [
+    26
+   ],
+   "existing": "The whole line is stiff, above all உணர்றது",
+   "chennai": "கிட்டத்தட்ட கிளம்ப ரெடியா இருக்கிற மாதிரி தோணுறது எனக்கு பிடிக்கும்",
+   "recommendation": "Please reword."
+  },
+  {
+   "q": 18,
+   "topic": "'I'm looking forward to'",
+   "seeds": [
+    29
+   ],
+   "existing": "ஆவலா காத்திருக்கேன், which sounds like a formal letter",
+   "chennai": "சீக்கிரமா இன்னும் நல்லா பேசணும்னு ஆசையா இருக்கு",
+   "recommendation": "Change, with your wording."
+  },
+  {
+   "q": 19,
+   "topic": "'tonight'",
+   "seeds": [
+    31
+   ],
+   "existing": "இன்னிக்கு ராத்திரி",
+   "chennai": "இன்னிக்கு நைட்டு",
+   "recommendation": "Keep."
+  },
+  {
+   "q": 20,
+   "topic": "'thank you', for Pod 1",
+   "seeds": [],
+   "existing": "Not covered",
+   "chennai": "நன்றி, or தேங்க்ஸ் as many people say",
+   "recommendation": "Teach நன்றி, and let Pod 1 characters say தேங்க்ஸ் where that is natural."
+  }
+ ]
+}
