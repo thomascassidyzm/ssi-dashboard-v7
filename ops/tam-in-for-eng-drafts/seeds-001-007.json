@@ -1,0 +1,463 @@
+{
+ "about": "Tamil (India, everyday Tamil Nadu speech) for English speakers: white belt, seeds 1-7. DRAFT for a native reader; text only, not in Popty. Separate from the Sri Lankan drafts in ops/tam-for-eng-drafts, which are unchanged. 'sri_lankan' is copied from that draft's pass 5 (commit f1d8d8ff0). 'say' is a rough reading aid for this page only, not course text. status: every line is unread by a native speaker; 'unsure' says what to ask.",
+ "seeds": [
+  {
+   "n": 1,
+   "en": "I want to speak Tamil with you now",
+   "ta": "இப்போ உங்ககூட தமிழ் பேச விரும்புறேன்",
+   "syl": 14,
+   "say": "ippo ungakooda thamizh pesa virumbaren",
+   "legos": [
+    {
+     "ta": "இப்போ",
+     "en": "now",
+     "syl": 2
+    },
+    {
+     "ta": "உங்ககூட",
+     "en": "with you",
+     "syl": 4
+    },
+    {
+     "ta": "தமிழ்",
+     "en": "Tamil",
+     "syl": 2
+    },
+    {
+     "ta": "பேச",
+     "en": "to speak",
+     "syl": 2
+    },
+    {
+     "ta": "விரும்புறேன்",
+     "en": "I want",
+     "syl": 4
+    }
+   ],
+   "sri_lankan": {
+    "ta": "இப்ப உங்களோடை தமிழ் கதைக்க விரும்புறன்",
+    "legos": [
+     [
+      "இப்ப",
+      "now"
+     ],
+     [
+      "உங்களோடை",
+      "with you"
+     ],
+     [
+      "தமிழ்",
+      "Tamil"
+     ],
+     [
+      "கதைக்க",
+      "to speak"
+     ],
+     [
+      "விரும்புறன்",
+      "I want"
+     ]
+    ]
+   },
+   "differences": [
+    {
+     "sri_lankan": "இப்ப",
+     "indian": "இப்போ",
+     "what": "now"
+    },
+    {
+     "sri_lankan": "உங்களோடை",
+     "indian": "உங்ககூட",
+     "what": "with you: different ending"
+    },
+    {
+     "sri_lankan": "கதைக்க",
+     "indian": "பேச",
+     "what": "to speak: different verb"
+    },
+    {
+     "sri_lankan": "விரும்புறன்",
+     "indian": "விரும்புறேன்",
+     "what": "I want: 'I' ending -றேன், not -றன்"
+    }
+   ],
+   "changed_from_14_dec_indian_draft": null,
+   "unsure": [
+    "'I want' as விரும்புறேன் is correct but may sound formal in Tamil Nadu. Everyday speech often says the verb with -ணும் instead (here: பேசணும்). It decides the wording of hundreds of later lines.",
+    "'speak Tamil' as தமிழ் பேச, or தமிழ்ல பேச ('speak in Tamil')?"
+   ]
+  },
+  {
+   "n": 2,
+   "en": "I'm trying to learn",
+   "ta": "கத்துக்க முயற்சி பண்றேன்",
+   "syl": 8,
+   "say": "kathukka muyarchi panren",
+   "legos": [
+    {
+     "ta": "கத்துக்க",
+     "en": "to learn",
+     "syl": 3
+    },
+    {
+     "ta": "முயற்சி பண்றேன்",
+     "en": "I'm trying",
+     "syl": 5
+    }
+   ],
+   "sri_lankan": {
+    "ta": "படிக்க பாக்கிறன்",
+    "legos": [
+     [
+      "படிக்க",
+      "to learn"
+     ],
+     [
+      "பாக்கிறன்",
+      "I'm trying"
+     ]
+    ]
+   },
+   "differences": [
+    {
+     "sri_lankan": "படிக்க",
+     "indian": "கத்துக்க",
+     "what": "to learn: in India படிக்க mostly means 'to read' or 'to study'"
+    },
+    {
+     "sri_lankan": "பாக்கிறன்",
+     "indian": "முயற்சி பண்றேன்",
+     "what": "I'm trying: in India பாக்கிறேன் on its own means 'I'm looking'"
+    }
+   ],
+   "changed_from_14_dec_indian_draft": null,
+   "unsure": [
+    "Many people would say ட்ரை பண்றேன், using the English word 'try'. Is முயற்சி பண்றேன் still relaxed enough for everyday talk?"
+   ]
+  },
+  {
+   "n": 3,
+   "en": "how to speak as often as possible",
+   "ta": "முடிஞ்ச அளவுக்கு அடிக்கடி எப்படி பேசுறது",
+   "syl": 18,
+   "say": "mudinja alavukku adikkadi eppadi pesaradhu",
+   "legos": [
+    {
+     "ta": "முடிஞ்ச அளவுக்கு",
+     "en": "as possible",
+     "syl": 7
+    },
+    {
+     "ta": "அடிக்கடி",
+     "en": "as often",
+     "syl": 4
+    },
+    {
+     "ta": "எப்படி பேசுறது",
+     "en": "how to speak",
+     "syl": 7
+    }
+   ],
+   "sri_lankan": {
+    "ta": "முடிஞ்ச அளவுக்கு அடிக்கடி எப்பிடி கதைக்கிறது",
+    "legos": [
+     [
+      "முடிஞ்ச அளவுக்கு",
+      "as possible"
+     ],
+     [
+      "அடிக்கடி",
+      "as often"
+     ],
+     [
+      "எப்பிடி கதைக்கிறது",
+      "how to speak"
+     ]
+    ]
+   },
+   "differences": [
+    {
+     "sri_lankan": "எப்பிடி",
+     "indian": "எப்படி",
+     "what": "how: spelling follows the sound"
+    },
+    {
+     "sri_lankan": "கதைக்கிறது",
+     "indian": "பேசுறது",
+     "what": "speaking: different verb"
+    }
+   ],
+   "changed_from_14_dec_indian_draft": null,
+   "unsure": [
+    "Is this order natural, or does எப்படி belong earlier?",
+    "'as often as possible' is 11 syllables, over our limit of 8 for one piece, so it is cut in two. Does each half make sense alone?"
+   ]
+  },
+  {
+   "n": 4,
+   "en": "how to say something in Tamil",
+   "ta": "தமிழ்ல ஏதாவது எப்படி சொல்றது",
+   "syl": 13,
+   "say": "thamizhla edhaavadhu eppadi solradhu",
+   "legos": [
+    {
+     "ta": "தமிழ்ல",
+     "en": "in Tamil",
+     "syl": 3
+    },
+    {
+     "ta": "ஏதாவது",
+     "en": "something",
+     "syl": 4
+    },
+    {
+     "ta": "எப்படி சொல்றது",
+     "en": "how to say",
+     "syl": 6
+    }
+   ],
+   "sri_lankan": {
+    "ta": "தமிழிலை ஏதாவது எப்பிடி சொல்லுறது",
+    "legos": [
+     [
+      "தமிழிலை",
+      "in Tamil"
+     ],
+     [
+      "ஏதாவது",
+      "something"
+     ],
+     [
+      "எப்பிடி சொல்லுறது",
+      "how to say"
+     ]
+    ]
+   },
+   "differences": [
+    {
+     "sri_lankan": "தமிழிலை",
+     "indian": "தமிழ்ல",
+     "what": "in Tamil: different ending"
+    },
+    {
+     "sri_lankan": "எப்பிடி",
+     "indian": "எப்படி",
+     "what": "how: spelling follows the sound"
+    },
+    {
+     "sri_lankan": "சொல்லுறது",
+     "indian": "சொல்றது",
+     "what": "saying: shorter form"
+    }
+   ],
+   "changed_from_14_dec_indian_draft": null,
+   "unsure": [
+    "ஏதாவது is nearer 'something or other', and may sit oddly beside எப்படி ('how'). Would ஒரு விஷயத்தை ('a thing') be more natural?"
+   ]
+  },
+  {
+   "n": 5,
+   "en": "I'm going to practise speaking with someone else",
+   "ta": "வேற யார்கூடயாவது பேசி பழக போறேன்",
+   "syl": 15,
+   "say": "vera yaarkoodayaavadhu pesi pazhaga poren",
+   "legos": [
+    {
+     "ta": "வேற யார்கூடயாவது",
+     "en": "with someone else",
+     "syl": 8
+    },
+    {
+     "ta": "பேசி பழக",
+     "en": "to practise speaking",
+     "syl": 5
+    },
+    {
+     "ta": "போறேன்",
+     "en": "I'm going to",
+     "syl": 2
+    }
+   ],
+   "sri_lankan": {
+    "ta": "வேறை ஆரோடையாவது கதைச்சு பழக போறன்",
+    "legos": [
+     [
+      "வேறை ஆரோடையாவது",
+      "with someone else"
+     ],
+     [
+      "கதைச்சு பழக",
+      "to practise speaking"
+     ],
+     [
+      "போறன்",
+      "I'm going to"
+     ]
+    ]
+   },
+   "differences": [
+    {
+     "sri_lankan": "வேறை",
+     "indian": "வேற",
+     "what": "else"
+    },
+    {
+     "sri_lankan": "ஆரோடையாவது",
+     "indian": "யார்கூடயாவது",
+     "what": "with someone: different word for 'who' and different ending"
+    },
+    {
+     "sri_lankan": "கதைச்சு",
+     "indian": "பேசி",
+     "what": "speaking: different verb"
+    },
+    {
+     "sri_lankan": "போறன்",
+     "indian": "போறேன்",
+     "what": "I'm going to: 'I' ending"
+    }
+   ],
+   "changed_from_14_dec_indian_draft": {
+    "was": "வேற யாராவதுகூட பேசி பழக போறேன்"
+   },
+   "unsure": [
+    "பழக after 'with someone' can also mean 'get to know them'. Does this clearly say 'practise speaking'? The alternative is பேசி ப்ராக்டிஸ் பண்ண, using the English word 'practice'.",
+    "யார்கூடயாவது is a change from the 14 December draft's யாராவதுகூட, which puts the endings the other way round and can be heard as 'even someone'. Please confirm."
+   ]
+  },
+  {
+   "n": 6,
+   "en": "I'm trying to remember a word",
+   "ta": "ஒரு வார்த்தை ஞாபகப்படுத்திக்க முயற்சி பண்றேன்",
+   "syl": 16,
+   "say": "oru vaarthai nyaabagappaduthikka muyarchi panren",
+   "legos": [
+    {
+     "ta": "ஒரு வார்த்தை",
+     "en": "a word",
+     "syl": 4
+    },
+    {
+     "ta": "ஞாபகப்படுத்திக்க",
+     "en": "to remember",
+     "syl": 7
+    },
+    {
+     "ta": "முயற்சி பண்றேன்",
+     "en": "I'm trying",
+     "syl": 5
+    }
+   ],
+   "sri_lankan": {
+    "ta": "ஒரு சொல்லை ஞாபகம் வைச்சிருக்க பாக்கிறன்",
+    "legos": [
+     [
+      "ஒரு சொல்லை",
+      "a word"
+     ],
+     [
+      "ஞாபகம் வைச்சிருக்க",
+      "to remember"
+     ],
+     [
+      "பாக்கிறன்",
+      "I'm trying"
+     ]
+    ]
+   },
+   "differences": [
+    {
+     "sri_lankan": "சொல்லை",
+     "indian": "வார்த்தை",
+     "what": "word: different noun"
+    },
+    {
+     "sri_lankan": "ஞாபகம் வைச்சிருக்க",
+     "indian": "ஞாபகப்படுத்திக்க",
+     "what": "to remember: the Sri Lankan draft's form is nearer 'keep in mind'"
+    },
+    {
+     "sri_lankan": "பாக்கிறன்",
+     "indian": "முயற்சி பண்றேன்",
+     "what": "I'm trying: different verb"
+    }
+   ],
+   "changed_from_14_dec_indian_draft": null,
+   "unsure": [
+    "Should it be ஒரு வார்த்தையை, with the object ending?",
+    "Is ஞாபகப்படுத்திக்க what people say for bringing a word back to mind, or is there something lighter?"
+   ]
+  },
+  {
+   "n": 7,
+   "en": "I want to try as hard as I can today",
+   "ta": "இன்னிக்கு முடிஞ்ச அளவுக்கு முயற்சி பண்ண விரும்புறேன்",
+   "syl": 19,
+   "say": "innikku mudinja alavukku muyarchi panna virumbaren",
+   "legos": [
+    {
+     "ta": "இன்னிக்கு",
+     "en": "today",
+     "syl": 3
+    },
+    {
+     "ta": "முடிஞ்ச அளவுக்கு",
+     "en": "as hard as I can",
+     "syl": 7
+    },
+    {
+     "ta": "முயற்சி பண்ண",
+     "en": "to try",
+     "syl": 5
+    },
+    {
+     "ta": "விரும்புறேன்",
+     "en": "I want",
+     "syl": 4
+    }
+   ],
+   "sri_lankan": {
+    "ta": "இண்டைக்கு முடிஞ்ச அளவுக்கு செய்து பாக்க விரும்புறன்",
+    "legos": [
+     [
+      "இண்டைக்கு",
+      "today"
+     ],
+     [
+      "முடிஞ்ச அளவுக்கு",
+      "as hard as I can"
+     ],
+     [
+      "செய்து பாக்க",
+      "to try"
+     ],
+     [
+      "விரும்புறன்",
+      "I want"
+     ]
+    ]
+   },
+   "differences": [
+    {
+     "sri_lankan": "இண்டைக்கு",
+     "indian": "இன்னிக்கு",
+     "what": "today"
+    },
+    {
+     "sri_lankan": "செய்து பாக்க",
+     "indian": "முயற்சி பண்ண",
+     "what": "to try: different verb"
+    },
+    {
+     "sri_lankan": "விரும்புறன்",
+     "indian": "விரும்புறேன்",
+     "what": "I want: 'I' ending"
+    }
+   ],
+   "changed_from_14_dec_indian_draft": null,
+   "unsure": [
+    "'I want' as விரும்புறேன் is correct but may sound formal in Tamil Nadu. Everyday speech often says the verb with -ணும் instead (here: முயற்சி பண்ணணும்). It decides the wording of hundreds of later lines."
+   ]
+  }
+ ]
+}
