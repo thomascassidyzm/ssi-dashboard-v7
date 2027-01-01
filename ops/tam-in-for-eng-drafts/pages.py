@@ -20,10 +20,10 @@ for q in Q:
 def sent(n):
     r=R[n];g=[q for q in Q if q['k'] in uses[n]]
     note=[r['note']] if r['note'] else []
-    if g: note.append('Already asked on the questions page, so no need to mark it here: '+', '.join(f"{no[q['k']]} ({q['t'].replace('Word choice: ','')})" for q in g)+'.')
+    if g: note.append('If nothing else is wrong, press Accept. These are asked on the questions page: '+', '.join(f"{no[q['k']]} ({q['t'].replace('Word choice: ','')})" for q in g)+'.')
     return dict(id=f's{n}',source=f'{n}. {en[n]}',proposed=b.render(r['t'],ch),**({'note':' '.join(note)} if note else {}),**({'options':[r['alt']]} if r['alt'] else {}))
 sets=[(1,33),(34,80),(81,130),(131,180),(181,230),(231,279)]
-P=[('Chennai Tamil: start here. Questions to answer once. Press Accept if the first way is right, tap the other way, or write your own. Press Submit at the end.',qi)]
+P=[('Chennai Tamil: start here. Questions to answer once. The first 4 matter most. Accept the Tamil in bold, tap another way, or write your own. Press Submit at the end.',qi)]
 P+=[(f'Chennai Tamil: sentences {a} to {z}. Would a polite person in Chennai say this? Accept, or write your own wording. Press Submit at the end.',[sent(n) for n in sorted(R) if a<=n<=z]) for a,z in sets]
 for i,(t,items) in enumerate(P):
     assert len(t)<=200,(len(t),t)
