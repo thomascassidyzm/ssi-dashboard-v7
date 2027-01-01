@@ -1,0 +1,2239 @@
+{
+ "about": "Made by build.py from sentences.txt and choices.json; edit those, not this. Draft: no native speaker has read it. 194 is dropped: it repeats 68.",
+ "choices": {},
+ "seeds": [
+  {
+   "n": 1,
+   "en": "I want to speak Tamil with you now.",
+   "ta": "இப்போ உங்ககூட தமிழ் பேச விரும்புறேன்",
+   "questions": [
+    "want"
+   ],
+   "note": "'speak Tamil' or 'speak in Tamil' (தமிழ்ல) with 'with you now'?"
+  },
+  {
+   "n": 2,
+   "en": "I'm trying to learn.",
+   "ta": "கத்துக்க முயற்சி பண்றேன்",
+   "questions": [
+    "try"
+   ]
+  },
+  {
+   "n": 3,
+   "en": "how to speak as often as possible.",
+   "ta": "முடிஞ்ச அளவுக்கு அடிக்கடி எப்படி பேசுறது",
+   "questions": [],
+   "note": "Is this order right, or should எப்படி come earlier?"
+  },
+  {
+   "n": 4,
+   "en": "how to say something in Tamil",
+   "ta": "தமிழ்ல ஏதாவது எப்படி சொல்றது",
+   "questions": []
+  },
+  {
+   "n": 5,
+   "en": "I'm going to practise speaking with someone else.",
+   "ta": "வேற யாராவதுகூட பேசி பழக போறேன்",
+   "questions": [
+    "else",
+    "practise"
+   ]
+  },
+  {
+   "n": 6,
+   "en": "I'm trying to remember a word.",
+   "ta": "ஒரு வார்த்தை ஞாபகப்படுத்திக்க முயற்சி பண்றேன்",
+   "questions": [
+    "remember",
+    "try"
+   ]
+  },
+  {
+   "n": 7,
+   "en": "I want to try as hard as I can today.",
+   "ta": "இன்னிக்கு முடிஞ்ச அளவுக்கு முயற்சி பண்ண விரும்புறேன்",
+   "questions": [
+    "try",
+    "want"
+   ]
+  },
+  {
+   "n": 8,
+   "en": "I'm going to try to explain what I mean.",
+   "ta": "என்ன சொல்ல வர்றேன்னு விளக்க முயற்சி பண்ண போறேன்",
+   "questions": [
+    "short",
+    "try"
+   ]
+  },
+  {
+   "n": 9,
+   "en": "I speak a little Tamil now.",
+   "ta": "இப்போ கொஞ்சம் தமிழ் பேசுறேன்",
+   "questions": []
+  },
+  {
+   "n": 10,
+   "en": "I'm not sure if I can remember the whole sentence.",
+   "ta": "முழு வாக்கியத்தையும் ஞாபகப்படுத்திக்க முடியுமான்னு சரியா தெரியல",
+   "questions": [
+    "sentence",
+    "remember"
+   ]
+  },
+  {
+   "n": 11,
+   "en": "I'd like to be able to speak after you finish.",
+   "ta": "நீங்க முடிச்சதும் பேச முடிஞ்சா நல்லா இருக்கும்",
+   "questions": []
+  },
+  {
+   "n": 12,
+   "en": "I wouldn't like to guess what's going to happen tomorrow.",
+   "ta": "நாளைக்கு என்ன நடக்க போகுதுன்னு ஊகிக்க விரும்ப மாட்டேன்",
+   "questions": [
+    "dontwant"
+   ],
+   "note": "ஊகிக்க (guess) may sound bookish"
+  },
+  {
+   "n": 13,
+   "en": "You speak Tamil very well.",
+   "ta": "தமிழ் ரொம்ப நல்லா பேசுறீங்க",
+   "questions": []
+  },
+  {
+   "n": 14,
+   "en": "Do you speak Tamil all day?",
+   "ta": "நாள் முழுக்க தமிழ் பேசுறீங்களா",
+   "questions": [
+    "habit"
+   ]
+  },
+  {
+   "n": 15,
+   "en": "And I want you to speak Tamil with me tomorrow.",
+   "ta": "அப்புறம் நாளைக்கு என்கூட தமிழ் நீங்க பேசணும்னு விரும்புறேன்",
+   "questions": [
+    "youfirst",
+    "want"
+   ]
+  },
+  {
+   "n": 16,
+   "en": "He wants to come back with everyone else later on.",
+   "ta": "அப்புறமா மத்த எல்லார்கூடயும் திரும்பி வர விரும்புறார்",
+   "questions": [
+    "want"
+   ]
+  },
+  {
+   "n": 17,
+   "en": "She wants to find out what the answer is.",
+   "ta": "பதில் என்னன்னு தெரிஞ்சுக்க விரும்புறாங்க",
+   "questions": [
+    "want"
+   ]
+  },
+  {
+   "n": 18,
+   "en": "We want to meet at six o'clock this evening.",
+   "ta": "இன்னிக்கு சாயங்காலம் ஆறு மணிக்கு சந்திக்க விரும்புறோம்",
+   "questions": [
+    "want",
+    "meet"
+   ]
+  },
+  {
+   "n": 19,
+   "en": "But I don't want to stop talking.",
+   "ta": "ஆனா பேசுறதை நிறுத்த விரும்பல",
+   "questions": [
+    "dontwant"
+   ]
+  },
+  {
+   "n": 20,
+   "en": "You want to learn his name quickly.",
+   "ta": "அவர் பேரை சீக்கிரமா கத்துக்க விரும்புறீங்க",
+   "questions": [
+    "want",
+    "learnname",
+    "his"
+   ]
+  },
+  {
+   "n": 21,
+   "en": "Why are you learning her name?",
+   "ta": "அவங்க பேரை ஏன் கத்துக்கிறீங்க",
+   "questions": [
+    "learnname",
+    "his"
+   ]
+  },
+  {
+   "n": 22,
+   "en": "Because I want to meet people who speak Tamil.",
+   "ta": "ஏன்னா தமிழ் பேசுறவங்களை சந்திக்க விரும்புறேன்",
+   "questions": [
+    "want",
+    "meet"
+   ]
+  },
+  {
+   "n": 23,
+   "en": "I'm going to start talking more soon.",
+   "ta": "சீக்கிரமா இன்னும் அதிகமா பேச ஆரம்பிக்க போறேன்",
+   "questions": []
+  },
+  {
+   "n": 24,
+   "en": "I'm not going to be able to remember easily.",
+   "ta": "சுலபமா ஞாபகப்படுத்திக்க என்னால முடியாது",
+   "questions": [
+    "can",
+    "remember"
+   ]
+  },
+  {
+   "n": 25,
+   "en": "Are you going to help me before I have to go?",
+   "ta": "நான் போறதுக்கு முன்னாடி எனக்கு உதவி பண்ண போறீங்களா",
+   "questions": [],
+   "note": "The Tamil says 'before I go'. The English says 'before I have to go'.",
+   "alt": "நான் கிளம்புறதுக்கு முன்னாடி எனக்கு உதவி பண்ண போறீங்களா"
+  },
+  {
+   "n": 26,
+   "en": "I like feeling as if I'm nearly ready to go.",
+   "ta": "கிட்டத்தட்ட போக தயாரா இருக்கிற மாதிரி உணர்றது எனக்கு பிடிக்கும்",
+   "questions": [
+    "ready",
+    "asif"
+   ],
+   "note": "The whole line may be stiff"
+  },
+  {
+   "n": 27,
+   "en": "I don't like taking too much time to answer.",
+   "ta": "பதில் சொல்ல ரொம்ப நேரம் எடுக்கிறது எனக்கு பிடிக்காது",
+   "questions": []
+  },
+  {
+   "n": 28,
+   "en": "It's useful to start talking as soon as you can.",
+   "ta": "கூடிய சீக்கிரம் பேச ஆரம்பிக்கிறது உபயோகமா இருக்கும்",
+   "questions": [
+    "use"
+   ]
+  },
+  {
+   "n": 29,
+   "en": "I'm looking forward to speaking better as soon as I can.",
+   "ta": "கூடிய சீக்கிரம் இன்னும் நல்லா பேசுறதுக்காக ஆவலா காத்திருக்கேன்",
+   "questions": [],
+   "note": "ஆவலா காத்திருக்கேன் may sound like a formal letter",
+   "alt": "கூடிய சீக்கிரம் இன்னும் நல்லா பேசணும்னு ஆசையா இருக்கு"
+  },
+  {
+   "n": 30,
+   "en": "I wanted to ask you something yesterday.",
+   "ta": "நேத்து ஏதாவது உங்ககிட்ட கேக்க விரும்பினேன்",
+   "questions": [
+    "some",
+    "want"
+   ]
+  },
+  {
+   "n": 31,
+   "en": "You wanted to speak with me tonight.",
+   "ta": "இன்னிக்கு ராத்திரி என்கூட பேச விரும்பினீங்க",
+   "questions": [
+    "night",
+    "want"
+   ]
+  },
+  {
+   "n": 32,
+   "en": "Did you want to show me something?",
+   "ta": "ஏதாவது எனக்கு காட்ட விரும்பினீங்களா",
+   "questions": [
+    "want"
+   ]
+  },
+  {
+   "n": 33,
+   "en": "How long have you been learning Tamil?",
+   "ta": "எவ்வளவு நாளா தமிழ் கத்துக்கிறீங்க",
+   "questions": [
+    "short",
+    "ongoing"
+   ]
+  },
+  {
+   "n": 34,
+   "en": "He doesn't want to be quiet when other people are here.",
+   "ta": "மத்தவங்க இங்க இருக்கும்போது அமைதியா இருக்க அவர் விரும்பல",
+   "questions": [
+    "dontwant",
+    "when"
+   ]
+  },
+  {
+   "n": 35,
+   "en": "She doesn't want to read anything this afternoon.",
+   "ta": "இன்னிக்கு மத்தியானம் எதுவும் படிக்க அவங்க விரும்பல",
+   "questions": [
+    "dontwant"
+   ]
+  },
+  {
+   "n": 36,
+   "en": "We don't want to interrupt the story.",
+   "ta": "கதையை நடுவுல நிறுத்த நாங்க விரும்பல",
+   "questions": [
+    "dontwant"
+   ],
+   "note": "'Interrupt' is written here as 'stop in the middle'"
+  },
+  {
+   "n": 37,
+   "en": "I started to think about it carefully last month.",
+   "ta": "போன மாசம் அதை பத்தி கவனமா யோசிக்க ஆரம்பிச்சேன்",
+   "questions": []
+  },
+  {
+   "n": 38,
+   "en": "I've been learning for about a week.",
+   "ta": "கிட்டத்தட்ட ஒரு வாரமா கத்துக்கிறேன்",
+   "questions": [
+    "ongoing"
+   ]
+  },
+  {
+   "n": 39,
+   "en": "But I'm a little tired this morning.",
+   "ta": "ஆனா இன்னிக்கு காலைல கொஞ்சம் களைப்பா இருக்கு",
+   "questions": [
+    "tired"
+   ]
+  },
+  {
+   "n": 40,
+   "en": "How do you feel at the moment?",
+   "ta": "இப்போ உங்களுக்கு எப்படி இருக்கு",
+   "questions": [
+    "feel"
+   ]
+  },
+  {
+   "n": 41,
+   "en": "I feel okay, but I'm starting to feel tired.",
+   "ta": "எனக்கு பரவாயில்ல ஆனா களைப்பா இருக்க ஆரம்பிக்குது",
+   "questions": [
+    "feel",
+    "tired"
+   ],
+   "note": "'Starting to feel' may need other words"
+  },
+  {
+   "n": 42,
+   "en": "I was starting to feel better than last night.",
+   "ta": "நேத்து ராத்திரியை விட இன்னும் நல்லா இருக்க ஆரம்பிச்சது",
+   "questions": [
+    "night",
+    "feel"
+   ],
+   "note": "'Starting to feel' may need other words"
+  },
+  {
+   "n": 43,
+   "en": "I wasn't thinking about how to answer.",
+   "ta": "எப்படி பதில் சொல்றதுன்னு யோசிக்கல",
+   "questions": []
+  },
+  {
+   "n": 44,
+   "en": "Or if I need to improve.",
+   "ta": "இல்லன்னா நான் முன்னேறணுமான்னு",
+   "questions": [],
+   "note": "This finishes sentence 43. Are இல்லன்னா (or) and முன்னேற (improve) right?"
+  },
+  {
+   "n": 45,
+   "en": "I don't need to know everything.",
+   "ta": "எனக்கு எல்லாம் தெரிஞ்சிருக்க தேவையில்ல",
+   "questions": [
+    "noneed"
+   ]
+  },
+  {
+   "n": 46,
+   "en": "But I don't worry about making mistakes.",
+   "ta": "ஆனா தப்பு பண்றதை பத்தி கவலைப்படுறதில்ல",
+   "questions": [
+    "do"
+   ]
+  },
+  {
+   "n": 47,
+   "en": "Because I think that it's a good thing to make mistakes.",
+   "ta": "ஏன்னா தப்பு பண்றது நல்ல விஷயம்னு நினைக்கிறேன்",
+   "questions": [
+    "do"
+   ]
+  },
+  {
+   "n": 48,
+   "en": "I don't care about making mistakes.",
+   "ta": "தப்பு பண்றதை பத்தி எனக்கு கவலை இல்ல",
+   "questions": [
+    "do"
+   ],
+   "note": "Different enough from sentence 46 ('I don't worry')?"
+  },
+  {
+   "n": 49,
+   "en": "It's like this, if you know what I mean.",
+   "ta": "இது இப்படித்தான் நான் என்ன சொல்ல வர்றேன்னு உங்களுக்கு புரிஞ்சா",
+   "questions": [
+    "short"
+   ]
+  },
+  {
+   "n": 50,
+   "en": "I'm not trying to finish as quickly as possible.",
+   "ta": "முடிஞ்ச அளவுக்கு சீக்கிரமா முடிக்க முயற்சி பண்ணல",
+   "questions": [
+    "try"
+   ]
+  },
+  {
+   "n": 51,
+   "en": "I enjoy doing interesting things with my friends.",
+   "ta": "என் நண்பருங்ககூட சுவாரசியமான விஷயம் பண்றது எனக்கு பிடிக்கும்",
+   "questions": [
+    "friend",
+    "interest",
+    "plural",
+    "do"
+   ]
+  },
+  {
+   "n": 52,
+   "en": "He wanted to write a letter to his friend last week.",
+   "ta": "போன வாரம் அவர் நண்பருக்கு ஒரு கடிதம் எழுத விரும்பினார்",
+   "questions": [
+    "friend",
+    "letter",
+    "want",
+    "his"
+   ]
+  },
+  {
+   "n": 53,
+   "en": "She wanted to put his letter in her bag.",
+   "ta": "அவர் கடிதத்தை அவங்க பைக்குள்ள வைக்க விரும்பினாங்க",
+   "questions": [
+    "letter",
+    "want",
+    "his"
+   ]
+  },
+  {
+   "n": 54,
+   "en": "We wanted to give you a little more time.",
+   "ta": "உங்களுக்கு இன்னும் கொஞ்சம் நேரம் கொடுக்க விரும்பினோம்",
+   "questions": [
+    "want",
+    "spelling"
+   ]
+  },
+  {
+   "n": 55,
+   "en": "I don't enjoy waking up when I didn't sleep very well.",
+   "ta": "ரொம்ப நல்லா தூங்காதப்போ எழுந்திருக்கிறது எனக்கு பிடிக்காது",
+   "questions": [
+    "when"
+   ]
+  },
+  {
+   "n": 56,
+   "en": "So I can remember how to say a few words.",
+   "ta": "அதனால சில வார்த்தை எப்படி சொல்றதுன்னு ஞாபகப்படுத்திக்க என்னால முடியும்",
+   "questions": [
+    "can",
+    "remember",
+    "plural"
+   ]
+  },
+  {
+   "n": 57,
+   "en": "I can't remember how to say what I wanted to say.",
+   "ta": "நான் சொல்ல விரும்பினதை எப்படி சொல்றதுன்னு எனக்கு ஞாபகம் வரல",
+   "questions": [
+    "want"
+   ]
+  },
+  {
+   "n": 58,
+   "en": "It's interesting when you understand enough words.",
+   "ta": "உங்களுக்கு போதுமான வார்த்தை புரியும்போது சுவாரசியமா இருக்கும்",
+   "questions": [
+    "interest",
+    "when",
+    "plural"
+   ]
+  },
+  {
+   "n": 59,
+   "en": "I know how to do what I need to do next week.",
+   "ta": "அடுத்த வாரம் பண்ண வேண்டியதை எப்படி பண்றதுன்னு எனக்கு தெரியும்",
+   "questions": [
+    "do"
+   ]
+  },
+  {
+   "n": 60,
+   "en": "I don't know how to say enough different words yet.",
+   "ta": "போதுமான அளவு வேற வேற வார்த்தை எப்படி சொல்றதுன்னு எனக்கு இன்னும் தெரியாது",
+   "questions": [
+    "dontknow",
+    "plural"
+   ]
+  },
+  {
+   "n": 61,
+   "en": "Could you say that again a little more slowly?",
+   "ta": "அதை இன்னும் கொஞ்சம் மெதுவா திரும்ப சொல்ல முடியுமா",
+   "questions": [
+    "request"
+   ]
+  },
+  {
+   "n": 62,
+   "en": "I'm not sure if I can help you at the same time.",
+   "ta": "அதே நேரத்துல உங்களுக்கு உதவி பண்ண முடியுமான்னு சரியா தெரியல",
+   "questions": []
+  },
+  {
+   "n": 63,
+   "en": "Are you sure you don't mind helping me?",
+   "ta": "எனக்கு உதவி பண்றது உங்களுக்கு நிஜமாவே பிரச்சினை இல்லையா",
+   "questions": [
+    "mind"
+   ]
+  },
+  {
+   "n": 64,
+   "en": "Learning Tamil isn't easy but it is fun.",
+   "ta": "தமிழ் கத்துக்கிறது சுலபம் இல்ல ஆனா ஜாலியா இருக்கு",
+   "questions": [],
+   "note": "Is ஜாலியா right for 'fun'?"
+  },
+  {
+   "n": 65,
+   "en": "It's important to take time to test yourself.",
+   "ta": "உங்களை நீங்களே சோதிச்சு பாக்க நேரம் எடுத்துக்கிறது முக்கியம்",
+   "questions": [],
+   "note": "Is சோதிச்சு பாக்க natural for 'test yourself'?",
+   "alt": "உங்களை நீங்களே டெஸ்ட் பண்ணிக்க நேரம் எடுத்துக்கிறது முக்கியம்"
+  },
+  {
+   "n": 66,
+   "en": "It's not difficult to find the answer.",
+   "ta": "பதிலை கண்டுபிடிக்கிறது கஷ்டம் இல்ல",
+   "questions": []
+  },
+  {
+   "n": 67,
+   "en": "Why do you want to stop?",
+   "ta": "ஏன் நிறுத்த விரும்புறீங்க",
+   "questions": [
+    "want"
+   ]
+  },
+  {
+   "n": 68,
+   "en": "What are you looking for?",
+   "ta": "என்ன தேடுறீங்க",
+   "questions": []
+  },
+  {
+   "n": 69,
+   "en": "He didn't want to look after the young dog all afternoon.",
+   "ta": "மத்தியானம் முழுக்க நாய்க்குட்டியை பாத்துக்க அவர் விரும்பல",
+   "questions": [
+    "dontwant"
+   ]
+  },
+  {
+   "n": 70,
+   "en": "She didn't want to tell me where it was.",
+   "ta": "அது எங்க இருக்குன்னு என்கிட்ட சொல்ல அவங்க விரும்பல",
+   "questions": [
+    "dontwant"
+   ]
+  },
+  {
+   "n": 71,
+   "en": "We didn't want to let anyone hear the truth.",
+   "ta": "யாரையும் உண்மையை கேக்க விட நாங்க விரும்பல",
+   "questions": [
+    "dontwant"
+   ]
+  },
+  {
+   "n": 72,
+   "en": "I think that you're doing very well.",
+   "ta": "நீங்க ரொம்ப நல்லா பண்றீங்கன்னு நினைக்கிறேன்",
+   "questions": [
+    "do"
+   ]
+  },
+  {
+   "n": 73,
+   "en": "Thank you very much, but I've got more to learn.",
+   "ta": "ரொம்ப நன்றி ஆனா எனக்கு இன்னும் கத்துக்க வேண்டியது இருக்கு",
+   "questions": [
+    "thanks"
+   ]
+  },
+  {
+   "n": 74,
+   "en": "Thank you very much for helping me to understand.",
+   "ta": "எனக்கு புரிஞ்சுக்க உதவி பண்ணதுக்கு ரொம்ப நன்றி",
+   "questions": [
+    "thanks"
+   ]
+  },
+  {
+   "n": 75,
+   "en": "Have you got more to learn?",
+   "ta": "உங்களுக்கு இன்னும் கத்துக்க வேண்டியது இருக்கா",
+   "questions": []
+  },
+  {
+   "n": 76,
+   "en": "I'm very happy with how much I've learnt already.",
+   "ta": "ஏற்கனவே இவ்வளவு கத்துக்கிட்டேன்னு ரொம்ப சந்தோஷமா இருக்கு",
+   "questions": [
+    "short"
+   ]
+  },
+  {
+   "n": 77,
+   "en": "I'm surprised at how quickly I'm starting to understand.",
+   "ta": "எனக்கு இவ்வளவு சீக்கிரமா புரிய ஆரம்பிக்கிறது ஆச்சரியமா இருக்கு",
+   "questions": [
+    "short"
+   ]
+  },
+  {
+   "n": 78,
+   "en": "I don't understand what you said.",
+   "ta": "நீங்க சொன்னது எனக்கு புரியல",
+   "questions": []
+  },
+  {
+   "n": 79,
+   "en": "When did you start to learn?",
+   "ta": "எப்போ கத்துக்க ஆரம்பிச்சீங்க",
+   "questions": []
+  },
+  {
+   "n": 80,
+   "en": "I'm not sure when I'll be ready.",
+   "ta": "எப்போ தயாரா இருப்பேன்னு சரியா தெரியல",
+   "questions": [
+    "ready"
+   ]
+  },
+  {
+   "n": 81,
+   "en": "When do you want to start?",
+   "ta": "எப்போ ஆரம்பிக்க விரும்புறீங்க",
+   "questions": [
+    "want"
+   ]
+  },
+  {
+   "n": 82,
+   "en": "I'm not going to wait for you. Why not?",
+   "ta": "உங்களுக்காக காத்திருக்க போறதில்ல ஏன் இல்ல",
+   "questions": [
+    "wait"
+   ],
+   "note": "Two people speaking. How would the second one say 'Why not?'?"
+  },
+  {
+   "n": 83,
+   "en": "I agree with what you said about your friend.",
+   "ta": "உங்க நண்பரை பத்தி நீங்க சொன்னதை ஒத்துக்கிறேன்",
+   "questions": [
+    "friend"
+   ]
+  },
+  {
+   "n": 84,
+   "en": "I don't agree with what he said about my friend.",
+   "ta": "என் நண்பரை பத்தி அவர் சொன்னதை ஒத்துக்கல",
+   "questions": [
+    "friend"
+   ]
+  },
+  {
+   "n": 85,
+   "en": "I don't know those people.",
+   "ta": "அந்த ஆளுங்களை எனக்கு தெரியாது",
+   "questions": [],
+   "note": "Is ஆளுங்க polite enough here?"
+  },
+  {
+   "n": 86,
+   "en": "It wasn't possible, unfortunately.",
+   "ta": "துரதிர்ஷ்டவசமா முடியல",
+   "questions": [
+    "unfort"
+   ]
+  },
+  {
+   "n": 87,
+   "en": "They are people I don't know.",
+   "ta": "அவங்க எனக்கு தெரியாதவங்க",
+   "questions": []
+  },
+  {
+   "n": 88,
+   "en": "I'm not ready to talk to people I don't know yet.",
+   "ta": "எனக்கு தெரியாதவங்ககூட பேச இன்னும் தயாரா இல்ல",
+   "questions": [
+    "ready"
+   ]
+  },
+  {
+   "n": 89,
+   "en": "I think that I've done a lot in a short time.",
+   "ta": "கொஞ்ச நேரத்துல நிறைய பண்ணிட்டேன்னு நினைக்கிறேன்",
+   "questions": [
+    "do"
+   ]
+  },
+  {
+   "n": 90,
+   "en": "If you can speak more slowly that would be great.",
+   "ta": "உங்களால இன்னும் மெதுவா பேச முடிஞ்சா ரொம்ப நல்லா இருக்கும்",
+   "questions": []
+  },
+  {
+   "n": 91,
+   "en": "It's difficult to think quickly enough to answer in time.",
+   "ta": "நேரத்துக்கு பதில் சொல்ற அளவுக்கு சீக்கிரமா யோசிக்கிறது கஷ்டம்",
+   "questions": []
+  },
+  {
+   "n": 92,
+   "en": "I'd like to keep on doing this for a while.",
+   "ta": "கொஞ்ச நேரம் இதை தொடர்ந்து பண்ண விரும்புறேன்",
+   "questions": [
+    "want",
+    "do"
+   ]
+  },
+  {
+   "n": 93,
+   "en": "It's time to go now.",
+   "ta": "இப்போ போக வேண்டிய நேரம் வந்துடுச்சு",
+   "questions": []
+  },
+  {
+   "n": 94,
+   "en": "This is the only way it will work.",
+   "ta": "இது இந்த ஒரு வழியிலதான் வேலை செய்யும்",
+   "questions": [
+    "works"
+   ]
+  },
+  {
+   "n": 95,
+   "en": "Are you ready to go home on the next bus?",
+   "ta": "அடுத்த பஸ்ல வீட்டுக்கு போக தயாரா இருக்கீங்களா",
+   "questions": [
+    "ready"
+   ]
+  },
+  {
+   "n": 96,
+   "en": "No I'm not ready yet, I need a little more time.",
+   "ta": "இல்ல இன்னும் தயாரா இல்ல எனக்கு இன்னும் கொஞ்சம் நேரம் வேணும்",
+   "questions": [
+    "ready"
+   ]
+  },
+  {
+   "n": 97,
+   "en": "Yes I'm ready to go as soon as you want.",
+   "ta": "ஆமா நீங்க சொன்ன உடனே போக தயாரா இருக்கேன்",
+   "questions": [
+    "ready"
+   ],
+   "note": "The Tamil says 'as soon as you say'. The English says 'as soon as you want'."
+  },
+  {
+   "n": 98,
+   "en": "I should consider playing something else.",
+   "ta": "வேற ஏதாவது விளையாடுறதை பத்தி நான் யோசிக்கணும்",
+   "questions": [
+    "should"
+   ]
+  },
+  {
+   "n": 99,
+   "en": "You should ask yourself why it's not working.",
+   "ta": "அது ஏன் வேலை செய்யலன்னு நீங்க உங்களையே கேட்டுக்கணும்",
+   "questions": [
+    "works",
+    "should"
+   ]
+  },
+  {
+   "n": 100,
+   "en": "You shouldn't worry about doing something similar.",
+   "ta": "அதே மாதிரி ஏதாவது பண்றதை பத்தி நீங்க கவலைப்பட கூடாது",
+   "questions": [
+    "should",
+    "do"
+   ]
+  },
+  {
+   "n": 101,
+   "en": "I'm enjoying finding out more about this language.",
+   "ta": "இந்த மொழியை பத்தி இன்னும் அதிகமா தெரிஞ்சுக்கிறது எனக்கு பிடிச்சிருக்கு",
+   "questions": []
+  },
+  {
+   "n": 102,
+   "en": "We're trying to say that it's not like that.",
+   "ta": "அது அப்படி இல்லன்னு சொல்ல முயற்சி பண்றோம்",
+   "questions": [
+    "try"
+   ]
+  },
+  {
+   "n": 103,
+   "en": "We're not trying to hear many more words.",
+   "ta": "இன்னும் நிறைய வார்த்தை கேக்க நாங்க முயற்சி பண்ணல",
+   "questions": [
+    "try",
+    "plural"
+   ]
+  },
+  {
+   "n": 104,
+   "en": "We need to change what we're doing.",
+   "ta": "நாங்க பண்றதை மாத்தணும்",
+   "questions": [
+    "we",
+    "do"
+   ]
+  },
+  {
+   "n": 105,
+   "en": "That is why he didn't know the answer.",
+   "ta": "அதனாலதான் அவருக்கு பதில் தெரியல",
+   "questions": []
+  },
+  {
+   "n": 106,
+   "en": "We don't need to feel happy, we just need to work hard.",
+   "ta": "நாங்க சந்தோஷமா இருக்க தேவையில்ல கஷ்டப்பட்டு வேலை செஞ்சா போதும்",
+   "questions": [
+    "we",
+    "noneed",
+    "feel"
+   ]
+  },
+  {
+   "n": 107,
+   "en": "We hoped to see what you were doing.",
+   "ta": "நீங்க என்ன பண்றீங்கன்னு பாக்க ஆசைப்பட்டோம்",
+   "questions": [
+    "hope",
+    "do"
+   ]
+  },
+  {
+   "n": 108,
+   "en": "We didn't expect to wake up in the middle of the night.",
+   "ta": "நடு ராத்திரில எழுந்திருப்போம்னு நாங்க எதிர்பாக்கல",
+   "questions": [
+    "night"
+   ]
+  },
+  {
+   "n": 109,
+   "en": "We must work hard to learn a lot of new words.",
+   "ta": "நிறைய புது வார்த்தை கத்துக்க நாங்க கஷ்டப்பட்டு வேலை செய்யணும்",
+   "questions": [
+    "we",
+    "plural"
+   ]
+  },
+  {
+   "n": 110,
+   "en": "We're friends, and after we finish I'd like to relax.",
+   "ta": "நாங்க நண்பருங்க அப்புறம் நாங்க முடிச்சதும் ஓய்வு எடுக்க விரும்புறேன்",
+   "questions": [
+    "friend",
+    "and",
+    "want",
+    "relax"
+   ]
+  },
+  {
+   "n": 111,
+   "en": "When we learn something new it changes our brain.",
+   "ta": "நாம புதுசா ஏதாவது கத்துக்கும்போது அது நம்ம மூளையை மாத்துது",
+   "questions": [
+    "we",
+    "when"
+   ]
+  },
+  {
+   "n": 112,
+   "en": "That was very interesting, and I wasn't expecting it.",
+   "ta": "அது ரொம்ப சுவாரசியமா இருந்தது அப்புறம் அதை நான் எதிர்பாக்கல",
+   "questions": [
+    "interest",
+    "itwas",
+    "and"
+   ]
+  },
+  {
+   "n": 113,
+   "en": "Why can't I remember what you said?",
+   "ta": "நீங்க சொன்னது ஏன் எனக்கு ஞாபகம் வரல",
+   "questions": []
+  },
+  {
+   "n": 114,
+   "en": "I feel as if I'm doing worse today than yesterday.",
+   "ta": "நேத்தை விட இன்னிக்கு மோசமா பண்ற மாதிரி உணர்றேன்",
+   "questions": [
+    "asif",
+    "do"
+   ]
+  },
+  {
+   "n": 115,
+   "en": "I don't feel as if I'm ready to have a conversation.",
+   "ta": "பேச தயாரா இருக்கிற மாதிரி உணரல",
+   "questions": [
+    "ready",
+    "asif"
+   ],
+   "note": "'Have a conversation' is written simply as 'speak'"
+  },
+  {
+   "n": 116,
+   "en": "This isn't the best choice I could make.",
+   "ta": "என்னால எடுக்க முடிஞ்ச ரொம்ப நல்ல முடிவு இது இல்ல",
+   "questions": [],
+   "note": "The Tamil says 'decision' for 'choice'. How would you say 'the best choice'?"
+  },
+  {
+   "n": 117,
+   "en": "I'm definitely doing better than I was last time we talked to each other.",
+   "ta": "போன தடவை நாம பேசினப்போ பண்ணதை விட இப்போ கண்டிப்பா இன்னும் நல்லா பண்றேன்",
+   "questions": [
+    "we",
+    "when",
+    "do"
+   ]
+  },
+  {
+   "n": 118,
+   "en": "I feel better than I felt when we were in the pub.",
+   "ta": "நாங்க பப்ல இருந்தப்போ இருந்ததை விட இப்போ இன்னும் நல்லா இருக்கு",
+   "questions": [
+    "feel",
+    "when"
+   ]
+  },
+  {
+   "n": 119,
+   "en": "Can I ask you something before you leave?",
+   "ta": "நீங்க கிளம்புறதுக்கு முன்னாடி உங்ககிட்ட ஏதாவது கேக்கலாமா",
+   "questions": [
+    "some"
+   ]
+  },
+  {
+   "n": 120,
+   "en": "It's interesting that you like to go by bus.",
+   "ta": "உங்களுக்கு பஸ்ல போக பிடிக்கும்ங்கிறது சுவாரசியமா இருக்கு",
+   "questions": [
+    "interest"
+   ]
+  },
+  {
+   "n": 121,
+   "en": "It's unusual that you don't like to use your car.",
+   "ta": "உங்களுக்கு உங்க காரை உபயோகிக்க பிடிக்காதுங்கிறது வித்தியாசமா இருக்கு",
+   "questions": [
+    "use"
+   ]
+  },
+  {
+   "n": 122,
+   "en": "It's starting to feel easier and I'm excited about how it's going.",
+   "ta": "இது இன்னும் சுலபமா இருக்க ஆரம்பிக்குது அப்புறம் இது போற விதம் உற்சாகமா இருக்கு",
+   "questions": [
+    "and",
+    "excited"
+   ]
+  },
+  {
+   "n": 123,
+   "en": "I think that's a good idea.",
+   "ta": "அது நல்ல யோசனைன்னு நினைக்கிறேன்",
+   "questions": [
+    "idea"
+   ]
+  },
+  {
+   "n": 124,
+   "en": "I thought that was a good idea.",
+   "ta": "அது நல்ல யோசனைன்னு நினைச்சேன்",
+   "questions": [
+    "idea"
+   ]
+  },
+  {
+   "n": 125,
+   "en": "I believe that your idea was very good.",
+   "ta": "உங்க யோசனை ரொம்ப நல்லா இருந்ததுன்னு நம்புறேன்",
+   "questions": [
+    "idea",
+    "itwas"
+   ]
+  },
+  {
+   "n": 126,
+   "en": "This work is changing the shape of my brain.",
+   "ta": "இந்த வேலை என் மூளையோட வடிவத்தை மாத்துது",
+   "questions": []
+  },
+  {
+   "n": 127,
+   "en": "That isn't why I wanted to see you.",
+   "ta": "நான் உங்களை பாக்க விரும்பினது அதுக்காக இல்ல",
+   "questions": [
+    "want"
+   ]
+  },
+  {
+   "n": 128,
+   "en": "You're like someone I used to know.",
+   "ta": "நீங்க எனக்கு முன்னாடி தெரிஞ்ச ஒருத்தர் மாதிரி இருக்கீங்க",
+   "questions": []
+  },
+  {
+   "n": 129,
+   "en": "I'm so happy that you're doing so well.",
+   "ta": "நீங்க இவ்வளவு நல்லா பண்றது எனக்கு ரொம்ப சந்தோஷமா இருக்கு",
+   "questions": [
+    "short",
+    "do"
+   ]
+  },
+  {
+   "n": 130,
+   "en": "That was a surprise, because he's my friend.",
+   "ta": "அது ஆச்சரியமா இருந்தது ஏன்னா அவர் என் நண்பர்",
+   "questions": [
+    "itwas",
+    "friend"
+   ]
+  },
+  {
+   "n": 131,
+   "en": "There are too many ideas going around in my head.",
+   "ta": "என் தலைக்குள்ள ரொம்ப நிறைய யோசனை ஓடுது",
+   "questions": [
+    "idea",
+    "ongoing",
+    "plural"
+   ]
+  },
+  {
+   "n": 132,
+   "en": "That's less exciting than what she was saying.",
+   "ta": "அவங்க சொன்ன அளவுக்கு அது உற்சாகமா இல்ல",
+   "questions": [
+    "excited"
+   ]
+  },
+  {
+   "n": 133,
+   "en": "You get to know someone very well when you work together.",
+   "ta": "சேர்ந்து வேலை செய்யும்போது ஒருத்தரை ரொம்ப நல்லா தெரிஞ்சுக்கலாம்",
+   "questions": [
+    "when"
+   ]
+  },
+  {
+   "n": 134,
+   "en": "It's not a problem when you work at something difficult with them.",
+   "ta": "அவங்ககூட சேர்ந்து கஷ்டமான ஏதாவது வேலை செய்யும்போது அது பிரச்சினை இல்ல",
+   "questions": [
+    "when"
+   ]
+  },
+  {
+   "n": 135,
+   "en": "I don't know why you think that it's so good.",
+   "ta": "அது இவ்வளவு நல்லா இருக்குன்னு நீங்க ஏன் நினைக்கிறீங்கன்னு எனக்கு தெரியாது",
+   "questions": [
+    "short",
+    "dontknow"
+   ]
+  },
+  {
+   "n": 136,
+   "en": "Of course you can ask her because she's my friend.",
+   "ta": "தாராளமா அவங்ககிட்ட கேக்கலாம் ஏன்னா அவங்க என் தோழி",
+   "questions": [
+    "friend"
+   ]
+  },
+  {
+   "n": 137,
+   "en": "It's more important to talk often than to be perfect.",
+   "ta": "தப்பே இல்லாம பேசுறதை விட அடிக்கடி பேசுறது முக்கியம்",
+   "questions": []
+  },
+  {
+   "n": 138,
+   "en": "This was where my friend wanted to meet us.",
+   "ta": "என் நண்பர் எங்களை சந்திக்க விரும்பின இடம் இதுதான்",
+   "questions": [
+    "friend",
+    "want",
+    "meet"
+   ]
+  },
+  {
+   "n": 139,
+   "en": "I'm sorry that I need to leave so early.",
+   "ta": "மன்னிச்சிடுங்க நான் இவ்வளவு சீக்கிரமா கிளம்பணும்",
+   "questions": [
+    "sorry",
+    "short"
+   ]
+  },
+  {
+   "n": 140,
+   "en": "I'm sorry that I can't see what you're trying to show me.",
+   "ta": "மன்னிச்சிடுங்க நீங்க எனக்கு காட்ட முயற்சி பண்றதை பாக்க என்னால முடியல",
+   "questions": [
+    "sorry",
+    "try",
+    "can"
+   ]
+  },
+  {
+   "n": 141,
+   "en": "No problem. Everything is okay.",
+   "ta": "பிரச்சினை இல்ல எல்லாம் சரியா இருக்கு",
+   "questions": []
+  },
+  {
+   "n": 142,
+   "en": "That's very kind of you and I'm grateful to you for helping.",
+   "ta": "உங்களுக்கு ரொம்ப நல்ல மனசு அப்புறம் உதவி பண்ணதுக்கு உங்களுக்கு நன்றி",
+   "questions": [
+    "and",
+    "thanks"
+   ],
+   "note": "The Tamil says 'you have a very good heart' for 'that's very kind of you'"
+  },
+  {
+   "n": 143,
+   "en": "It's the same thing as we were talking about earlier.",
+   "ta": "முன்னாடி நாம பேசின அதே விஷயம்தான்",
+   "questions": [
+    "we"
+   ]
+  },
+  {
+   "n": 144,
+   "en": "I woke earlier than I wanted to this morning.",
+   "ta": "இன்னிக்கு காலைல நான் விரும்பினதை விட சீக்கிரமா எழுந்தேன்",
+   "questions": [
+    "want"
+   ]
+  },
+  {
+   "n": 145,
+   "en": "Why are you not happy any more?",
+   "ta": "ஏன் இப்போ நீங்க சந்தோஷமா இல்ல",
+   "questions": []
+  },
+  {
+   "n": 146,
+   "en": "Nothing seems to be working since we tried to fix it.",
+   "ta": "நாங்க அதை சரி பண்ண முயற்சி பண்ணதுல இருந்து எதுவுமே வேலை செய்ற மாதிரி தெரியல",
+   "questions": [
+    "try",
+    "works"
+   ]
+  },
+  {
+   "n": 147,
+   "en": "She was very kind when she saw me feeling nervous.",
+   "ta": "நான் பதட்டமா இருக்கிறதை பாத்தப்போ அவங்க ரொம்ப அன்பா இருந்தாங்க",
+   "questions": [
+    "when"
+   ],
+   "note": "Would you say பதட்டமா or டென்ஷனா for 'nervous'?",
+   "alt": "நான் டென்ஷனா இருக்கிறதை பாத்தப்போ அவங்க ரொம்ப அன்பா இருந்தாங்க"
+  },
+  {
+   "n": 148,
+   "en": "He wasn't very patient when I couldn't answer.",
+   "ta": "என்னால பதில் சொல்ல முடியாதப்போ அவர் அவ்வளவு பொறுமையா இல்ல",
+   "questions": [
+    "short",
+    "when"
+   ]
+  },
+  {
+   "n": 149,
+   "en": "This isn't very difficult, so I hope you'll finish soon.",
+   "ta": "இது அவ்வளவு கஷ்டம் இல்ல அதனால சீக்கிரமா முடிச்சிடுவீங்கன்னு நம்புறேன்",
+   "questions": [
+    "short",
+    "hope"
+   ]
+  },
+  {
+   "n": 150,
+   "en": "Can you tell me what your name is?",
+   "ta": "உங்க பேர் என்னன்னு என்கிட்ட சொல்ல முடியுமா",
+   "questions": [
+    "request"
+   ]
+  },
+  {
+   "n": 151,
+   "en": "That wasn't what I was hoping would happen.",
+   "ta": "நடக்கணும்னு நான் ஆசைப்பட்டது அது இல்ல",
+   "questions": [
+    "hope"
+   ]
+  },
+  {
+   "n": 152,
+   "en": "I would have done it differently if I had known what you wanted.",
+   "ta": "உங்களுக்கு என்ன வேணும்னு எனக்கு தெரிஞ்சிருந்தா அதை வேற மாதிரி பண்ணியிருப்பேன்",
+   "questions": [
+    "do"
+   ]
+  },
+  {
+   "n": 153,
+   "en": "I wouldn't have said it in exactly the same way.",
+   "ta": "அதை சரியா அதே மாதிரி சொல்லியிருக்க மாட்டேன்",
+   "questions": []
+  },
+  {
+   "n": 154,
+   "en": "Where do you want to meet on Saturday night?",
+   "ta": "சனிக்கிழமை ராத்திரி எங்க சந்திக்க விரும்புறீங்க",
+   "questions": [
+    "night",
+    "want",
+    "meet"
+   ]
+  },
+  {
+   "n": 155,
+   "en": "I don't mind waiting for a few minutes tomorrow morning.",
+   "ta": "நாளைக்கு காலைல சில நிமிஷம் காத்திருக்கிறது எனக்கு பிரச்சினை இல்ல",
+   "questions": [
+    "wait",
+    "mind"
+   ]
+  },
+  {
+   "n": 156,
+   "en": "Do you want to go to a restaurant tonight?",
+   "ta": "இன்னிக்கு ராத்திரி ஹோட்டலுக்கு போக விரும்புறீங்களா",
+   "questions": [
+    "night",
+    "want"
+   ]
+  },
+  {
+   "n": 157,
+   "en": "I won't be able to be there next month.",
+   "ta": "அடுத்த மாசம் அங்க இருக்க என்னால முடியாது",
+   "questions": [
+    "can"
+   ]
+  },
+  {
+   "n": 158,
+   "en": "Let's talk about something else.",
+   "ta": "வேற எதையாவது பத்தி பேசலாம்",
+   "questions": []
+  },
+  {
+   "n": 159,
+   "en": "That isn't what I'm trying to say.",
+   "ta": "நான் சொல்ல முயற்சி பண்றது அது இல்ல",
+   "questions": [
+    "try"
+   ]
+  },
+  {
+   "n": 160,
+   "en": "How do you say this word in Tamil?",
+   "ta": "இந்த வார்த்தையை தமிழ்ல எப்படி சொல்றது",
+   "questions": []
+  },
+  {
+   "n": 161,
+   "en": "Can you give me that book on Sunday morning?",
+   "ta": "ஞாயித்துக்கிழமை காலைல அந்த புத்தகத்தை எனக்கு கொடுக்க முடியுமா",
+   "questions": [
+    "book",
+    "request",
+    "spelling"
+   ]
+  },
+  {
+   "n": 162,
+   "en": "What do you think about that?",
+   "ta": "அதை பத்தி என்ன நினைக்கிறீங்க",
+   "questions": []
+  },
+  {
+   "n": 163,
+   "en": "I think that it's interesting.",
+   "ta": "அது சுவாரசியமா இருக்குன்னு நினைக்கிறேன்",
+   "questions": [
+    "interest"
+   ]
+  },
+  {
+   "n": 164,
+   "en": "An interesting book",
+   "ta": "ஒரு சுவாரசியமான புத்தகம்",
+   "questions": [
+    "interest",
+    "book"
+   ]
+  },
+  {
+   "n": 165,
+   "en": "But I'm not sure if it's true.",
+   "ta": "ஆனா அது உண்மையான்னு சரியா தெரியல",
+   "questions": []
+  },
+  {
+   "n": 166,
+   "en": "My name is not very unusual.",
+   "ta": "என் பேர் அவ்வளவு வித்தியாசமானது இல்ல",
+   "questions": [
+    "short"
+   ]
+  },
+  {
+   "n": 167,
+   "en": "What do you need to do tomorrow afternoon?",
+   "ta": "நாளைக்கு மத்தியானம் நீங்க என்ன பண்ணணும்",
+   "questions": [
+    "do"
+   ]
+  },
+  {
+   "n": 168,
+   "en": "And then I'll be able to come and help later on.",
+   "ta": "அதுக்கு அப்புறமா வந்து உதவி பண்ண என்னால முடியும்",
+   "questions": [
+    "can"
+   ],
+   "note": "One அப்புறமா covers both 'and then' and 'later on'"
+  },
+  {
+   "n": 169,
+   "en": "What do you want me to do?",
+   "ta": "நான் என்ன பண்ணணும்னு விரும்புறீங்க",
+   "questions": [
+    "want",
+    "do"
+   ]
+  },
+  {
+   "n": 170,
+   "en": "I'd like you to tell me what you need.",
+   "ta": "உங்களுக்கு என்ன வேணும்னு நீங்க என்கிட்ட சொல்லணும்னு விரும்புறேன்",
+   "questions": [
+    "want"
+   ]
+  },
+  {
+   "n": 171,
+   "en": "Do you want me to help you look for it?",
+   "ta": "அதை தேட நான் உங்களுக்கு உதவி பண்ணணும்னு விரும்புறீங்களா",
+   "questions": [
+    "want"
+   ]
+  },
+  {
+   "n": 172,
+   "en": "Yes that would be very helpful.",
+   "ta": "ஆமா அது ரொம்ப உதவியா இருக்கும்",
+   "questions": []
+  },
+  {
+   "n": 173,
+   "en": "No thank you I can manage on my own.",
+   "ta": "வேண்டாம் நன்றி தனியா சமாளிக்க என்னால முடியும்",
+   "questions": [
+    "short",
+    "thanks",
+    "can"
+   ]
+  },
+  {
+   "n": 174,
+   "en": "Can you understand what I'm saying?",
+   "ta": "நான் சொல்றது உங்களுக்கு புரியுதா",
+   "questions": []
+  },
+  {
+   "n": 175,
+   "en": "What do you want to do on Sunday morning?",
+   "ta": "ஞாயித்துக்கிழமை காலைல என்ன பண்ண விரும்புறீங்க",
+   "questions": [
+    "want",
+    "do"
+   ]
+  },
+  {
+   "n": 176,
+   "en": "I'll ask him if he'll be able to help next year.",
+   "ta": "அடுத்த வருஷம் அவரால உதவி பண்ண முடியுமான்னு அவர்கிட்ட கேப்பேன்",
+   "questions": [
+    "will"
+   ]
+  },
+  {
+   "n": 177,
+   "en": "I'll ask her where she wants to go.",
+   "ta": "அவங்க எங்க போக விரும்புறாங்கன்னு அவங்ககிட்ட கேப்பேன்",
+   "questions": [
+    "want",
+    "will"
+   ]
+  },
+  {
+   "n": 178,
+   "en": "I didn't have time, although I wanted to see you.",
+   "ta": "உங்களை பாக்க விரும்பினாலும் எனக்கு நேரம் கிடைக்கல",
+   "questions": [
+    "want"
+   ]
+  },
+  {
+   "n": 179,
+   "en": "What are you going to do on Sunday afternoon?",
+   "ta": "ஞாயித்துக்கிழமை மத்தியானம் என்ன பண்ண போறீங்க",
+   "questions": [
+    "do"
+   ]
+  },
+  {
+   "n": 180,
+   "en": "I'd like to read my book for a while.",
+   "ta": "கொஞ்ச நேரம் என் புத்தகத்தை படிக்க விரும்புறேன்",
+   "questions": [
+    "book",
+    "want"
+   ]
+  },
+  {
+   "n": 181,
+   "en": "But I have to take my mother to the doctor.",
+   "ta": "ஆனா நான் என் அம்மாவை டாக்டர்கிட்ட கூட்டிட்டு போகணும்",
+   "questions": []
+  },
+  {
+   "n": 182,
+   "en": "Have you seen my keys anywhere?",
+   "ta": "என் சாவியை எங்கயாவது பாத்தீங்களா",
+   "questions": []
+  },
+  {
+   "n": 183,
+   "en": "No I'm afraid I haven't seen them.",
+   "ta": "இல்ல மன்னிச்சிடுங்க நான் அதை பாக்கல",
+   "questions": [
+    "sorry"
+   ]
+  },
+  {
+   "n": 184,
+   "en": "Yes I saw them in the office a while ago.",
+   "ta": "ஆமா கொஞ்ச நேரம் முன்னாடி அதை ஆபீஸ்ல பாத்தேன்",
+   "questions": []
+  },
+  {
+   "n": 185,
+   "en": "I think you left them at work.",
+   "ta": "அதை நீங்க வேலை செய்ற இடத்துல விட்டுட்டீங்கன்னு நினைக்கிறேன்",
+   "questions": []
+  },
+  {
+   "n": 186,
+   "en": "Do you want to talk about something different next week?",
+   "ta": "அடுத்த வாரம் வேற எதையாவது பத்தி பேச விரும்புறீங்களா",
+   "questions": [
+    "want"
+   ]
+  },
+  {
+   "n": 187,
+   "en": "I'm happy so far.",
+   "ta": "இதுவரைக்கும் சந்தோஷமா இருக்கு",
+   "questions": []
+  },
+  {
+   "n": 188,
+   "en": "So I don't need to change.",
+   "ta": "அதனால நான் மாற தேவையில்ல",
+   "questions": [
+    "noneed"
+   ]
+  },
+  {
+   "n": 189,
+   "en": "Yes that's a good idea.",
+   "ta": "ஆமா அது நல்ல யோசனை",
+   "questions": [
+    "idea"
+   ]
+  },
+  {
+   "n": 190,
+   "en": "Do you mind if I ask you some questions?",
+   "ta": "உங்ககிட்ட சில கேள்வி கேட்டா உங்களுக்கு பிரச்சினை இல்லையா",
+   "questions": [
+    "mind",
+    "plural"
+   ]
+  },
+  {
+   "n": 191,
+   "en": "No I don't mind at all.",
+   "ta": "இல்ல எனக்கு எந்த பிரச்சினையும் இல்ல",
+   "questions": [
+    "mind"
+   ]
+  },
+  {
+   "n": 192,
+   "en": "I'm busy tomorrow night.",
+   "ta": "நாளைக்கு ராத்திரி வேலையா இருக்கேன்",
+   "questions": [
+    "night",
+    "busy"
+   ]
+  },
+  {
+   "n": 193,
+   "en": "I'm sorry but I'm too busy today.",
+   "ta": "மன்னிச்சிடுங்க ஆனா இன்னிக்கு ரொம்ப வேலையா இருக்கேன்",
+   "questions": [
+    "sorry",
+    "busy"
+   ]
+  },
+  {
+   "n": 195,
+   "en": "I'm trying to find the money I left on the table.",
+   "ta": "நான் டேபிள் மேல விட்ட பணத்தை கண்டுபிடிக்க முயற்சி பண்றேன்",
+   "questions": [
+    "try"
+   ]
+  },
+  {
+   "n": 196,
+   "en": "Have you heard the latest idea?",
+   "ta": "கடைசியா வந்த யோசனையை கேட்டீங்களா",
+   "questions": [
+    "idea"
+   ]
+  },
+  {
+   "n": 197,
+   "en": "My son works as a teacher.",
+   "ta": "என் பையன் டீச்சரா வேலை செய்றான்",
+   "questions": [
+    "child"
+   ]
+  },
+  {
+   "n": 198,
+   "en": "My daughter works for the council.",
+   "ta": "என் பொண்ணு கார்ப்பரேஷன்ல வேலை செய்றா",
+   "questions": [
+    "child"
+   ]
+  },
+  {
+   "n": 199,
+   "en": "My friend used to work in an office.",
+   "ta": "என் நண்பர் முன்னாடி ஒரு ஆபீஸ்ல வேலை செஞ்சார்",
+   "questions": [
+    "friend",
+    "ongoing"
+   ]
+  },
+  {
+   "n": 200,
+   "en": "They say they want to make sure that we finish everything in time.",
+   "ta": "நாங்க எல்லாத்தையும் நேரத்துக்கு முடிக்கிறதை உறுதி பண்ண விரும்புறதா சொல்றாங்க",
+   "questions": [
+    "want"
+   ]
+  },
+  {
+   "n": 201,
+   "en": "We wanted to know what was going to happen.",
+   "ta": "என்ன நடக்க போகுதுன்னு தெரிஞ்சுக்க விரும்பினோம்",
+   "questions": [
+    "want"
+   ]
+  },
+  {
+   "n": 202,
+   "en": "Nobody was sure how to answer the question.",
+   "ta": "அந்த கேள்விக்கு எப்படி பதில் சொல்றதுன்னு யாருக்கும் சரியா தெரியல",
+   "questions": []
+  },
+  {
+   "n": 203,
+   "en": "What would you do if I asked you to help me?",
+   "ta": "எனக்கு உதவி பண்ண சொல்லி உங்ககிட்ட கேட்டா என்ன பண்ணுவீங்க",
+   "questions": [
+    "do"
+   ]
+  },
+  {
+   "n": 204,
+   "en": "I wanted her to help you to deal with the arrangements.",
+   "ta": "ஏற்பாட்டை எல்லாம் கவனிக்க அவங்க உங்களுக்கு உதவி பண்ணணும்னு விரும்பினேன்",
+   "questions": [
+    "want"
+   ]
+  },
+  {
+   "n": 205,
+   "en": "I've forgotten the word I was trying to say.",
+   "ta": "நான் சொல்ல முயற்சி பண்ண வார்த்தையை மறந்துட்டேன்",
+   "questions": [
+    "try"
+   ]
+  },
+  {
+   "n": 206,
+   "en": "I enjoy the chance to practise speaking with you.",
+   "ta": "உங்ககூட பேசி பழக கிடைக்கிற வாய்ப்பு எனக்கு பிடிக்கும்",
+   "questions": [
+    "practise"
+   ]
+  },
+  {
+   "n": 207,
+   "en": "You've done what you needed to do.",
+   "ta": "நீங்க பண்ண வேண்டியதை பண்ணிட்டீங்க",
+   "questions": [
+    "do"
+   ]
+  },
+  {
+   "n": 208,
+   "en": "I didn't want to ask you how to say it.",
+   "ta": "அதை எப்படி சொல்றதுன்னு உங்ககிட்ட கேக்க விரும்பல",
+   "questions": [
+    "dontwant"
+   ]
+  },
+  {
+   "n": 209,
+   "en": "They want to spend more time meeting as a group.",
+   "ta": "ஒரு குழுவா சந்திக்க இன்னும் அதிக நேரம் செலவு பண்ண விரும்புறாங்க",
+   "questions": [
+    "meet",
+    "want"
+   ]
+  },
+  {
+   "n": 210,
+   "en": "They think that we need to discuss the problem.",
+   "ta": "நாங்க அந்த பிரச்சினையை பத்தி கலந்து பேசணும்னு நினைக்கிறாங்க",
+   "questions": [
+    "we"
+   ]
+  },
+  {
+   "n": 211,
+   "en": "They told us that they didn't want to explain.",
+   "ta": "விளக்க விரும்பலன்னு எங்ககிட்ட சொன்னாங்க",
+   "questions": [
+    "dontwant"
+   ]
+  },
+  {
+   "n": 212,
+   "en": "They wanted to ask for help.",
+   "ta": "உதவி கேக்க விரும்பினாங்க",
+   "questions": [
+    "want"
+   ]
+  },
+  {
+   "n": 213,
+   "en": "We don't know what they're trying to achieve.",
+   "ta": "அவங்க என்ன சாதிக்க முயற்சி பண்றாங்கன்னு எங்களுக்கு தெரியாது",
+   "questions": [
+    "try",
+    "dontknow"
+   ]
+  },
+  {
+   "n": 214,
+   "en": "Did you have a good time at the weekend?",
+   "ta": "வார கடைசி உங்களுக்கு நல்லா இருந்ததா",
+   "questions": [
+    "weekend",
+    "itwas"
+   ]
+  },
+  {
+   "n": 215,
+   "en": "I went out on Saturday night.",
+   "ta": "சனிக்கிழமை ராத்திரி வெளிய போனேன்",
+   "questions": [
+    "night"
+   ]
+  },
+  {
+   "n": 216,
+   "en": "I saw a few friends.",
+   "ta": "சில நண்பருங்களை பாத்தேன்",
+   "questions": [
+    "friend"
+   ]
+  },
+  {
+   "n": 217,
+   "en": "I had a glass or two of water.",
+   "ta": "ஒண்ணு ரெண்டு கிளாஸ் தண்ணி குடிச்சேன்",
+   "questions": []
+  },
+  {
+   "n": 218,
+   "en": "I didn't do much on Sunday.",
+   "ta": "ஞாயித்துக்கிழமை பெருசா எதுவும் பண்ணல",
+   "questions": [
+    "do"
+   ]
+  },
+  {
+   "n": 219,
+   "en": "It was nice to relax for a while.",
+   "ta": "கொஞ்ச நேரம் ஓய்வு எடுத்தது நல்லா இருந்தது",
+   "questions": [
+    "relax",
+    "itwas"
+   ]
+  },
+  {
+   "n": 220,
+   "en": "Did you watch a bit of television?",
+   "ta": "கொஞ்சம் டிவி பாத்தீங்களா",
+   "questions": []
+  },
+  {
+   "n": 221,
+   "en": "I watched the football and then I watched a film.",
+   "ta": "ஃபுட்பால் பாத்தேன் அப்புறம் ஒரு படம் பாத்தேன்",
+   "questions": []
+  },
+  {
+   "n": 222,
+   "en": "He's trying to tell me what he wants",
+   "ta": "அவருக்கு என்ன வேணும்னு என்கிட்ட சொல்ல முயற்சி பண்றார்",
+   "questions": [
+    "try"
+   ]
+  },
+  {
+   "n": 223,
+   "en": "He's going to ask you tomorrow.",
+   "ta": "நாளைக்கு உங்ககிட்ட கேக்க போறார்",
+   "questions": []
+  },
+  {
+   "n": 224,
+   "en": "He's just started to learn.",
+   "ta": "இப்போதான் கத்துக்க ஆரம்பிச்சிருக்கார்",
+   "questions": []
+  },
+  {
+   "n": 225,
+   "en": "He would give you an answer if he could.",
+   "ta": "அவரால முடிஞ்சா உங்களுக்கு பதில் சொல்வார்",
+   "questions": []
+  },
+  {
+   "n": 226,
+   "en": "The man is trying to help me.",
+   "ta": "அந்த மனுஷர் எனக்கு உதவி பண்ண முயற்சி பண்றார்",
+   "questions": [
+    "man",
+    "try"
+   ]
+  },
+  {
+   "n": 227,
+   "en": "That man is going to tell me something new.",
+   "ta": "அந்த மனுஷர் என்கிட்ட புதுசா ஏதாவது சொல்ல போறார்",
+   "questions": [
+    "man",
+    "some"
+   ]
+  },
+  {
+   "n": 228,
+   "en": "That man has just started to practise speaking.",
+   "ta": "அந்த மனுஷர் இப்போதான் பேசி பழக ஆரம்பிச்சிருக்கார்",
+   "questions": [
+    "man",
+    "practise"
+   ]
+  },
+  {
+   "n": 229,
+   "en": "That woman would help you if she could.",
+   "ta": "முடிஞ்சா அந்த அம்மா உங்களுக்கு உதவி பண்ணுவாங்க",
+   "questions": [
+    "woman"
+   ]
+  },
+  {
+   "n": 230,
+   "en": "I know a young man who wants to work with you.",
+   "ta": "உங்ககூட வேலை செய்ய விரும்புற ஒரு பையனை எனக்கு தெரியும்",
+   "questions": [
+    "want",
+    "young"
+   ]
+  },
+  {
+   "n": 231,
+   "en": "I know an old man who wanted to ask for help.",
+   "ta": "உதவி கேக்க விரும்பின ஒரு வயசானவரை எனக்கு தெரியும்",
+   "questions": [
+    "want"
+   ]
+  },
+  {
+   "n": 232,
+   "en": "I know an old woman who can remember the answer.",
+   "ta": "பதிலை ஞாபகப்படுத்திக்க முடியுற ஒரு வயசான அம்மாவை எனக்கு தெரியும்",
+   "questions": [
+    "remember",
+    "woman"
+   ]
+  },
+  {
+   "n": 233,
+   "en": "I know a young woman who knows your sister.",
+   "ta": "உங்க அக்காவை தெரிஞ்ச ஒரு பொண்ணை எனக்கு தெரியும்",
+   "questions": [
+    "sibling",
+    "young"
+   ]
+  },
+  {
+   "n": 234,
+   "en": "I met someone last night who works with your brother.",
+   "ta": "நேத்து ராத்திரி உங்க அண்ணன்கூட வேலை செய்ற ஒருத்தரை சந்திச்சேன்",
+   "questions": [
+    "night",
+    "sibling",
+    "meet"
+   ]
+  },
+  {
+   "n": 235,
+   "en": "I met someone who said that he wanted to tell you something.",
+   "ta": "உங்ககிட்ட ஏதாவது சொல்ல விரும்புறதா சொன்ன ஒருத்தரை சந்திச்சேன்",
+   "questions": [
+    "some",
+    "want",
+    "meet"
+   ]
+  },
+  {
+   "n": 236,
+   "en": "I know someone who said that she was going to try to help.",
+   "ta": "உதவி பண்ண முயற்சி பண்ண போறதா சொன்ன ஒருத்தங்களை எனக்கு தெரியும்",
+   "questions": [
+    "try"
+   ],
+   "note": "Does ஒருத்தங்களை sound right for 'someone' when it is a woman?"
+  },
+  {
+   "n": 237,
+   "en": "He wanted me to tell you before the weekend.",
+   "ta": "வார கடைசிக்கு முன்னாடி நான் உங்ககிட்ட சொல்லணும்னு அவர் விரும்பினார்",
+   "questions": [
+    "weekend",
+    "want"
+   ]
+  },
+  {
+   "n": 238,
+   "en": "He wanted you to tell me yesterday.",
+   "ta": "நேத்து நீங்க என்கிட்ட சொல்லணும்னு அவர் விரும்பினார்",
+   "questions": [
+    "want"
+   ]
+  },
+  {
+   "n": 239,
+   "en": "My mother likes to read.",
+   "ta": "என் அம்மாவுக்கு படிக்க பிடிக்கும்",
+   "questions": []
+  },
+  {
+   "n": 240,
+   "en": "My father doesn't like to stop talking.",
+   "ta": "என் அப்பாவுக்கு பேசுறதை நிறுத்த பிடிக்காது",
+   "questions": []
+  },
+  {
+   "n": 241,
+   "en": "I don't want to give it to him.",
+   "ta": "அதை அவருக்கு கொடுக்க விரும்பல",
+   "questions": [
+    "dontwant",
+    "spelling"
+   ]
+  },
+  {
+   "n": 242,
+   "en": "I want to give her more time.",
+   "ta": "அவங்களுக்கு இன்னும் அதிக நேரம் கொடுக்க விரும்புறேன்",
+   "questions": [
+    "want",
+    "spelling"
+   ]
+  },
+  {
+   "n": 243,
+   "en": "I'm going to ask for the same thing to eat.",
+   "ta": "சாப்பிட அதையே கேக்க போறேன்",
+   "questions": []
+  },
+  {
+   "n": 244,
+   "en": "I've learnt a lot already",
+   "ta": "ஏற்கனவே நிறைய கத்துக்கிட்டேன்",
+   "questions": []
+  },
+  {
+   "n": 245,
+   "en": "I'm happy with how much I've done in a short time",
+   "ta": "கொஞ்ச நேரத்துல இவ்வளவு பண்ணிட்டேன்னு சந்தோஷமா இருக்கு",
+   "questions": [
+    "short",
+    "do"
+   ]
+  },
+  {
+   "n": 246,
+   "en": "I wanted her to help you but she was too busy.",
+   "ta": "அவங்க உங்களுக்கு உதவி பண்ணணும்னு விரும்பினேன் ஆனா அவங்க ரொம்ப வேலையா இருந்தாங்க",
+   "questions": [
+    "want",
+    "busy"
+   ]
+  },
+  {
+   "n": 247,
+   "en": "I thought that book was fairly good.",
+   "ta": "அந்த புத்தகம் ஓரளவுக்கு நல்லா இருந்ததுன்னு நினைச்சேன்",
+   "questions": [
+    "book",
+    "itwas"
+   ]
+  },
+  {
+   "n": 248,
+   "en": "I thought the film was complete rubbish and I want my money back.",
+   "ta": "அந்த படம் சுத்த குப்பைன்னு நினைச்சேன் அப்புறம் எனக்கு என் பணம் திரும்ப வேணும்",
+   "questions": [
+    "and"
+   ]
+  },
+  {
+   "n": 249,
+   "en": "I want you to help me before you go.",
+   "ta": "நீங்க போறதுக்கு முன்னாடி எனக்கு உதவி பண்ணணும்னு விரும்புறேன்",
+   "questions": [
+    "want"
+   ]
+  },
+  {
+   "n": 250,
+   "en": "Can you tell me something else before I answer?",
+   "ta": "நான் பதில் சொல்றதுக்கு முன்னாடி வேற ஏதாவது என்கிட்ட சொல்ல முடியுமா",
+   "questions": [
+    "request"
+   ]
+  },
+  {
+   "n": 251,
+   "en": "I don't want to find out until after we finish.",
+   "ta": "நாம முடிக்கிற வரைக்கும் தெரிஞ்சுக்க விரும்பல",
+   "questions": [
+    "dontwant",
+    "we"
+   ]
+  },
+  {
+   "n": 252,
+   "en": "When will you be ready to start?",
+   "ta": "ஆரம்பிக்க எப்போ தயாரா இருப்பீங்க",
+   "questions": [
+    "ready"
+   ]
+  },
+  {
+   "n": 253,
+   "en": "I should be ready in a few minutes.",
+   "ta": "சில நிமிஷத்துல தயாரா இருப்பேன்",
+   "questions": [
+    "ready"
+   ],
+   "note": "The Tamil says 'I'll be ready'. Is there a natural way to say 'I should be ready'?"
+  },
+  {
+   "n": 254,
+   "en": "I've been ready since this morning.",
+   "ta": "இன்னிக்கு காலைல இருந்து தயாரா இருக்கேன்",
+   "questions": [
+    "ready"
+   ]
+  },
+  {
+   "n": 255,
+   "en": "When do you think you'll be ready to leave?",
+   "ta": "கிளம்ப எப்போ தயாரா இருப்பீங்கன்னு நினைக்கிறீங்க",
+   "questions": [
+    "ready"
+   ]
+  },
+  {
+   "n": 256,
+   "en": "I think I'll be ready in less than an hour.",
+   "ta": "ஒரு மணி நேரத்துக்குள்ள தயாரா இருப்பேன்னு நினைக்கிறேன்",
+   "questions": [
+    "ready"
+   ]
+  },
+  {
+   "n": 257,
+   "en": "I like that blue thing.",
+   "ta": "அந்த நீல கலர் பொருள் எனக்கு பிடிக்கும்",
+   "questions": [
+    "blue"
+   ],
+   "note": "பிடிக்கும் or பிடிச்சிருக்கு, for one thing you can see?"
+  },
+  {
+   "n": 258,
+   "en": "What's that blue thing over there?",
+   "ta": "அங்க இருக்கிற அந்த நீல கலர் பொருள் என்ன",
+   "questions": [
+    "blue"
+   ]
+  },
+  {
+   "n": 259,
+   "en": "An idea.",
+   "ta": "ஒரு யோசனை",
+   "questions": [
+    "idea"
+   ]
+  },
+  {
+   "n": 260,
+   "en": "I don't have the faintest idea.",
+   "ta": "எனக்கு சுத்தமா தெரியாது",
+   "questions": []
+  },
+  {
+   "n": 261,
+   "en": "I think it might be something important.",
+   "ta": "அது ஏதாவது முக்கியமான விஷயமா இருக்கலாம்னு நினைக்கிறேன்",
+   "questions": []
+  },
+  {
+   "n": 262,
+   "en": "Who was that man you were talking to yesterday?",
+   "ta": "நேத்து நீங்க பேசின அந்த மனுஷர் யார்",
+   "questions": [
+    "ongoing",
+    "man"
+   ]
+  },
+  {
+   "n": 263,
+   "en": "I don't know who you mean.",
+   "ta": "நீங்க யாரை சொல்றீங்கன்னு எனக்கு தெரியாது",
+   "questions": [
+    "dontknow"
+   ]
+  },
+  {
+   "n": 264,
+   "en": "An old man.",
+   "ta": "ஒரு வயசானவர்",
+   "questions": []
+  },
+  {
+   "n": 265,
+   "en": "A friend.",
+   "ta": "ஒரு நண்பர்",
+   "questions": [
+    "friend"
+   ]
+  },
+  {
+   "n": 266,
+   "en": "He was an old friend of my father.",
+   "ta": "அவர் என் அப்பாவோட பழைய நண்பர்",
+   "questions": [
+    "friend"
+   ]
+  },
+  {
+   "n": 267,
+   "en": "Have you heard from your friend?",
+   "ta": "உங்க நண்பர்கிட்ட இருந்து ஏதாவது தகவல் வந்ததா",
+   "questions": [
+    "friend"
+   ]
+  },
+  {
+   "n": 268,
+   "en": "Yes she sent me two emails last week.",
+   "ta": "ஆமா போன வாரம் எனக்கு ரெண்டு இமெயில் அனுப்பினாங்க",
+   "questions": []
+  },
+  {
+   "n": 269,
+   "en": "Why don't you want to wait for your father?",
+   "ta": "உங்க அப்பாவுக்காக காத்திருக்க நீங்க ஏன் விரும்பல",
+   "questions": [
+    "wait",
+    "dontwant"
+   ]
+  },
+  {
+   "n": 270,
+   "en": "Because I'm worried that I'm going to be late.",
+   "ta": "ஏன்னா லேட் ஆயிடுமோன்னு கவலையா இருக்கு",
+   "questions": []
+  },
+  {
+   "n": 271,
+   "en": "Would you like to come with us next month?",
+   "ta": "அடுத்த மாசம் எங்ககூட வர விரும்புறீங்களா",
+   "questions": [
+    "want",
+    "short"
+   ]
+  },
+  {
+   "n": 272,
+   "en": "Yes that sounds like a great idea.",
+   "ta": "ஆமா அது ரொம்ப நல்ல யோசனை மாதிரி தெரியுது",
+   "questions": [
+    "idea"
+   ]
+  },
+  {
+   "n": 273,
+   "en": "No unfortunately I've got too much work.",
+   "ta": "இல்ல துரதிர்ஷ்டவசமா எனக்கு ரொம்ப அதிக வேலை இருக்கு",
+   "questions": [
+    "unfort"
+   ]
+  },
+  {
+   "n": 274,
+   "en": "Do you have to leave in a few days?",
+   "ta": "நீங்க சில நாள்ல கிளம்பணுமா",
+   "questions": []
+  },
+  {
+   "n": 275,
+   "en": "Longer.",
+   "ta": "இன்னும் அதிக நாள்",
+   "questions": []
+  },
+  {
+   "n": 276,
+   "en": "No I can stay here for a little longer.",
+   "ta": "இல்ல இன்னும் கொஞ்ச நாள் இங்க இருக்க என்னால முடியும்",
+   "questions": [
+    "can"
+   ]
+  },
+  {
+   "n": 277,
+   "en": "Yes I've got an important meeting early next week.",
+   "ta": "ஆமா அடுத்த வாரம் ஆரம்பத்துல எனக்கு ஒரு முக்கியமான மீட்டிங் இருக்கு",
+   "questions": []
+  },
+  {
+   "n": 278,
+   "en": "Did you have to finish everything last night?",
+   "ta": "நேத்து ராத்திரி நீங்க எல்லாத்தையும் முடிக்க வேண்டி இருந்ததா",
+   "questions": [
+    "night",
+    "itwas"
+   ]
+  },
+  {
+   "n": 279,
+   "en": "Yes because there wasn't much time left.",
+   "ta": "ஆமா ஏன்னா அவ்வளவு நேரம் மிச்சம் இல்ல",
+   "questions": [
+    "short"
+   ]
+  }
+ ]
+}
