@@ -31,11 +31,18 @@ for i,(t,items) in enumerate(P):
     print(i,len(items),t[:60])
 # One more page: is Tamil in English letters spelled the way a Chennai speaker hears it? One line or two per rule of english-letters.md.
 import roman as rm
-L=[(99,'The end of "work": vēle, vēlai or vēla? We write e, because we think that is what is heard. Your answer changes this ending in every sentence.',True),
- (1,'zh in thamizh, and b in virumburen.'),(74,'Soft dh in udhavi; ndr in nandri.'),(16,'tth in mattha and b in virumburaar: is anything harder or softer than you say it?'),
+L=[(99,'The end of "work": vayle, vaylai or vayla? We write e, because we think that is what is heard. Your answer changes this ending in every sentence.',True),
+ (1,'zh in thamizh, and b in virumburayn.'),(74,'Soft dh in udhavi; ndr in nandri.'),(16,'tth in mattha and b in virumburaar: is anything harder or softer than you say it?'),
  (17,'nj in therinjukka; badhil, with b.'),(24,'ny in nyaabagam. Do you hear nyaabagam or njaabagam?'),(33,'v held in evvalavu; ng in katthukkireenga.'),
- (197,'ai in paiyan, and English words kept in English spelling with the Tamil ending after a hyphen: teacher-aa.'),(140,'cch in mannicchidunga; r in muyarchi.'),(234,'s in seyra; cch in sandhicchen.')]
-li=[]
+ (197,'ai in paiyan, and English words kept in English spelling with the Tamil ending after a hyphen: teacher-aa.'),(140,'cch in mannicchidunga; r in muyarchi.'),(234,'s in seyra; cch in sandhicchayn.')]
+long3='இப்போ  நீங்க  பேசுறேன்'.split()
+def ex(system): rm.use(system);s=' · '.join(map(rm.roman,long3));rm.use(rm.LONG);return s
+li=[dict(id='q-long',source='One way to write every long vowel. '+' · '.join(long3)+'\n(now · you · I speak)',proposed=ex('letters'),options=[ex('lines')],
+     note='For an English speaker who has never seen Tamil. Two letters for each long vowel (aa, ee, oo, ay, oh), or a line over each one (ā, ī, ū, ē, ō)? We chose letters. Your answer changes every sentence.'),
+  dict(id='q-pod1-sarah',source='A name for a woman in a listening story. She lives and works in Chennai, and her neighbour greets her each day.\nIn English she is Sarah.',proposed='சரண்யா (Saranya)',options=['பிரியா (Priya)','கவிதா (Kavitha)'],
+     note='Is this an ordinary name for a working woman in Chennai today, about 30? Accept, tap another, or write a better one.'),
+  dict(id='q-pod1-anna',source='A Frenchwoman in the same story is called Anna. She says: "My name is Anna."',proposed='Keep Anna',options=['Change it: it sounds like அண்ணா (elder brother)'],
+     note='Would people in Chennai hear "elder brother" and find it odd or funny? If so, she gets another French name.')]
 for n,note,*alt in L:
     ta=b.render(R[n]['t'],ch);o=[]
     if alt:

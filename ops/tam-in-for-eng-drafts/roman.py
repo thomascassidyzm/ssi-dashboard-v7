@@ -2,8 +2,12 @@
 from roman import roman;  python3 roman.py 'தமிழ் பேசுறேன்'  |  python3 roman.py --words  (every word, to read by eye)
 Word by word, so the pieces of a sentence always join to exactly the sentence's spelling."""
 import re,sys,json,os
-V=dict(zip('அஆஇஈஉஊஎஏஐஒஓஔ','a aa i ee u oo e ē ai o ō au'.split()))
-S={'ா':'aa','ி':'i','ீ':'ee','ு':'u','ூ':'oo','ெ':'e','ே':'ē','ை':'ai','ொ':'o','ோ':'ō','ௌ':'au'}
+LONG='letters'   # how every long vowel is written: 'letters' (aa ee oo ay oh) or 'lines' (ā ī ū ē ō). One or the other, never both.
+LONGS={'letters':'aa ee oo ay oh'.split(),'lines':'ā ī ū ē ō'.split()}
+V=dict(zip('அஇஉஎஒஐஔ','a i u e o ai au'.split()));S=dict(zip('ிுெொைௌ','i u e o ai au'.split()))
+def use(system):
+    V.update(zip('ஆஈஊஏஓ',LONGS[system]));S.update(zip('ாீூேோ',LONGS[system]))
+use(LONG)
 HARD={'க':'k','ச':'s','ட':'t','த':'th','ப':'p'}
 SOFT={'க':'g','ச':'s','ட':'d','த':'dh','ப':'b'}
 DBL={'க':'kk','ச':'cch','ட':'tt','த':'tth','ப':'pp'}
@@ -37,7 +41,7 @@ def spell(w,first=True,keepai=False,start=None):
         elif dot and i+2<n and any(c==a and w[i+2]==k for k,(a,_) in NAS.items()):
             o+=NAS[w[i+2]][1];i+=2
         elif c=='ற' and dot and w[i+2:i+3]=='ற': o+='ttr';i+=2
-        elif c=='ற' and prev in('ன','ண'): o+='dr'            # nandri, pandrēn
+        elif c=='ற' and prev in('ன','ண'): o+='dr'            # nandri, pandrayn
         elif c in C: o+=C[c]
         else: raise ValueError(f'{c!r} in {w}')
         c=w[i];nxt=w[i+1] if i+1<n else ''
@@ -68,7 +72,7 @@ def word(w):
         if whole: break
         if rest[0]=='்': rest=rest[1:]
         elif rest[0] in S:                            # vowel sign left behind: give it back as a vowel
-            return e+'-'+native({b:a for a,b in zip('ஆஇஈஉஊஎஏஐஒஓஔ',S)}[rest[0]]+rest[1:],False)
+            return e+'-'+native({b:a for a,b in zip('ஆஇஈஉஊஎஏஐஒஓஔ','ாிீுூெேைொோௌ')}[rest[0]]+rest[1:],False)
         elif k[-1] in HARD|C: break
         r=native(rest,False)
         if rest[0] in HARD and rest[1:2]!='்': r=HARD[rest[0]]+r[len(SOFT[rest[0]]):]
