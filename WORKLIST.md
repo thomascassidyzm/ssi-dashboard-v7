@@ -89,6 +89,7 @@ item; if it needs detail, **link a doc** (the plans under `docs/`, e.g. `docs/co
 
 - [~] @fable-72 11-02 — **Code-elegance pass (Fable team, #72·AC)** — small behaviour-preserving commits across SPA utils/composables, production-api helpers, course-builder route plumbing; proposals page published to the surface, unbuilt.
 - [~] @fable-96 11-02 — **Popty second wave (#96·AC)**: per-unit restart graph in auto-deploy (landed 83f310f) and one SPA API base + timed fetch (landed fae580d, #98·AC); open: one tested paginator (production-api/debut-practice/phrase-v4-door page-all loops) — needs a booth-idle production-api restart.
+- [x] @195-bh 01-02 **North Welsh booths: orange before green and blue (cs #195)** — order only, both North voices; `services/voice-engine/booth-pins-nv2-orange.json`.
 
 ## ⛔ Blocked / parked
 
