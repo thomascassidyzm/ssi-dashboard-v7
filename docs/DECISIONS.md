@@ -1,3 +1,9 @@
+## 2027-01-02 — North Welsh booths read orange before green and blue (cs #195)
+- Tom: move the 58 orange-belt lines ahead of green and blue for Aran and Catrin; white and yellow stay first. Order only.
+- "Record these first" was: #877's 185 green, blue and later lines, then #850's white and yellow, then everything else pinned. It is now: #850's, the last 3 yellow, the 58 orange, then #877's, then the rest as it was. Aran asked on 31 December for #877's lines to be above everything, so this puts them third.
+- One orange line (`S0036L01U05`) moves onto this card from its ordinary phrase card. No line is added, dropped or asked for again.
+- Way back: revert this commit.
+
 ## 2027-01-02 — A pod can be given the English letters of its lines (cs #194)
 - The app shows English letters beneath Tamil in Pod 1, read from `listening_pods.metadata.romanisations`, and nothing wrote that field. `tools/pods/write-pod-letters.cjs` now does, from a file of line and letters. No column, no migration.
 - It is a dry run unless told `--apply`, refuses a line the pod does not have, and lists lines still without letters. Regenerating a pod keeps them.

@@ -531,7 +531,10 @@ const LINES_877 = Object.entries(PINS_877.voices).flatMap(([voiceId, { role, lin
   id, role, voiceId, text, pinReason: PINS_877.reason, pinnedAt: PINS_877.pinnedAt })))
 const NV2_877_PINS = LINES_877.filter((l) => !l.id.startsWith('lego:')).map(({ id, ...pin }) => Object.freeze({ phraseId: id, ...pin }))
 // cs #42 (Aran 2026-12-29): the 41 South phrases changing sgrifennu -> sgwennu, both voices (phrase-text-swaps.cjs).
-PINNED_PHRASE_LINES.push(...require('./phrase-text-swaps.cjs').SWAP_PINS, ...NV2_877_PINS, ...PHRASE_585_PINS, ...NV2_364_PINS, ...NV2_384_PINS, ...NV2_658_PINS, ...NV2_834_PINS, ...SV2_624_PINS, ...SV2_634_PINS, ...NV2_679_PINS, ...SV2_638_PINS, ...SV2_743_PINS, ...SV2_759_PINS, ...SV2_922_PINS, ...SV2_1274_PINS, ...SV2_941_PINS, ...SV2_949_PINS, ...SV2_175_PINS, ...SV2_235_PINS, ...SV2_FULLBUILD_PINS, ...NV2_FULLBUILD_PINS)
+// cs #195 (Tom 2027-01-02): the one orange-belt North line not pinned yet, so it can stand with the other 57 (ORANGE).
+const NV2_195_PINS = [['target1', 'human_catrinlliar_cym_n'], ['target2', 'human_aran_cym_n']].map(([role, voiceId]) => Object.freeze({
+  phraseId: 'cym_nv2_for_eng:S0036L01U05', role, voiceId, text: 'ti angen ymarfer mwy', pinReason: 'North full build 16 Dec', pinnedAt: '2026-12-16' }))
+PINNED_PHRASE_LINES.push(...require('./phrase-text-swaps.cjs').SWAP_PINS, ...NV2_195_PINS, ...NV2_877_PINS, ...PHRASE_585_PINS, ...NV2_364_PINS, ...NV2_384_PINS, ...NV2_658_PINS, ...NV2_834_PINS, ...SV2_624_PINS, ...SV2_634_PINS, ...NV2_679_PINS, ...SV2_638_PINS, ...SV2_743_PINS, ...SV2_759_PINS, ...SV2_922_PINS, ...SV2_1274_PINS, ...SV2_941_PINS, ...SV2_949_PINS, ...SV2_175_PINS, ...SV2_235_PINS, ...SV2_FULLBUILD_PINS, ...NV2_FULLBUILD_PINS)
 Object.freeze(PINNED_PHRASE_LINES)
 
 /**
@@ -709,12 +712,21 @@ function pinnedLegoFor(line, spellings, pins = PINNED_LEGO_LINES) {
  * take fills the same words in both courses (linkSeedSlotsByWords). Unrecorded lines only; delete an entry to undo.
  */
 const FREE_SECTION = require('./booth-pins-nv2-free-section.json')
-// cs #877 goes ahead of the free section: its ranks are negative, and it is first in the list so a line on both shows once, here.
-const NO_PRACTICE_FIRST = LINES_877.map(({ id, ...pin }, i) => Object.freeze({
-  ...pin, lineId: `${id.startsWith('lego:') ? id : `phrase:${id}`}:${pin.role}`, rank: i - LINES_877.length }))
-const FIRST_ON_CARD = Object.freeze(NO_PRACTICE_FIRST.concat(FREE_SECTION.lines.flatMap(([id, text, roles], rank) =>
-  Object.entries(FREE_SECTION.voices).filter(([role]) => !roles || roles.includes(role)).map(([role, voiceId]) => Object.freeze({
-    lineId: `${id}:${role}`, role, voiceId, text, rank, pinReason: FREE_SECTION.reason, pinnedAt: FREE_SECTION.pinnedAt })))))
+/**
+ * THE ORDER (cs #195, Tom 2 Jan 2027: "move the 58 orange-belt lines ahead of green and blue ... white and yellow stay
+ * first"): the free section (#850), the last 3 yellow lines and the 58 orange ones (ORANGE), then #877's green and blue.
+ * Until then #877 stood ahead of the free section (Aran 31 Dec) and the orange lines came after both, in the plain
+ * pinned order. ORANGE gives place only, so its lines show the reason they already had. Revert this commit to put it back.
+ */
+const ORANGE = require('./booth-pins-nv2-orange.json')
+const placed = ({ voices, lines, reason, pinnedAt }, from) => lines.flatMap(([id, text, roles], i) =>
+  Object.entries(voices).filter(([role]) => !roles || roles.includes(role)).map(([role, voiceId]) => Object.freeze({
+    lineId: `${id}:${role}`, role, voiceId, text, rank: from + i, pinReason: reason, pinnedAt })))
+const ORANGE_FROM = FREE_SECTION.lines.length
+const NO_PRACTICE_FROM = ORANGE_FROM + ORANGE.lines.length
+const NO_PRACTICE_NEXT = LINES_877.map(({ id, ...pin }, i) => Object.freeze({
+  ...pin, lineId: `${id.startsWith('lego:') ? id : `phrase:${id}`}:${pin.role}`, rank: NO_PRACTICE_FROM + i }))
+const FIRST_ON_CARD = Object.freeze([...placed(FREE_SECTION, 0), ...placed(ORANGE, ORANGE_FROM), ...NO_PRACTICE_NEXT])
 
 /** The FIRST_ON_CARD entry for this line of this reader, while its words still match, or null. */
 function firstOnCardFor(line, spellings, pins = FIRST_ON_CARD) {
@@ -735,7 +747,7 @@ function putFirstOnCard(lines, spellings, pins = FIRST_ON_CARD) {
   const top = ranked.filter((x) => x.pin).sort((a, b) => a.pin.rank - b.pin.rank)
   if (!top.length) return lines
   const out = lines.slice()
-  const order = [...top.map((x) => ({ ...x.line, pinReason: x.pin.pinReason, pinnedAt: x.pin.pinnedAt })), ...ranked.filter((x) => !x.pin).map((x) => x.line)]
+  const order = [...top.map((x) => ({ ...x.line, pinReason: x.pin.pinReason || x.line.pinReason, pinnedAt: x.pin.pinnedAt || x.line.pinnedAt })), ...ranked.filter((x) => !x.pin).map((x) => x.line)]
   at.forEach((i, n) => { out[i] = order[n] })
   return out
 }
