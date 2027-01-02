@@ -447,7 +447,9 @@ async function upsertPodRow({ podId, courseCode, podSlug, targetLanguage, canoni
     speakers,
     metadata: { sections, generated_from: 'canonical_pod_scenarios', status: 'draft', consistency_ledger: ledger || null, name_map: nameMap.length ? nameMap : null, scene_hashes: priorHashes,
       // Learner-facing scene names (services/shared/pod-scene-names.cjs) survive a re-flex too.
-      ...(existing && existing.metadata && existing.metadata.scene_names ? { scene_names: existing.metadata.scene_names } : {}) },
+      ...(existing && existing.metadata && existing.metadata.scene_names ? { scene_names: existing.metadata.scene_names } : {}),
+      // So do the English letters of its lines (tools/pods/write-pod-letters.cjs), keyed by the line itself.
+      ...(existing && existing.metadata && existing.metadata.romanisations ? { romanisations: existing.metadata.romanisations } : {}) },
     source_file: 'generated:canonical',
     updated_at: new Date().toISOString(),
   }

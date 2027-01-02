@@ -1,3 +1,8 @@
+## 2027-01-02 — A pod can be given the English letters of its lines (cs #194)
+- The app shows English letters beneath Tamil in Pod 1, read from `listening_pods.metadata.romanisations`, and nothing wrote that field. `tools/pods/write-pod-letters.cjs` now does, from a file of line and letters. No column, no migration.
+- It is a dry run unless told `--apply`, refuses a line the pod does not have, and lists lines still without letters. Regenerating a pod keeps them.
+- Way back for a pod: `--remove --apply`. Not run against the database yet: there is no Tamil Pod 1 to give letters to.
+
 ## 2026-12-29 — English for Spanish loses the 76 splits written for its old pod (cs #963)
 - The plan named turns SC01-S02 and so on; the pod now has SC01-S001 onwards, so none of the 76 could play. Plan, served file and app file are gone; the course plays every turn whole, as it already did.
 - The recordings and their `recorded.json` entries stay, so a new plan can reuse them. Way back: git.
