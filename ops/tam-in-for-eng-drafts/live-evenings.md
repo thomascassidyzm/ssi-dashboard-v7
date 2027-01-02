@@ -33,9 +33,10 @@ Arabic is expected on 4, 9, 10, 11, 12 and 14 January, with 16, 17, 23 and 24 as
 - The need is about 22,000 lesson clips, an estimate, plus at least 462 for Pod 1.
 - Plan on about 810 clips an hour, 4,400 a night, the pace of the Arabic run on 30 December. Five nights then hold only
   the lessons, so Pod 1 and any failures need Sunday 31 January.
-- Sat 23 and Sun 24 January are Tamil's first if the voices and the spending are approved by Fri 22 January. Use them if
-  we can.
-- Without that approval by Mon 25 January the first audio night is lost, and 5 February is at risk.
+- Tom approved the spending on 2 January: under $50 for everything, counted in `audio-spend.md`.
+- The voices are still to be chosen, by Aran and a listener from Tamil Nadu (`voice-sample-key.json`).
+- Sat 23 and Sun 24 January are Tamil's first if the voices are chosen by Fri 22 January. Use them if we can.
+- Without that choice by Mon 25 January the first audio night is lost, and 5 February is at risk.
 
 ## Limits, every evening (#528·BC)
 
@@ -48,7 +49,7 @@ Arabic is expected on 4, 9, 10, 11, 12 and 14 January, with 16, 17, 23 and 24 as
 - Write the undo file before the first write. Existing merged tools only.
 - Tell #528·BC if the 22,000 figure changes.
 
-This is database time only. It does not approve the voices, the spending or opening to learners: those are Tom's.
+This is database time only. Nothing opens to learners without Tom's yes.
 
 Course code `tam_in_for_eng`, created as a draft through Popty's create route, so learners do not see it. The Sri Lankan
 draft is untouched.
