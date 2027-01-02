@@ -26,7 +26,8 @@ Arabic slips past 14 January it does not take a Tamil evening.
 Wednesdays 20 and 27 January are not available: they are kept clear for the weekly email. Fridays start only once that
 day's release has been watched clean.
 
-Arabic is expected on 4, 9, 10, 11, 12 and 14 January, with 16, 17, 23 and 24 as spares. None of these is a Tamil evening.
+Arabic is expected on 4, 9, 10, 11, 12 and 14 January, with 16 and 17 as spares, and 23 and 24 only if Tamil does
+not use them. None of the others is a Tamil evening.
 
 ## How tight the audio is
 
@@ -35,7 +36,9 @@ Arabic is expected on 4, 9, 10, 11, 12 and 14 January, with 16, 17, 23 and 24 as
   the lessons, so Pod 1 and any failures need Sunday 31 January.
 - Tom approved the spending on 2 January: under $50 for everything, counted in `audio-spend.md`.
 - The voices are still to be chosen, by Aran and a listener from Tamil Nadu (`voice-sample-key.json`).
-- Sat 23 and Sun 24 January are Tamil's first if the voices are chosen by Fri 22 January. Use them if we can.
+- Sat 23 and Sun 24 January, 20:00 to 01:26 UTC, are held by #528·BC for Tamil audio if both have chosen by then.
+- **By Fri 22 January 18:00 UTC tell #528·BC whether the voices are chosen and what the audio should cost against the
+  $50.** Work the cost out from dry runs once the text is in. No audio before the voices are chosen.
 - Without that choice by Mon 25 January the first audio night is lost, and 5 February is at risk.
 
 ## Limits, every evening (#528·BC)
