@@ -2,10 +2,11 @@
 
 Opening to learners: Friday 5 February 2027. Use in Chennai from 13 February.
 
-**These evenings are pencilled by #528·BC, 2 January. They are confirmed on Sunday 3 January. No database work starts
-before that, and each evening starts only on #528·BC's word.** This replaces the earlier lists.
+**These evenings are booked with #528·BC, 2 January, with a last confirmation on Sunday 3 January at about 07:00 UTC. No
+database work starts before that, and each evening starts only on #528·BC's word.** This replaces the earlier lists.
 
-Tamil goes before Arabic (Aran, 2 January: "Arabic does not have a deadline in February, Tamil does").
+Tamil goes before Arabic (Aran, 2 January: "Arabic does not have a deadline in February, Tamil does"). #528·BC agrees: if
+Arabic slips past 14 January it does not take a Tamil evening.
 
 | Evening | Hours, UTC | Step |
 |---|---|---|
@@ -19,7 +20,8 @@ Tamil goes before Arabic (Aran, 2 January: "Arabic does not have a deadline in F
 | Thu 28 Jan | 20:00 to 01:26 | Audio: Pod 1 comes straight after 1 to 149 |
 | Fri 29 Jan | 20:00 to 01:26 | Audio: 150 to 279 |
 | Sat 30 Jan | 20:00 to 01:26 | Audio: 150 to 279 |
-| Sun 31 Jan | 20:00 to 01:26 | Spare, for failures |
+| Sun 31 Jan | 20:00 to 01:26 | First spare; expect to need it |
+| Mon 1 Feb | 20:00 to 01:26 | Second spare |
 
 Wednesdays 20 and 27 January are not available: they are kept clear for the weekly email. Fridays start only once that
 day's release has been watched clean.
@@ -29,16 +31,15 @@ Arabic is expected on 4, 9, 10, 11, 12 and 14 January, with 16, 17, 23 and 24 as
 ## How tight the audio is
 
 - The need is about 22,000 lesson clips, an estimate, plus at least 462 for Pod 1.
-- At the limit of 1,000 an hour, a night holds about 5,400, so five nights are enough with room over.
-- The Arabic run on 30 December managed about 810 an hour, or 4,400 a night. At that pace five nights hold about 22,000,
-  so the Sunday spare would be used and nothing would be left over.
-- An early start on Sat 23 or Sun 24 January would give real room. It needs the voices and the spending approved by
-  Fri 22 January, and Arabic not to need the night.
+- Plan on about 810 clips an hour, 4,400 a night, the pace of the Arabic run on 30 December. Five nights then hold only
+  the lessons, so Pod 1 and any failures need Sunday 31 January.
+- Sat 23 and Sun 24 January are Tamil's first if the voices and the spending are approved by Fri 22 January. Use them if
+  we can.
 - Without that approval by Mon 25 January the first audio night is lost, and 5 February is at risk.
 
 ## Limits, every evening (#528·BC)
 
-- At most 1,000 new rows an hour, spread evenly. It may be raised after the first audio night; do not plan on it.
+- At most 1,000 new rows an hour, text as well as audio, spread evenly. #528·BC looks again after the first audio night.
 - Start only on #528·BC's word, with 1,200 MB or more free on two readings a minute apart.
 - Pause under 1,000 MB. Stop under 800 MB and tell #528·BC.
 - Last write by 01:26, because the nightly jobs follow.
